@@ -1,0 +1,1547 @@
+{
+ "cluster": "C_haridus_kultuur",
+ "patches": [
+  {
+   "id": "EKRE-039",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üleminekuseadus (722 SE) võeti Riigikogus vastu 12.12.2022 (62 poolt, 16 vastu; EKRE fraktsioon toetas, Keskerakond oli vastu); haridusminister Tõnis Lukas kinnitas 2022. a detsembris tegevuskava. Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis ja laieneb klasside kaupa; põhikoolis peab see lõppema 2029/30. õppeaastaks, 10. klass 2030/31, 12. klass 2032/33. 2026/27. õppeaastaks taotles Tallinn erandit veel 20 kooli 7.–9. klassidele. Esimese õppeaasta lõpus (juuni 2025) õppis ligi 15 000 esimese klassi õpilast ainult eesti keeles; umbes 400 õpetajat ei vastanud keelenõuetele.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1608823735/lukas-kinnitas-eestikeelsele-haridusele-ulemineku-kava",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609982373/tallinn-lubab-20-koolil-jatkata-venekeelse-oppega-ka-jargmisel-oppeaastal",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608621238/helme-tarbimismaksude-langetamine-on-tohusam-kui-toetuste-maksmine"
+   ],
+   "pohjendus": "Seadus kehtib ja üleminek käib graafiku järgi, kuid lõpptähtaeg (põhikool 2029/30) on tulevikus, seega tulemus pole veel lõplik. EKRE fraktsioon hääletas 2022. a detsembris seaduse poolt (enne valimisi); sel koosseisul on erakond opositsioonis ja elluviimist juhib Haridus- ja Teadusministeerium.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-015",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "tahtaeg": "2030-08 (põhikool, programmis nimetatud)",
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üleminekuseadus (722 SE) võeti Riigikogus vastu 12.12.2022 (62 poolt, 16 vastu; EKRE fraktsioon toetas, Keskerakond oli vastu); haridusminister Tõnis Lukas kinnitas 2022. a detsembris tegevuskava. Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis ja laieneb klasside kaupa; põhikoolis peab see lõppema 2029/30. õppeaastaks, 10. klass 2030/31, 12. klass 2032/33. 2026/27. õppeaastaks taotles Tallinn erandit veel 20 kooli 7.–9. klassidele. Tallinna linnapea (Isamaa) sõnul jätkab linn üleminekut seaduse piires; erandiklasside arv Tallinnas on vähenenud 566-lt (2024/25) 426-le (2025/26), 2026/27 taotleti 273.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1608823735/lukas-kinnitas-eestikeelsele-haridusele-ulemineku-kava",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609982373/tallinn-lubab-20-koolil-jatkata-venekeelse-oppega-ka-jargmisel-oppeaastal",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Üleminek algas lubatud ajal (2024) ja kulgeb klasside kaupa; lõpptähtaeg 2029/30 on tulevikus. Seadus ja tegevuskava valmisid 2022. a lõpus Isamaa haridusministri ajal, sel koosseisul viib üleminekut ellu Eesti 200 juhitud ministeerium ning Isamaa on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-050",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üleminekuseadus (722 SE) võeti Riigikogus vastu 12.12.2022 (62 poolt, 16 vastu; EKRE fraktsioon toetas, Keskerakond oli vastu); haridusminister Tõnis Lukas kinnitas 2022. a detsembris tegevuskava. Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis ja laieneb klasside kaupa; põhikoolis peab see lõppema 2029/30. õppeaastaks, 10. klass 2030/31, 12. klass 2032/33. 2026/27. õppeaastaks taotles Tallinn erandit veel 20 kooli 7.–9. klassidele. Seadus lubab teises keeles õpet vaid üheaastaste eranditena omavalitsuse taotlusel ning teatud sihtrühmadele; Keskerakonna algatatud seadusemuudatust osaliselt vene- või kakskeelse õppe taastamiseks ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609982373/tallinn-lubab-20-koolil-jatkata-venekeelse-oppega-ka-jargmisel-oppeaastal",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe"
+   ],
+   "pohjendus": "Lubatud tulemust ei ole: kehtiv seadus viib õppe klasside kaupa täielikult eesti keelele ja muu õppekeel on võimalik ainult ajutise erandina. Liikumine on lubadusele vastupidises suunas, kuid selle otsustas valitsusenamus; Keskerakond hääletas 2022. a üleminekuseaduse vastu, mis on lubadusega kooskõlas. Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-005",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üleminekuseadus (722 SE) võeti vastu 12.12.2022 eelmise Riigikogu koosseisu ajal (62 poolt, 16 vastu). Üleminek algas 1.09.2024 ja seda viib ellu Eesti 200 juhitud Haridus- ja Teadusministeerium: ministeeriumi teatel investeeritakse 2030. aastani ligi 500 mln eurot, sh 2027. aastal 70,4 mln. Põhikoolis lõpeb üleminek 2029/30, gümnaasiumi 10. klassis 2030/31 ja 12. klassis 2032/33.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1608823735/lukas-kinnitas-eestikeelsele-haridusele-ulemineku-kava",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Seadus ja rahastus on olemas ning üleminek käib; põhikooli osas langeb seaduse tähtaeg lubatud 2030. aastasse, gümnaasiumi viimased klassid lähevad üle hiljem (kuni 2032/33).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-006",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis 12.12.2022 vastu võetud seaduse (722 SE) alusel. Esimese õppeaasta lõpuks (juuni 2025) õppis ligi 15 000 esimese klassi õpilast ainult eesti keeles; ministri sõnul kulges üleminek lasteaedades ja 1. klassis suuremate probleemideta, raskem oli 4. klassides. 2024. a detsembris vastu võetud alushariduse seadus (419 SE) sätestab lasteaias eestikeelse õppe.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Üleminek käivitus lubatud ajal; seda kinnitavad nii seadus kui ka ERR-i ülevaated esimesest õppeaastast.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-109",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Lubaduse täpset sisu ei õnnestunud algtekstist tuvastada. Taust: 12.12.2022 vastu võetud seaduse (722 SE) järgi läheb kogu üldharidus klasside kaupa eesti keelele alates 1.09.2024.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ebamäärane lubadus: registri kokkuvõttest ei selgu, millist mõõdetavat tulemust lubati (kuhu Ukraina õpilased tuleks suunata), mistõttu täitmist ei saa hinnata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-040",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Ülikoolide täielikku üleviimist eestikeelsele õppele ei ole seadustatud. 17.06.2026 vastu võetud keeleseaduse muudatus (740 SE) jätab avalik-õiguslikele ülikoolidele sõnaselgelt võimaluse kasutada võõrkeelses õppes võõrkeelt; samal päeval vastu võetud kõrgharidusseaduse muudatus (849 SE) käsitleb õppekulude hüvitamist ja kvaliteedijärelevalvet, mitte õppekeele muutmist. EKRE fraktsioon kummagi eelnõu lõpphääletusel poolt ei hääletanud (ei osalenud hääletusel).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud tulemust ei ole saavutatud: võõrkeelsed õppekavad on seaduse järgi endiselt lubatud ja rahastamissüsteemi Eesti-keskseks muutmist ei tuvastatud. Vaikimisi tähtaeg (märts 2027) pole möödas; EKRE enda eelnõusid selles küsimuses ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-025",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 17.12.2025 vastu põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muudatused (653 SE; 49 poolt, 23 vastu, 1 erapooletu): neli karjääriastet palgakoefitsientidega 1,0/1,0/1,1/1,3 (2026–2028) ning koolijuhtide iga-aastane arenguvestlus ja atesteerimine viiendal tööaastal. PGS-i osa jõustus 1.01.2026, kutseõppe osa 1.06.2026. Diferentseerimisfond on 2026. a 22% ja 2027. a eelarves 23%. Nimelise hääletuse järgi (automaatloendus, ±1): Reformierakond 31 ja Eesti 200 13 poolt, SDE 2 poolt (ülejäänud ei hääletanud või puudusid), Isamaa 2 vastu ja 1 erapooletu, Keskerakond 6 ja EKRE 6 vastu. Isamaa nimel kõnelenud Tõnis Lukas nimetas eelnõus nii häid kui ka halbu külgi ning kritiseeris kuni 2030. aastani kestvat topeltsüsteemi ja palgaastmete ebaselget alust. Leppe eellugu: 9.12.2024 allkirjastatud hariduslepe, millega enamik omavalitsusi ei liitunud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca?lang=et",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1609545949/haridustootajate-ja-omavalitsuste-esindajad-andsid-haridusleppele-allkirjad",
+    "https://www.err.ee/1609486180/opetajad-saavad-neljaastmelise-karjaarimudeli-igal-astmel-oma-palk",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve"
+   ],
+   "pohjendus": "Karjäärimudel, kus kõrgem aste toob kõrgema alampalga (vanemõpetaja +10%, meisterõpetaja +30%), on seadusega kehtestatud ja jõustunud, seega lubatud tulemus on olemas. Selle algatas valitsus; Isamaa fraktsioon lõpphääletusel eelnõu ei toetanud (2 vastu, 1 erapooletu), põhjendades seda lahenduse üksikasjadega, mitte põhimõttega.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-029",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 17.12.2025 vastu põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muudatused (653 SE; 49 poolt, 23 vastu, 1 erapooletu): neli karjääriastet palgakoefitsientidega 1,0/1,0/1,1/1,3 (2026–2028) ning koolijuhtide iga-aastane arenguvestlus ja atesteerimine viiendal tööaastal. PGS-i osa jõustus 1.01.2026, kutseõppe osa 1.06.2026. Diferentseerimisfond on 2026. a 22% ja 2027. a eelarves 23%. Nimelise hääletuse järgi (automaatloendus, ±1): Reformierakond 31 ja Eesti 200 13 poolt, SDE 2 poolt (ülejäänud ei hääletanud või puudusid), Isamaa 2 vastu ja 1 erapooletu, Keskerakond 6 ja EKRE 6 vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca?lang=et",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Koolijuhtide atesteerimine (viiendal tööaastal) ja iga-aastane arenguvestlus on 1.01.2026 jõustunud seadusega kehtestatud. Esimeste atesteerimiste tegelikku toimumist ei kontrollitud. Eelnõu oli valitsuse algatatud; Isamaa fraktsioon terviktekstile poolthääli ei andnud, kuid atesteerimise osa kohta erakonna eraldi seisukohta ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-036",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": 22,
+   "sihtvaartus": 25,
+   "mootuhik": "% palgafondist (diferentseerimisfond)",
+   "taitmise_protsent": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 17.12.2025 vastu põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muudatused (653 SE; 49 poolt, 23 vastu, 1 erapooletu): neli karjääriastet palgakoefitsientidega 1,0/1,0/1,1/1,3 (2026–2028) ning koolijuhtide iga-aastane arenguvestlus ja atesteerimine viiendal tööaastal. PGS-i osa jõustus 1.01.2026, kutseõppe osa 1.06.2026. Diferentseerimisfond on 2026. a 22% ja 2027. a eelarves 23%. Nimelise hääletuse järgi (automaatloendus, ±1): Reformierakond 31 ja Eesti 200 13 poolt, SDE 2 poolt (ülejäänud ei hääletanud või puudusid), Isamaa 2 vastu ja 1 erapooletu, Keskerakond 6 ja EKRE 6 vastu. Hariduslepe, millest mudel lähtub, allkirjastati 2024. a lõpus, kui SDE oli valitsuses; läbirääkimisi juhtis Eesti 200 minister.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca?lang=et",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1609486180/opetajad-saavad-neljaastmelise-karjaarimudeli-igal-astmel-oma-palk",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "pohjendus": "Karjäärimudel on seadusega loodud ja kehtib, kuid palgafondi diferentseerimisosa on 22% (2026) ja 23% (2027. a eelarve), mitte lubatud 25%. Seetõttu on lubadus täidetud osaliselt. SDE oli seaduse vastuvõtmise ajal opositsioonis; kaks fraktsiooni liiget hääletas poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-021",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": 640,
+   "algvaartus": 640,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. Isamaa fraktsioon esitas eelnõule ka muudatusettepanekuid (2.12.2025).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi",
+    "https://api.riigikogu.ee/api/files/910987ee-ed0c-4d58-9f52-8c004f45fb58/download",
+    "https://www.err.ee/1610022412/riigikogu-toetas-ajateenijatele-b1-tasemel-keeleoskusnoude-seadmist"
+   ],
+   "pohjendus": "Lubatud 9600 euro suurune ülemmäär on seadusena vastu võetud (juriidilisele isikule; füüsilisele isikule 1280 eurot), kuid see säte jõustub alles 1.01.2027 – kontrolli päeval kehtib veel 640 eurot. Muudatus tuli valitsuse eelnõuga; Isamaa hääletas poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-020",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. Teenindajate (taksojuhid, platvormitöötajad) lisanõudeid vastuvõetud seaduses ei ole: Isamaa eelnõu taksojuhtide ja platvormitöötajate keelenõude kohta lükati 14.05.2024 esimesel lugemisel tagasi (39:15) ning ministeeriumi hinnangul piisab seal järelevalve tugevdamisest. Isamaa uus eelnõu 964 SE on samal teemal. Omavalitsuste volikogude töökeele sätteid (keeleseaduse § 10–11) 740 SE lubatud viisil ei karmistanud; Isamaa muudatusettepanekud eelnõule esitati 2.12.2025, neist hääletusele pandud ettepanekud ei leidnud toetust.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi",
+    "https://www.err.ee/1609342044/riigikogu-haaletas-taksojuhtidelt-eesti-keele-oskust-noudva-eelnou-maha",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://www.err.ee/1609362605/uuendatav-keeleseadus-tostab-trahve-ja-suurendab-tooandja-vastutust"
+   ],
+   "pohjendus": "Avaliku ruumi ja avaliku sektori asjaajamise keelenõudeid on 2026. a seadusega täiendatud ning järelevalve sunnimeetmeid tugevdatud, kuid teenuste osutajatele (sh platvormitöö) ja volikogudele lubatud lisanõudeid seaduses ei ole. Isamaa on vastavaid eelnõusid ise algatanud (tagasi lükatud) ja toetas valitsuse eelnõu lõpphääletusel.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-037",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Avaliku ruumi keelenõudeid ja nende järelevalvet on 2026. a seadusega karmistatud, kuid lubadus on sõnastatud üldiselt ja selle lõpptulemust (täielikult eestikeelne avalik ruum, keele staatuse tõus) ei saa mõõta. Muudatuse tegi valitsus; EKRE fraktsioon lõpphääletusel ei osalenud ja erakonna enda algatusi ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-047",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 2403,
+   "algvaartus": 2048,
+   "mootuhik": "eurot kuus (arvestuslik keskmine brutopalk)",
+   "taitmise_protsent": 37.3,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Õpetaja töötasu alammäär: 2023 – 1749 €, 2024 ja 2025 – 1820 €, 2026 – 1970 €, 2027. a eelarves 2030 €. Arvestuslik keskmine palk: 2023 – 2048 €, 2026 – 2403 €, 2027 – ca 2497 €; meisterõpetaja alammäär 2027 – 2639 €, Ida-Virumaal koefitsiendiga 1,5 üle 3000 €. Eesti keskmine brutokuupalk 2025 – 2092 €, 2026 III kv – 2196 €; alammäär on seega u 90% keskmisest. Keskerakond on kogu perioodi opositsioonis ja hääletas 2024.–2027. a riigieelarvete vastu; erakonna enda palgaettepanekuid selles auditis ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimumpalk-ei-touse-kuid-kasvab-palgafond",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "pohjendus": "Õpetajate arvestuslik keskmine palk on kasvanud 2048 eurolt (2023) 2403 eurole (2026), mis on u 37% teest 3000 euroni; vastuvõetud 2027. a eelarve näeb ette ca 2497 eurot, seega sihttaset vaikimisi tähtajaks (märts 2027) ei saavutata. Lubadus on ajaliselt lahtine („lähiaastatel“), mistõttu lõpphinnangut veel ei anta.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K03",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 2403,
+   "algvaartus": 2048,
+   "mootuhik": "eurot kuus (arvestuslik keskmine brutopalk)",
+   "taitmise_protsent": 37.3,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Õpetaja töötasu alammäär: 2023 – 1749 €, 2024 ja 2025 – 1820 €, 2026 – 1970 €, 2027. a eelarves 2030 €. Arvestuslik keskmine palk: 2023 – 2048 €, 2026 – 2403 €, 2027 – ca 2497 €; meisterõpetaja alammäär 2027 – 2639 €, Ida-Virumaal koefitsiendiga 1,5 üle 3000 €. Eesti keskmine brutokuupalk 2025 – 2092 €, 2026 III kv – 2196 €; alammäär on seega u 90% keskmisest. Kõnes (15.01.2023) tähtaega ei nimetatud. Haridus- ja teadusminister on alates 17.04.2023 Eesti 200 esindaja.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853262/lauri-hussar-valimistel-otsustatakse-kas-eesti-laheb-edasi-voi-tagasi",
+    "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimumpalk-ei-touse-kuid-kasvab-palgafond",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0"
+   ],
+   "pohjendus": "3000 euro taset ei ole saavutatud: arvestuslik keskmine on 2403 € (2026) ja 2027. a eelarves ca 2497 €, üle 3000 euro ulatub alammäär vaid Ida-Virumaa koefitsiendiga. Kuna kõnes tähtaega ei antud, kehtib vaikimisi tähtaeg (märts 2027) ja staatus on ühtlustatud teiste erakondade sama sihiga lubadustega; programmipunkt E200-001, kus tähtajaks oli 2024, on hinnatud täitmata jäänuks.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-021",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud kõrgharidusseaduse muutmise seadus (849 SE) võeti vastu 17.06.2026 (63 poolt, 0 vastu; Reformierakond 32, Eesti 200 9, SDE 5, Keskerakond 4, Isamaa 3, fraktsioonitud 10 poolt, EKRE liikmed ei hääletanud) ja avaldati Riigi Teatajas 9.07.2026. Seadus lubab kõrgkoolil nõuda õppekulude hüvitamist täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP (üheaastane magistriõpe) ning doktoriõppes EL-i, EMP ja Šveitsi kodanikelt; osa sätteid jõustub 1.01.2027. Eelnõu valmistas ette Eesti 200 ministri juhitud Haridus- ja Teadusministeerium.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/files/addc5fd8-8418-440b-8cda-b54d46f5797e/download",
+    "https://www.err.ee/1609808205/haridusministeerium-tahab-luua-rohkem-tasulisi-magistrioppekohti",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ülikoolid said seadusega õiguse küsida tasu eestikeelses õppes, kuid ainult üheaastasel (alla 120 EAP) magistriõppekaval; bakalaureuse- ja muus magistriõppes jääb täiskoormusega eestikeelne õpe tasuta. Seetõttu on lubadus täidetud osaliselt. Eelnõu tuli Eesti 200 juhitud ministeeriumist ja erakonna fraktsioon hääletas poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-020",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "2025. a koalitsioonikõnelustel lepiti kokku, et esimene eestikeelne kõrgharidus jääb tasuta. Kõrgharidusseaduse muudatus (849 SE; vastu võetud 17.06.2026, 63 poolt, 0 vastu, RT 9.07.2026) lubab aga nõuda õppekulude hüvitamist täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP. Eesti 200 fraktsioon hääletas poolt (9), eelnõu valmistas ette Eesti 200 ministri ministeerium.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609665515/esimese-eestikeelse-korghariduse-saab-ka-edaspidi-tasuta",
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/files/addc5fd8-8418-440b-8cda-b54d46f5797e/download",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Tasuta eestikeelne täiskoormusega õpe on põhimõttena säilinud, kuid 2026. a seadusega tekkis üks erand – üheaastane eestikeelne magistriõpe võib olla tasuline. Staatus on ühtlustatud teiste erakondade sama sisuga lubadustega (REF-049, KESK-055). Erakonna enda programm nägi ette ka tasu küsimise võimaluse (E200-021), mistõttu järjepidevus on osaline.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-049",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Esimese eestikeelse täiskoormusega kõrghariduse tasuta põhimõte on säilinud. Valitsuse algatatud kõrgharidusseaduse muudatus (849 SE; vastu võetud 17.06.2026, 63 poolt, 0 vastu, RT 9.07.2026) lubab nõuda õppekulude hüvitamist täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP; Reformierakonna fraktsioon hääletas poolt (32).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/files/addc5fd8-8418-440b-8cda-b54d46f5797e/download",
+    "https://www.err.ee/1609809702/eelnou-lubab-aastase-eestikeelse-magistrioppe-eest-tasu-kusida",
+    "https://www.err.ee/1609554520/riik-plaanib-koik-uheaastased-magistrioppekavad-tasuliseks-muuta"
+   ],
+   "pohjendus": "Tasuta esmane õpe kehtib bakalaureuse- ja kaheaastases magistriõppes, kuid 2026. a seadus lubab tasu üheaastases eestikeelses magistriõppes, mis võib olla ka õppija esimene magistrikraad. Lubadus on seega täidetud osaliselt; Reformierakond oli valitsuserakonnana seaduse toetaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-055",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Täiskoormusega eestikeelne õpe on bakalaureuse- ja kaheaastases magistriõppes jätkuvalt tasuta (2025. a koalitsioonikokkulepe). Kõrgharidusseaduse muudatus (849 SE; vastu võetud 17.06.2026, 63 poolt, 0 vastu, RT 9.07.2026) lubab nõuda õppekulude hüvitamist täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP. Keskerakonna fraktsioonist hääletas poolt 4, 2 ei hääletanud, 1 puudus.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609665515/esimese-eestikeelse-korghariduse-saab-ka-edaspidi-tasuta",
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et"
+   ],
+   "pohjendus": "Tasuta eestikeelne kõrgharidus on üldjuhul säilinud, kuid üheaastases eestikeelses magistriõppes on tasu nüüd lubatud. Staatus on ühtlustatud REF-049 ja E200-020-ga. Keskerakond oli opositsioonis, kuid enamik kohal olnud fraktsiooniliikmeid toetas seadust, mis tasulise õppe võimalust laiendas – seetõttu on järjepidevus osaline.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-043",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "2024. a juuli koalitsioonilepe (Reformierakond, Eesti 200, SDE) nägi ette võimaluse küsida teatud juhtudel õppetasu eestikeelsetel õppekavadel. Kõrgharidusseaduse muudatus (849 SE; vastu võetud 17.06.2026, 63 poolt, 0 vastu, RT 9.07.2026) lubab nõuda õppekulude hüvitamist eestikeelsel üheaastasel magistriõppekaval ja doktoriõppes EL-i, EMP ja Šveitsi kodanikelt; SDE fraktsioonist hääletas poolt 5, 3 ei hääletanud, 1 puudus. Opositsioonis pakkus SDE 2027. a eelarvesse lisaraha õppekohtadeks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609401385/uus-valitsus-tostab-kaibemaksu-ja-tulumaksu-24-protsendile",
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/files/addc5fd8-8418-440b-8cda-b54d46f5797e/download",
+    "https://www.err.ee/1610191924/sotsiaaldemokraadid-riigieelarve-teine-lugemine-tuleb-katkestada",
+    "https://err.ee/1610218960/sotsiaaldemokraadid-haaletavad-riigieelarvele-vastu"
+   ],
+   "pohjendus": "Lubatud tulemust (tasuta kõrgharidus kõigil õppeastmetel) ei ole ja tasulise õppe ala on laienenud. SDE kirjutas valitsuses alla leppele, mis tasu küsimist laiendas, ning fraktsiooni kohal olnud liikmed hääletasid 2026. a tasulist õpet lubava seaduse poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-034",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": 0.97,
+   "sihtvaartus": 1,
+   "mootuhik": "% SKP-st (riigi TA rahastus)",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "objektiivne suutmatus",
+   "toendusmaterjal": "2026. a riigieelarves oli riigi teadus- ja arendustegevuse rahastus 1% SKP-st. 2027. a eelarve seletuskirja järgi on see 0,97% SKP-st (455 mln eurot, riigirahastust kärbitakse 2,5 mln eurot) ning 2028–2029 jääb nominaalselt 455 mln eurole, mistõttu osakaal SKP-st langeb; minister Kristina Kallase sõnul jääb 1% tase lähiaastatel saavutamata. Vastuvõetud 2027. a eelarve poolt hääletas Reformierakonna fraktsioon (36).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "pohjendus": "1% taset hoiti kuni 2026. aastani, kuid 2027. a eelarves on see 0,97% ja valitsuse enda hinnangul langeb osakaal edasi. Lubadus on seega täidetud osaliselt; Reformierakonna juhitud valitsus koostas ja erakond kiitis heaks eelarve, mis 1% alla jääb.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-054",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": 0.97,
+   "sihtvaartus": 1,
+   "mootuhik": "% SKP-st (riigi TA rahastus)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2026. a riigieelarves oli riigi teadus- ja arendustegevuse rahastus 1% SKP-st; 2027. a eelarves 0,97% (455 mln eurot) ning 2028–2029 jääb summa nominaalselt samaks, mistõttu osakaal langeb. Keskerakond hääletas 2026. ja 2027. a eelarvete vastu; erakonna TA-rahastust puudutavaid ettepanekuid ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "pohjendus": "1% tase püsis kuni 2026. aastani, 2027. a eelarves langeb see 0,97%-le. Staatus on ühtlustatud sama tulemust lubanud REF-034-ga. Keskerakond oli opositsioonis, mistõttu tulemust talle ei omistata.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-018",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 1.78,
+   "tegelik_vaartus": 2.08,
+   "sihtvaartus": 3,
+   "mootuhik": "% SKP-st (TA kogukulud)",
+   "taitmise_protsent": 24.6,
+   "toendusmaterjal": "Statistikaameti andmetel olid Eesti teadus- ja arendustegevuse kogukulud 2022. a 1,78%, 2023. a 1,84% (702 mln eurot, sellest ettevõtlussektor 406 mln), 2024. a 1,98% ja 2025. a 2,08% SKP-st. Riigi TA rahastus oli 2026. a eelarves 1% SKP-st ja 2027. a eelarves 0,97%.",
+   "allikate_urlid": [
+    "https://stat.ee/en/avasta-statistikat/valdkonnad/infotehnoloogia-innovatsioon-ja-teadus-arendustegevus/research-and-development",
+    "https://www.err.ee/1609555495/eesti-teadus-ja-arendustegevuse-kulutused-kasvasid-rekordtasemele",
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga"
+   ],
+   "pohjendus": "TA kogukulud on kasvanud 1,78%-lt (2022) 2,08%-le SKP-st (2025), mis on ligikaudu veerand teest 3% sihini. Vaikimisi tähtaeg (märts 2027) pole möödas, kuid riigi osa kahanemine 2027. aastal suurendamist ei toeta. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-042",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 1.78,
+   "tegelik_vaartus": 2.08,
+   "sihtvaartus": 3,
+   "mootuhik": "% SKP-st (TA kogukulud)",
+   "taitmise_protsent": 24.6,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Statistikaameti andmetel olid TA kogukulud 2022. a 1,78%, 2023. a 1,84%, 2024. a 1,98% ja 2025. a 2,08% SKP-st. Riigi TA rahastus oli 2026. a eelarves 1% SKP-st, 2027. a eelarves 0,97% ning 2028–2029 jääb nominaalselt 455 mln eurole. SDE oli valitsuses 17.04.2023–10.03.2025.",
+   "allikate_urlid": [
+    "https://stat.ee/en/avasta-statistikat/valdkonnad/infotehnoloogia-innovatsioon-ja-teadus-arendustegevus/research-and-development",
+    "https://www.err.ee/1609555495/eesti-teadus-ja-arendustegevuse-kulutused-kasvasid-rekordtasemele",
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida"
+   ],
+   "pohjendus": "Kogukulud on kasvanud 2,08%-ni SKP-st, mis on ligikaudu veerand teest 3% sihini; riigi osa 1% püsis kuni 2026, kuid langeb 2027. aastal 0,97%-le. Lubaduse viieaastane tähtaeg (2028) pole saabunud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-047",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Maksu- ja Tolliameti 2026. a maksumuudatuste ülevaates ettevõtete TA-kulude maksusoodustust ei ole; Majandus- ja Kommunikatsiooniministeeriumi 2026. a majanduskasvu kava ei nimeta TA maksusoodustust, vaid toetusmeetmeid (TA-töötaja finantsstiimul, kaitsetööstuse tootearenduse toetus 23,8 mln eurot). 2025–2027 koalitsiooniprogramm lubab vältida uusi maksuerandeid. SDE oli valitsuses 17.04.2023–10.03.2025; erakonna algatusi selles küsimuses ei tuvastatud.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://mkm.ee/sites/default/files/documents/2025-12/MKM_Majanduskasvu-kava-2026_A4%201.pdf",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf"
+   ],
+   "pohjendus": "TA-investeeringute maksuerandeid ei ole kehtestatud; riik toetab ettevõtete TA-d toetuste, mitte maksusoodustuste kaudu. Vaikimisi tähtaeg pole möödas. Staatus on ühtlustatud sama sisuga lubadusega E200-025.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-025",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://mkm.ee/sites/default/files/documents/2025-12/MKM_Majanduskasvu-kava-2026_A4%201.pdf",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "toendusmaterjal": "MTA 2026. a maksumuudatuste ülevaates TA maksusoodustust ei ole; MKM-i 2026. a majanduskasvu kava nimetab TA toetamiseks toetusmeetmeid (TA-töötaja finantsstiimul, kaitsetööstuse tootearenduse toetus 23,8 mln eurot), mitte maksusoodustust. 2025–2027 koalitsiooniprogramm (Reformierakond ja Eesti 200) lubab vältida uusi maksuerandeid.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-026",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riik maksab omavalitsustele alates 2015. aastast lasteaiaõpetajate palgatoetust (15 mln eurot aastas, 2024. a ligikaudu 16 mln). Toetuse tingimuseks on, et keelenõuetele vastava lasteaiaõpetaja palk on vähemalt 90% ja magistrikraadiga õpetajal vähemalt 100% üldhariduskooli õpetaja töötasu alammäärast; omavalitsus ei ole kohustatud palka tõstma, kuid võib muidu toetusest ilma jääda. Regionaalministri sõnul rakenduvad uued tingimused alates 2025. aastast.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Lubatud 90%/100% suhe on riikliku palgatoetuse tingimusena olemas, kuid see ei ole kõigile omavalitsustele kohustuslik ning tegelikku täitmist (kui paljud omavalitsused tingimusele vastavad) ei õnnestunud kontrollida. 90% nõue toetuse tingimusena kehtis juba enne valimisi. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-017",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riik maksab omavalitsustele alates 2015. aastast lasteaiaõpetajate palgatoetust (15 mln eurot aastas, 2024. a ligikaudu 16 mln), mille tingimuseks on palk vähemalt 90% (magistrikraadiga 100%) kooliõpetaja alammäärast; ministeerium seadis edasistel läbirääkimistel tingimuseks, et riik katab vähemalt 25% lasteaiaõpetajate palgatõusust. Huvikoolide õpetajatele suunatud riiklikku palgatoetust ei tuvastatud. SDE pakkus 2026. a eelarvesse 4 mln eurot lasteaiaõpetajate palgaks; Isamaa vastavat ettepanekut ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses",
+    "https://www.err.ee/1609836402/opositsioon-soovib-riigieelarvesse-maksulangetusi-ja-lapsetoetuse-tousu",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Alushariduse osas riiklik palgatoetus on olemas (loodud juba 2015) ja kasvas 2024. aastal veidi, huvikoolide õpetajate osas toetust ei leitud. Seega on lubadus täidetud osaliselt. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-040",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Lasteaiaõpetajate palk on kooliõpetajate palgaga seotud riikliku palgatoetuse tingimuse kaudu: toetust saab omavalitsus, kus lasteaiaõpetaja palk on vähemalt 90% (magistrikraadiga 100%) kooliõpetaja alammäärast (toetus alates 2015, 2024. a ca 16 mln eurot). Omavalitsus ei ole kohustatud palka tõstma. Huvikooliõpetajate ja noorsootöötajate palga seost õpetajate palgaga ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses"
+   ],
+   "pohjendus": "Lasteaiaõpetajate osas seos on olemas (toetuse tingimusena, loodud enne valimisi), huvikooliõpetajate ja noorsootöötajate osas mitte. SDE konkreetset tegevust selles küsimuses ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-049",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 1,
+   "sihtvaartus": 2,
+   "tegelik_vaartus": 1,
+   "mootuhik": "eurot õpilase kohta koolipäevas",
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigi koolilõunatoetus on 1 euro õpilase kohta koolipäevas (175 eurot aastas) ja on püsinud muutumatuna alates 2018. aastast. Haridus- ja Teadusministeeriumi teatel (märts 2026) on prioriteet õpetajate palk ja toetuse tõusu lähiajal ei kavandata. Keskerakonna algatusi ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609979583/koolilouna-toetus-lahiajal-ei-touse"
+   ],
+   "pohjendus": "Riigi rahastus koolitoidule ei ole kasvanud (1 euro päevas alates 2018) ja tõusu ei kavandata. Vaikimisi tähtaeg pole möödas, kuid suunda tõusu poole ei ole. Lasteaedade ja kutsekoolide toitlustuse rahastust eraldi ei kontrollitud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-041",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2024. aastast makstakse kodulähedase maakooli toetust: 2024. a ca 1,3 mln eurot 18 koolile, 2025. a ca 2 mln eurot 27 kuueklassilisele 20–89 õpilasega maakoolile (püsiosa 49 320 eurot kooli kohta). Toetusmeetme kavandamisest teatas valitsus (sh SDE) 2023. aastal. Gümnaasiumihariduse kvaliteedi kohta maakondades mõõdetavat tulemust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609627190/kodulahedase-maakooli-toetust-saab-tanavu-rohkem-koole",
+    "https://www.err.ee/1609073579/kristina-kallas-valitsus-plaanib-luua-maakoolidele-toetusmeetme"
+   ],
+   "pohjendus": "Väikekoolide püsimise toetamiseks loodi 2024. aastal riiklik toetus, mis 2025. aastal kasvas. Gümnaasiumihariduse kvaliteedi lubadus on ebamäärane ja seda ei mõõdetud, seetõttu on hinnang osaline.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-093",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 11,
+   "sihtvaartus": 60,
+   "tegelik_vaartus": 11,
+   "mootuhik": "eurot õpilase kohta aastas (keskmine)",
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kultuuriministeeriumi 2025. a vaheanalüüsi järgi oli kultuuriranitsa eelarve 2022. a 1 mln ja alates 2023. aastast 1,5 mln eurot, keskmiselt ligikaudu 11 eurot õpilase kohta (linnades ca 9,6, hajaasustuses kuni 19,6 eurot); eelarve ei ole 2023. aastast kasvanud. Analüüs pakub tõstmise etappe (20 eurot, hiljem 52 eurot õpilase kohta), mida ei ole otsustatud. 2026. a summat ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://kul.ee/sites/default/files/documents/2025-11/Kultuuriranitsa%20vaheanal%C3%BC%C3%BCs%202025.pdf"
+   ],
+   "pohjendus": "Kultuuriranitsa toetus on keskmiselt u 11 eurot õpilase kohta ega ole 2023. aastast kasvanud; 60 euro tasemest ollakse kaugel. Vaikimisi tähtaeg pole möödas. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-048",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 11,
+   "sihtvaartus": 150,
+   "tegelik_vaartus": 11,
+   "mootuhik": "eurot õpilase kohta aastas (keskmine)",
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kultuuriministeeriumi 2025. a vaheanalüüsi järgi on kultuuriranitsa eelarve alates 2023. aastast 1,5 mln eurot (keskmiselt u 11 eurot õpilase kohta) ega ole sellest ajast kasvanud, ka SDE valitsuses olemise ajal (2023–2025). Tõstmise etapid (20 ja 52 eurot) on ettepanekud. 2026. a summat ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://kul.ee/sites/default/files/documents/2025-11/Kultuuriranitsa%20vaheanal%C3%BC%C3%BCs%202025.pdf"
+   ],
+   "pohjendus": "Toetus on u 11 eurot õpilase kohta, lubatud 150 eurost väga kaugel ja muutumatu alates 2023. Vaikimisi tähtaeg pole möödas; SDE tegevust selles küsimuses ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-027",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Üleriigilist tasuta huviringi õpilastele ei ole kehtestatud. Riigikogu lükkas 22.04.2026 tagasi SDE fraktsiooni huvihariduse kättesaadavuse ettepaneku (826 OE); SDE 2026. a dokument pakub endiselt huvihariduse kaarti (ligikaudu 106 mln eurot aastas). Keskerakonna enda algatust ei tuvastatud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/b3d43d70-1f4e-4d84-8002-519187365ea8?lang=et",
+    "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf"
+   ],
+   "pohjendus": "Tulemust ei ole; vaikimisi tähtaeg pole möödas. Staatus on ühtlustatud sama sisuga lubadusega SDE-034.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-051",
+   "staatus": "TÄITMATA",
+   "algvaartus": 13.69,
+   "sihtvaartus": 15.69,
+   "tegelik_vaartus": 13.23,
+   "mootuhik": "mln eurot (Kultuuriministeeriumi toetus EOK-le aastas)",
+   "taitmise_protsent": -23.0,
+   "hilinemine": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "väliste asjaolude muutumine",
+   "toendusmaterjal": "Kultuuriministeeriumi ja Eesti Olümpiakomitee lepingute järgi oli riigi toetus EOK-le 2023. a 13 692 519 eurot (ministri käskkiri nr 214, 21.12.2022), 2024. a 13 567 519 eurot (käskkiri nr 267, 22.12.2023) ja 2025. a 13 227 992 eurot (käskkiri nr 218, 23.12.2024). Kultuuriminister on kogu perioodi olnud Reformierakonna esindaja Heidy Purga. 2024. a sügisel kärbiti Kultuuriministeeriumi haldusala sihtasutuste ja avalik-õiguslike asutuste toetusi 4% ja külmutati kuni 2028.",
+   "allikate_urlid": [
+    "https://adr-docs.karlerss.com/3WeeaZpHkzoJz7RIU6Gaxvv67XtYTrYj/Tegevustoetus_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/PQ6UpGakxpFukkBkUD4iMgLd6g3EWHla/Tegevustoetus 2024_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/crIVyJ8BWQMYjsMRkE2nPqYpTRPjXx2l/Tegevustoetus 2025- Eesti Olümpiakomitee.pdf",
+    "https://www.err.ee/1609452752/kultuuriraha-karpiv-purga-spordi-suursundmused-vajavad-pikaaegset-toetust"
+   ],
+   "pohjendus": "2024. aastal EOK riiklik toetus ei kasvanud 2 mln euro võrra, vaid vähenes veidi (13,69 → 13,57 mln) ja 2025. aastal veel (13,23 mln). Sõnaselge tähtaeg (2024) on möödas. Toetuse summad kinnitas Reformierakonna kultuuriminister käskkirjadega, mistõttu erakonna tegevus ei olnud lubadusega kooskõlas; põhjuseks oli eelarve kokkuhoid. 2026. a summat ei kontrollitud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-095",
+   "staatus": "OSALISELT TÄIDETUD",
+   "algvaartus": 6.69,
+   "tegelik_vaartus": 7.7,
+   "mootuhik": "mln eurot (EOK lepingu tipp- ja koondisespordi read)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EOK lepingutes olid tipp- ja koondisespordi read 2023. a kokku ligikaudu 6,69 mln eurot (koondiste toetus 1,09 mln, olümpiaettevalmistus 2,89 mln, tippspordi toetus 2,71 mln); 2024. ja 2025. a Team Estonia 4,69 mln ja Team Estonia koondiste toetus 3,01 mln ehk kokku 7,70 mln eurot. Kasv 2024. aastal (~1,0 mln) tuli samal ajal EOK tegevustoetuse vähenemisega (1,91 → 0,92 mln) ning EOK kogutoetus vähenes. 2025. aastal Team Estonia rahastus ei kasvanud.",
+   "allikate_urlid": [
+    "https://adr-docs.karlerss.com/3WeeaZpHkzoJz7RIU6Gaxvv67XtYTrYj/Tegevustoetus_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/PQ6UpGakxpFukkBkUD4iMgLd6g3EWHla/Tegevustoetus 2024_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/crIVyJ8BWQMYjsMRkE2nPqYpTRPjXx2l/Tegevustoetus 2025- Eesti Olümpiakomitee.pdf"
+   ],
+   "pohjendus": "Team Estoniaga seotud read kasvasid 2024. aastal ligikaudu 1 mln euro võrra, kuid 2025. aastal mitte; iga-aastast kasvu ei toimunud. Ridade nimetused muutusid 2024, mistõttu võrdlus on ligikaudne. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-121",
+   "staatus": "OSALISELT TÄIDETUD",
+   "sihtvaartus": 6,
+   "mootuhik": "mln eurot aastas",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kultuuriministri sõnul lisati 2023. a otsusega rahvusvaheliselt kõrgetasemeliste ja Eestit turundavate võistluste toetuseks 3 mln eurot aastas; 2024. aastal jagas ministeerium kolmes taotlusvoorus suursündmustele kokku ligi 6 mln eurot (suurim toetus 1,15 mln Rally Estonia 2025 korraldajale). Suursündmuste toetus jäeti 2025. a kärbetest välja. Koalitsiooniprogramm 2025–2027 suunab hasartmängumaksu tõusu spordile ja kultuurile.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609452752/kultuuriraha-karpiv-purga-spordi-suursundmused-vajavad-pikaaegset-toetust",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Rahvusvaheliste suursündmuste toetusmeede on olemas ja 2024. aastal jagati sellest ligi 6 mln eurot, kuid püsiv lisaraha on 3 mln eurot aastas ja meede ei ole eraldi 6-miljonilise fondina sätestatud. Seetõttu on lubadus täidetud osaliselt. Otsuse tegi Reformierakonna kultuuriminister; Eesti 200 eraldi rolli ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-056",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 1400,
+   "mootuhik": "eurot kuus (kvalifitseeritud treeneri brutopalk 2024, klubijuhi andmetel)",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2024. aastal kattis riik pool kvalifitseeritud treeneri palgast (ligi 1500 treenerit 440 klubis, ca 12,3 mln eurot); 2025. a vähendati riigi osa 45%-le ja eelarvet ca 11,8 mln eurole. Klubijuhi andmetel oli kvalifitseeritud treeneri brutopalk 1400 eurot ega olnud kolm aastat tõusnud. Statistikaameti järgi oli Eesti keskmine brutokuupalk 2024. a 1981 eurot. Otsuse tegi valitsus 2024. a detsembris, kui SDE oli koalitsioonis.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat",
+    "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+   ],
+   "pohjendus": "Treenerite palk (u 1400 eurot) jääb keskmisest palgast (1981 eurot 2024) selgelt alla ja riigi toetust vähendati 2025. aastal. Vaikimisi tähtaeg pole möödas, kuid liikumine on olnud lubadusele vastupidine. SDE oli kärpeotsuse ajal valitsuses, kuid erakonna enda seisukohta selles otsuses ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-097",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 1400,
+   "sihtvaartus": 1820,
+   "mootuhik": "eurot kuus (kvalifitseeritud treeneri brutopalk vs õpetaja alammäär 2024)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Klubijuhi andmetel oli kvalifitseeritud treeneri brutopalk 2024. aastal 1400 eurot, õpetaja töötasu alammäär samal aastal 1820 eurot (2026: 1970 eurot). Riik kattis 2024. a pool treeneri palgast (ca 12,3 mln eurot), 2025. a vähendati osa 45%-le (ca 11,8 mln eurot). Keskerakond oli opositsioonis.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot"
+   ],
+   "pohjendus": "Treenerite palk jääb õpetaja alammäärast (2024: 1820 eurot) ligi veerandi võrra madalamaks ja riigi toetus vähenes 2025. aastal. Vaikimisi tähtaeg pole möödas. Treenerite palga andmed pärinevad ühe klubijuhi hinnangust.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-049",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2024. a septembris otsustas valitsus (Reformierakond, Eesti 200, SDE) vähendada omavalitsustele makstavat laste ja noorte huvihariduse ja huvitegevuse toetust ligikaudu miljoni euro ehk kümnendiku võrra; alles jäi ca 9 mln eurot. Kärpe kavandas Eesti 200 ministri juhitud Haridus- ja Teadusministeerium. 2026. a SDE ettepanek huvihariduse kättesaadavuse kohta (826 OE) lükati Riigikogus tagasi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609463320/valitsus-karbib-huvihariduselt-kumnendiku-ehk-miljon-eurot",
+    "https://api.riigikogu.ee/api/volumes/drafts/b3d43d70-1f4e-4d84-8002-519187365ea8?lang=et"
+   ],
+   "pohjendus": "Toetusfondi ei kolmekordistatud, vaid seda vähendati 2025. aastaks u 10%. Vaikimisi tähtaeg pole möödas, kuid liikumine on olnud lubadusele vastupidine. SDE oli kärpeotsuse ajal valitsuses, ent erakonna enda tegevust selles otsuses ei tuvastatud; opositsioonis on SDE huvihariduse lisarahastust taotlenud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-018",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "2024. a septembris otsustas valitsus vähendada omavalitsustele makstavat huvihariduse ja huvitegevuse toetust ligikaudu miljoni euro ehk kümnendiku võrra (alles jäi ca 9 mln eurot). Kärpe kavandas Eesti 200 ministri Kristina Kallase juhitud Haridus- ja Teadusministeerium, kes teatas, et alates 2026. aastast suunatakse toetus täpsemalt prioriteetidele (laste liikuvus, andekad lapsed, rahvuskultuur). Huvihariduse kvaliteedistandardi kehtestamist ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609463320/valitsus-karbib-huvihariduselt-kumnendiku-ehk-miljon-eurot",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Huviharidus ei saanud lisaraha, vaid riigi toetust vähendati Eesti 200 juhitud ministeeriumi ettepanekul u 10%. Kvaliteedistandardi osa ei õnnestunud kontrollida. 2026. ja 2027. a toetuse suurust ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-120",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "2025. a koalitsioonileppes (Reformierakond, Eesti 200) on vähemalt 10 000 pealtvaatajaga suurhalli rajamine riikliku, kaughasartmängumaksust rahastatava fondi abil; ERR-i andmetel tuli plaan Eesti 200-lt (minister Kristina Kallas, 29.05.2025). Projekti juhib Eesti Olümpiakomitee: ettevalmistusfaas algas 2025. a novembris, 1.09.2026 esitasid asukohapakkumise Tallinn, Tartu ja Pärnu; järgneb majandusmõju analüüs ja ekspertkomisjoni soovitus valitsusele. Ehituse algust ega valmimist pole otsustatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609708521/valitsus-kavatseb-riikliku-fondi-abil-ehitada-uue-suurhalli",
+    "https://www.err.ee/1610132893/kolm-linna-esitasid-tahtajaks-pakkumise-suurhalli-endale-saamiseks",
+    "https://news.err.ee/1609708947/government-plans-new-large-multi-purpose-venue-with-help-of-national-fund",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Suurhalli ettevalmistus on käivitatud (koalitsioonilepe, EOK projekt, asukohapakkumised), kuid asukoha- ja ehitusotsust ei ole ning hall pole valminud. Algatus tuli Eesti 200-lt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-122",
+   "staatus": "KONTROLLIMATU",
+   "toendusmaterjal": "Kultuuriministeeriumi spordiseaduse muutmise eelnõu seletuskirja (Riigikogu failina kättesaadav) järgi tõstetaks vabatahtliku spordikohtuniku kuludokumendita hüvitise piiri 20 eurolt 45 eurole päevas ja aastas 1040 eurolt 2340 eurole, kavandatud jõustumisega 1.01.2025. MTA 2025. ja 2026. a maksumuudatuste ülevaated spordikohtunike hüvitist ei nimeta. Eelnõu vastuvõtmist ei õnnestunud kinnitada.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/71ab4b09-eb1c-472b-8b02-5fa8f496d504/download",
+    "https://adr-docs.karlerss.com/ZP7dJ5FEF8akFOu7e4iStaGGNwqkSdA9/1706_SpS_ja_TuMS_SK.pdf",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kontrollimata: valitsus on koostanud eelnõu, mis tõstaks piiri üle lubatud 2080 euro (2340 eurole), kuid seaduse vastuvõtmist ja jõustumist ei õnnestunud allikast kinnitada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-055",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Füüsilise isiku annetused ja kingitused on endiselt maha arvatavad ainult koos koolituskuludega kuni 1200 eurot aastas (MTA 2025. ja 2026. a ülevaated); kultuuri- ja spordiannetuste täielikku maksuvabastust ei ole kehtestatud. Ukraina humanitaarabi annetuste maksuvabastust pikendati 31.12.2027-ni.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+   ],
+   "pohjendus": "Kultuurile ja spordile tehtavaid annetusi ei ole muudetud maksuvabaks; ülempiir on jäänud samaks. Vaikimisi tähtaeg pole möödas. Staatus on kooskõlas sama valdkonna lubadusega ISA-034.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-118",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Laulu- ja tantsupeo seaduse eelnõu (598 SE) algatas Isamaa fraktsioon (Tõnis Lukas) 2025. a märtsis ja see läbis kevadel esimese lugemise. Valitsus (Reformierakond ja Eesti 200) eelnõu ei toeta: kultuuriminister Heidy Purga hoiatas ülereguleerimise eest ja leidis, et peod jätkuvad ka ilma seaduseta. Kultuurikomisjon arutas muudatusettepanekuid 8.06.2026; seaduse vastuvõtmist ei tuvastatud. Eesti 200 eraldi seisukohta ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609756890/laulu-ja-tantsupeo-seadusel-on-nii-tulihingelisi-pooldajaid-kui-ka-vastaseid",
+    "https://adr-docs.karlerss.com/ElW49jjkQPJDhQXt1zedaJdaP9jBLsEX/KULK_protokoll_160_(08.06.2026).pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Laulu- ja tantsupeo traditsiooni kaitsvat seadust ei ole vastu võetud; ainus eelnõu on opositsiooni oma ja valitsus seda ei toeta. Vaikimisi tähtaeg pole möödas. Valitsuse seisukoha kujundamisel Eesti 200 osa eraldi ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-035",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis veebruaris 2023 (eelmine koosseis, Isamaa valitsuses) vastu ehitusseadustiku muudatuse punasümboolika eemaldamiseks, kuid president jättis selle märtsis 2023 põhiseadusega vastuolu tõttu välja kuulutamata. Seadus on sellest ajast majanduskomisjonis seisnud; komisjoni esimees (Eesti 200) pidas teemat oktoobris 2025 vähem pakiliseks, kuna selliseid monumente on alles vähe. Juulis 2026 oli ERR-i andmetel avalikus ruumis endiselt hulk punasümboleid, osa neist kaetakse; Justiitsministeerium kavandas uut eelnõud sügiseks 2026.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608906677/president-jattis-nn-punamonumentide-seaduse-valja-kuulutamata",
+    "https://www.err.ee/1609831896/punamonumentide-seaduse-toppamise-taustal-on-valitsuserakondade-vastuolu",
+    "https://www.err.ee/1610070556/puuduliku-seaduse-tottu-on-avalikust-ruumist-eemaldamata-hulk-punamarke",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Suur osa punamonumente eemaldati juba 2022–2023, kuid eemaldamise seadus ei ole jõustunud ja osa sümboleid on avalikus ruumis alles; edasiminek pärast valimisi on seiskunud. Vaikimisi tähtaeg pole möödas. Isamaa on opositsioonis ja erakonna uusi algatusi ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-044",
+   "staatus": "OSALISELT TÄIDETUD",
+   "algvaartus": 220,
+   "sihtvaartus": 500,
+   "tegelik_vaartus": 440,
+   "mootuhik": "eurot kuus (vajaduspõhise õppetoetuse kõrgeim määr)",
+   "taitmise_protsent": 78.6,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Haridus- ja Teadusministeerium kahekordistas 2023. a sügisest vajaduspõhise õppetoetuse määrad (75/135/220 → 150/270/440 eurot kuus); 2026. a riigieelarve seaduses on määrad endiselt 150, 270 ja 440 eurot ning tudengiesinduse sõnul pole neid kolm aastat tõstetud. Õppelaenu ülempiir tõsteti 2025. a sügisest 6000 eurole; ministeeriumi eelnõu (mai 2025) kaotaks käendaja nõude, pikendaks tagasimakseaega ja langetaks intressilage, jõustumisega plaanis 1.09.2026 (vastuvõtmine kontrollimata). Kahekordistamine oli 2023. a koalitsioonileppes, millele SDE alla kirjutas.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609014584/alates-sugisest-kahekordistuvad-vajaduspohised-oppetoetused",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/118122025022/blob-html",
+    "https://www.err.ee/1610132407/vajaduspohist-toetust-saavate-tudengite-arv-on-kasvanud-veerandi-vorra",
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.err.ee/1610191924/sotsiaaldemokraadid-riigieelarve-teine-lugemine-tuleb-katkestada"
+   ],
+   "pohjendus": "Õppetoetus kahekordistati SDE osalusel olnud valitsuse ajal, kuid kõrgeim määr on 440, mitte 500 eurot; õppelaenu tingimusi on ajakohastatud (ülempiir 6000 eurot). Lubadus on seega täidetud osaliselt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-027",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsus tõstis 19.06.2025 õppelaenu ülempiiri 3000 eurolt 6000 eurole alates 2025. a sügisest. Ministeeriumi eelnõu (mai 2025) pikendaks tagasimakseaega neljakordse nominaalõppeajani ja kaotaks käendaja nõude, kavandatud jõustumisega 1.09.2026; vastuvõtmist ei õnnestunud kinnitada. Lapsevanemale õppelaenu osalist kustutamist eelnõu kirjeldustes ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
+    "https://www.err.ee/1610132407/vajaduspohist-toetust-saavate-tudengite-arv-on-kasvanud-veerandi-vorra",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Laenulage tõsteti, tagasimakseaja pikendamine on eelnõus (vastuvõtmine kinnitamata), lapsevanema laenu kustutamist ei ole taastatud. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-048",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsus tõstis 2025. a õppelaenu ülempiiri 6000 eurole ja valmistas ette laenureformi (käendaja nõude kaotamine, pikem tagasimakseaeg, madalam intressilagi); ERR-i kirjelduses reformist laste arvust sõltuvat laenu kustutamist ei ole. Kehtivat laste arvuga seotud kustutamist ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
+    "https://www.err.ee/1608897593/analuus-erakondade-perekonnapoliitika-lubadused"
+   ],
+   "pohjendus": "Laste arvuga seotud õppelaenu kustutamist ei ole kehtestatud ega valitsuse laenureformi kavandatud. Vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis; erakonna eelnõusid selles küsimuses ei kontrollitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-056",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsuse 2025. a õppelaenu reformi kirjelduses (käendaja nõude kaotamine, pikem tagasimakseaeg, madalam intressilagi, laenulagi 6000 eurot) ei ole avalikus sektoris töötamise ega lapse sünniga seotud laenu kustutamist. Sellist meedet kehtimas ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole"
+   ],
+   "pohjendus": "Õppelaenu hüvitamist avalikus sektoris töötamise või lapse sünni korral ei ole kehtestatud. Vaikimisi tähtaeg pole möödas. Keskerakond oli opositsioonis; erakonna eelnõusid selles küsimuses ei kontrollitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-045",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 660,
+   "mootuhik": "eurot kuus (doktoranditoetus 2026)",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2026. a riigieelarve seaduse järgi on doktoranditoetus 660 eurot kuus. Statistikaameti järgi oli keskmine brutokuupalk 2025. a 2092 eurot, seega on toetus u 32% keskmisest palgast (oma arvutus). Postimehe 2025. a juuni loo pealkirja järgi suurendas valitsus doktorikohti, kuid mitte nooremteaduri palka.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/118122025022/blob-html",
+    "https://www.stat.ee/en/news/average-wages-increased-56-last-year",
+    "https://ws.lib.ttu.ee/digibase/en/Publ/Item/cb05593c-a126-49bf-9ced-7d2514052a1e"
+   ],
+   "pohjendus": "Doktoranditoetus (660 eurot) on keskmisest palgast kaugel. Vaikimisi tähtaeg pole möödas. Nooremteadurina töötavate doktorantide palka ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-022",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikeele nõukoja 2025. a ülevaate järgi kasvas riigi rahastatud eesti keele kursuste rahastus 2024. aastal võrreldes 2023. aastaga 2%, kuid kursusekohtade arv vähenes 7%; alates 2026. aastast lõpetab Töötukassa töötavate inimeste eesti keele kursuste rahastamise koolituskaardi kaudu (töötutele jääb). Integratsiooni Sihtasutus pakkus 2025. aastal 3447 kohta eesti keele kursustel keelemajades ja partnerkoolides ning 6828 keeleõppekohta uussisserändajatele ja ajutise kaitse saajatele.",
+   "allikate_urlid": [
+    "https://hm.ee/sites/default/files/documents/2026-03/%C3%9Clevaade%20riigikeele%20n%C3%B5ukoja%202025.%20aasta%20tegevustest.pdf",
+    "https://www.integratsioon.ee/sites/default/files/2026-03/Integratsiooni%20Sihtasutuse%20aruanne%202025.pdf",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Täiskasvanute eesti keele kursuste maht ei ole kasvanud: kohtade arv vähenes 2024. aastal 7% ja 2026. aastast kaob Töötukassa rahastus töötavatele inimestele. Vaikimisi tähtaeg pole möödas, kuid liikumine on lubadusele vastupidine. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-116",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tasuta riiklikud eesti keele kursused on suunatud sihtrühmadele (uussisserändajad, rahvusvahelise ja ajutise kaitse saajad, kodakondsuse taotlejad kuni B1, töötud). Riigikeele nõukoja 2025. a ülevaate järgi vähenes kursusekohtade arv 2024. aastal 7% ja alates 2026. aastast ei rahasta Töötukassa enam töötavate inimeste keelekursusi; ligikaudu 88% riigi rahastatud kursustest on tasemetel A1–B1.",
+   "allikate_urlid": [
+    "https://hm.ee/sites/default/files/documents/2026-03/%C3%9Clevaade%20riigikeele%20n%C3%B5ukoja%202025.%20aasta%20tegevustest.pdf",
+    "https://www.integratsioon.ee/sites/default/files/2026-03/Integratsiooni%20Sihtasutuse%20aruanne%202025.pdf"
+   ],
+   "pohjendus": "Tasuta eesti keele õpe ei ole kättesaadav kõigile soovijatele sõltumata tasemest; 2026. aastal tasuta õppe ring pigem kitsenes. Vaikimisi tähtaeg pole möödas. SDE tegevust selles küsimuses (sh valitsuses olles 2023–2025) ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-053",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 6,
+   "mootuhik": "mln eurot aastas (Film Estonia baasrahastus)",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR-i andmetel on Film Estonia programmi eelarve viimastel aastatel olnud 6 mln eurot aastas. Märtsis 2026 otsustas valitsus tõsta tagasimakse määra 30%-lt 40%-le; rahandusminister nõustus sellega 2026. aastaks vaid juhul, kui baasrahastust vähendatakse 5,2 mln eurole. Eesti Filmi Instituudi 2026. a eelarves on välisfilmide toetusmehhanismi rida 9,82 mln eurot (sh võimalik eelmise aasta jääk; kontrollimata).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610014603/ligi-jattis-purga-plaani-film-estonia-tagasimaksemaara-tosta-kooskolastamata",
+    "https://adr-docs.karlerss.com/rIdpALf39Qt3UqHtBfFTZoNsptiCpgrW/Lisa 1 - SA EFI 2026. a. eelarve.pdf"
+   ],
+   "pohjendus": "Fondi baasmaht on püsinud u 6 mln eurot aastas, mis nelja aasta peale teeb u 24 mln eurot; lubatud 32 mln taset (kumulatiivselt ega aastas) ei ole saavutatud. Vaikimisi tähtaeg pole möödas. SDE tegevust selles küsimuses ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-052",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "SDE fraktsioon esitas Riigikogu otsuse eelnõu 966 OE, millega paluti valitsusel välja töötada seadus ebaregulaarse sissetulekuga loovisikute ravikindlustuse tagamiseks; 18.11.2026 eelnõu ei saanud vajalikku häälteenamust (33 poolt, nõutud vähemalt 51). Vabakutseliste loovisikute ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteemi loomist ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/"
+   ],
+   "pohjendus": "Lubatud süsteemi ei ole loodud. SDE tegi opositsioonis vastava ettepaneku, mis ei läinud läbi. Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-119",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Eesti esimeseks riigiarhitektiks valiti 2025. a aprillis Tõnis Arjus, kes asus ametisse 9. juunil; riigiarhitekt kuulub Maa- ja Ruumiameti juhtkonda ja juhib strateegilise ruumiplaneerimise teenistust. Ametikoha loonud otsust ja selle tegijat artikkel ei nimeta.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609680299/eesti-riigiarhitektiks-valiti-tonis-arjus",
+    "https://www.err.ee/1609630643/maa-ja-ruumiametil-ei-onnestunud-avalikul-konkursil-riigiarhitekti-leida",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Riigiarhitekti ametikoht on loodud ja täidetud. Eesti 200 oli valitsuses, kuid erakonna osa ametikoha loomisel ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-052",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Rahvusooper Estonia kuulutas 2026. a suvel välja juurdeehituse ruumiprogrammi ja mahuanalüüside hanke (pakkumised septembri keskpaigaks), millele järgneb rahvusvaheline arhitektuurivõistlus; kaalutakse kolme lahendust. Hanke ettevalmistamisest teatas Reformierakonna kultuuriminister Heidy Purga. Riigikogu lisas juurdeehituse 2021. a riiklikult oluliste kultuuriehitiste nimekirja ja palus 2024. a valitsusel leida lahendus. Ehituseks eraldatud rahastust ega ehitusgraafikut ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068153/estonia-juurdeehitise-jaoks-tootatakse-valja-kolm-lahendust",
+    "https://www.err.ee/1610058139/purga-estonia-juurdeehituse-ruumiprogrammi-hange-tuleb-veel-sel-kuul"
+   ],
+   "pohjendus": "Juurdeehituse ettevalmistus on käivitunud (hange), kuid töötingimuste lahendus (hoone) on alles kavandamisjärgus ja ehituse rahastus puudub.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-082",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Õppekava muudatusega muutus riigikaitseõpetus 2023. a sügisest koolides kohustuslikuks (teooriaosa; riigikaitselaager jääb vabatahtlikuks); uue ainena lisandus see umbes 40 koolile, varem oli aine kohustuslik või valikuline ligikaudu 135 koolis. Kutseõppeasutuste kohta allikas andmeid ei esita.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608869933/mitu-erakonda-tahaks-muuta-riigikaitseopetuse-kohustuslikuks",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Gümnaasiumides on riigikaitseõpetus 2023. a sügisest kohustuslik; kutseõppeasutuste katmist ei õnnestunud kinnitada, seega täidetud osaliselt. Otsuse tegi valitsus; EKRE oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-053",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 0.7,
+   "sihtvaartus": 1.5,
+   "mootuhik": "% SKP-st (riigi kõrghariduse rahastus, 2027 hinnang)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Haridus- ja Teadusministeeriumi andmetel on kõrghariduse rahastus 2027. aastal 330,6 mln eurot (kasv 2022–2027 kokku 125,6 mln). 2027. a eelarve seletuskirja järgi vastab 455 mln eurot 0,97%-le SKP-st, millest tuleneb SKP ca 47 mld eurot; kõrghariduse rahastus on seega ligikaudu 0,7% SKP-st (oma arvutus). Rektorite nõukogu hinnangul ei täidetud 2022. a rahastuskokkulepet ja 2027–2028 toetus külmutatakse.",
+   "allikate_urlid": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi"
+   ],
+   "pohjendus": "Riigi kõrghariduse rahastus on ligikaudu 0,7% SKP-st, mitte 1,5%, ja lähiaastatel see külmutatakse. Vaikimisi tähtaeg pole möödas. Osakaal on arvutatud kahe allika põhjal ja on ligikaudne. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-022",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "pohjendus": "Kontrollimata: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-094",
+   "pohjendus": "Kontrollimata: Tallinna linnamuuseumid (11 muuseumi) pakuvad tasuta sissepääsu iga kuu esimesel pühapäeval, kuid see on linna, mitte riigi algatus; riigimuuseumide üleriigilist tasuta pühapäeva ei õnnestunud ei kinnitada ega ümber lükata.",
+   "toendusmaterjal": "ERR News (27.02.2025): Tallinna muuseumipühapäeval (iga kuu esimene pühapäev) on tasuta sissepääs 11 Tallinna muuseumi, piletid tuleb ette broneerida. Riigimuuseumide kohta andmeid ei leitud.",
+   "allikate_urlid": [
+    "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday"
+   ],
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-054",
+   "pohjendus": "Kontrollimata: riigimuuseumide tasuta pühapäeva kehtestamist ei leitud; Tallinna linnamuuseumide sarnane kord on linna, mitte riigi otsus. Puudumist ei õnnestunud ametlikust allikast kinnitada.",
+   "toendusmaterjal": "ERR News (27.02.2025): Tallinna muuseumipühapäeval (iga kuu esimene pühapäev) on tasuta sissepääs 11 Tallinna muuseumi. Riigimuuseumide kohta andmeid ei leitud.",
+   "allikate_urlid": [
+    "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday"
+   ],
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-023",
+   "pohjendus": "Kontrollimata: kõigi ülikoolide doktorantide vastuvõtu koondarvu ei leitud; Tartu Ülikoolis alustas 2026. a sügisel 190 nooremteadurit ja doktorantuuri vastu on huvi kasvanud.",
+   "toendusmaterjal": "ERR (17.07.2026): Tartu Ülikoolis esitati u 1300 doktoriõppe avaldust ja sügisel alustab 190 nooremteadurit; Tallinna Ülikoolis 207 avaldust. Riigi tasandi vastuvõtuarvu ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610079595/doktorantuur-peibutab-uha-enam-eesti-oppureid",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-030",
+   "pohjendus": "Ebamäärane lubadus: „ühetaolised rahalised võimalused“ eri omandivormiga koolidele ei anna mõõdetavat sihti ega võrdlusalust; täitmist ei saa hinnata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-017",
+   "pohjendus": "Ebamäärane lubadus: eraraha kaasamise mahtu ega vormi pole määratud; ministeeriumi teadetes kutseharidusreformi kohta eraraha osakaalu ei esitata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-013",
+   "pohjendus": "Ebamäärane lubadus: lisaraha baasaasta ja arvestusmetoodika on määramata, mistõttu aastast lisaraha ei saa kontrollitud allikatest (õpetajate tööjõukulu 2027 678,3 mln, eestikeelse õppe üleminek ligi 500 mln kuni 2030) kokku arvutada.",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1608850090/eesti-200-avalikustas-valimisprogrammi",
+    "https://www.err.ee/1609804386/opetajad-paastjad-politseinikud-kultuuritootajad-saavad-palgatousu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-033",
+   "pohjendus": "Ebamäärane lubadus: „jätkata arendamist“ ei sätesta mõõdetavat tulemust. Taustaks: SDE ettepanek loovisikute ravikindlustuse kohta (966 OE) ei leidnud 18.11.2026 Riigikogus toetust; valitsuse uusi samme ei tuvastatud.",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-036",
+   "pohjendus": "Ebamäärane lubadus: „senisest rohkem“ toetuse jaoks pole määratud mõõdikut ega baastaset; kultuuriministeeriumi haldusala toetusi kärbiti 2025. aastal 4% ja külmutati kuni 2028, kirjandusele tehti erand.",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://www.err.ee/1609452752/kultuuriraha-karpiv-purga-spordi-suursundmused-vajavad-pikaaegset-toetust",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-027",
+   "pohjendus": "Ebamäärane lubadus: „oluliselt“ suurendamise mõõdikut pole; ministeerium teatas 2027–2030 uute õppekohtade loomisest (13,3 mln eurot aastas), kuid tervishoiu- ja sotsiaalvaldkonna kohtade arvu ei õnnestunud kontrollida.",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-051",
+   "pohjendus": "Kontrollimata: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-014",
+   "pohjendus": "Kontrollimata: koolipäeva algusaja riiklikku piirangut ei leitud ega ümber lükatud; otsingulimiidi tõttu jäi kontrollimata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-048",
+   "pohjendus": "Kontrollimata: alustava õpetaja ja tugispetsialisti lähtetoetuse kehtivat suurust ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-039",
+   "pohjendus": "Kontrollimata: tugispetsialistide ja erirühmade õpetajate palga alammäärasid ei õnnestunud allikast kontrollida; üldine õpetaja alammäär on 1970 eurot (2026).",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-016",
+   "pohjendus": "Kontrollimata: koolipsühholoogi teenuse katvuse kohta kõigis koolides allikaid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-035",
+   "pohjendus": "Kontrollimata: riikliku õppekava muudatusi eesti kultuuriloo ja kirjanduse kursuste osas ei õnnestunud kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-015",
+   "pohjendus": "Kontrollimata: eestikeelse digiõppevara katvust kogu õppekava ulatuses ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-032",
+   "pohjendus": "Kontrollimata: kultuuritaristu auditi tegemist ega taristu ajakohastamise programmi ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-037",
+   "pohjendus": "Kontrollimata: piirkondlike spordiliitude juurde loodud lapssportlaste toetuskeskuste kohta allikaid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-036",
+   "pohjendus": "Kontrollimata: 60-minutilise igapäevase liikumise nõude kehtestamist koolides ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-057",
+   "pohjendus": "Kontrollimata: ujumisõppe tulemuste (kõigi laste ujumisoskus I kooliastme lõpuks) kohta värskeid andmeid ei avatud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-024",
+   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-023",
+   "pohjendus": "Kontrollimata: doktorantuuri lõpetajate eesti keele oskuse statistikat ei õnnestunud avada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-024",
+   "pohjendus": "Kontrollimata: kõrghariduse rahastus kasvas 2022–2027 kokku 125,6 mln eurot, kuid eestikeelsete õppekavade eelistamist rahastuses ei õnnestunud kontrollida; 2026. a keeleseaduse muudatus (740 SE) jätab avalik-õiguslikele ülikoolidele võimaluse võõrkeelseks õppeks.",
+   "usaldusvaarsus": "madal",
+   "allikate_urlid": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-019",
+   "pohjendus": "Kontrollimata: õppejõudude palgaastmete tegelikke tasemeid ülikoolides ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-046",
+   "pohjendus": "Kontrollimata: doktorikraadiga õppejõudude palga alammäära ülikoolides ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K06",
+   "pohjendus": "Kontrollimata: Eesti ülikoolide kohti rahvusvahelistes edetabelites ei kontrollitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Üleminek eestikeelsele õppele",
+   "fakt": "Üleminekuseadus (722 SE) võeti Riigikogus vastu 12.12.2022 (62 poolt, 16 vastu; EKRE fraktsioon toetas, Keskerakond oli vastu); haridusminister Tõnis Lukas kinnitas 2022. a detsembris tegevuskava. Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis ja laieneb klasside kaupa; põhikoolis peab see lõppema 2029/30. õppeaastaks, 10. klass 2030/31, 12. klass 2032/33. 2026/27. õppeaastaks taotles Tallinn erandit veel 20 kooli 7.–9. klassidele.",
+   "allikad": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1608823735/lukas-kinnitas-eestikeelsele-haridusele-ulemineku-kava",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609982373/tallinn-lubab-20-koolil-jatkata-venekeelse-oppega-ka-jargmisel-oppeaastal",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0"
+   ],
+   "kirjed": [
+    "E200-005",
+    "E200-006",
+    "E200-007",
+    "REF-042",
+    "REF-043",
+    "EKRE-039",
+    "ISA-015",
+    "SDE-038",
+    "KESK-050",
+    "EKRE-109"
+   ]
+  },
+  {
+   "teema": "Õpetajate karjäärimudel ja koolijuhtide atesteerimine",
+   "fakt": "Riigikogu võttis 17.12.2025 vastu põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muudatused (653 SE; 49 poolt, 23 vastu, 1 erapooletu): neli karjääriastet palgakoefitsientidega 1,0/1,0/1,1/1,3 (2026–2028) ning koolijuhtide iga-aastane arenguvestlus ja atesteerimine viiendal tööaastal. PGS-i osa jõustus 1.01.2026, kutseõppe osa 1.06.2026. Diferentseerimisfond on 2026. a 22% ja 2027. a eelarves 23%.",
+   "allikad": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca?lang=et",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0"
+   ],
+   "kirjed": [
+    "REF-045",
+    "E200-003",
+    "ISA-025",
+    "SDE-036",
+    "E200-010",
+    "ISA-029"
+   ]
+  },
+  {
+   "teema": "Keeleseaduse muudatused (740 SE, 2026)",
+   "fakt": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi"
+   ],
+   "kirjed": [
+    "ISA-020",
+    "ISA-021",
+    "EKRE-037",
+    "EKRE-040"
+   ]
+  },
+  {
+   "teema": "Õpetajate palga tase",
+   "fakt": "Õpetaja töötasu alammäär: 2023 – 1749 €, 2024 ja 2025 – 1820 €, 2026 – 1970 €, 2027. a eelarves 2030 €. Arvestuslik keskmine palk: 2023 – 2048 €, 2026 – 2403 €, 2027 – ca 2497 €; meisterõpetaja alammäär 2027 – 2639 €, Ida-Virumaal koefitsiendiga 1,5 üle 3000 €. Eesti keskmine brutokuupalk 2025 – 2092 €, 2026 III kv – 2196 €; alammäär on seega u 90% keskmisest.",
+   "allikad": [
+    "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni",
+    "https://www.err.ee/1609237716/opetajate-streik-lopeb",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimumpalk-ei-touse-kuid-kasvab-palgafond",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+   ],
+   "kirjed": [
+    "E200-001",
+    "E200-002",
+    "E200-K03",
+    "ISA-016",
+    "KESK-047",
+    "SDE-033"
+   ]
+  },
+  {
+   "teema": "Tasuta kõrgharidus ja õppetasu",
+   "fakt": "Kõrgharidusseaduse muudatus (849 SE) võeti vastu 17.06.2026 (63 poolt, 0 vastu) ja avaldati RT-s 9.07.2026: kõrgkool võib nõuda tasu täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP ning doktoriõppes EL-i/EMP/Šveitsi kodanikelt. Bakalaureuse- ja kaheaastases magistriõppes jääb täiskoormusega eestikeelne õpe tasuta.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/files/addc5fd8-8418-440b-8cda-b54d46f5797e/download",
+    "https://www.err.ee/1609665515/esimese-eestikeelse-korghariduse-saab-ka-edaspidi-tasuta"
+   ],
+   "kirjed": [
+    "E200-020",
+    "E200-021",
+    "REF-049",
+    "KESK-055",
+    "SDE-043"
+   ]
+  },
+  {
+   "teema": "Teadus- ja arendustegevuse rahastus",
+   "fakt": "TA kogukulud: 2022 – 1,78%, 2023 – 1,84%, 2024 – 1,98%, 2025 – 2,08% SKP-st (Statistikaamet). Riigi TA rahastus 2026 – 1% SKP-st, 2027. a eelarves 0,97% (455 mln eurot), 2028–2029 nominaalselt sama.",
+   "allikad": [
+    "https://stat.ee/en/avasta-statistikat/valdkonnad/infotehnoloogia-innovatsioon-ja-teadus-arendustegevus/research-and-development",
+    "https://www.err.ee/1609555495/eesti-teadus-ja-arendustegevuse-kulutused-kasvasid-rekordtasemele",
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve"
+   ],
+   "kirjed": [
+    "REF-034",
+    "KESK-054",
+    "ISA-018",
+    "SDE-042"
+   ]
+  },
+  {
+   "teema": "Ettevõtete TA maksusoodustus",
+   "fakt": "TA-kulude maksusoodustust ei ole kehtestatud; MKM-i 2026. a majanduskasvu kava kasutab toetusmeetmeid ning 2025–2027 koalitsiooniprogramm lubab vältida uusi maksuerandeid.",
+   "allikad": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://mkm.ee/sites/default/files/documents/2025-12/MKM_Majanduskasvu-kava-2026_A4%201.pdf"
+   ],
+   "kirjed": [
+    "E200-025",
+    "SDE-047"
+   ]
+  },
+  {
+   "teema": "Lasteaiaõpetajate palk ja riigi palgatoetus",
+   "fakt": "Riik maksab alates 2015 omavalitsustele lasteaiaõpetajate palgatoetust (2024. a ca 16 mln eurot) tingimusel, et palk on vähemalt 90% (magistrikraadiga 100%) kooliõpetaja alammäärast; kohustuslik see omavalitsusele ei ole. Huvikooliõpetajatele sarnast toetust ei tuvastatud.",
+   "allikad": [
+    "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses"
+   ],
+   "kirjed": [
+    "ISA-026",
+    "ISA-017",
+    "SDE-040"
+   ]
+  },
+  {
+   "teema": "Koolilõuna, maakoolid, kultuuriranits ja huviring",
+   "fakt": "Koolilõunatoetus on 1 euro päevas alates 2018 ja tõusu ei kavandata. Kodulähedase maakooli toetus loodi 2024 (2025: ca 2 mln eurot 27 koolile). Kultuuriranitsa eelarve on alates 2023 1,5 mln eurot, keskmiselt u 11 eurot õpilase kohta. Üleriigilist tasuta huviringi ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609979583/koolilouna-toetus-lahiajal-ei-touse",
+    "https://www.err.ee/1609627190/kodulahedase-maakooli-toetust-saab-tanavu-rohkem-koole",
+    "https://kul.ee/sites/default/files/documents/2025-11/Kultuuriranitsa%20vaheanal%C3%BC%C3%BCs%202025.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/b3d43d70-1f4e-4d84-8002-519187365ea8?lang=et"
+   ],
+   "kirjed": [
+    "KESK-049",
+    "SDE-041",
+    "KESK-093",
+    "SDE-048",
+    "KESK-027",
+    "SDE-034"
+   ]
+  },
+  {
+   "teema": "Spordi rahastus (EOK, Team Estonia, suursündmused, treenerid)",
+   "fakt": "Riigi toetus EOK-le: 2023 – 13,69 mln, 2024 – 13,57 mln, 2025 – 13,23 mln eurot; Team Estonia read tõusid 2024 ca 1 mln ja püsisid 2025. Suursündmuste toetuseks lisati 2023 3 mln eurot aastas, 2024 jagati ligi 6 mln. Treenerite palgatoetus vähenes 2025 12,3-lt 11,8 mln eurole (riigi osa 50% → 45%).",
+   "allikad": [
+    "https://adr-docs.karlerss.com/3WeeaZpHkzoJz7RIU6Gaxvv67XtYTrYj/Tegevustoetus_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/PQ6UpGakxpFukkBkUD4iMgLd6g3EWHla/Tegevustoetus 2024_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/crIVyJ8BWQMYjsMRkE2nPqYpTRPjXx2l/Tegevustoetus 2025- Eesti Olümpiakomitee.pdf",
+    "https://www.err.ee/1609452752/kultuuriraha-karpiv-purga-spordi-suursundmused-vajavad-pikaaegset-toetust",
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat"
+   ],
+   "kirjed": [
+    "REF-051",
+    "KESK-095",
+    "E200-121",
+    "SDE-056",
+    "KESK-097"
+   ]
+  },
+  {
+   "teema": "Huvihariduse toetus omavalitsustele",
+   "fakt": "Valitsus vähendas 2024. a sügisel huvihariduse ja huvitegevuse toetust u 1 mln euro (10%) võrra, alles jäi ca 9 mln eurot; kärpe kavandas Eesti 200 ministri ministeerium.",
+   "allikad": [
+    "https://www.err.ee/1609463320/valitsus-karbib-huvihariduselt-kumnendiku-ehk-miljon-eurot"
+   ],
+   "kirjed": [
+    "SDE-049",
+    "E200-018"
+   ]
+  },
+  {
+   "teema": "Rahvuslik suurhall",
+   "fakt": "Eesti 200 algatusel lepiti 2025. a koalitsioonis kokku vähemalt 10 000 kohaga suurhallis; EOK ettevalmistusfaas algas 11/2025 ja 1.09.2026 esitasid Tallinn, Tartu ja Pärnu asukohapakkumised. Ehitusotsust pole.",
+   "allikad": [
+    "https://www.err.ee/1609708521/valitsus-kavatseb-riikliku-fondi-abil-ehitada-uue-suurhalli",
+    "https://www.err.ee/1610132893/kolm-linna-esitasid-tahtajaks-pakkumise-suurhalli-endale-saamiseks"
+   ],
+   "kirjed": [
+    "E200-120"
+   ]
+  },
+  {
+   "teema": "Annetuste ja spordikohtunike maksusoodustused",
+   "fakt": "Annetuste ja koolituskulude ühine mahaarvamise piir on 1200 eurot aastas ka 2025–2026; spordikohtuniku hüvitise piiri tõstmise eelnõu (1040 → 2340 eurot aastas) vastuvõtmist ei kinnitatud.",
+   "allikad": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/files/71ab4b09-eb1c-472b-8b02-5fa8f496d504/download"
+   ],
+   "kirjed": [
+    "ISA-034",
+    "SDE-055",
+    "E200-122"
+   ]
+  },
+  {
+   "teema": "Laulu- ja tantsupeo seadus",
+   "fakt": "Isamaa eelnõu 598 SE (märts 2025) läbis esimese lugemise; valitsus ei toeta. Kultuurikomisjon arutas seda 8.06.2026; vastuvõtmist ei tuvastatud.",
+   "allikad": [
+    "https://www.err.ee/1609756890/laulu-ja-tantsupeo-seadusel-on-nii-tulihingelisi-pooldajaid-kui-ka-vastaseid",
+    "https://adr-docs.karlerss.com/ElW49jjkQPJDhQXt1zedaJdaP9jBLsEX/KULK_protokoll_160_(08.06.2026).pdf"
+   ],
+   "kirjed": [
+    "ISA-031",
+    "E200-118"
+   ]
+  },
+  {
+   "teema": "Punamonumentide eemaldamine",
+   "fakt": "2023. a veebruari seadus jäi presidendil välja kuulutamata ja seisab Riigikogus; 2026. a juulis oli avalikus ruumis veel hulk punasümboleid, uus eelnõu kavandati sügiseks 2026.",
+   "allikad": [
+    "https://www.err.ee/1609831896/punamonumentide-seaduse-toppamise-taustal-on-valitsuserakondade-vastuolu",
+    "https://www.err.ee/1610070556/puuduliku-seaduse-tottu-on-avalikust-ruumist-eemaldamata-hulk-punamarke"
+   ],
+   "kirjed": [
+    "ISA-035"
+   ]
+  },
+  {
+   "teema": "Õppetoetused, õppelaen ja doktoranditoetus",
+   "fakt": "Vajaduspõhine õppetoetus kahekordistati 2023. a sügisest (max 440 eurot) ja püsib 2026. a samal tasemel; õppelaenu lagi 6000 eurot alates 2025; laenureformi eelnõu (käendaja kaotamine, pikem tagasimakse) jõustumisplaaniga 1.09.2026, vastuvõtmine kontrollimata; laenu kustutamist lastevanematele pole. Doktoranditoetus 2026: 660 eurot kuus.",
+   "allikad": [
+    "https://www.err.ee/1609014584/alates-sugisest-kahekordistuvad-vajaduspohised-oppetoetused",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/118122025022/blob-html",
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue"
+   ],
+   "kirjed": [
+    "SDE-044",
+    "E200-019",
+    "ISA-027",
+    "EKRE-048",
+    "KESK-056",
+    "SDE-045"
+   ]
+  },
+  {
+   "teema": "Täiskasvanute eesti keele õpe",
+   "fakt": "Riigi rahastatud kursusekohtade arv vähenes 2024. aastal 7% (rahastus +2%); 2026. aastast ei rahasta Töötukassa töötavate inimeste keelekursusi. Tasuta kursused on sihtrühmapõhised.",
+   "allikad": [
+    "https://hm.ee/sites/default/files/documents/2026-03/%C3%9Clevaade%20riigikeele%20n%C3%B5ukoja%202025.%20aasta%20tegevustest.pdf",
+    "https://www.integratsioon.ee/sites/default/files/2026-03/Integratsiooni%20Sihtasutuse%20aruanne%202025.pdf"
+   ],
+   "kirjed": [
+    "ISA-022",
+    "SDE-116"
+   ]
+  },
+  {
+   "teema": "Kultuuri- ja muud üksikmeetmed",
+   "fakt": "Film Estonia baaseelarve on olnud u 6 mln eurot aastas, 2026 tõsteti tagasimakse määr 40%-le; riigiarhitekt (Tõnis Arjus) asus ametisse 2025; Estonia juurdeehituse ruumiprogrammi hange 2026, ehitusraha pole; SDE loovisikute ravikindlustuse ettepanek 966 OE ei läinud 18.11.2026 läbi; riigikaitseõpetus kohustuslik gümnaasiumides 2023. a sügisest.",
+   "allikad": [
+    "https://www.err.ee/1610014603/ligi-jattis-purga-plaani-film-estonia-tagasimaksemaara-tosta-kooskolastamata",
+    "https://www.err.ee/1609680299/eesti-riigiarhitektiks-valiti-tonis-arjus",
+    "https://www.err.ee/1610068153/estonia-juurdeehitise-jaoks-tootatakse-valja-kolm-lahendust",
+    "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli"
+   ],
+   "kirjed": [
+    "SDE-053",
+    "E200-119",
+    "REF-052",
+    "SDE-052",
+    "ISA-033",
+    "EKRE-082",
+    "KESK-094",
+    "SDE-054"
+   ]
+  },
+  {
+   "teema": "Kõrghariduse rahastuse tase",
+   "fakt": "Kõrghariduse rahastus 2027: 330,6 mln eurot (+125,6 mln võrreldes 2022), ligikaudu 0,7% SKP-st; rektorite hinnangul 2022. a 15% kasvu kokkulepet ei täidetud ja 2027–2028 rahastus külmutatakse.",
+   "allikad": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi"
+   ],
+   "kirjed": [
+    "KESK-053",
+    "REF-048",
+    "E200-022",
+    "ISA-024"
+   ]
+  }
+ ],
+ "markused": "Teise vooru jätk (2026-12-12): eelmise agendi 15 paika ja 4 rühma on alles, lisatud paigad ülejäänud kirjetele; kasutatud 20 veebiotsingut (limiit täis). Vastuolu allikates: lähteülesandes oli õpetaja alammäär 2024 = 1749 €, kuid ERR (1609237716, streigi lõpp) ja majandus.json annavad 2024 = 1820 € ja 2025 = 1820 €; kasutatud on ERR-i väärtusi. Riigikoolide õpetajate alammäär 2070 € alates 1.09.2026 (esimene riigikoolide kollektiivleping, ERR 1610046538) puudutab ainult riigikoole ja seda ei kasutatud üleriigiliste alammäära-lubaduste (ISA-016, SDE-033) mõõtmisel. Kõrghariduse õppetasu: 849 SE lubab tasu üheaastasel eestikeelsel magistriõppel; seetõttu said REF-049, E200-020 ja KESK-055 ühtse staatuse OSALISELT TÄIDETUD ning SDE-043 VASTUPIDISELT TEGUTSETUD (koalitsioonileppe allkiri 2024 ja poolthääled 2026) – see on piiripealne otsus ja vajab toimetaja ülevaatust. REF-034 muudeti TÄIDETUD → OSALISELT TÄIDETUD (2027. a riigi TA rahastus 0,97% SKP-st). Lüngad: laulu- ja tantsupeo seaduse (598 SE) saatus pärast 06/2026, õppelaenureformi vastuvõtmine, spordikohtuniku hüvitise eelnõu vastuvõtmine, kultuuriranitsa 2026. a summa, EOK 2026. a toetus, doktorantide vastuvõtu koondarv ja riigimuuseumide tasuta pühapäev jäid kinnitamata. EOK ja Team Estonia võrdlus põhineb Kultuuriministeeriumi lepingutel (adr-docs.karlerss.com peegeldus), ridade nimetused muutusid 2024. aastal. Häälte jaotus 849 SE kohta on loetud Riigikogu API nimelisest hääletusest (automaatloendus, võimalik ±1)."
+}

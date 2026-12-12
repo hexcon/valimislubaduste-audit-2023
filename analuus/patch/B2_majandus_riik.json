@@ -1,0 +1,1358 @@
+{
+ "cluster": "B2_majandus_riik",
+ "patches": [
+  {
+   "id": "REF-044",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 117,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Õpetajate tegelik keskmine palk oli 2025. a kevadiste andmete järgi 2322 € ehk 117% Eesti keskmisest (ERR, R. Lippini arvamuslugu). 2026. a arvestuslik keskmine on 2403 € ehk Statistikaameti 2026. a I–III kvartali keskmise palga (ca 2191 €) suhtes ligikaudu 110% (oma arvutus, eri metoodikaga näitajad). Alammäär: 1820 € (2024–2025), 1970 € (2026), 2027. a eelarve järgi +3% ehk 2030 € (arvestuslik keskmine 2497 €). Peaminister Kaja Kallas seostas 22.01.2024 sihi saavutamise 2027. aastaga.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1609229901/kaja-kallas-lubatud-palgatasemeni-joudmiseks-on-vaja-haridusreforme",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610015446/haridustootajate-liit-poordus-opetajate-palga-tottu-riikliku-lepitaja-poole",
+    "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks",
+    "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+   ],
+   "pohjendus": "Tähtaega programmis ei antud (vaikimisi märts 2027) ja siht 120% ei ole saavutatud; 2025. a tase oli 117%, kuid 2026.–2027. a õpetajate palgatõus on aeglasem kui üldine palgakasv, seega liigub suhtarv sihist eemale. Reformierakonna juhitud valitsuse 2027. a eelarve ei näe ette tõusu, mis viiks 120%-ni, kuid ametlikult lubadusest loobutud ei ole. Varasem hinnang TÄITMATA muudeti vaikimisi tähtaja reegli järgi.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-084",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i andmeil oli 2025. a märtsis üle 120 000 majapidamise ilma püsiva kiire (valguskaabel-) ühenduseta; 2026. a aprilli artikkel kordab sama suurusjärku. Aadressipõhist toetust tõsteti 3000 eurolt 4500 eurole, riiklik kaasfinantseering puudus eelarvepiirangute tõttu. 2025. a augustis teatas justiits- ja digiminister Liisa Pakosta (Eesti 200) uuest 45 mln euro suurusest investeeringust rangemate tingimustega (liitumistasu kuni 200 €, arendaja omaosalus 30%); varasemate maapiirkondade ühenduste kasutuselevõtt oli umbes veerand majapidamistest. 5G katvuse andmeid ei kontrollitud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Kiire püsiühendus ei ole veel kõikjal kättesaadav (üle 120 000 majapidamise ilma), kuid riik jätkab rajamise rahastamist, mistõttu katvus liigub aeglaselt sihi suunas. Isamaa on opositsioonis; erakonna tegevust selles küsimuses ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-076",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i andmeil oli 2025. a märtsis üle 120 000 majapidamise ilma püsiva kiire (valguskaabel-) ühenduseta; 2026. a aprilli artikkel kordab sama suurusjärku. Aadressipõhist toetust tõsteti 3000 eurolt 4500 eurole, riiklik kaasfinantseering puudus eelarvepiirangute tõttu. 2025. a augustis teatas justiits- ja digiminister Liisa Pakosta (Eesti 200) uuest 45 mln euro suurusest investeeringust rangemate tingimustega (liitumistasu kuni 200 €, arendaja omaosalus 30%); varasemate maapiirkondade ühenduste kasutuselevõtt oli umbes veerand majapidamistest.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2027 ja see ei ole saabunud. Seisuga 2025–2026 oli üle 120 000 majapidamise kiire püsiühenduseta ning uus 45 mln euro investeering on alles käivitumas, mistõttu kogu Eesti katmine 2027. aastaks on ebatõenäoline. Keskerakond on opositsioonis; erakonna tegevust ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-011",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i andmeil oli 2025. a märtsis üle 120 000 majapidamise ilma püsiva kiire (valguskaabel-) ühenduseta; 2026. a aprilli artikkel kordab sama suurusjärku. Aadressipõhist toetust tõsteti 3000 eurolt 4500 eurole, riiklik kaasfinantseering puudus eelarvepiirangute tõttu. 2025. a augustis teatas justiits- ja digiminister Liisa Pakosta (Eesti 200) uuest 45 mln euro suurusest investeeringust rangemate tingimustega (liitumistasu kuni 200 €, arendaja omaosalus 30%); varasemate maapiirkondade ühenduste kasutuselevõtt oli umbes veerand majapidamistest. 5G mobiilside katvuse ametlikke andmeid ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2027 ja see ei ole saabunud. Kiire püsiühenduse lünk (üle 120 000 majapidamise) on endiselt suur; 5G katvust ei kontrollitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-036",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i andmeil oli 2025. a märtsis üle 120 000 majapidamise ilma püsiva kiire (valguskaabel-) ühenduseta; 2026. a aprilli artikkel kordab sama suurusjärku. Aadressipõhist toetust tõsteti 3000 eurolt 4500 eurole, riiklik kaasfinantseering puudus eelarvepiirangute tõttu. 2025. a augustis teatas justiits- ja digiminister Liisa Pakosta (Eesti 200) uuest 45 mln euro suurusest investeeringust rangemate tingimustega (liitumistasu kuni 200 €, arendaja omaosalus 30%); varasemate maapiirkondade ühenduste kasutuselevõtt oli umbes veerand majapidamistest.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks"
+   ],
+   "pohjendus": "Tähtaeg on 2030. Vaheseisuna oli 2025–2026 üle 120 000 majapidamise kiire püsiühenduseta; riik jätkab rajamise toetamist (45 mln eurot), mida juhib Eesti 200 minister. Reformierakonna eraldi rolli ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-059",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigi Infosüsteemi Amet avalikustas eesti.ee mobiilirakenduse 9.12.2024 (ligi 50 riigiportaali teenust, nt enda ja laste andmed, retseptid, riigipostkasti teavitused). Alates 1.06.2026 saab rakendusest näidata politseile isikut tõendava dokumendi andmeid; rakenduse oli alla laadinud ligi 270 000 inimest. Rakenduse arendus algas Eesti 200 majandus- ja IT-ministri Tiit Riisalo ajal (2023–2024).",
+   "allikate_urlid": [
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609545976/ria-avalikustas-eesti-ee-mobiilirakenduse",
+    "https://www.err.ee/1610044414/edaspidi-saab-politseinikele-naidata-eesti-apist-isikut-toendavat-dokumenti"
+   ],
+   "pohjendus": "Lubatud riigi e-teenuste mobiilirakendus on loodud ja kasutusel ning selle funktsionaalsus laieneb. Arendus algas erakonna ministri vastutusalas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-058",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Maksu- ja Tolliamet võttis kasutusele andmepõhise TSD (palgaandmed otse raamatupidamistarkvarast); 2026. a oktoobri deklaratsiooni esitas novembri alguseks umbes 41 000 ettevõtet ja MTA kirjeldab seda esimese sammuna, et ettevõtted ei peaks samu andmeid riigile korduvalt esitama. Justiits- ja digiminister Liisa Pakosta (Eesti 200) kavandab andmejälgija kohustuslikuks muutmist avalikele andmekogudele (väljatöötamiskavatsus detsember 2025). 2025–2027 koalitsiooniprogramm näeb ette andmete automaatse ja ühekordse esitamise.",
+   "allikate_urlid": [
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://emta.ee/uudised/andmepohise-maksudeklaratsiooni-mta-le-esitanud-juba-41-000-ettevotjat",
+    "https://www.err.ee/1609886512/riik-plaanib-muuta-andmejalgija-avalike-andmekogude-jaoks-kohustuslikuks"
+   ],
+   "pohjendus": "Ühekordse esitamise põhimõtte rakendamine on käimas (andmepõhine aruandlus, andmejälgija), kuid see ei ole veel üldine. Valdkonda juhib Eesti 200 minister.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-130",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Maksu- ja Tolliamet võttis kasutusele andmepõhise TSD (palgaandmed otse raamatupidamistarkvarast); 2026. a oktoobri deklaratsiooni esitas novembri alguseks umbes 41 000 ettevõtet ja MTA kirjeldab seda esimese sammuna, et ettevõtted ei peaks samu andmeid riigile korduvalt esitama. Justiits- ja digiminister Liisa Pakosta (Eesti 200) kavandab andmejälgija kohustuslikuks muutmist avalikele andmekogudele (väljatöötamiskavatsus detsember 2025).",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://emta.ee/uudised/andmepohise-maksudeklaratsiooni-mta-le-esitanud-juba-41-000-ettevotjat",
+    "https://www.err.ee/1609886512/riik-plaanib-muuta-andmejalgija-avalike-andmekogude-jaoks-kohustuslikuks"
+   ],
+   "pohjendus": "Ühekordse esitamise põhimõtet rakendatakse järk-järgult (andmepõhine TSD 2026), kuid andmete esitamise koormuse vähenemist tervikuna ei ole mõõdetud. Isamaa on opositsioonis ega osalenud otsustes.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-121",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2027. a eelarves on küberturvalisusele 21 mln ja tehisintellektile üle 30 mln euro; püsiva baasrahastuse mehhanismi olemasolu ei kontrollitud. Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga"
+   ],
+   "pohjendus": "Kontrollimata: püsiva iga-aastase digiriigi baasrahastuse mehhanismi olemasolu ei õnnestunud allikast kontrollida; 2027. a eelarves on küberturvalisusele ja tehisintellektile eraldi summad, kuid see ei tõenda baasrahastuse põhimõtet.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-062",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Avaliku sektori e-arve kohustus kehtis juba enne valimisi (2019). Riigikogu võttis 2024. a septembri lõpus vastu raamatupidamise seaduse muudatuse, mille järgi alates 1.07.2025 võib e-arvete vastuvõtjana registreeritud ostja nõuda müüjalt e-arvet; üldist ettevõtetevahelist e-arve kohustust ei kehtestatud ning 2027. aastaks kaalutud laiemat kohustust ei ole kinnitatud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.pwc.com/ee/et/press/uudised/Riiksoodustabe-arvetelevikut.html",
+    "https://edicomgroup.com/blog/estonia-law-accounting-electronic-invoicing"
+   ],
+   "pohjendus": "E-arve kasutus laienes oluliselt (ostja õigus nõuda e-arvet alates 1.07.2025), kuid täielikku kasutuselevõttu ei ole. Eesti 200 oli seaduse vastuvõtmise ajal valitsuses, kuid erakonna hääletust ega konkreetset rolli ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-049",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Laenu osalise kustutamise meedet laste sünni korral ei ole loodud ega arutatud. EKRE volikogu 14.03.2026 avalduses on noorte perede kodu soetamise lihtsustamine endiselt eesmärk.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud laenumeedet ei ole; kontrollitud allikates ei olnud selline meede ka arutelul. EKRE on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-005",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Neljanda ja järgmise lapse sünni korral kuni 75 000 euro suurust eluasemetoetust ei ole kehtestatud. Isamaa esindaja Riina Solman toetas 2025. a septembris pensionisamba tagatisena kasutamise ideed.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud toetust ei ole kehtestatud. Isamaa on opositsioonis; erakonna seisukoht 2025. a arutelus puudutas teist meedet.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-029",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Riigi käendusel omafinantseeringuta eluasemelaenu ei ole loodud. Keskerakonna esindaja Lauri Laats toetas 2025. a septembris eesmärki, kuid hoiatas, et tagatised ja toetused võivad kinnisvarahindu tõsta, ning eelistas eluasemepakkumise ja üürielamute suurendamist.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud laenuvõimalust ei ole. Erakonna esindaja 2025. a seisukoht nihkus riiklike tagatiste suhtes ettevaatlikumaks, mistõttu järjepidevus on osaline.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-032",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Suurematest keskustest eemale kodu rajavatele peredele uut laenutagatiste süsteemi ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud süsteemi ei ole loodud. SDE oli valitsuses kuni märtsini 2025; erakonna konkreetset tegevust selle meetme heaks ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-011",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "pohjendus": "Ebamäärane lubadus: kodulaenu kättesaadavuse parandamisel puudub mõõdik. Kontrollitud allikate järgi ei olnud 2026. a juuniks uusi perede kodulaenu meetmeid vastu võetud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-098",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2026. a aprilli 80 mln euro suuruses korterelamute rekonstrueerimistoetuse voorus sai toetuse 154 maja (üle 3200 leibkonna) üle 520 taotluse hulgast. ERR-i hilisema artikli järgi annab valitsus järgmise nelja aasta jooksul riigieelarvest 160 mln eurot, kuid toetusmäär langeb senise 30–50% asemel 20%-le; 2021–2027 ELi perioodis oli renoveerimistoetuseks ca 330 mln eurot ja 2025. a sügisvoorus jäi umbes 350 ühistut rahata. Eesti 200 on kogu perioodi valitsuses.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Renoveerimise maht ei ole kümnekordistunud: riiklik toetus jätkub umbes senises rahalises suurusjärgus ja toetusmäär väheneb. Eesti 200 on valitsuspartner, kuid erakonna eraldi tegevust kümnekordse kasvu nimel ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-031",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2026. a aprilli 80 mln euro suuruses korterelamute rekonstrueerimistoetuse voorus sai toetuse 154 maja (üle 3200 leibkonna) üle 520 taotluse hulgast. ERR-i hilisema artikli järgi annab valitsus järgmise nelja aasta jooksul riigieelarvest 160 mln eurot, kuid toetusmäär langeb senise 30–50% asemel 20%-le; 2021–2027 ELi perioodis oli renoveerimistoetuseks ca 330 mln eurot ja 2025. a sügisvoorus jäi umbes 350 ühistut rahata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja"
+   ],
+   "pohjendus": "30-aastase eesmärgi tähtaeg (2053) ei ole saabunud. Vaheseisuna renoveeritakse igal aastal sadakond korterelamut, kuid toetusmäär väheneb ja nõudlus ületab rahastust mitmekordselt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-079",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli 2024. a septembri auditi järgi ehitati 2018–2019 taotlusvoorude toel liikuvale tööjõule 12 maja 239 korteriga ning väikese sissetulekuga inimestele 9 maja kaheksas omavalitsuses; taristuminister Vladimir Svet (SDE, 23.07.2024–11.03.2025) pidas programmi jätkamist vajalikuks ja koalitsioonilepe nimetas meetme jätkamist prioriteediks. 4.11.2026 tutvustas taristuminister Kuldar Leis (Reformierakond) plaani rajada paari aastaga maakonnakeskustesse ja väikelinnadesse 1000 üürikorterit Euroopa Investeerimispanga laenude toel; kaardistatud oli üle 130 krundi, ehitust ei olnud alustatud.",
+   "allikate_urlid": [
+    "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/",
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296"
+   ],
+   "pohjendus": "Riiklikult toetatud üürielamute meede jätkub ja 2026. a lõpus on kavandamisel 1000 üürikorterit eri piirkondades, kuid uusi maju perioodil 2023–2026 ei õnnestunud tuvastada. Keskerakond on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-028",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli 2024. a septembri auditi järgi ehitati 2018–2019 taotlusvoorude toel liikuvale tööjõule 12 maja 239 korteriga ning väikese sissetulekuga inimestele 9 maja kaheksas omavalitsuses; taristuminister Vladimir Svet (SDE, 23.07.2024–11.03.2025) pidas programmi jätkamist vajalikuks ja koalitsioonilepe nimetas meetme jätkamist prioriteediks. 4.11.2026 tutvustas taristuminister Kuldar Leis (Reformierakond) plaani rajada paari aastaga maakonnakeskustesse ja väikelinnadesse 1000 üürikorterit Euroopa Investeerimispanga laenude toel; kaardistatud oli üle 130 krundi, ehitust ei olnud alustatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). 5000 korterit ei ole ehitatud ega rahastatud; kavandatav uus programm on 1000 korteri suurune ja alles planeerimisjärgus. SDE minister toetas programmi jätkamist, kuid rahastuse suurendamist ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "sihtvaartus": 5000,
+   "mootuhik": "korterit",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-K06",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli 2024. a septembri auditi järgi ehitati 2018–2019 taotlusvoorude toel liikuvale tööjõule 12 maja 239 korteriga ning väikese sissetulekuga inimestele 9 maja kaheksas omavalitsuses; taristuminister Vladimir Svet (SDE, 23.07.2024–11.03.2025) pidas programmi jätkamist vajalikuks ja koalitsioonilepe nimetas meetme jätkamist prioriteediks. 4.11.2026 tutvustas taristuminister Kuldar Leis (Reformierakond) plaani rajada paari aastaga maakonnakeskustesse ja väikelinnadesse 1000 üürikorterit Euroopa Investeerimispanga laenude toel; kaardistatud oli üle 130 krundi, ehitust ei olnud alustatud. 15 000 töökoha loomist maapiirkondades ei õnnestunud eraldi mõõta.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853235/lauri-laanemets-eesti-inimeste-toimetulek-on-meie-rahvuslik-julgeolek",
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). 5000 taskukohast üürikorterit ei ole ehitatud; töökohtade osa jäi kontrollimata. SDE minister toetas üürimajade programmi jätkamist.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-112",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli 2024. a septembri auditi järgi ehitati 2018–2019 taotlusvoorude toel liikuvale tööjõule 12 maja 239 korteriga ning väikese sissetulekuga inimestele 9 maja kaheksas omavalitsuses; taristuminister Vladimir Svet (SDE, 23.07.2024–11.03.2025) pidas programmi jätkamist vajalikuks ja koalitsioonilepe nimetas meetme jätkamist prioriteediks. 4.11.2026 tutvustas taristuminister Kuldar Leis (Reformierakond) plaani rajada paari aastaga maakonnakeskustesse ja väikelinnadesse 1000 üürikorterit Euroopa Investeerimispanga laenude toel; kaardistatud oli üle 130 krundi, ehitust ei olnud alustatud. 2025–2027 koalitsiooniprogrammis igasse omavalitsusse üürielamu rajamise eesmärki ei ole.",
+   "allikate_urlid": [
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2027 ja see ei ole saabunud, kuid senine programm on hõlmanud vaid osa omavalitsustest ja uus 1000 korteri plaan on planeerimisjärgus; eesmärgi saavutamine 2027. aastaks on ebatõenäoline. Eesti 200 on valitsuses, erakonna eraldi tegevust ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-030",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": null,
+   "allikate_urlid": [],
+   "pohjendus": "Kontrollimata: üürihinna tõusu piirmäärade kehtestamise kohta ei leitud ühtegi eelnõu ega otsust, kuid puudumist kinnitavat allikat ei avatud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-033",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "Valitsus andis 15.02.2024 nõusoleku seitsme ettevõtte osaluse müügi ettevalmistamiseks. Operail müüdi enampakkumisel 9.12.2024 AS-ile Tiigi Keskus 19 mln euroga. 2.04.2026 nõustus valitsus Omniva aktsiate müügiga avalikul enampakkumisel (müügileping kavas 2027). Enefit Greeni vähemusosalus osteti 2025. a tagasi ja ettevõte viidi börsilt ära. Rahandusministeerium ei kavatse (mai 2026) müüa osalust Leviras ega Eesti Lotos. Uusi riigiettevõtete börsile viimisi perioodil 2023–2026 ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609253733/seitse-riigiettevotet-laheb-erastamisele",
+    "https://www.err.ee/1609645385/eesti-energia-toob-enefit-greeni-tagasi-enda-omandisse",
+    "https://www.err.ee/1609693847/eesti-energia-kasvatas-ulevotmispakkumisega-osaluse-enefit-greenis-ule-97-protsendi",
+    "https://www.err.ee/1609546162/operaili-ostis-eesti-ettevote-19-miljoni-euroga",
+    "https://www.err.ee/1609984887/valitsus-noustus-omniva-erastamisega",
+    "https://www.err.ee/1610022154/riik-osalust-leviras-ega-eesti-lotos-muua-ei-plaani"
+   ],
+   "pohjendus": "Erastamine jätkus (Operail müüdud, Omniva müük otsustatud), kuid Enefit Greeni tagasiost pööras suurima varasema osalise erastamise ümber. Mõlemad otsused tehti Reformierakonna juhitud valitsuses.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-089",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsus andis 15.02.2024 nõusoleku seitsme ettevõtte osaluse müügi ettevalmistamiseks. Operail müüdi enampakkumisel 9.12.2024 AS-ile Tiigi Keskus 19 mln euroga. 2.04.2026 nõustus valitsus Omniva aktsiate müügiga avalikul enampakkumisel (müügileping kavas 2027). Enefit Greeni vähemusosalus osteti 2025. a tagasi ja ettevõte viidi börsilt ära. Rahandusministeerium ei kavatse (mai 2026) müüa osalust Leviras ega Eesti Lotos. Uusi riigiettevõtete börsile viimisi perioodil 2023–2026 ei leitud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609546162/operaili-ostis-eesti-ettevote-19-miljoni-euroga",
+    "https://www.err.ee/1609984887/valitsus-noustus-omniva-erastamisega",
+    "https://www.err.ee/1610022154/riik-osalust-leviras-ega-eesti-lotos-muua-ei-plaani",
+    "https://www.err.ee/1609645385/eesti-energia-toob-enefit-greeni-tagasi-enda-omandisse"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Ühtegi riigiettevõtet ega osalust ei ole perioodil börsile viidud; erastamised toimusid enampakkumisega ning Enefit Green viidi börsilt ära, seega on börsil olevate riigiosaluste arv vähenenud. Isamaa on opositsioonis; erakonna tegevust ei leitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-079",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsus lõi 2025. a jaanuaris 100 mln euro suuruse kaitsetööstuse fondi, mida haldab riigi fondihaldur SmartCap; fond teeb otseinvesteeringuid (kuni 10 mln eurot ettevõttesse) sõjalise ja kahese kasutusega tehnoloogia ettevõtetesse ning investeerib riskikapitalifondidesse. Kaitsetööstuspoliitika 2024–2030 kirjeldab fondi kehtiva meetmena.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609582561/valitsus-loi-100-miljoni-euro-suuruse-kaitsetoostuse-fondi",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf"
+   ],
+   "pohjendus": "Kaitsetööstusettevõtetele mõeldud omakapitali meede on loodud ja rahastatud; fond on suunatud peamiselt idu- ja kasvuettevõtetele. EKRE on opositsioonis ega osalenud otsuses.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-078",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Kaitseministeeriumi kaitsetööstuspoliitika 2024–2030 näeb ekspordi toetuseks ette ühisosalemise rahvusvahelistel kaitsemessidel koos Eesti Kaitse- ja Kosmosetööstuse Liiduga, kaitseatašeede, aukonsulite ja majandusdiplomaatide kaasamise ning abi ELi meetmetele ligipääsul.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf"
+   ],
+   "pohjendus": "Ekspordi toetamine toimub järjepideva tegevusena; eraldi ekspordikrediidi või -toetuse meedet ei tuvastatud ja tulemust ei ole mõõdetud. EKRE on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-080",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Kaitsetööstuspoliitika 2024–2030 kirjeldab kaitsetööstuse koostöökomisjoni (Kaitseministeerium, tööstusliit, Kaitsevägi, julgeolekuasutused jt) ning ülikoole hõlmavat testimisvõrgustikku (TalTech, Tartu Ülikool, Sisekaitseakadeemia jt), kuid mitte ülikoolide, kaitsetööstuse ning kaitse- ja siseministeeriumi ühist arendusplatvormi; nende struktuuride loomise aega ei kontrollitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf"
+   ],
+   "pohjendus": "Kontrollimata: lubatud kujul koostööplatvormi ei leitud, olemasolevate sarnaste struktuuride loomisaeg ja sisu jäid kontrollimata.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-081",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riik rahastab kaitsetööstusparke: Pärnumaale Ermistule rajatavasse parki tulevad esimeses etapis neli ettevõtet (miinid, lõhkeained, lühimaa õhutõrjeraketid, laskemoona komponendid); riik rendib maa kuni 70 aastaks ja RKIK rajab baastaristu (ERR 7.10.2025). Lisaks loodi 2025. a 100 mln euro suurune kaitsetööstuse fond. Riigikaitseseaduse muudatusi ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609582561/valitsus-loi-100-miljoni-euro-suuruse-kaitsetoostuse-fondi",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf",
+    "https://www.err.ee/1609822812/selgusid-parnumaa-kaitsetoostusparki-tulevad-ettevotted"
+   ],
+   "pohjendus": "Kodumaise kaitsetööstuse toetamine on käimas (park, fond), riigikaitseseaduse täiendamist ja EKRE rolli ei kontrollitud. EKRE on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-092",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 10.06.2026 vastu krediidiandmete jagamise seaduse (73 poolt, 3 vastu); ERR-i järgi tulid poolthääled kõigist fraktsioonidest peale EKRE ja Keskerakonna. Registrit hakkab pidama rahandusministeeriumi määratud eraettevõtja; ministeeriumi 2025. a ajakava järgi algab andmete laadimine 2027. a sügisel ja täismahus töö 2028. a juunis.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610052274/riigikogu-kiitis-heaks-laenude-andmebaasi-loomise",
+    "https://www.err.ee/1609673351/laenude-andmebaas-voib-toole-hakata-kolme-aasta-parast"
+   ],
+   "pohjendus": "Kõiki krediidiandjaid hõlmav register on seadusega loodud, kuid ei tööta veel. Keskerakonna fraktsioonist ei hääletanud keegi seaduse poolt (vastu- või hääletamata jätmise jaotust ei kontrollitud); vastu võetud lahendus erineb lubatust selle poolest, et registrit peab eraettevõtja.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-059",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 1.3,
+   "taitmise_protsent": 26.1,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Eurostati andmetel (uuendatud 9.12.2026) oli SKP reaalkasv 2022 0,7%, 2023 −2,9%, 2024 0,1% ja 2025 1,3%. 2026. a III kvartalis kasvas majandus aastaga 3,2%; Rahandusministeeriumi suveprognoos ootab 2026. aastaks 2,5% ja 2027. aastaks 2,3% kasvu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021",
+    "https://www.err.ee/1610210803/eesti-majandus-kasvas-kolmandas-kvartalis-3-2-protsenti",
+    "https://www.err.ee/1610120827/rahandusministeerium-prognoosib-riigi-rahandusele-pingelist-seisu"
+   ],
+   "pohjendus": "Üheski lõppenud aastas (2023–2025) ei ületanud kasv 3%; 2026. a prognoos on 2,5%. Vaikimisi tähtaeg ei ole möödas ja kasv on viimastel kvartalitel kiirenenud. Täitmise protsent on arvutatud 2022. a (0,7%) ja 2025. a (1,3%) väärtuse põhjal. Isamaa on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "algvaartus": 0.7,
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-054",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": 28314,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Rahandusministeeriumi 2025. a palgaandmete järgi töötas avalikus teenistuses (riigi- ja kohaliku omavalitsuse ametnikud) 28 314 inimest, 142 võrra vähem kui aasta varem (ligikaudu −0,5%); kogu avalikus sektoris ca 138 568 inimest. Ministeeriumide töötajate arv vähenes 1.06.2025–31.05.2026 näiteks Regionaal- ja Põllumajandusministeeriumis 36 ja Justiits- ja Digiministeeriumis 40 võrra, kaitse- ja sotsiaalministeeriumis kasvas. 2025. a märtsis seadsid Reformierakond ja Eesti 200 sihiks vähendada ametnike arvu 20%; valitsuse ümberkujundamisel kaotati üks ministrikoht.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609628555/reformierakonna-ja-eesti-200-valitsus-jataks-ara-ettevotete-tulumaksu",
+    "https://www.err.ee/1609642100/galerii-michal-ja-kallas-allkirjastasid-uue-voimuleppe",
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610011807/avaliku-sektori-2025-aasta-palgaandmed-korgeimat-palka-said-kove-ja-karis",
+    "https://www.err.ee/1610151442/aastaga-tousid-palgad-koikides-ministeeriumites"
+   ],
+   "pohjendus": "Ministeeriumide ümberkorraldus ja ametnike arvu vähendamine on alanud, kuid 2025. a vähenes avalike teenistujate arv vaid umbes 0,5%, mis jääb 20% sihist kaugele. Eesti 200 on valitsuses ja lepingu osapool.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-120",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Rahandusministeeriumi 2025. a palgaandmete järgi töötas avalikus teenistuses (riigi- ja kohaliku omavalitsuse ametnikud) 28 314 inimest, 142 võrra vähem kui aasta varem (ligikaudu −0,5%); kogu avalikus sektoris ca 138 568 inimest. Ministeeriumide töötajate arv vähenes 1.06.2025–31.05.2026 näiteks Regionaal- ja Põllumajandusministeeriumis 36 ja Justiits- ja Digiministeeriumis 40 võrra, kaitse- ja sotsiaalministeeriumis kasvas. Valitsus rakendab 2025. a kevadest bürokraatiapidurit (põhimõte „üks sisse, üks välja“), mida kasutati mais–detsembris 2025 34 eelnõu puhul. Justiits- ja digiministri sõnul lisas 2024. a eelnõudest suurem osa piiranguid kui neid vähendas. Isamaa pakkus 2025. ja 2026. a eelarve juurde valitsemiskulude kärpeid.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609506565/opositsioon-tegi-riigieelarve-eelnousse-kumneid-muudatusettepanekuid",
+    "https://api.riigikogu.ee/api/files/d3eea27e-b0c8-4f25-9aab-4c57765dc832/download",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://www.err.ee/1610011807/avaliku-sektori-2025-aasta-palgaandmed-korgeimat-palka-said-kove-ja-karis",
+    "https://www.err.ee/1610151442/aastaga-tousid-palgad-koikides-ministeeriumites",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest"
+   ],
+   "pohjendus": "Ametnike arvu kasv on peatunud (2025. a väike vähenemine) ja uue regulatsiooni lisandumist piiratakse, kuid ülereguleerimise vähenemist tervikuna ei ole mõõdetud. Isamaa on opositsioonis; erakonna ettepanekud olid lubadusega samasuunalised.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-053",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2025. a kevadel algatas valitsus bürokraatia vähendamise: 12.04.2025 kiitis valitsus heaks 26 nõude ja regulatsiooni kaotamise; justiits- ja digiministeerium (minister Liisa Pakosta, Eesti 200) valmistas ette reegli „üks sisse, üks välja“, mida rakendati mais–detsembris 2025 34 eelnõu puhul. Majanduskasvu nõukoda kogus 3.12.2026 seisuga 746 ettepanekut, millest 420 saadeti valitsusele ja 255 on ellu viidud (31 Riigikogu menetluses); hinnanguline aastane mõju ligi pool miljardit eurot. Ministeeriumid vaatasid üle 4009 määrust, millest 752 leiti olevat kehtetuks tunnistatavad või lihtsustatavad (juunis 2026 nimetati 304 aegunud või ebavajalikku).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609628555/reformierakonna-ja-eesti-200-valitsus-jataks-ara-ettevotete-tulumaksu",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://www.err.ee/1609625669/regulatsioone-vahendav-eelnou-sai-valmis"
+   ],
+   "pohjendus": "Nullbürokraatia-tüüpi bürokraatia vähendamise programm käivitati 2025. a uuesti ja annab mõõdetavaid tulemusi (255 ellu viidud ettepanekut, bürokraatiapidur). Eesti 200 minister juhtis reegli väljatöötamist.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-040",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2025. a kevadel algatas valitsus bürokraatia vähendamise: 12.04.2025 kiitis valitsus heaks 26 nõude ja regulatsiooni kaotamise; justiits- ja digiministeerium (minister Liisa Pakosta, Eesti 200) valmistas ette reegli „üks sisse, üks välja“, mida rakendati mais–detsembris 2025 34 eelnõu puhul. Majanduskasvu nõukoda kogus 3.12.2026 seisuga 746 ettepanekut, millest 420 saadeti valitsusele ja 255 on ellu viidud (31 Riigikogu menetluses); hinnanguline aastane mõju ligi pool miljardit eurot. Ministeeriumid vaatasid üle 4009 määrust, millest 752 leiti olevat kehtetuks tunnistatavad või lihtsustatavad (juunis 2026 nimetati 304 aegunud või ebavajalikku). Majandusminister Erkki Keldo (Reformierakond) märkis 2025. a märtsis, et valitsuses ei jälgitud seni loodavate ja kaotatavate regulatsioonide arvu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609694643/valitsus-arutab-metsandust-puudutavaid-burokraatia-vahendamise-ideid",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://www.err.ee/1609625669/regulatsioone-vahendav-eelnou-sai-valmis"
+   ],
+   "pohjendus": "Bürokraatia vähendamise projekt jätkub ja konkreetseid nõudeid on kaotatud, kuid ettevõtete halduskoormuse kogumuutust ei ole mõõdetud ning 2024. a lisandus piiranguid rohkem kui kaotati. Tegevust juhib Reformierakonna peaministriga valitsus.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-056",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsus kehtestas 2025. a kevadel reegli „üks sisse, üks välja“: uue nõude kehtestamisel tuleb kaotada vähemalt üks olemasolev; mais–detsembris 2025 rakendati seda 34 eelnõu puhul (ligikaudu kolmandik), 55 eelnõu puhul koormus ei kasvanud. Reegli valmistas ette Eesti 200 ministri juhitud Justiits- ja Digiministeerium.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608894917/analuus-riigivalitsemine-erakondade-valimisprogrammides",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1609625669/regulatsioone-vahendav-eelnou-sai-valmis"
+   ],
+   "pohjendus": "Lubatud põhimõte rakendub nõrgemal kujul (üks uus ühe vana vastu, mitte kahe vastu) ja ainult valitsuse algatatud eelnõudele. Eesti 200 minister oli reegli väljatöötaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-079",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2024. aastal koondettepanekut aegunud õigusaktide tühistamiseks ei leitud. Ministeeriumid vaatasid 2025.–2026. a valitsuse bürokraatia vähendamise kava raames üle 4009 määrust; juunis 2026 nimetati 304 aegunud või ebavajalikku ja detsembris 2026 752 kehtetuks tunnistatavat või lihtsustatavat määrust. Tühistamise tegelikku mahtu ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini"
+   ],
+   "pohjendus": "Kehtiva õiguse ülevaatus tehti ja aegunud aktid tuvastati, kuid lubatud tähtajast (2024) hiljem ning kõigi tuvastatud aktide kehtetuks tunnistamist ei ole kinnitatud. Ülevaatus toimus Reformierakonna juhitud valitsuse algatusel.",
+   "usaldusvaarsus": "keskmine",
+   "hilinemine": "ülevaatus tehti 2025–2026 (tähtaeg 2024)",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-121",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2025. a kevadel algatas valitsus bürokraatia vähendamise: 12.04.2025 kiitis valitsus heaks 26 nõude ja regulatsiooni kaotamise; justiits- ja digiministeerium (minister Liisa Pakosta, Eesti 200) valmistas ette reegli „üks sisse, üks välja“, mida rakendati mais–detsembris 2025 34 eelnõu puhul. Majanduskasvu nõukoda kogus 3.12.2026 seisuga 746 ettepanekut, millest 420 saadeti valitsusele ja 255 on ellu viidud (31 Riigikogu menetluses); hinnanguline aastane mõju ligi pool miljardit eurot. Ministeeriumid vaatasid üle 4009 määrust, millest 752 leiti olevat kehtetuks tunnistatavad või lihtsustatavad (juunis 2026 nimetati 304 aegunud või ebavajalikku). MTA andmepõhine TSD võimaldab 2026. aastast palgaandmed esitada otse raamatupidamistarkvarast. Toetustega seotud aruandluse eraldi muutust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://emta.ee/uudised/andmepohise-maksudeklaratsiooni-mta-le-esitanud-juba-41-000-ettevotjat"
+   ],
+   "pohjendus": "Halduskoormuse vähendamise meetmeid rakendatakse, kuid mikroettevõtete ja toetuste aruandluskoormuse olulist vähenemist ei ole mõõdetud. SDE oli valitsuses kuni märtsini 2025; erakonna rolli ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-057",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni"
+   ],
+   "pohjendus": "Kontrollimata: avatud bürokraatia vähendamise allikad (2025–2026) ei maini riigi vastamistähtaegade kahekordset lühendamist ega vaikimise lugemist nõusolekuks; vastavat seadusemuudatust ei leitud, kuid puudumist kinnitavat allikat ei avatud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-129",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Perioodil liideti asutusi (nt Maa- ja Ruumiamet tegutseb 2025. aastast) ja riigiteenused koondati eesti.ee rakendusse (2024), kuid dubleerimise vähenemist ei ole mõõdetud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.fin.ee/sites/default/files/documents/2024-10/Maa%20ja%20ruumiloome%20programm%202025-2028.pdf",
+    "https://www.err.ee/1609545976/ria-avalikustas-eesti-ee-mobiilirakenduse"
+   ],
+   "pohjendus": "Ebamäärane lubadus: dubleerimise vähendamisel ja asutuste liitmisel puudub mõõdik ega sihttase. Üksikuid liitmisi ja teenuste koondamist on tehtud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-071",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-is 13.11.2024 avaldatud arvamusloo järgi suleti kärbete käigus riigiasutuste piirkondlikke üksusi (Töötukassa Kiviõlis ja Sillamäel, Sotsiaalkindlustusamet Kohtla-Järvel, Terviseameti labor), samas kui Tallinna ministeeriumides ja ametites kavandati vähe koondamisi. Riigi töökohtade pealinnast väljaviimise programmi perioodil 2023–2026 ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608894917/analuus-riigivalitsemine-erakondade-valimisprogrammides",
+    "https://www.err.ee/1609520326/erik-gamzejev-karpekirves-tabab-rohkem-pealinnast-kaugemaid-kante"
+   ],
+   "pohjendus": "Ebamäärane lubadus: mõõdik ja sihttase puuduvad. Olemasolev kaudne tõendus (arvamuslugu) osutab, et riigi töökohtade jaotus liikus pigem vastupidises suunas.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-013",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ebamäärane lubadus: ametnike vastutusele võtmise ulatust ja kriteeriume ei ole määratud. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-089",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ebamäärane lubadus: Riigikantselei võime tugevdamisel puudub mõõdik. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-002",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ebamäärane lubadus: valikukriteeriumide selguse ja konkursi tegelikkuse hindamiseks puudub mõõdik. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-122",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": null,
+   "allikate_urlid": [],
+   "pohjendus": "Ebamäärane lubadus: politiseerimise vältimise ja palgasüsteemi läbipaistvuse kohta puudub mõõdik. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-090",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kontrollimata: Kaitseministeeriumi valitsemisala asutuste arvu muutust ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-086",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 19.11.2025 vastu töölepingu seaduse muudatuse (eelnõu 602 SE; 44 poolt, 19 vastu), mis lubab sõlmida paindliku tööaja kokkuleppe (koormus vahemikus, nt 0,25–0,75 või 0,5–1, vähemalt 10 tundi nädalas). Nimelisel hääletusel olid poolt Reformierakond (31) ja Eesti 200 (12); SDE (7) ja Keskerakond (3) olid vastu; Isamaa kuus kohalolnud liiget ei hääletanud; EKRE-st 2 vastu, 7 ei hääletanud. President jättis seaduse detsembris välja kuulutamata; Riigikogu võttis selle muudetud kujul uuesti vastu 28.01.2026 (44 poolt, 23 vastu) ja president kuulutas selle välja 29.01.2026. Töölepingu seaduse kehtivas redaktsioonis on paindliku tööaja kokkulepe § 43³.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609862052/riigikogu-vottis-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://api.riigikogu.ee/api/votings/b74a2187-2698-4398-84c6-1213b9870046?lang=et",
+    "https://www.err.ee/1609924838/riigikogu-vottis-uuesti-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://www.err.ee/1609926092/karis-kuulutas-valja-nii-kaitsevaeteenistuse-kui-ka-toolepingu-seaduse",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+   ],
+   "pohjendus": "Paindliku koormusega töölepingu võimalus on seadusega loodud ja kehtib. Isamaa on opositsioonis; 19.11.2025 lõpphääletusel ei hääletanud ükski kohalolnud Isamaa liige seaduse poolt ega vastu, seega erakond lubatud muudatust aktiivselt ei toetanud (28.01.2026 hääletuse jaotust ei kontrollitud).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-091",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 19.11.2025 vastu töölepingu seaduse muudatuse (eelnõu 602 SE; 44 poolt, 19 vastu), mis lubab sõlmida paindliku tööaja kokkuleppe (koormus vahemikus, nt 0,25–0,75 või 0,5–1, vähemalt 10 tundi nädalas). Nimelisel hääletusel olid poolt Reformierakond (31) ja Eesti 200 (12); SDE (7) ja Keskerakond (3) olid vastu; Isamaa kuus kohalolnud liiget ei hääletanud; EKRE-st 2 vastu, 7 ei hääletanud. President jättis seaduse detsembris välja kuulutamata; Riigikogu võttis selle muudetud kujul uuesti vastu 28.01.2026 (44 poolt, 23 vastu) ja president kuulutas selle välja 29.01.2026. Töölepingu seaduse kehtivas redaktsioonis on paindliku tööaja kokkulepe § 43³.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609862052/riigikogu-vottis-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://api.riigikogu.ee/api/votings/b74a2187-2698-4398-84c6-1213b9870046?lang=et",
+    "https://www.err.ee/1609924838/riigikogu-vottis-uuesti-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://www.err.ee/1609926092/karis-kuulutas-valja-nii-kaitsevaeteenistuse-kui-ka-toolepingu-seaduse",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+   ],
+   "pohjendus": "Tööaja paindlikkust suurendav seadus kehtib ja Eesti 200 fraktsioon hääletas selle poolt; töökoha (kaugtöö) reeglite paindlikumaks muutmist ei kontrollitud, mistõttu on lubadus täidetud osaliselt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-045",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Majandus- ja Kommunikatsiooniministeeriumi töötuskindlustuse seaduse muutmise eelnõu (2024) asendas töötutoetuse töötuskindlustushüvitise baasmääraga (410 eurot), mida seletuskirja järgi makstakse kõigil töösuhte lõppemise alustel, sh vabatahtliku lahkumise ja poolte kokkuleppe korral (nõue: vähemalt 8 kuud kindlustusstaaži 36 kuu jooksul); sissetulekupõhist hüvitist vabatahtlikult lahkunule ei maksta. Sotsiaalministeeriumi 2025. a teabepäeva materjali ja ERR-i 9.08.2026 artikli järgi kehtib uus süsteem alates 1.01.2026 ja töötutoetust enam ei ole. Seaduse lõplikku teksti vabatahtliku lahkumise osas ega vastuvõtmise hääletust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
+    "https://api.riigikogu.ee/api/files/e85d31c2-d109-4727-ba42-caeaef478df6/download",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Infop%C3%A4ev%20sotsiaalhoolekande%20seaduse%20muudatustest%20toimetulekutoetuse%20vaatest%209.12.2025.pdf",
+    "https://www.err.ee/1610106109/ajateenistuse-jarel-ei-saa-enam-tootukassast-toetust"
+   ],
+   "pohjendus": "Töötuskindlustus ajakohastati 1.01.2026 ja omal soovil lahkujad saavad baasmääras (osalist) hüvitist, mis vastab lubatule. Keskerakond on opositsioonis ja ei osalenud otsuses; vabatahtliku lahkumise säte põhineb eelnõu seletuskirjal.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-007",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Majandus- ja Kommunikatsiooniministeeriumi töötuskindlustuse seaduse muutmise eelnõu (2024) asendas töötutoetuse töötuskindlustushüvitise baasmääraga (410 eurot), mida seletuskirja järgi makstakse kõigil töösuhte lõppemise alustel, sh vabatahtliku lahkumise ja poolte kokkuleppe korral (nõue: vähemalt 8 kuud kindlustusstaaži 36 kuu jooksul); sissetulekupõhist hüvitist vabatahtlikult lahkunule ei maksta. Sotsiaalministeeriumi 2025. a teabepäeva materjali ja ERR-i 9.08.2026 artikli järgi kehtib uus süsteem alates 1.01.2026 ja töötutoetust enam ei ole. Seaduse lõplikku teksti vabatahtliku lahkumise osas ega vastuvõtmise hääletust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
+    "https://api.riigikogu.ee/api/files/e85d31c2-d109-4727-ba42-caeaef478df6/download",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Infop%C3%A4ev%20sotsiaalhoolekande%20seaduse%20muudatustest%20toimetulekutoetuse%20vaatest%209.12.2025.pdf",
+    "https://www.err.ee/1610106109/ajateenistuse-jarel-ei-saa-enam-tootukassast-toetust"
+   ],
+   "pohjendus": "Alates 1.01.2026 makstakse töötaja algatusel või poolte kokkuleppel lahkunule töötuskindlustushüvitise baasmäära, kuid mitte sissetulekupõhist hüvitist. Eelnõu valmistati ette 2024. a, kui SDE oli valitsuses; erakonna rolli ega hääletust ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-085",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud platvormitöö seaduse eelnõu (1003 SE) ja tööturumeetmete seaduse muudatuste eelnõu (972 SE) läbisid Riigikogus 11.11.2026 teise lugemise; lõpphääletust ei kontrollitud. 1.01.2026 jõustunud töötuskindlustuse reformi seletuskirja järgi ei laiendatud kindlustuskaitset uutele töövormidele (platvormitöö kavandati järgmiseks etapiks). Paindliku tööaja kokkulepe kehtib 2026. aastast.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
+    "https://api.riigikogu.ee/api/files/e85d31c2-d109-4727-ba42-caeaef478df6/download"
+   ],
+   "pohjendus": "Töösuhete seadusi on osaliselt ajakohastatud (paindlik tööaeg), kuid platvormitöö tegijate ja mitmel töökohal töötajate ligipääs töötuskindlustusele ei ole veel seadustatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-009",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Töölepingu seaduse kehtivas redaktsioonis (1.10–31.12.2026) on kahekordne töötasu ette nähtud riigipühal tehtud töö eest (§ 45 lg 2); pühapäeval tehtud töö eest kõrgendatud tasu ei ole.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja seadusemuudatust ei ole tehtud. SDE rolli selles küsimuses ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-005",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Töölepingu seaduse kehtiva redaktsiooni (1.10–31.12.2026) avatud osas lisapuhkepäeva reeglit nädalavahetusele langeva riigipüha korral ei leitud. Riigikogus on menetletud mitut pühade ja tähtpäevade seaduse muutmise eelnõu (402 ja 453 SE tagasi lükatud; 636, 637 ja 669 SE esimene lugemine lõpetatud); nende algatajaid ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?title=pühade&lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+   ],
+   "pohjendus": "Seadust ei ole muudetud; vaikimisi tähtaeg ei ole möödas. SDE rolli ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-008",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 19.1,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Euroopa Komisjoni 23.07.2026 aruande (COM(2026) 388) järgi oli Eesti kollektiivläbirääkimistega hõlmatus 19,1% (2021. a andmed), mis on ELi madalamate seas; Eesti on miinimumpalga direktiivi alusel esitanud kollektiivläbirääkimiste edendamise tegevuskava (kahe aasta ajakava, üldised tähtajad).",
+   "allikate_urlid": [
+    "https://data.consilium.europa.eu/doc/document/ST-12198-2026-INIT/et/pdf"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Hõlmatus (19,1%) on 80% sihist kaugel; tegevuskava on olemas, kuid hõlmatuse kasvu ei ole tõendatud. SDE rolli ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-027",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 28.07.2026 artikli järgi on õnnemängude reklaam üldiselt keelatud, kuid loteriide ja spordiennustuse reklaam on lubatud piirangutega; Majandus- ja Kommunikatsiooniministeeriumi nõuniku sõnul karmistamist ega keeldu ei kavandata. TTJA 2025. a seire leidis 230 reklaamist 104 rikkumist. 3.12.2025 vastu võetud hasartmänguseaduse muudatuste (728 SE) vastu hääletas SDE fraktsioon; nende sisu reklaami osas ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?title=reklaamiseadus&lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-03&endDate=2025-12-03&lang=et",
+    "https://www.err.ee/1610088022/hasartmangureklaamid-eiravad-tihti-seadust-ent-karmistamist-pole-plaanis"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Veebiennustusmängude reklaam ei ole keelatud ja keeldu ei kavandata. SDE on alates märtsist 2025 opositsioonis; reklaamikeelu algatust ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-090",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Majandusminister Erkki Keldo ütles 13.10.2025, et avalikul sektoril ei ole lähiajal raha konverentsikeskuse rajamiseks ja investeering peaks tulema erasektorist; turismi tegevuskavas on mitmeotstarbeline kultuuri- ja spordihoone, mille rahastamine sõltub kaughasartmängumaksu lisatulust.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609827862/ariturismi-soodustava-konverentsikeskuse-jaoks-riigil-raha-ei-ole"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Riik ei ole konverentsi- ja messikeskuse rajamist toetanud ega rahastust planeerinud. Isamaa on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-010",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EIS-i rakendusuuringute programm tegutseb: 11. taotlusvooru eelarve oli 15 mln eurot ja 12. voor on kavas 2027. a. Programmi koguanfangu ega SDE lubatud 300 mln euro suunamist ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://eis.ee/en/services/programme-for-applied-research/"
+   ],
+   "pohjendus": "Kontrollimata: programm on olemas, kuid selle kogumahtu perioodil 2023–2026 ei õnnestunud allikast kinnitada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-091",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Lubadust kinnitasid T. Mölder ja J. Ratas 14.01.2023; elluviimise kohta tõendeid ei kogutud.",
+   "allikate_urlid": [
+    "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/",
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt"
+   ],
+   "pohjendus": "Kontrollimata: miljardi euro suuruse riikliku abipaketi käivitamist ei leitud, kuid puudumist kinnitavat allikat ei avatud.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-K04",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Läänemets viitas 30.05.2023 vähemalt 320 mln € ELi vahenditele maapiirkondade ettevõtluse arenguks; lubatud mahus meetme ja palgatoetuse rakendumist ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853235/lauri-laanemets-eesti-inimeste-toimetulek-on-meie-rahvuslik-julgeolek",
+    "https://www.err.ee/1608993449/laanemets-alampalga-tous-voib-monele-ettevottele-olla-raske-aga-riik-aitab"
+   ],
+   "pohjendus": "Kontrollimata: ettevõtete innovatsioonile kolme aasta jooksul suunatud summat ja palgatoetuse rakendamist ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-088",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Kontrollimata: ettevõtluskonto kasutusala muutmist ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-048",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kontrollimata: lihtsustatud äriühingu vormi loomist Eesti õiguses ei leitud; 2026. a arutatakse ELi tasandil ühtset äriühingu vormi (nn 28. režiim), kuid see ei ole Eesti otsus.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-049",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Alampalga tase ja suhe keskmisse palka",
+   "fakt": "Alampalk oli 725 € (2023), 820 € (2024), 886 € (2025) ja 946 € alates 1.04.2026; 2027. aastaks lepiti kokku 997 €. 2026. a 946 € on Statistikaameti 2026. a I–III kvartali keskmise palga (2135, 2243, 2196 €) suhtes ligikaudu 43%. 2023. a hea tahte kokkuleppe siht oli 50% keskmisest palgast 2027. aastaks. Olemasolevad hinnangud olid omavahel kooskõlas; muudatusi ei tehtud.",
+   "allikad": [
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "https://www.err.ee/1610206012/jargmise-aasta-miinimumpalk-on-997-eurot-kuus",
+    "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+   ],
+   "kirjed": [
+    "SDE-002",
+    "EKRE-096",
+    "KESK-043",
+    "SDE-001",
+    "SDE-K01",
+    "SDE-K03",
+    "SDE-003"
+   ]
+  },
+  {
+   "teema": "Õpetajate palk ja suhe keskmisse palka",
+   "fakt": "Õpetajate keskmine palk oli 2025. a 117% Eesti keskmisest; 2026. a arvestuslik keskmine 2403 € (ca 110% keskmisest) ja 2027. a eelarve järgi 2497 €. 120% siht ei ole saavutatud.",
+   "allikad": [
+    "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "kirjed": [
+    "REF-044"
+   ]
+  },
+  {
+   "teema": "Kiire interneti kättesaadavus",
+   "fakt": "2025. a märtsis oli üle 120 000 majapidamise ilma kiire püsiühenduseta; 2025. a augustis käivitati 45 mln euro suurune uus rajamisinvesteering. Kogu Eesti katmist ei ole saavutatud.",
+   "allikad": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks"
+   ],
+   "kirjed": [
+    "SDE-011",
+    "ISA-084",
+    "KESK-076",
+    "REF-036"
+   ]
+  },
+  {
+   "teema": "Riigi mobiilirakendus",
+   "fakt": "RIA avalikustas eesti.ee rakenduse 9.12.2024; alates 1.06.2026 saab sellest näidata dokumendi andmeid, alla laaditud ligi 270 000 korda.",
+   "allikad": [
+    "https://www.err.ee/1609545976/ria-avalikustas-eesti-ee-mobiilirakenduse",
+    "https://www.err.ee/1610044414/edaspidi-saab-politseinikele-naidata-eesti-apist-isikut-toendavat-dokumenti"
+   ],
+   "kirjed": [
+    "E200-059"
+   ]
+  },
+  {
+   "teema": "Andmete ühekordne esitamine",
+   "fakt": "MTA andmepõhine TSD (2026) võimaldab palgaandmed esitada otse tarkvarast; andmejälgija kohustuslikuks muutmine on kavandamisel (2025).",
+   "allikad": [
+    "https://emta.ee/uudised/andmepohise-maksudeklaratsiooni-mta-le-esitanud-juba-41-000-ettevotjat",
+    "https://www.err.ee/1609886512/riik-plaanib-muuta-andmejalgija-avalike-andmekogude-jaoks-kohustuslikuks"
+   ],
+   "kirjed": [
+    "E200-058",
+    "ISA-130",
+    "E200-060"
+   ]
+  },
+  {
+   "teema": "E-arved",
+   "fakt": "Alates 1.07.2025 võib e-arvete vastuvõtjana registreeritud ostja nõuda e-arvet; üldist B2B kohustust ei ole.",
+   "allikad": [
+    "https://www.pwc.com/ee/et/press/uudised/Riiksoodustabe-arvetelevikut.html",
+    "https://edicomgroup.com/blog/estonia-law-accounting-electronic-invoicing"
+   ],
+   "kirjed": [
+    "E200-062"
+   ]
+  },
+  {
+   "teema": "Perede kodulaenu ja eluaseme soetamise toetus",
+   "fakt": "2025–2026 arutati teise samba vara tagatisena kasutamist ja lapsetoetuse väljamaksu sissemakseks, kuid 17.06.2026 seisuga ei olnud ühtegi uut meedet seadustatud; laenu kustutamist lapse sünni korral, 75 000 € toetust ega omafinantseeringuta riigi käendust ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+   ],
+   "kirjed": [
+    "EKRE-049",
+    "ISA-011",
+    "SDE-032",
+    "ISA-005",
+    "KESK-029"
+   ]
+  },
+  {
+   "teema": "Hoonete renoveerimise maht ja rahastus",
+   "fakt": "2026. a voorus toetati 80 mln euroga 154 korterelamut; edaspidi annab riik nelja aastaga 160 mln eurot 20% toetusmääraga (varem 30–50%).",
+   "allikad": [
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja"
+   ],
+   "kirjed": [
+    "E200-098",
+    "SDE-031"
+   ]
+  },
+  {
+   "teema": "Üürielamute programm",
+   "fakt": "Riigi üürimajade programmist on valminud 21 maja (Riigikontroll 2024); 2026. a novembris kavandab valitsus 1000 üürikorterit väikelinnadesse EIB laenude toel, ehitus ei ole alanud.",
+   "allikad": [
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296"
+   ],
+   "kirjed": [
+    "E200-112",
+    "KESK-079",
+    "SDE-028",
+    "SDE-K06",
+    "SDE-030"
+   ]
+  },
+  {
+   "teema": "Riigiettevõtete erastamine ja börsile viimine",
+   "fakt": "Operail müüdi 2024. a lõpus 19 mln euroga, Omniva müük enampakkumisel otsustati 2026; Enefit Green viidi 2025. a börsilt ära; uusi börsile viimisi ei toimunud.",
+   "allikad": [
+    "https://www.err.ee/1609546162/operaili-ostis-eesti-ettevote-19-miljoni-euroga",
+    "https://www.err.ee/1609984887/valitsus-noustus-omniva-erastamisega",
+    "https://www.err.ee/1610022154/riik-osalust-leviras-ega-eesti-lotos-muua-ei-plaani"
+   ],
+   "kirjed": [
+    "REF-033",
+    "ISA-089"
+   ]
+  },
+  {
+   "teema": "Kaitsetööstuse toetamine",
+   "fakt": "2025. a loodi SmartCapi hallatav 100 mln euro kaitsetööstuse fond; Ermistu kaitsetööstuspargis alustavad neli ettevõtet; ekspordi toetus on messid ja majandusdiplomaatia.",
+   "allikad": [
+    "https://www.err.ee/1609582561/valitsus-loi-100-miljoni-euro-suuruse-kaitsetoostuse-fondi",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf",
+    "https://www.err.ee/1609822812/selgusid-parnumaa-kaitsetoostusparki-tulevad-ettevotted"
+   ],
+   "kirjed": [
+    "EKRE-078",
+    "EKRE-079",
+    "EKRE-080",
+    "EKRE-081"
+   ]
+  },
+  {
+   "teema": "Positiivne krediidiregister",
+   "fakt": "Krediidiandmete jagamise seadus võeti vastu 10.06.2026 (73 poolt); register alustab andmete laadimist 2027. a sügisel.",
+   "allikad": [
+    "https://www.err.ee/1610052274/riigikogu-kiitis-heaks-laenude-andmebaasi-loomise",
+    "https://www.err.ee/1609673351/laenude-andmebaas-voib-toole-hakata-kolme-aasta-parast"
+   ],
+   "kirjed": [
+    "KESK-092",
+    "ISA-065"
+   ]
+  },
+  {
+   "teema": "Majanduskasv",
+   "fakt": "SKP reaalkasv: 2023 −2,9%, 2024 0,1%, 2025 1,3% (Eurostat); 2026 III kv 3,2%, 2026 prognoos 2,5%.",
+   "allikad": [
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021"
+   ],
+   "kirjed": [
+    "ISA-059"
+   ]
+  },
+  {
+   "teema": "Ametnike arv",
+   "fakt": "Avalikus teenistuses töötas 2025. a 28 314 inimest, aastaga 142 võrra vähem; 2025. a seatud 20% vähendamise siht on kaugel.",
+   "allikad": [
+    "https://www.err.ee/1610011807/avaliku-sektori-2025-aasta-palgaandmed-korgeimat-palka-said-kove-ja-karis",
+    "https://www.err.ee/1610151442/aastaga-tousid-palgad-koikides-ministeeriumites"
+   ],
+   "kirjed": [
+    "E200-054",
+    "ISA-120"
+   ]
+  },
+  {
+   "teema": "Bürokraatia ja halduskoormuse vähendamine",
+   "fakt": "2025. a käivitati bürokraatia vähendamise programm: 26 nõude kaotamine (aprill 2025), reegel „üks sisse, üks välja“ (34 eelnõud 2025), majanduskasvu nõukoja 255 ellu viidud ettepanekut ja 4009 määruse ülevaatus.",
+   "allikad": [
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://www.err.ee/1609625669/regulatsioone-vahendav-eelnou-sai-valmis"
+   ],
+   "kirjed": [
+    "E200-053",
+    "REF-040",
+    "E200-056",
+    "REF-079",
+    "SDE-121",
+    "E200-057",
+    "ISA-129"
+   ]
+  },
+  {
+   "teema": "Paindlik tööaeg ja tööõigus",
+   "fakt": "Paindliku tööaja kokkulepet lubav TLS muudatus (602 SE) võeti vastu 19.11.2025 ja uuesti 28.01.2026, president kuulutas välja 29.01.2026; Reformierakond ja Eesti 200 poolt, SDE ja Keskerakond vastu, Isamaa ei hääletanud. Pühapäevatöö kõrgendatud tasu ja lisapuhkepäeva reeglit TLS-is ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609862052/riigikogu-vottis-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://api.riigikogu.ee/api/votings/b74a2187-2698-4398-84c6-1213b9870046?lang=et",
+    "https://www.err.ee/1609924838/riigikogu-vottis-uuesti-vastu-paindlikku-tooaega-lubava-seadusemuudatuse",
+    "https://www.err.ee/1609926092/karis-kuulutas-valja-nii-kaitsevaeteenistuse-kui-ka-toolepingu-seaduse",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+   ],
+   "kirjed": [
+    "ISA-086",
+    "E200-091",
+    "SDE-009",
+    "SDE-005",
+    "ISA-085"
+   ]
+  },
+  {
+   "teema": "Töötuskindlustus vabatahtlikult lahkujatele",
+   "fakt": "Alates 1.01.2026 asendas töötutoetuse töötuskindlustushüvitise baasmäär, mida eelnõu seletuskirja järgi makstakse ka vabatahtlikult või kokkuleppel lahkunutele; sissetulekupõhist hüvitist neile ei maksta.",
+   "allikad": [
+    "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
+    "https://api.riigikogu.ee/api/files/e85d31c2-d109-4727-ba42-caeaef478df6/download",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Infop%C3%A4ev%20sotsiaalhoolekande%20seaduse%20muudatustest%20toimetulekutoetuse%20vaatest%209.12.2025.pdf",
+    "https://www.err.ee/1610106109/ajateenistuse-jarel-ei-saa-enam-tootukassast-toetust"
+   ],
+   "kirjed": [
+    "KESK-045",
+    "SDE-007"
+   ]
+  },
+  {
+   "teema": "Kollektiivlepingute hõlmatus",
+   "fakt": "Eesti kollektiivläbirääkimistega hõlmatus oli 19,1% (2021); tegevuskava esitati Komisjonile 2026.",
+   "allikad": [
+    "https://data.consilium.europa.eu/doc/document/ST-12198-2026-INIT/et/pdf"
+   ],
+   "kirjed": [
+    "SDE-008"
+   ]
+  }
+ ],
+ "markused": "Kasutati 23 WebSearch päringut (limiit 25). Alampalga kirjed olid omavahel ja viiteandmetega kooskõlas, neid ei muudetud. Lüngad: töötuskindlustuse reformi lõplik tekst vabatahtliku lahkumise osas ja vastuvõtmise hääletus jäid kontrollimata (tugineti eelnõu seletuskirjale ja 2026. a rakendusallikatele); platvormitöö seaduse (1003 SE) lõpphääletus; 5G katvuse andmed; ametnike arvu 2023. a baas ja 20% sihi täpne ulatus (avalik teenistus vs riigiametnikud); korterelamute renoveerimise artikli (1610152021) avaldamiskuupäev on metaandmetes ebakindel; kaitsetööstuse koostööplatvormi ja Kaitseministeeriumi asutuste arvu kohta allikat ei leitud. REF-044 muudeti TÄITMATA -> TÄHTAEG POLE SAABUNUD vaikimisi tähtaja reegli järgi, kuigi 2027. a eelarve järgi siht tähtajaks ilmselt ei täitu. KESK-071 tõendus on arvamuslugu (madal usaldusväärsus). EKRE-K02 (tingimuslik lubadus, EKRE ei pääsenud võimule) jäeti muutmata."
+}

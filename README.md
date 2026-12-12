@@ -22,6 +22,10 @@ Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
 | [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Lubadused, koondtulemused, tundlikkusanalüüs, metoodika ja leibkondade arvutus. |
 | [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 kirjet). Koostatud enne hääletusandmete vooru. |
 
+## Analüüsi kordamine
+
+Skriptid, lähteandmed, metoodika juhendid ja töö seis on kaustas [`analuus/`](analuus/). Sealne README selgitab, kuidas kõik tulemused uuesti koostada.
+
 ## Piirangud
 
 - Protsendid ei ole erakondade vahel otse võrreldavad: programmide katvus on osaline ja erinev.

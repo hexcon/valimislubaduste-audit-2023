@@ -1,0 +1,1838 @@
+{
+ "cluster": "A_julgeolek",
+ "patches": [
+  {
+   "id": "REF-001",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.0,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 144.2,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Kaitseministrid olid kogu perioodi Reformierakonnast (H. Pevkur); eelarved võttis vastu Reformierakonna juhitud koalitsioon.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610170981/karl-lumiste-reservvaelane-on-oluline-kuid-alatasustatud",
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks"
+   ],
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel 2023. aastal ja on edaspidi ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane NATO hinnang (2025), lähtetase 2022. aasta näitaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-026",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.0,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 144.2,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Eesti 200 kuulus kõik eelarved vastu võtnud koalitsiooni.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel 2023. aastal ja on edaspidi ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane NATO hinnang (2025), lähtetase 2022. aasta näitaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-070",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.0,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 144.2,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. EKRE oli opositsioonis ja hääletas riigieelarvete (koondeelnõud) vastu; kaitsekulude osa kohta eraldi hääletust ei ole.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel 2023. aastal ja on edaspidi ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane NATO hinnang (2025), lähtetase 2022. aasta näitaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-K01",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.0,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 144.2,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Isamaa oli opositsioonis; erakond nõudis eelarvemenetluses kaitsele lisaraha.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga"
+   ],
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel 2023. aastal ja on edaspidi ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane NATO hinnang (2025), lähtetase 2022. aasta näitaja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-057",
+   "staatus": "TÄIDETUD",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.0,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 144.2,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Keskerakond oli kogu perioodi opositsioonis ja hääletas riigieelarvete (koondeelnõud) vastu; kaitsekulude kohta eraldi hääletust ei ole.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf",
+    "https://www.kaitseministeerium.ee/et/eesmargid-tegevused/kaitse-eelarve"
+   ],
+   "pohjendus": "Kaitsekulud on alates 2023. aastast vähemalt 3% SKP-st ja 2026–2027 eelarvetes üle 5%. Tulemuse saavutas valitsuskoalitsioon; opositsioonierakonnale seda ei omistata. Koondeelarve vastuhäält ei saa lugeda vastuseisuks kaitsekuludele, seega järjepidevus jääb tõendamata.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-038",
+   "tegelik_vaartus": 3.38,
+   "algvaartus": 2.14,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Isamaa nõudis 2025. a eelarvemenetluses kaitsele 100 mln eurot lisaks; Seeder ütles 21.01.2023, et kulud võivad vajadusel ületada 3% SKP-st.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609636289/michal-ilmselt-tousevad-lahiaastatel-kaitsekulud-ule-viie-protsendi-skp-st",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/",
+    "https://www.err.ee/1609506565/opositsioon-tegi-riigieelarve-eelnousse-kumneid-muudatusettepanekuid",
+    "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi"
+   ],
+   "pohjendus": "Kaitsekulud on valimistest alates kasvanud (NATO: 2022 2,14% → 2025 3,38%; 2026–2027 eelarvetes üle 5%). Otsused tegi valitsuskoalitsioon; Isamaa toetas kasvu ja nõudis kiiremat tempot.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-096",
+   "algvaartus": 2.14,
+   "sihtvaartus": 3.5,
+   "tegelik_vaartus": 3.38,
+   "taitmise_protsent": 91.2,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. 2023. ja 2024. a koalitsioonilepped (SDE allkirjaga) seadsid alampiiriks 3% SKP-st; 2025. a eelarve võeti vastu SDE osalusel, 2026. a eelarve ajal oli SDE opositsioonis ja hääletas vastu.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.err.ee/1609401385/uus-valitsus-tostab-kaibemaksu-ja-tulumaksu-24-protsendile",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "pohjendus": "3% alampiir on täidetud. 3,5% tase igal neljal aastal ei ole täidetud: NATO andmetel 2023 3,00%, 2024 3,37%, 2025 3,38%; alles 2026. a eelarves üle 5%. Seega on täidetud oluline osa, kuid mitte kogu lubadus.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K03",
+   "algvaartus": 2.14,
+   "tegelik_vaartus": 3.38,
+   "toendusmaterjal": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Laiapõhjalise riigikaitse 0,5% SKP rahastuse kohta vt elanikkonnakaitse rahastuse rühm; hinnatõusu ja rände osa ei ole mõõdetavalt sõnastatud.",
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608794770/ekre-kampaania-fookuses-on-hinnatous-immigratsioon-ja-kaitsevoime",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-056",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.06.2025 vastu valitsuse algatatud Ottawa konventsioonist väljaastumise seaduse (81 poolt, 1 vastu; Reformierakond 33, Eesti 200 13, SDE 6, Isamaa 8, Keskerakond 3, EKRE 5 poolt, vastu fraktsioonitu K. Grünthal). Eesti andis väljaastumisteate ÜRO peasekretärile üle 27.06.2025; väljaastumine jõustus 27.12.2025. Eelmises koosseisus esitasid EKRE saadikud ja A. Laaneots sama eesmärgiga eelnõu, mis lükati 12.01.2023 tagasi (30:21; EKRE tagasilükkamise vastu).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a?lang=et",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty",
+    "https://www.err.ee/1609713528/riigikogu-haaletas-ottawa-konventsioonist-lahkumise-poolt",
+    "https://www.err.ee/1609721382/president-karis-kiitis-heaks-ettepaneku-lahkuda-ottawa-konventsioonist",
+    "https://vm.ee/en/news/foreign-minister-tsahkna-leaving-ottawa-convention-estonia-prepared-use-all-necessary-means",
+    "https://www.err.ee/1608847573/riigikogu-haaletas-jalavaemiinide-taaslubamist-voimaldava-eelnou-menetlusest-valja",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Väljaastumine on jõustunud (27.12.2025). Algataja oli valitsus; EKRE fraktsiooni kohalolnud liikmed (5) hääletasid poolt ja erakond oli sama eesmärgiga eelnõu esitanud juba 2022. aastal, seega toetaja roll ja kooskõlaline tegutsemine.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-K05",
+   "toendusmaterjal": "Riigikogu võttis 4.06.2025 vastu valitsuse algatatud Ottawa konventsioonist väljaastumise seaduse (81 poolt, 1 vastu; Reformierakond 33, Eesti 200 13, SDE 6, Isamaa 8, Keskerakond 3, EKRE 5 poolt, vastu fraktsioonitu K. Grünthal). Eesti andis väljaastumisteate ÜRO peasekretärile üle 27.06.2025; väljaastumine jõustus 27.12.2025. 12.01.2023 lükkas Riigikogu EKRE saadikute ja A. Laaneotsa eelnõu tagasi (30:21), neli Isamaa saadikut hääletas tagasilükkamise vastu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a?lang=et",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://www.err.ee/1609713528/riigikogu-haaletas-ottawa-konventsioonist-lahkumise-poolt",
+    "https://www.err.ee/1608821050/jalavaemiinide-kasutuselevotule-on-tekkinud-toetus-ka-isamaas",
+    "https://www.err.ee/1608847573/riigikogu-haaletas-jalavaemiinide-taaslubamist-voimaldava-eelnou-menetlusest-valja"
+   ],
+   "pohjendus": "Väljaastumine jõustus 27.12.2025; kõik 8 Isamaa fraktsiooni liiget hääletasid 4.06.2025 poolt, mis on seisukohaga kooskõlas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-049",
+   "toendusmaterjal": "Riigikogu võttis 4.06.2025 vastu valitsuse algatatud Ottawa konventsioonist väljaastumise seaduse (81 poolt, 1 vastu; Reformierakond 33, Eesti 200 13, SDE 6, Isamaa 8, Keskerakond 3, EKRE 5 poolt, vastu fraktsioonitu K. Grünthal). Eesti andis väljaastumisteate ÜRO peasekretärile üle 27.06.2025; väljaastumine jõustus 27.12.2025. Isamaa toetas lahkumist juba 2022.–2023. aastal (Hepneri hääletus komisjonis, nelja saadiku hääl 12.01.2023).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a?lang=et",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://www.err.ee/1609713528/riigikogu-haaletas-ottawa-konventsioonist-lahkumise-poolt",
+    "https://www.err.ee/1608821050/jalavaemiinide-kasutuselevotule-on-tekkinud-toetus-ka-isamaas",
+    "https://www.err.ee/1608847573/riigikogu-haaletas-jalavaemiinide-taaslubamist-voimaldava-eelnou-menetlusest-valja",
+    "https://www.err.ee/1609532161/riigikaitsekomisjon-asub-arutama-jalavaemiinide-kasutuselevottu"
+   ],
+   "pohjendus": "Õiguslik takistus jalaväemiinide kasutuselevõtuks kadus väljaastumise jõustumisega 27.12.2025. Otsuse algatas valitsus; Isamaa fraktsioon hääletas täies koosseisus poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-042",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 0.3,
+   "algvaartus": 0.1,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-05-04&endDate=2026-05-04&lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Üldine piirarv 0,1% püsib vormiliselt, kuid 2026. a mais loodi selle kõrvale piirarvuväline erisus (kuni 0,2%), mistõttu lubatud tööränne võib ulatuda kokku kuni 0,3%-ni elanikkonnast; tulemus liikus lubadusest eemale. Selget tähtaega pole, seega TÄHTAEG POLE SAABUNUD. EKRE fraktsioon (10) hääletas muudatuse vastu, mis on lubadusega kooskõlas; erakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-053",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Isamaa fraktsiooni esimees H.-V. Seeder nimetas muudatust kvoodi kolmekordistamiseks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et"
+   ],
+   "pohjendus": "Üldist piirarvu (0,1%) ei muudetud, kuid selle kõrvale loodud erisus suurendab lubatud töörände mahtu kuni kolmekordseks, st tulemus liikus lubadusest eemale. Lubadusel pole selget tähtaega ja seda saab enne 2027. a märtsi veel muuta, seetõttu ühtlustatult EKRE-042-ga TÄHTAEG POLE SAABUNUD (varem TÄITMATA). Isamaa fraktsioon (7) hääletas vastu – kooskõlas lubadusega.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-043",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Piirarvu erandeid ei kaotatud; vastupidi, 2026. a mais lisati uus tööjõupuuduse erisus (asendas lühiajalise töötamise erandi). Tulemus liikus lubadusest eemale; selge tähtaeg puudub. EKRE fraktsioon hääletas muudatuse vastu; erakond oli opositsioonis, seega VASTUPIDISELT TEGUTSETUD ei kohaldu.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-044",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": null,
+   "tegelik_vaartus": 0.8,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Uus piirarvuväline töörände erisus lubab tööle tulla 0,8-kordse Eesti keskmise palgaga, mitte lubatud kahekordse keskmisega; tulemus liikus lubadusest eemale. EKRE hääletas vastu; opositsioonierakonnana ei ole hinnang VASTUPIDISELT TEGUTSETUD.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-087",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Seeder kritiseeris palgakriteeriumi langetamist 0,8-le (Tallinnas ja Harjumaal tema hinnangul u 0,7).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et"
+   ],
+   "pohjendus": "Uus kord lubab töörännet alla keskmise palgaga töökohtadele (0,8 keskmisest), mis viib tulemuse lubadusest eemale. Selget tähtaega pole, seega ühtlustatult teiste sama sisuga kirjetega TÄHTAEG POLE SAABUNUD (varem TÄITMATA). Isamaa hääletas vastu – kooskõlas lubadusega.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-046",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 0.8,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et"
+   ],
+   "pohjendus": "Sektoripõhine kord loodi, kuid selle palgakriteerium on 80% Eesti keskmisest, mitte üle keskmise; tulemus ei vasta lubadusele. Selge tähtaeg puudub. Keskerakonna kohalolnud liikmed (2) hääletasid vastu; erakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-117",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Ametiühingute keskliit soovis sektorite valikul kaasarääkimist, kuid sektorite loetelu kinnitab valitsus kuni viieks aastaks. (ERR-i uudise järgi hääletas SDE-st vastu viis saadikut; Riigikogu nimeline hääletuskirje näitab 2 vastu ja 5 mittehääletanut – kasutatud on hääletuskirjet.)",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-05-04&endDate=2026-05-04&lang=et"
+   ],
+   "pohjendus": "Välistööjõu maht ja palganõue ei ole kolmepoolselt kokku lepitud: 2026. a seadus jätab otsuse valitsusele ja langetab erisuse palgakriteeriumi 0,8-le keskmisest. Tulemus ei vasta lubadusele; selge tähtaeg puudub. SDE oli muudatuse ajal opositsioonis; 2 saadikut hääletas vastu, 5 ei hääletanud, seega järjepidevus osaline.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-089",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. OSKA prognoosib aastas u 1400 tippspetsialisti ja 700 oskustöötaja puudujääki; erisuse sektorid on peamiselt töötlev tööstus ning transport ja laondus.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Seadus, mis toob puudujäägisektorite (sh tööstuse) spetsialistid üldise piirarvu alt välja eraldi ülempiiriga erisusse, on vastu võetud ja esimesed load selle alusel antakse 2027. aastal; inseneride üldist vabastust piirarvust ei loodud. Eesti 200 fraktsioon hääletas poolt (10).",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-090",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Programmi järgi on lubatud kriteerium vähemalt 1,5-kordne töötasu alammäär. 0,8 × 2025. a keskmine brutopalk (2092 €) ≈ 1674 €, mis on ligikaudu 1,8–1,9-kordne alammäär (886–946 €).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "2026. a seadusega seati tööjõupuuduse erisusele palgakriteerium, mis on suurem kui 1,5-kordne alammäär, kuid see on seotud keskmise palgaga, mitte alammääraga, ja kehtib vaid ühele töörände liigile; muude liikide kriteeriume ei kontrollitud. Seetõttu osaliselt täidetud. Eesti 200 hääletas seaduse poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-047",
+   "pohjendus": "Ebamäärane lubadus: 'odav välistööjõud' ei ole määratletud. Taust: 2026. a mai seadusega lubati piirarvuväline tööränne 0,8-kordse keskmise palgaga (EKRE hääletas vastu), st suund ei ole lubadusele lähenenud.",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609967633/ekre-volikogu-keskendus-riigikogu-valimistele"
+   ],
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-060",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine"
+   ],
+   "pohjendus": "Varjendinõue uutele suurematele hoonetele (sh avaliku sektori hooned) kehtib alates 1.07.2026 ja on lubatust laiem. Seaduse algatas valitsus; Keskerakonna kohalolnud saadikud (2) hääletasid poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-083",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609602059/eelnou-uutesse-hoonetesse-tuleb-0-75-ruutmeetrit-varjendipinda-inimese-kohta",
+    "https://www.err.ee/1609703319/korteriuhistud-peavad-oma-keldrid-varjumiseks-korda-tegema",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubaduse esimene osa (varjendinõue uutele suurehitistele) kehtib alates 1.07.2026; teine osa (varjumiskohad olemasolevates hoonetes) on seadusega kohustuslik 1.07.2028-ks ja alles täitmisel. EKRE kohalolnud saadikud (3) hääletasid seaduse poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-099",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Keldrite kohandamise riiklikku toetust Päästeameti varjumise leht ei maini.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609703319/korteriuhistud-peavad-oma-keldrid-varjumiseks-korda-tegema",
+    "https://api.riigikogu.ee/api/volumes/drafts?title=hädaolukorra&lang=et"
+   ],
+   "pohjendus": "Varjendikohustus kehtib alates 1.07.2026 ka uutele vähemalt 1200 m² elamutele; keldrite varjumiskohaks kohandamise toetust ei õnnestunud tõendada. Seadus võeti vastu ajal, mil SDE oli opositsioonis; SDE kohalolnud saadikud (3) hääletasid poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-055",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Strateegiliste varude arendamist ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Elanikkonnakaitse õiguslikku alust tugevdati 2025. a seadusega (varjendinõue, varjumiskohad, koolituskohustus); strateegiliste varude osa ei ole tõendatud. Isamaa kohalolnud saadikud (3) hääletasid poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-100",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Päästeameti plaani järgi (ERR 29.04.2024) rajatakse esimeses etapis 125 sireeni 22 asulasse (riik eraldas 2022. a 4,5 mln eurot); 10.12.2025 testil käivitusid kõik 22 asukoha sireenid ning Päästeamet nimetas süsteemi sisuliselt toimivaks. Võrgu tihendamise vajadust hinnati mõõtmistega kuues linnas; kogu riigi või kõigi linnade katmist allikad ei kinnita. Päästeamet on siseministeeriumi haldusalas; siseminister oli 7.2022–3.2025 SDE esimees L. Läänemets.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609327290/ohusireenide-paigaldus-on-hoo-sisse-saanud",
+    "https://www.err.ee/1609881787/paasteamet-meil-on-nuud-sisuliselt-toimiv-ohuteavitussusteem",
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+   ],
+   "pohjendus": "Toimiv sireenivõrk on rajatud 22 asulasse, kuid mitte kõigisse linnadesse ja suurematesse asulatesse. Võrgu rajamine toimus suures osas SDE siseministri ajal, seega kaasalgataja roll (otsest ministri otsust ei avatud).",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-062",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Päästeameti plaani järgi (ERR 29.04.2024) rajatakse esimeses etapis 125 sireeni 22 asulasse (riik eraldas 2022. a 4,5 mln eurot); 10.12.2025 testil käivitusid kõik 22 asukoha sireenid ning Päästeamet nimetas süsteemi sisuliselt toimivaks. Võrgu tihendamise vajadust hinnati mõõtmistega kuues linnas; kogu riigi või kõigi linnade katmist allikad ei kinnita.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609327290/ohusireenide-paigaldus-on-hoo-sisse-saanud",
+    "https://www.err.ee/1609881787/paasteamet-meil-on-nuud-sisuliselt-toimiv-ohuteavitussusteem",
+    "https://www.rescue.ee/et/juhend/varjumine"
+   ],
+   "pohjendus": "Sireenidel põhinev ohuteavitus toimib 22 asulas, kuid kogu Eestit see ei kata. Keskerakond oli opositsioonis; tulemust erakonnale ei omistata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-031",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Päästeameti plaani järgi (ERR 29.04.2024) rajatakse esimeses etapis 125 sireeni 22 asulasse (riik eraldas 2022. a 4,5 mln eurot); 10.12.2025 testil käivitusid kõik 22 asukoha sireenid ning Päästeamet nimetas süsteemi sisuliselt toimivaks. Võrgu tihendamise vajadust hinnati mõõtmistega kuues linnas; kogu riigi või kõigi linnade katmist allikad ei kinnita. Kriisivaru loomist ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609327290/ohusireenide-paigaldus-on-hoo-sisse-saanud",
+    "https://www.err.ee/1609881787/paasteamet-meil-on-nuud-sisuliselt-toimiv-ohuteavitussusteem",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Varjendinõue kehtib (1.07.2026) ja sireenivõrk toimib 22 asulas; kriisivaru osa ei ole tõendatud. Eesti 200 kuulus valitsusse ja tema kohalolnud saadikud (9) hääletasid seaduse poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-097",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+   ],
+   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. Täpset elanikkonnakaitse kogukulu % SKP-st ei õnnestunud ametlikust allikast leida. SDE oli 2025. a märtsini valitsuses (siseminister), kuid erakonna eelarveettepanekuid selles küsimuses ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-069",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608794770/ekre-kampaania-fookuses-on-hinnatous-immigratsioon-ja-kaitsevoime",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve"
+   ],
+   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. Täpset elanikkonnakaitse kogukulu % SKP-st ei õnnestunud ametlikust allikast leida.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-061",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+   ],
+   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. Täpset elanikkonnakaitse kogukulu % SKP-st ei õnnestunud ametlikust allikast leida.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-039",
+   "pohjendus": "Kontrollimata: suunalubadusel puudub lähtetase. Teada on, et 2025. a lisaeelarves anti laiapindse riigikaitse projektidele 44,2 mln eurot, kuid elanikkonnakaitse kogukulude muutust 2022. a tasemega võrreldes ei õnnestunud allikast kinnitada.",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-098",
+   "pohjendus": "Kontrollimata: elanikkonnakaitse koolituse läbinute arvu ei õnnestunud ametlikust allikast leida. 2025. a hädaolukorra seaduse muudatus (662 SE) kohustab riigi- ja KOV-asutusi oma töötajaid koolitama, kuid see ei mõõda poole elanikkonna koolitamist.",
+   "toendusmaterjal": "662 SE (vastu võetud 24.09.2025) kohustab avaliku sektori asutusi ja elutähtsa teenuse osutajaid tagama töötajate elanikkonnakaitse koolituse. Koolitatute arvu ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-033",
+   "pohjendus": "Kontrollimata: üldsusele avatud elanikkonnakaitse õppe kättesaadavust ei õnnestunud allikast mõõta. 2025. a seadus (662 SE) kohustab koolitama avaliku sektori töötajaid, mis on osaline samm.",
+   "toendusmaterjal": "662 SE (vastu võetud 24.09.2025) kohustab avaliku sektori asutusi ja elutähtsa teenuse osutajaid tagama töötajate elanikkonnakaitse koolituse.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-102",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+   ],
+   "pohjendus": "Ehitus käib ja on rahastatud, kuid täies ulatuses välja ehitatud piiri ei ole: 2026. a augustis oli kaetud 80% maismaapiirist ning viimase lõigu rajamise otsus puudub; ametlik lõpptähtaeg on 2027. a lõpp. SDE rolli (siseminister kuni märtsini 2025) konkreetsetes otsustes ei õnnestunud allikatest tuvastada.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-054",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Kontrolljoone kaitserajatiste ehitus jätkus kogu perioodi (80% maismaapiirist kaetud 8/2026, lõpp kavas 2027), kuigi osa töid lükati kokkuhoiu tõttu edasi. Isamaa oli opositsioonis; tulemust erakonnale ei omistata.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-063",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+   ],
+   "pohjendus": "Väljaehitamist ei kiirendatud: maismaalõikude valmimise tähtaeg nihkus 2025. a lõpult 2027. a lõppu ja osa töid lükati kokkuhoiu tõttu edasi; ehitus aga jätkub (80% kaetud). Tulemus ei ole lubatud suunas liikunud; vaikimisi tähtaeg pole möödas. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-113",
+   "pohjendus": "Kontrollimata: idapiiri sulgemise ja riigipiiril kontrolli kehtestamise kohta otsuseid ei õnnestunud allikast kontrollida; idapiiri füüsiline väljaehitamine jätkub (80% maismaapiirist kaetud 8/2026).",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-005",
+   "toendusmaterjal": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot. Kaitseministeeriumi juhtis kogu perioodi Reformierakond.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "pohjendus": "Sõjaline ja majanduslik abi on kogu perioodi jätkunud ja on eelarves kinnitatud vähemalt 0,25% SKP tasemel (kaks sõltumatut allikat). Lubadusel ei olnud arvulist sihti.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-043",
+   "toendusmaterjal": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot. Isamaa oli opositsioonis; erakonna hääletusi abi küsimustes eraldi ei kontrollitud.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-107",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot. SDE kuulus valitsusse kuni 11.03.2025. 14.06.2023 võttis Riigikogu vastu avalduse agressioonikuriteo eest vastutusele võtmisest (85 poolt, 0 vastu).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-14&endDate=2023-06-14&lang=et"
+   ],
+   "pohjendus": "Eesti on Ukrainat toetanud sõjaliselt ja majanduslikult kogu perioodi (vähemalt 0,25% SKP-st aastas); SDE kuulus kuni 2025. a märtsini abi otsustanud koalitsiooni. Sanktsioonide karmistamise nõudmise osa ei ole eraldi allikast kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-098",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot. 2027. a eelarves on raha Ukraina ülesehituskonverentsi korraldamiseks.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt"
+   ],
+   "pohjendus": "Sõjaline abi jätkub ja ülesehitust toetatakse, kuid Ukraina EL-i ja NATO liikmesuse eesmärk ei ole saavutatud, seega tegevus käib. Keskerakond oli opositsioonis; tulemust erakonnale ei omistata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-045",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Ukraina ja Euroopa Nõukogu sõlmisid 2025. a juunis kokkuleppe agressioonikuriteo eritribunali loomiseks; Eesti ühines tribunali laiendatud osalepinguga 2026. a märtsis. 15.04.2026 seisuga oli ühinenud 17 riiki (vajalik miinimum), tribunal ei olnud veel tööd alustanud. 14.06.2023 Riigikogu avaldus agressioonikuriteo eest vastutusele võtmisest võeti vastu 85:0.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609730580/ukraina-ja-euroopa-noukogu-solmisid-kokkuleppe-venemaa-agressiooni-tribunali-loomiseks",
+    "https://english.nv.ua/nation/estonia-joins-russia-tribunal-agreement-50594280.html",
+    "https://www.err.ee/1609996534/vene-agressioonikuritegude-eritribunal-sai-kokku-tooks-piisava-riikide-arvu",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-14&endDate=2023-06-14&lang=et",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Tribunali loomise õiguslik alus on olemas ja Eesti on sellega ühinenud, kuid tribunal ei ole tõendatult tööd alustanud. Isamaa oli opositsioonis; 2023. a avalduse vastu ei hääletanud keegi, kuid fraktsiooni hääli eraldi ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-052",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Haridusminister Tõnis Lukas (Isamaa) tegi 2023. a jaanuaris ettepaneku muuta riigikaitseõpetus gümnaasiumiastmes kohustuslikuks (kaitseminister H. Pevkur soovis põhjalikumat mõjuanalüüsi ja lükkamist 2024. aastasse). ERR-i 31.05.2023 andmetel muutus riigikaitseõpetuse teooriaosa 2023. a sügisest koolides kohustuslikuks (laager jäi vabatahtlikuks); u 40 kooli lisas selle uue ainena, u 135 koolis oli see varem olemas. Kutsekoolide kohta allikad andmeid ei anna.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608860216/riigikaitseopetus-voib-kohustuslikuks-muutuda-juba-uuest-oppeaastast"
+   ],
+   "pohjendus": "Riigikaitseõpetus on alates 2023/24 õppeaastast gümnaasiumi õppekava kohustuslik osa. Otsuse valmistas ette valimiste-eelne valitsus ja ellu viis järgmine; Keskerakond ei osalenud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-028",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Haridusminister Tõnis Lukas (Isamaa) tegi 2023. a jaanuaris ettepaneku muuta riigikaitseõpetus gümnaasiumiastmes kohustuslikuks (kaitseminister H. Pevkur soovis põhjalikumat mõjuanalüüsi ja lükkamist 2024. aastasse). ERR-i 31.05.2023 andmetel muutus riigikaitseõpetuse teooriaosa 2023. a sügisest koolides kohustuslikuks (laager jäi vabatahtlikuks); u 40 kooli lisas selle uue ainena, u 135 koolis oli see varem olemas. Kutsekoolide kohta allikad andmeid ei anna.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608860216/riigikaitseopetus-voib-kohustuslikuks-muutuda-juba-uuest-oppeaastast",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Gümnaasiumiastmes on riigikaitseõpetus alates 2023. a sügisest kohustuslik; muudatuse algatas Isamaa haridusminister T. Lukas. Kutsekoolide osa täitmist ei õnnestunud allikast tõendada, seetõttu osaliselt täidetud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-012",
+   "toendusmaterjal": "Haridusminister Tõnis Lukas (Isamaa) tegi 2023. a jaanuaris ettepaneku muuta riigikaitseõpetus gümnaasiumiastmes kohustuslikuks (kaitseminister H. Pevkur soovis põhjalikumat mõjuanalüüsi ja lükkamist 2024. aastasse). ERR-i 31.05.2023 andmetel muutus riigikaitseõpetuse teooriaosa 2023. a sügisest koolides kohustuslikuks (laager jäi vabatahtlikuks); u 40 kooli lisas selle uue ainena, u 135 koolis oli see varem olemas. Kutsekoolide kohta allikad andmeid ei anna.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608860216/riigikaitseopetus-voib-kohustuslikuks-muutuda-juba-uuest-oppeaastast"
+   ],
+   "pohjendus": "Tulemus on saavutatud alates 2023/24 õppeaastast (gümnaasiumiaste). Ettepaneku tegi Isamaa haridusminister; Reformierakonna kaitseminister soovis 2023. a jaanuaris muudatuse edasilükkamist, seega Reformierakonna roll ei ole tõendatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-061",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 4000,
+   "tegelik_vaartus": 1200,
+   "taitmise_protsent": -560.0,
+   "toendusmaterjal": "Varem kutsuti ajateenistusse u 4000 noort aastas; 2026. aastal kutsutakse ühekordse erandina u 1200 (eelisjärjekorras kaadrikarjääri kavandajad), et vabastada instruktoreid; kaitseministri määruse järgi kutsutakse 2027. aastal 4100 noort, teenistus muutub kõigile 12-kuuliseks ja kutse toimub kaks korda aastas.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609858347/kaitsevagi-kutsub-jargmisel-aastal-ajateenistusse-oluliselt-vahem-noori",
+    "https://www.err.ee/1609913728/ajateenistusse-kutsute-arv-suureneb-2027-aastal-4100-ni",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud 4500 kutsealust aastas ei ole saavutatud: 2026. a kutsutakse ühekordselt u 1200 ja 2027. aastaks on määrusega kavandatud 4100 ehk alla lubatu. Konkreetne otsus lubatud taseme saavutamiseks puudub, seetõttu (ühtlustatult teiste tähtajata lubadustega) TÄHTAEG POLE SAABUNUD, mitte ELLUVIIMISEL. Lähtetase on artikli 'umbes 4000 aastas'; negatiivne täitmisprotsent peegeldab 2026. a ühekordset langust. EKRE oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-059",
+   "pohjendus": "Ebamäärane lubadus: 'rohkem valikuvõimalusi' ei ole mõõdetav. Taust: 2027. aastast muutub ajateenistus kõigile 12-kuuliseks kahe kutsega aastas; naised saavad kandideerida, kuid naiste arvu allikad ei anna.",
+   "toendusmaterjal": "Varem kutsuti ajateenistusse u 4000 noort aastas; 2026. aastal kutsutakse ühekordse erandina u 1200 (eelisjärjekorras kaadrikarjääri kavandajad), et vabastada instruktoreid; kaitseministri määruse järgi kutsutakse 2027. aastal 4100 noort, teenistus muutub kõigile 12-kuuliseks ja kutse toimub kaks korda aastas.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609858347/kaitsevagi-kutsub-jargmisel-aastal-ajateenistusse-oluliselt-vahem-noori",
+    "https://www.err.ee/1609913728/ajateenistusse-kutsute-arv-suureneb-2027-aastal-4100-ni"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-094",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "IRIS-T SLM keskmaa õhutõrjesüsteemide ostuleping sõlmiti 2023. aastal; esimene süsteem jõudis Ämarisse 22.06.2026, kaks järgmist üksust saabuvad 2027. a jooksul. Lühimaa õhutõrjeks hangitakse lisa Piorun-laskeseadmeid; oma kaugmaa õhutõrje võime valmib 2030 või hiljem. Ämaris paikneb Itaalia SAMP/T kaugmaa õhutõrjesüsteem ja jätkub NATO Balti õhuturve (Kaitseministeerium 2/2026).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1610061151/galerii-eestisse-joudsid-ohutorjesusteemid-iris-t",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+   ],
+   "pohjendus": "Eestisse on paigutatud liitlase (Itaalia) kaugmaa õhutõrjesüsteem SAMP/T ning Balti õhuturve jätkub; Eesti oma kaugmaa õhutõrje valmib 2030 või hiljem ja õhuturbe ametlikku muutmist õhukaitsemissiooniks allikad ei kinnita. Seega osaliselt täidetud. EKRE oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-063",
+   "toendusmaterjal": "IRIS-T SLM keskmaa õhutõrjesüsteemide ostuleping sõlmiti 2023. aastal; esimene süsteem jõudis Ämarisse 22.06.2026, kaks järgmist üksust saabuvad 2027. a jooksul. Lühimaa õhutõrjeks hangitakse lisa Piorun-laskeseadmeid; oma kaugmaa õhutõrje võime valmib 2030 või hiljem. Ämaris paikneb Itaalia SAMP/T kaugmaa õhutõrjesüsteem ja jätkub NATO Balti õhuturve (Kaitseministeerium 2/2026).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609096937/eesti-allkirjastas-keskmaa-ohutorjesusteemide-iris-t-slm-ostulepingu",
+    "https://www.err.ee/1610061151/galerii-eestisse-joudsid-ohutorjesusteemid-iris-t",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+   ],
+   "pohjendus": "Keskmaa õhutõrje võime on loomisel: esimene IRIS-T süsteem saabus 6/2026, ülejäänud 2027; võtmepiirkondade täielik kaetus ei ole veel saavutatud. Hinnang on ühtlustatud REF-009-ga.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-027",
+   "toendusmaterjal": "IRIS-T SLM keskmaa õhutõrjesüsteemide ostuleping sõlmiti 2023. aastal; esimene süsteem jõudis Ämarisse 22.06.2026, kaks järgmist üksust saabuvad 2027. a jooksul. Lühimaa õhutõrjeks hangitakse lisa Piorun-laskeseadmeid; oma kaugmaa õhutõrje võime valmib 2030 või hiljem. Ämaris paikneb Itaalia SAMP/T kaugmaa õhutõrjesüsteem ja jätkub NATO Balti õhuturve (Kaitseministeerium 2/2026).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609096937/eesti-allkirjastas-keskmaa-ohutorjesusteemide-iris-t-slm-ostulepingu",
+    "https://www.err.ee/1610061151/galerii-eestisse-joudsid-ohutorjesusteemid-iris-t",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Mitmekihilise õhukaitse osad on rahastatud ja tarnimisel (lühimaa Piorun, keskmaa IRIS-T alates 6/2026), kaugmaa kiht valmib 2030 või hiljem; kogu riiki katvat süsteemi pole.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-011",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi on Eestil kokku 36 K9 liikursuurtükki ja 12 ratastel Caesar-suurtükki (lisa hankimisel), HIMARS-raketiheitjad ja sõlmitud Chunmoo leping. Kaitseministeerium oli kogu perioodi Reformierakonna juhtida.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+   ],
+   "pohjendus": "Liikursuurtükiväe hanked käivad ja suurtükkide arv on kasvanud, kuid allikas ei kinnita, et mõlemas jalaväebrigaadis on liikursuurtükipataljon valmis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-080",
+   "staatus": "TÄITMATA",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "hilinemine": "vähemalt 4 aastat (kavandatud 2028)",
+   "toendusmaterjal": "Sisekaitseakadeemia teatas 28.11.2024, et Paikuse politsei- ja piirivalvekolledži õppeüksus suletakse 2028. aastal ning politseiõpe koondatakse kolme kohta (Tallinn, Väike-Maarja, Narva); Tallinna ja Väike-Maarja arendusse investeeritakse üle 110 mln euro.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609535914/sisekaitseakadeemia-sulgeb-mone-aasta-parast-paikuse-oppeuksuse"
+   ],
+   "pohjendus": "Lubatud 2024. a tähtajaks ei koondatud õpet Väike-Maarjasse; kava järgi suletakse Paikuse üksus 2028 ja õpe jaotub kolme asukoha vahel. Siseministeeriumi juhtis tol ajal SDE, Reformierakonna otsest rolli allikas ei nimeta.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-008",
+   "staatus": "TÄIDETUD",
+   "algvaartus": 10500,
+   "tegelik_vaartus": 21000,
+   "taitmise_protsent": 110.5,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Valitsus (kaitseminister H. Pevkur, Reformierakond) tõstis 7.05.2023 sõjaaja ametikohtade ülempiiri 26 700-lt 43 700-le; maakaitse kahekordistus 10 500 võitleja võrra (st u 21 000-ni) ja selle koosseisu määrati üle 10 000 reservväelase. ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget ja riigikaitse kava eesmärk on 30 000.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/"
+   ],
+   "pohjendus": "Maakaitse sõjaaja koosseis suurendati 2023. a mais u 21 000-ni, mis ületab lubatud 20 000. Tegu on struktuuri (ametikohtade) otsusega; tegelikku mehitatust ja väljaõppe taset allikad ei mõõda. Lähtetase on tuletatud sõnastusest 'kahekordistub 10 500 võitleja võrra'.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-087",
+   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-048",
+   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-105",
+   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-010",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "11.03.2025 andis RKIK 2. jalaväebrigaadile üle ligi 50 Türgist ostetud 6x6 ARMA ratassoomukit (jalaväeüksustele); 4x4 NMS-id lähevad mõlema brigaadi lahingtoetusüksustele; kõik tellitud masinad pidid saabuma 2025. a lõpuks. Hankeleping pärineb ajast enne valimisi (2022). Kaitseministeerium oli kogu perioodi Reformierakonna juhtida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609630034/kaitsevagi-ja-paasteamet-said-katte-turgist-ostetud-soomukid",
+    "https://www.err.ee/1608564967/eesti-ostab-kaitsevaele-220-soomukit"
+   ],
+   "pohjendus": "Brigaadi soomustamine käib (esimesed ~50 soomukit 2025. a märtsis), kuid kõigi tarnete lõpulejõudmist ja brigaadi täielikku soomustatust allikad ei kinnita.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-006",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Ämari lennurada, ruleerimisteed ja platsid (u 275 000 m²) uuendati 2024. a kaheksakuulise remondiga ja lennubaas avati taas 8.11.2024; maksumus 18,5 mln eurot (Eesti eelrahastas 6,5 mln, Luksemburg 12 mln, kulud hüvitatakse NATO ühisrahastusest).",
+   "allikate_urlid": [
+    "https://ac.nato.int/archive/2024/reopened-amari-air-base-provides-nato-with-modernized-key-infrastructure",
+    "https://www.err.ee/1609516489/galerii-amari-lennuraja-taasavamine"
+   ],
+   "pohjendus": "Lennurada on renoveeritud ja kasutusel. Projekti rahastasid Eesti ja Luksemburg NATO ühisfondide hüvitisega; Reformierakonna juhitud kaitseministeerium osales, seega kaasalgataja.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-007",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigi Kaitseinvesteeringute Keskus kuulutas 2023. a juulis välja Raadi sõja- ja katastroofimeditsiinikeskuse projekteerimis-ehitushanke; keskus (ehitusmaksumus 16 mln eurot) avati Tartus Raadi sõjaväelinnakus 2025. a oktoobris. Keskus õpetab kaitseväelasi, reservmeedikuid ja meditsiiniüliõpilasi. RKIK on Reformierakonna juhitud kaitseministeeriumi haldusalas.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609826559/galerii-raadi-sojavaelinnakus-avati-soja-ja-katastroofimeditsiinikeskus",
+    "https://www.err.ee/1609045949/riik-rajab-tartusse-raadile-soja-ja-katastroofimeditsiinikeskuse"
+   ],
+   "pohjendus": "Keskus on loodud ja töötab (avati 10/2025). Rahvusvahelist mõõdet allikad ei kirjelda, mistõttu usaldusväärsus on keskmine.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-030",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigi Kaitseinvesteeringute Keskus kuulutas 2023. a juulis välja Raadi sõja- ja katastroofimeditsiinikeskuse projekteerimis-ehitushanke; keskus (ehitusmaksumus 16 mln eurot) avati Tartus Raadi sõjaväelinnakus 2025. a oktoobris. Keskus õpetab kaitseväelasi, reservmeedikuid ja meditsiiniüliõpilasi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609826559/galerii-raadi-sojavaelinnakus-avati-soja-ja-katastroofimeditsiinikeskus",
+    "https://www.err.ee/1609045949/riik-rajab-tartusse-raadile-soja-ja-katastroofimeditsiinikeskuse",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Keskus on Tartus loodud ja avati 2025. a oktoobris; Eesti 200 kuulus valitsuskoalitsiooni.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-028",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi teenib Eestis üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; Ühendkuningriigi juhitud NATO lahingugrupp on Eesti diviisi osa; Ämaris on Balti õhuturve ja Itaalia SAMP/T õhutõrjesüsteem. Liitlaste vastuvõtuks ehitatakse taristut (Reedo linnaku laiendus alates 2026. a suvest, Narva linnak, Tapa linnaku rajatised).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "USA sõdurid paiknevad 2026. a alguse seisuga jätkuvalt Eestis koos Ühendkuningriigi ja Prantsusmaa üksustega. Hinnang kehtib ülevaate kuupäeva (2/2026) seisuga; hilisemaid muutusi ei kontrollitud. Eesti 200 kuulus valitsusse (välisminister M. Tsahkna).",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-100",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi teenib Eestis üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; Ühendkuningriigi juhitud NATO lahingugrupp on Eesti diviisi osa; Ämaris on Balti õhuturve ja Itaalia SAMP/T õhutõrjesüsteem. Liitlaste vastuvõtuks ehitatakse taristut (Reedo linnaku laiendus alates 2026. a suvest, Narva linnak, Tapa linnaku rajatised).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+   ],
+   "pohjendus": "Liitlasvägede kohalolek Eestis on tagatud (üle 2000 liitlassõduri, NATO lahingugrupp, õhuturve ja liitlaste õhutõrje). Tulemuse saavutas valitsus koos liitlastega; Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-046",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi teenib Eestis üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; Ühendkuningriigi juhitud NATO lahingugrupp on Eesti diviisi osa; Ämaris on Balti õhuturve ja Itaalia SAMP/T õhutõrjesüsteem. Liitlaste vastuvõtuks ehitatakse taristut (Reedo linnaku laiendus alates 2026. a suvest, Narva linnak, Tapa linnaku rajatised).",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Liitlaste kohalolek on olemas ja nende jaoks ehitatakse taristut, kuid püsiva kohaloleku suurenemist võrreldes 2023. aastaga ei õnnestunud arvuliselt tõendada. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-029",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Kaitseministeeriumi andmeil alustas Ämari kaitsetööstuse minipark laskemoona tootmist 2025. a detsembris; Ermistu parki (riigi panus u 50 mln eurot) valiti neli ettevõtet, tootmine 2026. a lõpust/2027; Põhja-Kiviõli parki kavandatakse suurekaliibrilise laskemoona tootmist alates 2028. Kaitsevägi on saanud suures koguses FPV-droone ja sõlminud lepingud ründedroonide (loitering munitions) tarneks 2026. aastal.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kaitsetööstuse parkide rajamine ja droonide hanked käivad riigi rahastusega; mitmeotstarbeliste droonide kodumaise tootmisvõime mahtu allikad eraldi ei mõõda. Eesti 200 kuulus valitsusse.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-071",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-101",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 95,
+   "tegelik_vaartus": null,
+   "toendusmaterjal": "ERR 4.04.2025: PPA eesliini politseinike alampalk oli aasta varem 95% ja 2025. a kevadel alla 90% Eesti keskmisest palgast; 1,2-kordse keskmise sihist jäi puudu üle 600 euro kuus. Päästja palk väljaspool Tallinna oli 1460 eurot (pärast aastast väljaõpet öötasuga 1620 eurot). Viimane palgatõus oli olnud 2023. a alguses. 2026. a eelarvesse lepiti kokku sisejulgeoleku-, haridus- ja kultuuritöötajate kuni 10% palgatõus ning 2027. aastaks 3% tõus. Siseministeeriumi juhtis 2023 – märts 2025 SDE esimees L. Läänemets; 2026. a eelarve menetluses pakkus SDE (opositsioonis) lisaraha päästjate ja politseinike palkadeks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609654676/ppa-ja-paasteameti-juhid-ootavad-oma-tootajatele-kiiret-palgatousu",
+    "https://www.err.ee/1609804386/opetajate-paastjate-ja-politseinike-palgad-tousevad-jargmisel-aastal-10-protsenti",
+    "https://www.err.ee/1610145958/kallas-opetajad-kultuuritootajad-paastjad-politseinikud-saavad-palgatousu",
+    "https://www.err.ee/1610191924/sotsiaaldemokraadid-riigieelarve-teine-lugemine-tuleb-katkestada",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimumpalk-ei-touse-kuid-kasvab-palgafond"
+   ],
+   "pohjendus": "Politseinike palk ei ole jõudnud 1,2-kordse keskmiseni: 2025. a kevadel oli eesliini alampalk alla 90% keskmisest (2024: 95%), st suhtarv liikus 2023–2025 sihist eemale; 2026. a ~10% tõus ei kata tõenäoliselt 30-protsendipunktist vahet, kuid 2026. a suhtarvu ei õnnestunud kontrollida. Vaikimisi tähtaeg pole möödas. Järjepidevus jääb osaliseks, sest suhtarv langes SDE siseministri ajal, opositsioonis pakkus SDE aga lisaraha.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-056",
+   "toendusmaterjal": "ERR 4.04.2025: PPA eesliini politseinike alampalk oli aasta varem 95% ja 2025. a kevadel alla 90% Eesti keskmisest palgast; 1,2-kordse keskmise sihist jäi puudu üle 600 euro kuus. Päästja palk väljaspool Tallinna oli 1460 eurot (pärast aastast väljaõpet öötasuga 1620 eurot). Viimane palgatõus oli olnud 2023. a alguses. 2026. a eelarvesse lepiti kokku sisejulgeoleku-, haridus- ja kultuuritöötajate kuni 10% palgatõus ning 2027. aastaks 3% tõus.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609654676/ppa-ja-paasteameti-juhid-ootavad-oma-tootajatele-kiiret-palgatousu",
+    "https://www.err.ee/1609804386/opetajate-paastjate-ja-politseinike-palgad-tousevad-jargmisel-aastal-10-protsenti",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610145958/kallas-opetajad-kultuuritootajad-paastjad-politseinikud-saavad-palgatousu",
+    "https://www.err.ee/1609804602/reinsalu-automaksu-prugikasti-saatmiseks-poliitilist-tahte-ei-jatkunud",
+    "https://api.riigikogu.ee/api/files/d3eea27e-b0c8-4f25-9aab-4c57765dc832/download"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-002",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 100,
+   "toendusmaterjal": "ERR 23.04.2025: kaitseväe juhataja K. Karuse sõnul teenisid tegevväelased 2020. a u 30% üle Eesti keskmise, kuid inflatsiooni tõttu teenivad ohvitserid ja allohvitserid nüüd ligikaudu keskmist palka; vähemalt 30% üle keskmise naasmist nimetati miinimumeesmärgiks. Kaitseministeeriumi 2026. a ülevaate järgi tegevväelaste palgad tõusevad (summasid ei esitata). Kaitseministeerium oli kogu perioodi Reformierakonna juhtida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609672652/karus-kaitsevagi-plaanib-tosta-ajateenijate-ja-tegevvaelaste-tasusid",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+   ],
+   "pohjendus": "Lubatud 130% Eesti keskmisest ei ole saavutatud: 2025. a kevadel teenisid ohvitserid ja allohvitserid ligikaudu keskmist palka (tegelik väärtus ~100 on hinnanguline). Tulemus liikus 2023–2025 sihist eemale, 2026. aastaks on palgatõus kavandatud. Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-076",
+   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609672652/karus-kaitsevagi-plaanib-tosta-ajateenijate-ja-tegevvaelaste-tasusid",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-077",
+   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609672652/karus-kaitsevagi-plaanib-tosta-ajateenijate-ja-tegevvaelaste-tasusid",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-051",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 2023. a veebruaris (enne valimisi, Reformierakonna, Isamaa ja SDE valitsuse ajal; eelnõu esitas siseminister L. Läänemets) vastu relvaseaduse muudatuse, millega EL-i ja NATO-väliste riikide (peamiselt Venemaa ja Valgevene) kodanikele ei anta enam relvaluba (u 1300 inimest, üle 3000 relva). Kolmandate riikide kodanike load kaotasid kehtivuse 15.03.2024; selleks ajaks oli vaid 12 inimesel loovutamata 32 relva, kodakondsuseta isikute load lõpevad hiljemalt 2028.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608894176/umbes-1300-inimese-relvaload-tunnistatakse-kehtetuks",
+    "https://www.err.ee/1609282134/enamik-kolmandate-riikide-relvaomanikest-on-tulirelva-loovutanud",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Venemaa ja Valgevene kodanike relvaload lõppesid 15.03.2024 ja relvad on valdavalt loovutatud; seadus võeti vastu 2023. a veebruaris, tulemus saabus pärast valimisi. Isamaa kuulus seaduse vastu võtnud koalitsiooni (fraktsiooni hääletust eraldi ei kontrollitud).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-112",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Alates 31.07.2026 ei anta EL-is (sh Eestis) ajutist kaitset uutele taotlejatele, kes ei tõenda sõjaväekohustuse täitmist või sellest vabastust; olemasolevate saajate kaitset pikendati 2028. aastani. Seega lubaduse uusi taotlejaid puudutav osa on täidetud, pikendamise keeld mitte. Otsuse tegi EL koos Eesti valitsusega; EKRE oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-114",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://www.err.ee/1608895346/helme-massiimmigratsioonist-ule-minu-laiba"
+   ],
+   "pohjendus": "Põgenike vastuvõtt Eestisse jätkub: ajutist kaitset pikendati EL-i otsusega 2028. aastani ja Eesti toetas seda; 2026. a juulist piirati vaid sõjaväekohustust mittetõendavate uute taotlejate vastuvõttu. Tulemus ei ole lubatud suunas oluliselt liikunud; vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K05",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku",
+    "https://www.err.ee/1608895346/helme-massiimmigratsioonist-ule-minu-laiba"
+   ],
+   "pohjendus": "Põgenike vastuvõtt Eestisse jätkub: ajutist kaitset pikendati EL-i otsusega 2028. aastani ja Eesti toetas seda; 2026. a juulist piirati vaid sõjaväekohustust mittetõendavate uute taotlejate vastuvõttu. Tulemus ei ole lubatud suunas oluliselt liikunud; vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis. Kampaanialubadus oli seotud M. Helme peaministriks saamisega, mida ei toimunud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-032",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Seadus, mille järgi juhib kriisiolukorra lahendamist peaminister, on vastu võetud ja avaldatud (6/2026); jõustumist ja rakendumist ei kontrollitud, seetõttu ELLUVIIMISEL. Eesti 200 fraktsioon (12) hääletas poolt.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-091",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+   ],
+   "pohjendus": "2026. a seadus annab peaministrile kriisiolukorra lahendamise juhtimise ilma põhiseadust muutmata; kas see annab peaministrile riigikaitse kõrgeima juhi volitused lubatud ulatuses, ei ole eelnõu sissejuhatusest kontrollitav. EKRE kohalolnud saadikud (3) hääletasid mahuka seaduse vastu; kuna seadus sisaldas paljusid muid sätteid, ei saa häälest järeldada vastuseisu just sellele lubadusele.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-085",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Varasem hinnang tugines väitele, et seadus on menetluses; tegelikult võeti kriisiolukorra ja riigikaitse seadus vastu 2.06.2026. See määrab püsiva kriisiülesandega asutuste ja KOV-ide kohustused; jõustumist ja rakendusaktide valmimist ei kontrollitud, seetõttu ELLUVIIMISEL. EKRE hääletas mahuka seaduse vastu, mistõttu järjepidevust ei saa selle lubaduse osas hinnata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-092",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "2026. a seadus näeb ette valitsuse kriisiplaani, mis ühendab tsiviil- ja riigikaitselise kriisiplaneerimise; plaani valmimist ei kontrollitud. EKRE oli opositsioonis ja hääletas seaduse vastu.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-011",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
+    "https://api.riigikogu.ee/api/volumes/drafts?title=riigikaitse%20seadus&lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Riigikaitsekohut ei loodud 2.06.2026 vastu võetud kriisiolukorra ja riigikaitse seadusega; eraldi eelnõu 979 SE on läbinud esimese lugemise (11/2026), vastuvõtmine enne koosseisu volituste lõppu on ebakindel. Vaikimisi tähtaeg pole möödas. EKRE fraktsiooni rolli allikad ei kajasta.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-099",
+   "staatus": "TÄITMATA",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsus kinnitas 8.06.2023 majandus- ja IT-ministri T. Riisalo (Eesti 200) ettepanekul, et Eesti ei osale 2025. a maailmanäitusel Osakas (põhjus: riigieelarve kärped); ministeerium kinnitas 2024. a mais, et otsus on lõplik. Eesti jäi ainsa EL-i riigina EXPO-lt kõrvale.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609001585/valitsus-kinnitas-eesti-ei-osale-expo-l",
+    "https://www.err.ee/1609348242/lati-ja-leedu-osalevad-expo-l-uhise-paviljoniga-eesti-loobumisotsust-ei-muuda",
+    "https://www.err.ee/1608993131/eesti-jaab-ainsa-euroopa-liidu-riigina-expo-lt-korvale"
+   ],
+   "pohjendus": "Eesti ei osalenud EXPO 2025-l ja näitus on möödas, seega tulemus jäi saavutamata. Otsuse tegi valitsus; Keskerakond oli opositsioonis ning tema tegevust selles küsimuses ei kontrollitud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-064",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2022. a juulis loobus valitsus kahe uue meditsiinikopteri ostust ning Tallinna ja Tartu kopteribaasidest (taasterahastu projekt, püsikulude kokkulepe puudus). 8.07.2026 seisuga on PPA-l kolm vananevat kopterit, mille tehniline kättesaadavus langes 2024. a ligi kolm korda; siseminister I. Taro viib valitsusse ettepaneku osta viis uut mitmeotstarbelist kopterit ja teine lennuk (lisavajadus 249 mln eurot), otsust artikkel ei kajasta.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608647725/elupaastvad-kopterid-viis-eelarvest-kuue-miljoni-eurone-pusikulu",
+    "https://www.err.ee/1610072833/siseminister-teeb-ettepaneku-soetada-politseile-viis-uut-kopterit-ja-lennuk",
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt"
+   ],
+   "pohjendus": "Üle-eestilist päästekopterite programmi ei ole taastatud: 2026. a juulis oli uute kopterite ost alles ministri ettepaneku tasemel ja olemasolevate kopterite kättesaadavus oli halvenenud. Vaikimisi tähtaeg pole möödas. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-113",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/"
+   ],
+   "pohjendus": "Kodakondsuseta vanemate Eestis sündinud laste kodakondsuse saamist laiendav seadus võeti vastu 11.11.2026 (jõustumist ei kontrollitud); see on kitsam kui lubadus (puudutab vaid kodakondsuseta vanemate lapsi teatud tingimustel). SDE fraktsiooni hääletust ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-052",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Kontrollimata: mitmikkodakondsuse lubamise kohta muudatust ei leitud (2026. a novembris vastu võetud kodakondsuse seaduse muudatuse kirjeldus seda ei maini), kuid kehtivat regulatsiooni ei õnnestunud esmaallikast kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-066",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/"
+   ],
+   "pohjendus": "Kontrollimata: mitmikkodakondsuse lubamise kohta muudatust ei leitud (2026. a novembris vastu võetud kodakondsuse seaduse muudatuse kirjeldus seda ei maini), kuid kehtivat regulatsiooni ei õnnestunud esmaallikast kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-047",
+   "pohjendus": "Ebamäärane lubadus: väärtusseisukoht ('seista vastu', 'mitte toetada') ilma mõõdetava tulemuseta; erakonna hääletusi EL-i küsimustes ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-038",
+   "pohjendus": "Ebamäärane lubadus: üldsõnaline tegevuslubadus ilma mõõdetava tulemuseta; hääletusandmeid ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-007",
+   "pohjendus": "Ebamäärane lubadus: väärtuslubadus ilma mõõdetava tulemuseta; erakonna hääletusi EL-i küsimustes ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-004",
+   "pohjendus": "Ebamäärane lubadus: arutelu avamine ei ole mõõdetav tulemus.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-058",
+   "pohjendus": "Ebamäärane lubadus: 'täiendav investeering' ilma lähtetaseme ja sihita. Taust: 2027. a riigieelarves on küberturvalisusele 21 mln eurot; võrdlusbaasi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-035",
+   "pohjendus": "Ebamäärane lubadus: 'tugevdamine' ei ole mõõdetav ja võtmeriike ei ole allikates määratud; välisministrit (Eesti 200) puudutavat tõendit ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-075",
+   "pohjendus": "Ebamäärane lubadus: 'ülevaatamine' ei ole mõõdetav tulemus; tõendeid ülevaate tegemise kohta ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-045",
+   "pohjendus": "Ebamäärane lubadus: abistamise vorm ja maht ei ole määratud; tulemust ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-106",
+   "pohjendus": "Ebamäärane lubadus: 'võimaluste laiendamine' ilma mõõdikuta; asendusteenistuse muudatusi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-057",
+   "pohjendus": "Ebamäärane lubadus: 'võime arendamine' ilma mõõdikuta. Taust: Ottawa konventsioonist väljaastumine jõustus 27.12.2025, mis eemaldab õigusliku takistuse jalaväemiinidele; miinisõja võime tegelikku arengut ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ]
+  },
+  {
+   "id": "EKRE-060",
+   "pohjendus": "Kontrollimata: eraldi sõjaväestatud piirivalveameti taasloomise kohta otsust ei leitud; teemat ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-084",
+   "pohjendus": "Kontrollimata: riigikaitseobjektide ümbruse keeldu ei õnnestunud kontrollida. Taust: 9.12.2026 vastu võetud seadusega saab valitsus keelata kinnisvara ostu pikaajalise elamisloata Venemaa ja Valgevene kodanikel (vt ISA-041), mis on lubadusest erinev meede.",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes"
+   ]
+  },
+  {
+   "id": "SDE-108",
+   "pohjendus": "Kontrollimata: Ukraina kodanike tasuta e-residentsuse programmi kohta allikat ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-110",
+   "pohjendus": "Kontrollimata: kõigi saabujate julgeolekukontrolli kohta allikat ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-013",
+   "pohjendus": "Kontrollimata: pedofiilide registri loomise kohta allikat ei leitud. Taust: justiits- ja digiministeerium kavandas 2026. a juulis lapsevastaste seksuaalkuritegude aegumistähtaja pikendamist (eelnõu ettevalmistamisel).",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.err.ee/1610078080/lapsevastase-seksuaalkuriteo-aegumistarmin-voib-pikeneda-ohvri-50-eluaastani",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ]
+  },
+  {
+   "id": "EKRE-073",
+   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-050",
+   "pohjendus": "Kontrollimata: relvaseaduse laskemoona piirmäära muutmist ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-059",
+   "pohjendus": "Kontrollimata: Kaitseväe ja Kaitseliidu luure- ja vastuluureõiguste muudatusi ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-058",
+   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+   ]
+  },
+  {
+   "id": "EKRE-086",
+   "pohjendus": "Kontrollimata: laiapõhjalise riigikaitse arenguvisiooni ja -kava koostamist ei õnnestunud allikast kontrollida; 2026. a kriisiolukorra ja riigikaitse seadus näeb ette valitsuse kriisiplaani (vt EKRE-092).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-088",
+   "pohjendus": "Kontrollimata: sõjalise riigikaitse arenguvisiooni 2045 ja erakorralise arengukava koostamist ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-041",
+   "pohjendus": "Kontrollimata: pere- ja sotsiaaltoetuste saajate ringi muutmist ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-046",
+   "pohjendus": "Kontrollimata: tagasirändeagentuuri loomise kohta allikat ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-104",
+   "pohjendus": "Kontrollimata: rände- ja süüteomenetluse täieliku digitaliseerimise kohta mõõdetavat allikat ei leitud; 26.03.2025 vastu võetud välismaalaste seaduse muudatuse (548 SE) sisu ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-103",
+   "pohjendus": "Kontrollimata: noorsoopolitseinike taastamise kohta allikat ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-108",
+   "pohjendus": "Kontrollimata: lubadus on seotud sõja lõpuga, mille toimumist ei kontrollitud; tagasipöördumise toetusmeetmeid ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-111",
+   "pohjendus": "Kontrollimata: Eesti siseriiklikke ajalisi nõudeid ajutise kaitse saajate viibimisele ja tööle asumisele ei õnnestunud kontrollida. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112).",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+   ]
+  },
+  {
+   "id": "EKRE-115",
+   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-014",
+   "pohjendus": "Kontrollimata: karistuste karmistamist ei õnnestunud tõendada. Taust: 18.03.2026 anti politseile õigus kehtestada lähisuhtevägivalla korral kuni 72-tunnine viibimiskeeld (varem 12 tundi), mis on ennetusmeede, mitte karistuse karmistamine.",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.err.ee/1609971083/riigikogu-andis-politseile-oiguse-kehtestada-kuni-72-tunnine-viibimisekeeld",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ]
+  },
+  {
+   "id": "EKRE-015",
+   "pohjendus": "Kontrollimata: eelisjärjekorras menetlemist ja karistuste karmistamist ei õnnestunud tõendada. Taust: justiits- ja digiministeerium kavandas 2026. a juulis lapsevastaste seksuaalkuritegude aegumistähtaja pikendamist kuni ohvri 50. eluaastani (eelnõu ettevalmistamisel).",
+   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "allikate_urlid": [
+    "https://www.err.ee/1610078080/lapsevastase-seksuaalkuriteo-aegumistarmin-voib-pikeneda-ohvri-50-eluaastani",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes"
+   ]
+  },
+  {
+   "id": "EKRE-093",
+   "pohjendus": "Kontrollimata: USA-lt taotletud ja saadud sõjalise abi mahtu ei õnnestunud allikast kontrollida; EKRE oli opositsioonis.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-044",
+   "pohjendus": "Kontrollimata: Lääne täieliku kaubandusembargo kehtestamist ega Isamaa tegevust selles küsimuses ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K05",
+   "pohjendus": "Kontrollimata: kaitsekulude tase (üle 3%, 2026. aastast üle 5% SKP-st) on saavutatud, kuid kõigi erakondade kümneaastase riigikaitse kokkuleppe sõlmimist ei õnnestunud allikast tõendada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-072",
+   "toendusmaterjal": "ERR 21.02.2022: kaitseväe juhataja otsusega kaotati tegevteenistuses kaplaniteenistus, alles jäi vaid peakaplan; teenistus korraldati ümber reservkaplanite põhiseks. Taastamise otsust pärast 2023. aastat ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608507290/kaitsevae-kaplanaadi-asemel-jaab-tegevteenistusse-ainult-peakaplan",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Kontrollimata: tegevteenistuse kaplaniteenistus kaotati 2021/2022; selle taastamise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ühe otsinguga kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-058",
+   "toendusmaterjal": "2021. a kärbiti kaitseväe orkestri eelarvet ja koosseisu (ERR 25.10.2021: orkester jääb väiksemaks, kuid saab omatulu teenida). Orkestri hilisemat staatust allikatest ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608286611/kaitsevae-orkester-jaab-vaiksemaks-aga-saab-edaspidi-omatulu-teenida"
+   ],
+   "pohjendus": "Kontrollimata: orkestrit 2021. a vähendati, kuid selle taastamise kohta 2023–2026 allikat ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Kaitsekulude tase (% SKP-st)",
+   "fakt": "NATO metoodika järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 3,00%, 2024 (hinnang): 3,37% ja 2025 (hinnang): 3,38% SKP-st; Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st.",
+   "allikad": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf"
+   ],
+   "kirjed": [
+    "REF-001",
+    "E200-026",
+    "EKRE-070",
+    "EKRE-K03",
+    "ISA-038",
+    "KESK-057",
+    "SDE-096",
+    "ISA-K01",
+    "E200-K05"
+   ]
+  },
+  {
+   "teema": "Ottawa konventsioonist väljaastumine",
+   "fakt": "Riigikogu võttis 4.06.2025 vastu valitsuse algatatud Ottawa konventsioonist väljaastumise seaduse (81 poolt, 1 vastu; Reformierakond 33, Eesti 200 13, SDE 6, Isamaa 8, Keskerakond 3, EKRE 5 poolt, vastu fraktsioonitu K. Grünthal). Eesti andis väljaastumisteate ÜRO peasekretärile üle 27.06.2025; väljaastumine jõustus 27.12.2025.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a?lang=et",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty",
+    "https://www.err.ee/1609713528/riigikogu-haaletas-ottawa-konventsioonist-lahkumise-poolt"
+   ],
+   "kirjed": [
+    "EKRE-056",
+    "ISA-K05",
+    "ISA-049",
+    "EKRE-057"
+   ]
+  },
+  {
+   "teema": "Sisserände piirarv ja töörände palgakriteerium",
+   "fakt": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba.",
+   "allikad": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-05-04&endDate=2026-05-04&lang=et"
+   ],
+   "kirjed": [
+    "EKRE-042",
+    "ISA-053",
+    "EKRE-043",
+    "EKRE-044",
+    "ISA-087",
+    "KESK-046",
+    "SDE-117",
+    "E200-089",
+    "E200-090",
+    "EKRE-047"
+   ]
+  },
+  {
+   "teema": "Varjendinõue ja elanikkonnakaitse õiguslik alus",
+   "fakt": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine"
+   ],
+   "kirjed": [
+    "KESK-060",
+    "EKRE-083",
+    "SDE-099",
+    "ISA-055",
+    "E200-031",
+    "SDE-098",
+    "E200-033"
+   ]
+  },
+  {
+   "teema": "Ohuteavituse sireenivõrk",
+   "fakt": "Päästeameti plaani järgi (ERR 29.04.2024) rajatakse esimeses etapis 125 sireeni 22 asulasse (riik eraldas 2022. a 4,5 mln eurot); 10.12.2025 testil käivitusid kõik 22 asukoha sireenid ning Päästeamet nimetas süsteemi sisuliselt toimivaks. Võrgu tihendamise vajadust hinnati mõõtmistega kuues linnas; kogu riigi või kõigi linnade katmist allikad ei kinnita.",
+   "allikad": [
+    "https://www.err.ee/1609327290/ohusireenide-paigaldus-on-hoo-sisse-saanud",
+    "https://www.err.ee/1609881787/paasteamet-meil-on-nuud-sisuliselt-toimiv-ohuteavitussusteem"
+   ],
+   "kirjed": [
+    "SDE-100",
+    "KESK-062",
+    "E200-031"
+   ]
+  },
+  {
+   "teema": "Elanikkonnakaitse rahastus 0,5% SKP-st",
+   "fakt": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "allikad": [
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et"
+   ],
+   "kirjed": [
+    "SDE-097",
+    "EKRE-069",
+    "KESK-061",
+    "ISA-039",
+    "EKRE-K03"
+   ]
+  },
+  {
+   "teema": "Idapiiri väljaehitamine",
+   "fakt": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "allikad": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+   ],
+   "kirjed": [
+    "SDE-102",
+    "ISA-054",
+    "KESK-063",
+    "EKRE-113"
+   ]
+  },
+  {
+   "teema": "Ukraina toetamine (0,25% SKP-st)",
+   "fakt": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot.",
+   "allikad": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "kirjed": [
+    "REF-005",
+    "ISA-043",
+    "SDE-107",
+    "KESK-098"
+   ]
+  },
+  {
+   "teema": "Agressioonikuriteo eritribunal",
+   "fakt": "Ukraina ja Euroopa Nõukogu sõlmisid 2025. a juunis kokkuleppe agressioonikuriteo eritribunali loomiseks; Eesti ühines tribunali laiendatud osalepinguga 2026. a märtsis. 15.04.2026 seisuga oli ühinenud 17 riiki (vajalik miinimum), tribunal ei olnud veel tööd alustanud.",
+   "allikad": [
+    "https://www.err.ee/1609730580/ukraina-ja-euroopa-noukogu-solmisid-kokkuleppe-venemaa-agressiooni-tribunali-loomiseks",
+    "https://english.nv.ua/nation/estonia-joins-russia-tribunal-agreement-50594280.html",
+    "https://www.err.ee/1609996534/vene-agressioonikuritegude-eritribunal-sai-kokku-tooks-piisava-riikide-arvu"
+   ],
+   "kirjed": [
+    "ISA-045"
+   ]
+  },
+  {
+   "teema": "Kohustuslik riigikaitseõpetus",
+   "fakt": "Haridusminister Tõnis Lukas (Isamaa) tegi 2023. a jaanuaris ettepaneku muuta riigikaitseõpetus gümnaasiumiastmes kohustuslikuks (kaitseminister H. Pevkur soovis põhjalikumat mõjuanalüüsi ja lükkamist 2024. aastasse). ERR-i 31.05.2023 andmetel muutus riigikaitseõpetuse teooriaosa 2023. a sügisest koolides kohustuslikuks (laager jäi vabatahtlikuks); u 40 kooli lisas selle uue ainena, u 135 koolis oli see varem olemas. Kutsekoolide kohta allikad andmeid ei anna.",
+   "allikad": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608860216/riigikaitseopetus-voib-kohustuslikuks-muutuda-juba-uuest-oppeaastast"
+   ],
+   "kirjed": [
+    "REF-012",
+    "KESK-052",
+    "ISA-028"
+   ]
+  },
+  {
+   "teema": "Ajateenistusse kutsutute arv",
+   "fakt": "Varem kutsuti ajateenistusse u 4000 noort aastas; 2026. aastal kutsutakse ühekordse erandina u 1200 (eelisjärjekorras kaadrikarjääri kavandajad), et vabastada instruktoreid; kaitseministri määruse järgi kutsutakse 2027. aastal 4100 noort, teenistus muutub kõigile 12-kuuliseks ja kutse toimub kaks korda aastas.",
+   "allikad": [
+    "https://www.err.ee/1609858347/kaitsevagi-kutsub-jargmisel-aastal-ajateenistusse-oluliselt-vahem-noori",
+    "https://www.err.ee/1609913728/ajateenistusse-kutsute-arv-suureneb-2027-aastal-4100-ni",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+   ],
+   "kirjed": [
+    "EKRE-061",
+    "KESK-059"
+   ]
+  },
+  {
+   "teema": "Õhutõrje (lühi-, kesk- ja kaugmaa)",
+   "fakt": "IRIS-T SLM keskmaa õhutõrjesüsteemide ostuleping sõlmiti 2023. aastal; esimene süsteem jõudis Ämarisse 22.06.2026, kaks järgmist üksust saabuvad 2027. a jooksul. Lühimaa õhutõrjeks hangitakse lisa Piorun-laskeseadmeid; oma kaugmaa õhutõrje võime valmib 2030 või hiljem. Ämaris paikneb Itaalia SAMP/T kaugmaa õhutõrjesüsteem ja jätkub NATO Balti õhuturve (Kaitseministeerium 2/2026).",
+   "allikad": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609096937/eesti-allkirjastas-keskmaa-ohutorjesusteemide-iris-t-slm-ostulepingu",
+    "https://www.err.ee/1610061151/galerii-eestisse-joudsid-ohutorjesusteemid-iris-t"
+   ],
+   "kirjed": [
+    "REF-009",
+    "EKRE-063",
+    "EKRE-064",
+    "E200-027",
+    "EKRE-094"
+   ]
+  },
+  {
+   "teema": "Maakaitse ja Kaitseliit",
+   "fakt": "Valitsus kahekordistas 7.05.2023 maakaitse sõjaaja koosseisu (+10 500 võitlejat) ja tõstis sõjaaja ametikohtade ülempiiri 43 700-le; Kaitseliidus on 2026. a 18 000 liiget.",
+   "allikad": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/"
+   ],
+   "kirjed": [
+    "REF-008",
+    "EKRE-087",
+    "ISA-048",
+    "SDE-105",
+    "EKRE-067",
+    "EKRE-068"
+   ]
+  },
+  {
+   "teema": "Kaitseväe taristu ja varustus (Ämari, 2. brigaad, suurtükivägi, sõjameditsiin)",
+   "fakt": "Ämari lennurada avati pärast renoveerimist 8.11.2024; 2. jalaväebrigaad sai 2025. a märtsis esimesed ~50 ARMA ratassoomukit; K9 liikursuurtükke on 36 ja Caesar-suurtükke 12; Raadi sõja- ja katastroofimeditsiinikeskus avati 10/2025.",
+   "allikad": [
+    "https://ac.nato.int/archive/2024/reopened-amari-air-base-provides-nato-with-modernized-key-infrastructure",
+    "https://www.err.ee/1609630034/kaitsevagi-ja-paasteamet-said-katte-turgist-ostetud-soomukid",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609826559/galerii-raadi-sojavaelinnakus-avati-soja-ja-katastroofimeditsiinikeskus"
+   ],
+   "kirjed": [
+    "REF-006",
+    "REF-010",
+    "REF-011",
+    "REF-007",
+    "E200-030",
+    "EKRE-065",
+    "EKRE-066"
+   ]
+  },
+  {
+   "teema": "Liitlaste kohalolek Eestis",
+   "fakt": "Kaitseministeeriumi 2026. a ülevaate järgi teenib Eestis üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; Ühendkuningriigi juhitud NATO lahingugrupp on Eesti diviisi osa; Ämaris on Balti õhuturve ja Itaalia SAMP/T õhutõrjesüsteem. Liitlaste vastuvõtuks ehitatakse taristut (Reedo linnaku laiendus alates 2026. a suvest, Narva linnak, Tapa linnaku rajatised).",
+   "allikad": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+   ],
+   "kirjed": [
+    "E200-028",
+    "KESK-100",
+    "ISA-046"
+   ]
+  },
+  {
+   "teema": "Kaitsetööstus ja droonid",
+   "fakt": "Kaitseministeeriumi andmeil alustas Ämari kaitsetööstuse minipark laskemoona tootmist 2025. a detsembris; Ermistu parki (riigi panus u 50 mln eurot) valiti neli ettevõtet, tootmine 2026. a lõpust/2027; Põhja-Kiviõli parki kavandatakse suurekaliibrilise laskemoona tootmist alates 2028. Kaitsevägi on saanud suures koguses FPV-droone ja sõlminud lepingud ründedroonide (loitering munitions) tarneks 2026. aastal.",
+   "allikad": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf"
+   ],
+   "kirjed": [
+    "E200-029"
+   ]
+  },
+  {
+   "teema": "Politseinike, päästjate ja kaitseväelaste palk",
+   "fakt": "ERR 4.04.2025: PPA eesliini politseinike alampalk oli aasta varem 95% ja 2025. a kevadel alla 90% Eesti keskmisest palgast; 1,2-kordse keskmise sihist jäi puudu üle 600 euro kuus. Päästja palk väljaspool Tallinna oli 1460 eurot (pärast aastast väljaõpet öötasuga 1620 eurot). Viimane palgatõus oli olnud 2023. a alguses. 2026. a eelarvesse lepiti kokku sisejulgeoleku-, haridus- ja kultuuritöötajate kuni 10% palgatõus ning 2027. aastaks 3% tõus. Tegevväelaste palk langes 2020. a ~130%-lt 2025. a kevadeks ligikaudu Eesti keskmisele.",
+   "allikad": [
+    "https://www.err.ee/1609654676/ppa-ja-paasteameti-juhid-ootavad-oma-tootajatele-kiiret-palgatousu",
+    "https://www.err.ee/1609804386/opetajate-paastjate-ja-politseinike-palgad-tousevad-jargmisel-aastal-10-protsenti",
+    "https://www.err.ee/1609672652/karus-kaitsevagi-plaanib-tosta-ajateenijate-ja-tegevvaelaste-tasusid"
+   ],
+   "kirjed": [
+    "SDE-101",
+    "ISA-056",
+    "REF-002",
+    "EKRE-076",
+    "EKRE-077"
+   ]
+  },
+  {
+   "teema": "Venemaa ja Valgevene kodanike relvaload",
+   "fakt": "Riigikogu võttis 2023. a veebruaris (enne valimisi, Reformierakonna, Isamaa ja SDE valitsuse ajal; eelnõu esitas siseminister L. Läänemets) vastu relvaseaduse muudatuse, millega EL-i ja NATO-väliste riikide (peamiselt Venemaa ja Valgevene) kodanikele ei anta enam relvaluba (u 1300 inimest, üle 3000 relva). Kolmandate riikide kodanike load kaotasid kehtivuse 15.03.2024; selleks ajaks oli vaid 12 inimesel loovutamata 32 relva, kodakondsuseta isikute load lõpevad hiljemalt 2028.",
+   "allikad": [
+    "https://www.err.ee/1608894176/umbes-1300-inimese-relvaload-tunnistatakse-kehtetuks",
+    "https://www.err.ee/1609282134/enamik-kolmandate-riikide-relvaomanikest-on-tulirelva-loovutanud"
+   ],
+   "kirjed": [
+    "ISA-051"
+   ]
+  },
+  {
+   "teema": "Ukraina sõjapõgenike ajutine kaitse",
+   "fakt": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule.",
+   "allikad": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku"
+   ],
+   "kirjed": [
+    "EKRE-112",
+    "EKRE-114",
+    "EKRE-K05",
+    "EKRE-111"
+   ]
+  },
+  {
+   "teema": "Kriisiolukorra ja riigikaitse seadus (kriisijuhtimine, ülesanded, sõjaaja kohus)",
+   "fakt": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
+    "https://api.riigikogu.ee/api/volumes/drafts?title=riigikaitse%20seadus&lang=et"
+   ],
+   "kirjed": [
+    "E200-032",
+    "EKRE-091",
+    "EKRE-085",
+    "EKRE-092",
+    "EKRE-011"
+   ]
+  },
+  {
+   "teema": "EXPO 2025 Osakas",
+   "fakt": "Valitsus kinnitas 8.06.2023 majandus- ja IT-ministri T. Riisalo (Eesti 200) ettepanekul, et Eesti ei osale 2025. a maailmanäitusel Osakas (põhjus: riigieelarve kärped); ministeerium kinnitas 2024. a mais, et otsus on lõplik. Eesti jäi ainsa EL-i riigina EXPO-lt kõrvale.",
+   "allikad": [
+    "https://www.err.ee/1609001585/valitsus-kinnitas-eesti-ei-osale-expo-l",
+    "https://www.err.ee/1609348242/lati-ja-leedu-osalevad-expo-l-uhise-paviljoniga-eesti-loobumisotsust-ei-muuda"
+   ],
+   "kirjed": [
+    "KESK-099"
+   ]
+  },
+  {
+   "teema": "Päästekopterid",
+   "fakt": "2022. a juulis loobus valitsus kahe uue meditsiinikopteri ostust ning Tallinna ja Tartu kopteribaasidest (taasterahastu projekt, püsikulude kokkulepe puudus). 8.07.2026 seisuga on PPA-l kolm vananevat kopterit, mille tehniline kättesaadavus langes 2024. a ligi kolm korda; siseminister I. Taro viib valitsusse ettepaneku osta viis uut mitmeotstarbelist kopterit ja teine lennuk (lisavajadus 249 mln eurot), otsust artikkel ei kajasta.",
+   "allikad": [
+    "https://www.err.ee/1608647725/elupaastvad-kopterid-viis-eelarvest-kuue-miljoni-eurone-pusikulu",
+    "https://www.err.ee/1610072833/siseminister-teeb-ettepaneku-soetada-politseile-viis-uut-kopterit-ja-lennuk"
+   ],
+   "kirjed": [
+    "KESK-064"
+   ]
+  },
+  {
+   "teema": "Balti kaitsevöönd (taustateave, otsest lubadust klastris pole)",
+   "fakt": "Kaitseministeeriumi 2026. a ülevaate järgi on kogu tõkkematerjal paigas ja eelpaigutatud, tankitõrjekraavide ehitus jätkub, esimesed punkrid on paigaldatud Kagu-Eestisse ja Lätiga on tulemas suur ühishange; valmimise siht on 2027. a lõpp.",
+   "allikad": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf"
+   ],
+   "kirjed": []
+  }
+ ],
+ "markused": "Seis 12.12.2026. Veebiotsinguid kasutati 25 (lubatud maksimum), seejärel ainult WebFetch teadaolevatel URL-idel. 1) Kaitsekulud: definitsioonid erinevad – NATO 2025 hinnang 3,38% SKP-st, Kaitseministeerium 3,3%, Rahandusministeeriumi COFOG 4,2%; tegelik_vaartus = NATO 2025 hinnang (viimane lõpetatud aasta), lähtetase NATO 2022 (2,14%). REF-001 tegelik muudeti 5,4-lt 3,38-le ühtsuse huvides; 2026. a tase on Kaitseministeeriumi andmeil 5,43% (eelarve). 2) ISA-053 ja ISA-087 muudeti TÄITMATA-st TÄHTAEG POLE SAABUNUD-iks BRIEF2 ühtse reegli järgi (tähtajatu lubadus, erakond ise ei tegutsenud vastu), et need klapiksid sama sisuga EKRE/KESK kirjetega; tulemus liikus lubadusest eemale (785 SE, 4.05.2026). 3) Rolli 'VASTANE' on (esimese vooru ISA-053 eeskujul) kasutatud erakondade puhul, kes hääletasid lubadusega vastuolus oleva otsuse vastu – see tähendab vastasseisu vastupidisele otsusele, mitte lubadusele; koondamisel võib vajada ühtlustamist. 4) 785 SE: ERR-i järgi hääletas SDE-st vastu 5, Riigikogu nimeline kirje näitab 2 vastu ja 5 mittehääletanut – kasutatud kirjet. 5) 662 SE: eelnõu sissejuhatus (avalik varjend ≥10 000 m² hoonetes 1.07.2026, mitteavalik ≥1200 m² alates 1.07.2028) erineb Päästeameti lehest (≥1200 m² uutele hoonetele alates 1.07.2026); lõppteksti Riigi Teatajast ei avatud, kasutatud Päästeameti lehte. 6) EKRE-085 esimese vooru tõend oli vale (kriisiseadus 'menetluses'): 668 SE võeti vastu 2.06.2026 ja avaldati 30.06.2026; jõustumiskuupäeva ei kontrollitud, seetõttu ELLUVIIMISEL. 7) 979 SE (riigikaitsekohus): API staatus I lugemine lõpetatud (12.11.2026) ja ERR 8.12.2026 kinnitavad menetluse jätkumist; Riigikogu 12.11.2026 pressiteate automaatkokkuvõte viitas tagasilükkamisele – lahknevus jäi lahendamata, kasutatud API-d ja ERR-i. 8) Lüngad: Kaitseliidu eelarve ja palgad, elanikkonnakaitse kogukulu % SKP-st ja koolitatute arv, politseinike 2026. a palgasuhe, mitmikkodakondsuse kehtiv regulatsioon, kaplaniteenistuse ja orkestri hiline staatus, tankid. Euroopa Nõukogu tribunali lehte (coe.int) ei õnnestunud avada. 9) 536 SE (kohalike valimiste hääleõigus) kirjeid selles klastris ei ole (asuvad D_tervis_oigus klastris); seda ei kasutatud. 10) Ukraina abi (≥0,25% SKP) tugineb Kaitseministeeriumi 2026. a ülevaatele ja 2026./2027. a eelarveuudistele; sõja lõppu ega hilisemaid sündmusi ei kontrollitud."
+}

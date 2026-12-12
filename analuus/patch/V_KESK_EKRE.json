@@ -1,0 +1,903 @@
+{
+ "cluster": "V_KESK_EKRE",
+ "patches": [
+  {
+   "id": "KESK-055",
+   "allikate_urlid": [
+    "https://www.err.ee/1609665515/esimese-eestikeelse-korghariduse-saab-ka-edaspidi-tasuta",
+    "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-04-22&endDate=2026-04-22&membership=15&type=IS",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-06-17&endDate=2026-06-17&membership=15&type=IS",
+    "https://www.err.ee/1609423222/kolvart-tasuta-korgharidus-toi-vastupidise-efekti"
+   ],
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "jarjepidevus": "VASTUOLUS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "Täiskoormusega eestikeelne õpe on bakalaureuse- ja kaheaastases magistriõppes jätkuvalt tasuta (2025. a koalitsioonikokkulepe). Kõrgharidusseaduse muudatus (849 SE; vastu võetud 17.06.2026, 63 poolt, 0 vastu, RT 9.07.2026) lubab nõuda õppekulude hüvitamist täiskoormusega eestikeelsel magistriõppekaval mahuga alla 120 EAP. Keskerakonna fraktsioonist hääletas poolt 4, 2 ei hääletanud, 1 puudus. Eelnõu sissejuhatuse järgi oli tasu küsimise lubamine eestikeelsetel üheaastastel magistriõppekavadel eelnõu üks põhieesmärke (eraraha kaasamise laiendamine); muudatusettepanekuid eelnõule ei esitatud ning esimesel, teisel ja kolmandal lugemisel Keskerakonna saadikud sõna ei võtnud (stenogrammid). Lõpphääletus 849 SE (17.06.2026): Keskerakonna fraktsioon poolt (4 poolt, 2 ei hääletanud, 1 puudus); ükski fraktsiooni liige ei hääletanud vastu. Keskerakonna esimees Mihhail Kõlvart leidis ERR-is 13.08.2024, et tasuta kõrgharidus on andnud soovitule vastupidise tulemuse ning erialadel, kus riigil erilist vajadust pole, võiks õpe olla tasuline.",
+   "pohjendus": "Eestikeelne kõrgharidus on bakalaureuse- ja kaheaastases magistriõppes endiselt tasuta (vt REF-049, E200-020), kuid Keskerakonna fraktsioon hääletas opositsioonis olles poolt seadusele, mille üks põhieesmärke oli lubada õppetasu eestikeelsetel üheaastastel magistriõppekavadel. See on erakonna enda otsene tegevus lubaduse vastu; erakonna esimees oli juba 2024. a toetanud osaliselt tasulist kõrgharidust, mistõttu on tegemist teadliku poliitikamuutusega. Hinnang on ühtlustatud sama eelnõu poolt hääletanud SDE kirjega SDE-043. [Hääletusandmed 12.12.2026: 849 SE poolthääl ja erakonna esimehe seisukoht tasulise õppe kohta; staatus OSALISELT TÄIDETUD → VASTUPIDISELT TEGUTSETUD, järjepidevus OSALISELT KOOSKÕLAS → VASTUOLUS]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-001",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6f8ede94-80b7-4a76-a380-cf7707a6453c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/7467a9c2-7fbe-4698-8e6d-9bb2c35cd7aa?lang=et",
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=käibemaksuseaduse&startDate=2023-04-01&size=100",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f",
+    "https://api.riigikogu.ee/api/votings/e6c941fd-14b3-4141-8224-b3cd34253849",
+    "https://api.riigikogu.ee/api/votings/6349c58d-73df-4a98-8783-2c7569e6f37a",
+    "https://api.riigikogu.ee/api/votings/9b9a8c7a-cd68-4d93-bf83-7324a6708047",
+    "https://api.riigikogu.ee/api/votings/60365004-5f9c-46ba-96c7-412bdb9792ea",
+    "https://api.riigikogu.ee/api/votings/73286e36-9657-456a-b6df-a264a2309e9c",
+    "https://api.riigikogu.ee/api/votings/9fac53f9-02dd-4656-a5d5-b1f93e473195"
+   ],
+   "toendusmaterjal": "Keskerakonna fraktsioon: otsuse eelnõu 10 OE (algatatud 18.04.2023, ettepanek valitsusele langetada toidu käibemaks 5%-le; tagasi lükatud 12.09.2023) ja seaduseelnõu 885 SE (algatatud 13.04.2026, põhitoiduainete määr 24%→13%; tagasi lükatud 03.06.2026). Tegelik areng: käibemaksu standardmäär on alates 01.07.2025 24%, toidule soodusmäära ei ole (EMTA; eelnõu 885 SE kirjeldus). Lõpphääletused (Riigikogu API): valitsuse käibemaksutõus 147 SE (19.06.2023, usaldusküsimusega seotud): Keskerakonna fraktsioon vastu (12 vastu, 4 puudus); fraktsiooni enda ettepanekud toidu käibemaksu langetamiseks: 10 OE (12.09.2023, 5%): Keskerakonna fraktsioon poolt (15 poolt, 1 ei hääletanud); 492 OE (07.11.2024, 5%): Keskerakonna fraktsioon poolt (5 poolt, 2 puudus); 406 OE (29.05.2024, kodumaised puu- ja juurviljad 5%): Keskerakonna fraktsioon poolt (6 poolt); 579 OE (17.04.2025, 9%): Keskerakonna fraktsioon poolt (5 poolt, 2 puudus); 672 OE (11.12.2025, 9%): Keskerakonna fraktsioon poolt (6 poolt, 1 puudus); 783 OE (18.03.2026, 9%): Keskerakonna fraktsioon poolt (6 poolt, 1 puudus). Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Lubatud tulemus ei ole saabunud ja toidu maksumäär on vahepeal tõusnud 20%→24%. Vaikimisi tähtaeg (märts 2027) ei ole möödas. Erakond on opositsioonis esitanud lubadusega samasuunalisi eelnõusid, mille enamus tagasi lükkas; 2026. a eelnõu sihtmäär (13%) on programmis lubatust (5%) leebem. [Hääletusandmed 12.12.2026: lisatud lõpphääletuste viited ja fraktsiooni seisukohad; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-002",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=käibemaksuseaduse&startDate=2023-04-01&size=100",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7",
+    "https://api.riigikogu.ee/api/votings/6191dd74-4ca4-47b8-a907-55ef070b60b9"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. Keskerakonna enda ravimite käibemaksu eelnõu ei tuvastatud. EKRE fraktsiooni ettepanek langetada toiduainete ja ravimite käibemaks 5%-le: 272 OE (13.03.2024): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. EKRE vähiravimite käibemaksu ettepanek 277 OE (19.03.2024): Keskerakonna fraktsioon ei osalenud hääletusel (5 ei hääletanud, 1 puudus).",
+   "pohjendus": "Ravimite käibemaks on endiselt 9%; tähtaeg vaikimisi märts 2027. Keskerakonna fraktsioon hääletas EKRE ettepaneku poolt langetada ravimite käibemaks 5%-le, mis on lubadusega kooskõlas; ettepanek oli teise erakonna algatatud, seega on roll toetaja. [Hääletusandmed 12.12.2026: EKRE ettepaneku 272 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-006",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/de300ffa-5007-4779-b7e8-7bfebc5fec98?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/f33d7a38-15a3-4909-b6cc-0f1ae7a9e3a1?lang=et",
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/",
+    "https://api.riigikogu.ee/api/votings/3b7fbb33-2ce1-4f37-9db1-ac1ba915af27"
+   ],
+   "toendusmaterjal": "Keskerakonna fraktsiooni otsuse eelnõud 745 OE (algatatud 21.10.2025, astmeline tulumaks alates 01.07.2026; tagasi lükatud 18.03.2026) ja 1074 OE (algatatud 28.10.2026, astmeline tulumaks alates 01.07.2027; menetluses). Kehtiv kord: ühetaoline 22% määr, 2026. aastast ühtne 700 € maksuvaba tulu (EMTA). Lõpphääletus 745 OE (18.03.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus); kokku 17 poolt, 1 vastu. Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Astmelist tulumaksu ei ole kehtestatud; tulumaksumäär tõusis 20%→22%. Tähtaeg vaikimisi märts 2027. Erakond on esitanud lubadusega kooskõlas ettepanekuid (määrasid eelnõude kokkuvõtetes ei olnud). [Hääletusandmed 12.12.2026: lisatud 745 OE lõpphääletus; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-008",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/00a235ab-aa23-450d-940c-6044687ca678?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/3359d6c4-f706-48d0-a75d-fe09358ee35f?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/b5bd5071-264b-4788-8b80-7bf6421f767c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/a5133c4d-87c0-4e13-bb86-4ac2e7bd3be2?lang=et",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://api.riigikogu.ee/api/votings/dc68a5c9-f1e4-46ab-b491-d242c53b87b8",
+    "https://api.riigikogu.ee/api/votings/5cc93b28-841b-47ac-810e-4c27ee13d4b5",
+    "https://api.riigikogu.ee/api/votings/5c061536-18ae-40e3-bcb5-6f91cba1c82e",
+    "https://api.riigikogu.ee/api/votings/df1320d6-ef87-41d5-b4a5-226dd870544b"
+   ],
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Keskerakonna fraktsiooni otsuse eelnõud pangandussektori ajutise solidaarsusmaksu kohta: 367 OE (24.01.2024; tagasi lükatud 08.05.2024), 487 OE (09.09.2024, maks aastateks 2025–2027; tagasi lükatud 22.10.2024), 535 OE (04.11.2024; tagasi lükatud 18.02.2025) ning pankade kasumi maksustamise muutmise eelnõu 1038 OE (29.09.2026; saadetud esimesele lugemisele). Sama pealkirjaga 746 OE (21.10.2025) on hääletusandmete järgi samuti Keskerakonna fraktsiooni algatatud. Valitsuse maksupaketiga (148 SE, vastu võetud 20.06.2023; Keskerakond vastu) tõsteti krediidiasutuste avansilise tulumaksu määr 14%-lt 18%-le; EMTA järgi on määr 18% 2025. ja 2026. aastal. Lõpphääletused: 367 OE (08.05.2024): Keskerakonna fraktsioon poolt (6 poolt); 487 OE (22.10.2024): Keskerakonna fraktsioon poolt (4 poolt, 2 ei hääletanud, 1 puudus); 535 OE (18.02.2025): Keskerakonna fraktsioon poolt (7 poolt); 746 OE (21.01.2026): Keskerakonna fraktsioon poolt (6 poolt, 1 ei hääletanud). Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Pankade maksukoormust suurendati koalitsiooni otsusega (avansiline tulumaks 14%→18% alates 2025), mis vastab osaliselt lubatud tulemusele (pangad panustavad riigieelarvesse rohkem); Keskerakonna pakutud eraldi solidaarsusmaksu ei kehtestatud ja tegelikku laekumise muutust ei kontrollitud. Erakond algatas neli korda pankade solidaarsusmaksu ettepaneku ja tema fraktsioon hääletas kõigi poolt; roll on hinnatud samamoodi nagu teistes kirjetes, kus erakonna enda tagasi lükatud ettepanek vastab lubadusele (peamine algataja). Koalitsiooni avansilise tulumaksu tõusu erakonnale ei omistata. [Hääletusandmed 12.12.2026: oma solidaarsusmaksu ettepanekute poolthääled; roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K08",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/volumes/drafts/00a235ab-aa23-450d-940c-6044687ca678?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/3359d6c4-f706-48d0-a75d-fe09358ee35f?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/b5bd5071-264b-4788-8b80-7bf6421f767c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/a5133c4d-87c0-4e13-bb86-4ac2e7bd3be2?lang=et",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://api.riigikogu.ee/api/votings/dc68a5c9-f1e4-46ab-b491-d242c53b87b8",
+    "https://api.riigikogu.ee/api/votings/5cc93b28-841b-47ac-810e-4c27ee13d4b5",
+    "https://api.riigikogu.ee/api/votings/5c061536-18ae-40e3-bcb5-6f91cba1c82e",
+    "https://api.riigikogu.ee/api/votings/df1320d6-ef87-41d5-b4a5-226dd870544b"
+   ],
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Vt KESK-008: fraktsiooni solidaarsusmaksu ettepanekud 367 OE, 487 OE ja 535 OE lükati tagasi; 1038 OE on menetluses. Valitsuse maksupaketiga (148 SE, vastu võetud 20.06.2023; Keskerakond vastu) tõsteti krediidiasutuste avansilise tulumaksu määr 14%-lt 18%-le; EMTA järgi on määr 18% 2025. ja 2026. aastal. Lõpphääletused: 367 OE (08.05.2024): Keskerakonna fraktsioon poolt (6 poolt); 487 OE (22.10.2024): Keskerakonna fraktsioon poolt (4 poolt, 2 ei hääletanud, 1 puudus); 535 OE (18.02.2025): Keskerakonna fraktsioon poolt (7 poolt); 746 OE (21.01.2026): Keskerakonna fraktsioon poolt (6 poolt, 1 ei hääletanud). Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Pankade maksukoormust suurendati koalitsiooni otsusega (avansiline tulumaks 14%→18% alates 2025), mis vastab osaliselt lubatud tulemusele (pangad panustavad riigieelarvesse rohkem); Keskerakonna pakutud eraldi solidaarsusmaksu ei kehtestatud ja tegelikku laekumise muutust ei kontrollitud. Erakond algatas neli korda pankade solidaarsusmaksu ettepaneku ja tema fraktsioon hääletas kõigi poolt; roll on hinnatud samamoodi nagu teistes kirjetes, kus erakonna enda tagasi lükatud ettepanek vastab lubadusele (peamine algataja). Koalitsiooni avansilise tulumaksu tõusu erakonnale ei omistata. [Hääletusandmed 12.12.2026: oma solidaarsusmaksu ettepanekute poolthääled; roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-017",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/78fd23f5-45a2-4aa2-bb94-790dc21ed934?lang=et",
+    "https://www.sotsiaalkindlustusamet.ee/pension-ja-seotud-huvitised/muud-pensioniga-seotud-huvitised-ja-toetused/uksi-elava-pensionari",
+    "https://www.err.ee/1608850093/keskerakond-kinnitas-valimisprogrammi-ja-nimekirja",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://api.riigikogu.ee/api/votings/cc2ceb4e-15ce-4a3c-a2e3-44f99f5c89ae"
+   ],
+   "toendusmaterjal": "Keskerakonna fraktsiooni eelnõu 5 SE (algatatud 12.04.2023): pensionide erakorraline lisatõus 50 € nelja aasta jooksul lisaks indekseerimisele; tagasi lükatud 13.09.2023. Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest. Fraktsiooni ettepanek maksta pensionäridele igal aastal ühekordset 100-eurost pensionilisa: 678 OE (03.11.2025): Keskerakonna fraktsioon poolt (4 poolt, 2 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Tähtaeg on 2027; keskmine pension on 860 € ja 2027. a eelarve prognoosi järgi u 904 € alates aprillist, seega sihti tõenäoliselt ei saavutata, kuid tähtaeg pole möödas. Erakonna eelnõu (5 SE) oli lubadusega kooskõlas ja lükati tagasi. [Hääletusandmed 12.12.2026: lisatud pensionilisa ettepaneku 678 OE lõpphääletus; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-020",
+   "allikate_urlid": [
+    "https://www.sotsiaalkindlustusamet.ee/pension-ja-seotud-huvitised/muud-pensioniga-seotud-huvitised-ja-toetused/uksi-elava-pensionari",
+    "https://www.sotsiaalkindlustusamet.ee/pension-ja-seotud-huvitised/pensioni-suurus/pensionide-toetuste-ja-huvitiste-maarad",
+    "https://api.riigikogu.ee/api/votings/872a36ca-d14e-4b00-bb20-1e32a45967a0",
+    "https://api.riigikogu.ee/api/votings/fdd61525-71fc-431f-a17f-026177fe254e",
+    "https://api.riigikogu.ee/api/votings/d5ce031b-4d69-43e8-b69c-b722fd04dc90"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "SKA 2026: toetus 200 € kord aastas; õigus on pensionäril, kelle kättesaadav pension on alla 992 € (1,2 × keskmine); üksi elamise tingimus kehtib endiselt (erandid hooldusasutuses viibijale jms). Keskerakonna fraktsiooni ettepanekud töötada välja meetmed üksi elavate pensionäride toetuse suurendamiseks: 143 OE (11.10.2023): Keskerakonna fraktsioon poolt (9 poolt, 4 ei hääletanud, 1 puudus); 176 OE (11.10.2023): Keskerakonna fraktsioon poolt (9 poolt, 4 ei hääletanud, 1 puudus); mõlemad lükati tagasi. Valitsuse eelnõu 508 SE lõpetas üksi elava pensionäri toetuse maksmise ööpäevaringset hooldusteenust saavatele pensionäridele: 508 SE (20.11.2024): Keskerakonna fraktsioon vastu (6 vastu, 1 puudus).",
+   "pohjendus": "Piirang ja üksi elamise tingimus kehtivad; tähtaeg vaikimisi märts 2027. Keskerakond algatas toetuse suurendamise ettepanekud ja hääletas toetuse kitsendamise vastu, mis on lubadusega kooskõlas; tulemust ei ole saavutatud. [Hääletusandmed 12.12.2026: oma ettepanekud 143/176 OE ja vastuhääl 508 SE-le; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-021",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/7ca41d4f-deac-4e3f-b9ee-869dc4eb760f?lang=et",
+    "https://api.riigikogu.ee/api/votings/dd8dc995-d509-4e74-99dd-466fce16074a?lang=et",
+    "https://www.err.ee/1610040202/teise-samba-muudatus-toob-riigile-nelja-aastaga-160-miljonit-eurot-lisakulu",
+    "https://www.err.ee/1610156524/mart-vorklaev-varasem-taasliitumine-teise-pensionisambaga-loob-kindlust",
+    "https://www.err.ee/1610040157/teise-samba-taasliitumispiirang-luheneb-viiele-aastale"
+   ],
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Valitsuse eelnõu 935 SE (kogumispensionide seaduse ja maksukorralduse seaduse muudatus, algatatud 1.06.2026) lühendab II sambast lahkunute taasliitumise ootamisaega 10 aastalt 5 aastale ja lubab osalist väljavõtmist (osaline väljavõtmine alates 2028). Riigikogu võttis selle vastu 30.09.2026 (56 poolt, 0 vastu, 1 erapooletu; Reformierakond 35, Eesti 200 12, SDE 3 poolt; Isamaa, Keskerakond ja EKRE ei hääletanud), RT 16.10.2026; ERR-i järgi oli taasliitumise osa kavandatud jõustuma 1. novembril. Lõpphääletus 935 SE (30.09.2026): Keskerakonna fraktsioon ei osalenud hääletusel (4 ei hääletanud, 3 puudus).",
+   "pohjendus": "Lahkunud saavad uuesti liituda viie aasta möödudes (2021. a lahkunud seega alates 2026), mis täidab lubaduse sisu osaliselt; eraldi erakorralist taasliitumisakent kõigile lahkunutele ei loodud. Muudatuse tegi valitsuskoalitsioon; Keskerakonna fraktsioon lõpphääletusel ei hääletanud ja oma eelnõu ei tuvastatud. Jõustumise täpset kuupäeva Riigi Teatajast ei kontrollitud. [Hääletusandmed 12.12.2026: 935 SE lõpphääletusel fraktsioon ei osalenud; roll OTSUSTUSPROTSESSIST KÕRVAL → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-025",
+   "allikate_urlid": [
+    "https://www.sotsiaalkindlustusamet.ee/perehuvitised-ja-muud-toetused/peretoetused",
+    "https://api.riigikogu.ee/api/volumes/drafts/4efb20b6-4443-4c24-89d8-369a53e17d41?lang=et",
+    "https://www.err.ee/1608897593/analuus-erakondade-perekonnapoliitika-lubadused",
+    "https://api.riigikogu.ee/api/votings/39572737-def6-4163-a5f1-14d6dc108865"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "SKA: lapsetoetust makstakse kuni 19-aastaseks saamiseni (õppimise korral õppeaasta lõpuni). Isamaa fraktsiooni indekseerimise ettepanek 138 OE lükati tagasi 14.11.2023. ERR-i 2023. a analüüsi järgi võib vanusepiiri osa olla kehtiva korraga suures osas kaetud. Isamaa fraktsiooni ettepanek algatada lapsetoetuste indekseerimine: 138 OE (14.11.2023): Keskerakonna fraktsioon poolt (12 poolt, 1 ei hääletanud, 1 puudus); ettepanek lükati tagasi. Ettepanek puudutas ainult indekseerimist, mitte toetuse pikendamist 21. eluaastani.",
+   "pohjendus": "Indekseerimist ega 21 a vanusepiiri ei ole kehtestatud; tähtaeg vaikimisi märts 2027. Keskerakonna fraktsioon hääletas lapsetoetuste indekseerimise ettepaneku poolt, mis on lubaduse selle osaga kooskõlas; ettepanek oli Isamaa algatatud. [Hääletusandmed 12.12.2026: Isamaa indekseerimisettepaneku 138 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K03",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/volumes/drafts/1ab00cd6-56c7-4fa5-952f-ddf930a8efc7?lang=et",
+    "https://api.riigikogu.ee/api/votings/39572737-def6-4163-a5f1-14d6dc108865"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Vt KESK-023 ja KESK-025: toetus on 80 €, indekseerimist ei ole kehtestatud. Isamaa fraktsiooni ettepanek algatada lapsetoetuste indekseerimine: 138 OE (14.11.2023): Keskerakonna fraktsioon poolt (12 poolt, 1 ei hääletanud, 1 puudus); ettepanek lükati tagasi. Ettepanek puudutas indekseerimist, mitte toetuse tõstmist 100 euroni.",
+   "pohjendus": "Tulemust ei ole saavutatud; kampaaniaavalduses tähtaega ei olnud, seega vaikimisi märts 2027. Keskerakonna fraktsioon hääletas lapsetoetuste indekseerimise ettepaneku poolt, mis on lubaduse selle osaga kooskõlas; ettepanek oli Isamaa algatatud. [Hääletusandmed 12.12.2026: Isamaa indekseerimisettepaneku 138 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-027",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/b3d43d70-1f4e-4d84-8002-519187365ea8?lang=et",
+    "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+    "https://api.riigikogu.ee/api/votings/8d47391d-05e0-43f6-8f00-ca0a46638426",
+    "https://api.riigikogu.ee/api/votings/15996410-a378-485d-a1d7-33ad67554f20",
+    "https://api.riigikogu.ee/api/votings/82e34eb1-64c4-45ae-9c81-4056ae7171d3",
+    "https://api.riigikogu.ee/api/votings/3accb100-468c-450f-96f1-49cb3320d2f8"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Üleriigilist tasuta huviringi õpilastele ei ole kehtestatud. Riigikogu lükkas 22.04.2026 tagasi SDE fraktsiooni huvihariduse kättesaadavuse ettepaneku (826 OE); SDE 2026. a dokument pakub endiselt huvihariduse kaarti (ligikaudu 106 mln eurot aastas). Keskerakonna fraktsiooni ettepanekud: noorte huvitegevuse toetuse suurendamine 14,25 mln euroni – 407 OE (29.05.2024): Keskerakonna fraktsioon poolt (6 poolt); korduv ettepanek 945 OE (16.11.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus); koolispordi toetuse taastamine – 405 OE (29.05.2024): Keskerakonna fraktsioon poolt (6 poolt); korduv ettepanek 944 OE (12.11.2026): Keskerakonna fraktsioon ei osalenud hääletusel (3 poolt, 4 ei hääletanud). Kõik lükati tagasi.",
+   "pohjendus": "Tulemust ei ole; vaikimisi tähtaeg pole möödas. Staatus on ühtlustatud sama sisuga lubadusega SDE-034. Keskerakond on korduvalt algatanud noorte huvitegevuse ja koolispordi rahastamise suurendamise ettepanekuid, mis on lubaduse eesmärgiga samas suunas, kuigi ei kujuta endast täpselt lubatud tasuta huviringi; 2026. a novembri koolispordi ettepaneku hääletusel fraktsioon ise ei osalenud. [Hääletusandmed 12.12.2026: oma huvitegevuse ja koolispordi ettepanekud; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-033",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/f4e43707-6e60-45ad-9b07-d145ffc471ad?lang=et",
+    "https://www.err.ee/1608936785/voimuliit-tallinna-haiglale-raha-ei-kavanda-sest-fookus-on-julgeolekul",
+    "https://www.err.ee/1609683896/valitsus-lukkas-tallinna-haigla-rahastamise-otsustamise-taas-edasi",
+    "https://www.err.ee/1609940675/linnavalitsus-lopetab-tallinna-haigla-projekteerimislepingu",
+    "https://www.err.ee/1609862928/loodav-koalitsioon-jatkab-tallinnale-kuuluvate-haiglate-konsolideerimisega",
+    "https://api.riigikogu.ee/api/votings/f96779c1-fc63-4ba3-a67a-fcd8e0931c0a",
+    "https://api.riigikogu.ee/api/votings/b5d8dd86-1ecf-4937-9778-f9da53985663"
+   ],
+   "toendusmaterjal": "Keskerakonna fraktsiooni ettepanek 53 OE (08.05.2023) koostada Tallinna Haigla rajamise tegevuskava lükati tagasi 28.09.2023. ERR 9.04.2023: Reformierakonna, Eesti 200 ja SDE koalitsioon ei kavandanud Tallinna haiglale raha (prioriteet julgeolek); tulevane terviseminister R. Sikkut (SDE) ütles, et SDE on haigla ehitamist põhimõtteliselt toetanud, kuid koalitsioonikõnelustel seda ei arutatud. ERR 5.05.2025: valitsus lükkas Tallinna haigla rahastamise otsuse taas edasi (linn pakkus jaotust 60% riik, 40% linn). ERR 13.02.2026: Tallinna linnavalitsus asus lõpetama haigla projekteerimislepingut, sest riigil puudub ametlik seisukoht rahastamise kohta; linn jätkab olemasolevate haiglate konsolideerimist. 2025. a lisaeelarvega (651 SE) eraldati raha Tallinna ühendhaigla aktsiakapitaliks. Lõpphääletused: tegevuskava ettepanek 53 OE (28.09.2023): Keskerakonna fraktsioon poolt (10 poolt, 2 ei hääletanud, 2 puudus) (kokku 17 poolt, 47 vastu); ettepanek eraldada vahendid Tallinna Haigla kaasrahastamiseks 498 OE (15.01.2025): Keskerakonna fraktsioon poolt (7 poolt) (kokku 13 poolt, 1 vastu; Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda).",
+   "pohjendus": "Tallinna Haiglat ei rajata: riik ei ole rahastust otsustanud ja linn lõpetas 2026. a projekteerimislepingu. Keskerakond algatas Riigikogus haigla tegevuskava ettepaneku, mis lükati tagasi. Tähtaeg vaikimisi 2027. a märts. [Hääletusandmed 12.12.2026: lisatud 53 OE ja 498 OE lõpphääletused; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-034",
+   "allikate_urlid": [
+    "https://www.err.ee/1609673726/ministeerium-plaanib-vabatahtliku-ravikindlustuse-kattesaadavamaks-teha",
+    "https://www.err.ee/1610084812/ossinovski-universaalne-ravikindlustus-ei-lahenda-tervishoiu-rahamuresid",
+    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Aprillis 2025 oli ravikindlustuseta umbes 6% elanikest (ligikaudu 84 000 inimest); sotsiaalministeerium kavandas vaid vabatahtliku kindlustuse lihtsustamist. 2026. a juulis kirjeldati endiselt, et märkimisväärne osa elanikest on kindlustuseta. Universaalset ravikindlustust ei ole kehtestatud. SDE fraktsiooni ettepanek tagada ravikindlustus ebaregulaarse sissetulekuga loovisikutele: 966 OE (18.11.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Ravikindlustust ei ole laiendatud kõigile elanikele (staatus ühtlustatud SDE sama lubaduse kirjega). Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis. Keskerakonna fraktsioon hääletas ravikindlustuse laiendamise ettepaneku poolt; see puudutab ainult üht kindlustuseta rühma, seega on kooskõla tõend kitsas. [Hääletusandmed 12.12.2026: SDE ettepaneku 966 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-045",
+   "allikate_urlid": [
+    "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
+    "https://api.riigikogu.ee/api/files/e85d31c2-d109-4727-ba42-caeaef478df6/download",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Infop%C3%A4ev%20sotsiaalhoolekande%20seaduse%20muudatustest%20toimetulekutoetuse%20vaatest%209.12.2025.pdf",
+    "https://www.err.ee/1610106109/ajateenistuse-jarel-ei-saa-enam-tootukassast-toetust",
+    "https://api.riigikogu.ee/api/votings/15ee5565-f0f4-4144-91e1-1174aed846e3",
+    "https://api.riigikogu.ee/api/volumes/drafts/d4dec775-dfa7-4347-91c5-cb1b101ff024",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-05-14&endDate=2025-05-14&membership=15&type=IS"
+   ],
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Majandus- ja Kommunikatsiooniministeeriumi töötuskindlustuse seaduse muutmise eelnõu (2024) asendas töötutoetuse töötuskindlustushüvitise baasmääraga (410 eurot), mida seletuskirja järgi makstakse kõigil töösuhte lõppemise alustel, sh vabatahtliku lahkumise ja poolte kokkuleppe korral (nõue: vähemalt 8 kuud kindlustusstaaži 36 kuu jooksul); sissetulekupõhist hüvitist vabatahtlikult lahkunule ei maksta. Sotsiaalministeeriumi 2025. a teabepäeva materjali ja ERR-i 9.08.2026 artikli järgi kehtib uus süsteem alates 1.01.2026 ja töötutoetust enam ei ole. Riigikogu võttis töötuskindlustuse seaduse muudatuse (519 SE) vastu 14.05.2025: 519 SE (14.05.2025): Keskerakonna fraktsioon vastu (5 vastu, 1 ei hääletanud, 1 puudus). Kolmandal lugemisel põhjendas Andrei Korobeinik (Keskerakond) vastuseisu sellega, et töötutoetuse kaotamise tõttu jäävad osa noori, üksikvanemaid ja puudega inimesi toetusest ja töötukassa teenustest ilma; tema sõnul oli fraktsioon teinud ka ettepaneku eelnõu esimesel lugemisel tagasi lükata (stenogramm). Seaduse vabatahtlikult lahkujate hüvitist puudutavat sätet ei kontrollitud seaduse lõpptekstist.",
+   "pohjendus": "Töötuskindlustus ajakohastati 1.01.2026 ja omal soovil lahkujad saavad baasmääras (osalist) hüvitist, mis vastab lubatule. Keskerakond hääletas selle seaduse vastu, kuid põhjendas seda töötutoetuse kaotamisega teistele sihtrühmadele, mitte vabatahtlikult lahkujate hüvitisega; seetõttu on järjepidevus osaline, mitte vastuolu. Vabatahtliku lahkumise säte põhineb eelnõu seletuskirjal. [Hääletusandmed 12.12.2026: 519 SE vastuhääl koos esitatud põhjendusega; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-046",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings/2a8c1a3f-62ed-4213-9738-dd9a7dcdcbb0",
+    "https://api.riigikogu.ee/api/votings/0d5da8bc-5b21-499f-8956-750057d3aab5"
+   ],
+   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Fraktsiooni tasemel: 785 SE (04.05.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus), st fraktsioon tervikuna hääletusel ei osalenud. Ka ühtse loa direktiivi ülevõtmise (786 SE, samal päeval) ja rändemenetluste tõhustamise (548 SE) lõpphääletusel Keskerakonna fraktsioon ei osalenud.",
+   "pohjendus": "Sektoripõhine kord loodi, kuid selle palgakriteerium on 80% Eesti keskmisest, mitte üle keskmise; tulemus ei vasta lubadusele. Selge tähtaeg puudub. Keskerakonna fraktsiooni seitsmest liikmest hääletas vastu kaks, ülejäänud ei hääletanud või puudusid; kuna fraktsioon tervikuna ei osalenud, ei saa vastuseisu erakonnale omistada (varasem hinnang tugines kahe saadiku häälele). [Hääletusandmed 12.12.2026: 785 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll VASTANE → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-060",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine"
+   ],
+   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Fraktsiooni tasemel: 662 SE (24.09.2025): Keskerakonna fraktsioon ei osalenud hääletusel (2 poolt, 2 ei hääletanud, 3 puudus), st fraktsioon tervikuna hääletusel ei osalenud.",
+   "pohjendus": "Varjendinõue uutele suurematele hoonetele (sh avaliku sektori hooned) kehtib alates 1.07.2026 ja on lubatust laiem. Seaduse algatas valitsus. Keskerakonna fraktsiooni seitsmest liikmest hääletas poolt kaks, ülejäänud ei hääletanud või puudusid; kuna fraktsioon tervikuna ei osalenud, ei saa toetust erakonnale omistada. [Hääletusandmed 12.12.2026: 662 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-065",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/08e7338e-6684-4af8-bf2d-faa95a01c954?lang=et",
+    "https://en.wikipedia.org/wiki/Estonian_Centre_Party",
+    "https://api.riigikogu.ee/api/votings/9da6f9ae-74b7-4888-991e-ae0fad4c08c5"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Põhiseaduse muutmise seadus 536 SE (algatasid 61 Riigikogu liiget 07.11.2024) võeti vastu 26.03.2025 ja kuulutati välja 08.04.2025; see sidus kohalike valimiste hääleõiguse kodakondsuse liigiga. Lõpphääletus 536 SE (26.03.2025): Keskerakonna fraktsioon vastu (7 vastu); kokku 93 poolt, 7 vastu. Kõigist fraktsioonidest hääletas vastu ainult Keskerakonna fraktsioon.",
+   "pohjendus": "Hääleõigust kitsendati, st tulemus on lubadusele vastupidine; erakond hääletas kitsendamise vastu ja tegutses lubadusega kooskõlas (roll „TOETAJA“ tähistab siin lubaduse eesmärgi kaitsmist). Hääletuse üksikasjad pärinevad teisesest allikast. Keskerakonna fraktsioon hääletas lubadusele vastupidise põhiseaduse muudatuse vastu, seega on roll vastane (varem oli ekslikult märgitud toetaja). [Hääletusandmed 12.12.2026: 536 SE vastuhääl kinnitatud API-st; roll TOETAJA → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-069",
+   "allikate_urlid": [
+    "https://www.err.ee/1610166196/riigikogu-toetas-valimisea-langetamist-euroopa-parlamendi-valimistel",
+    "https://api.riigikogu.ee/api/volumes/drafts/b9fab890-fa21-4a69-9039-171a0015bc84?lang=et",
+    "https://api.riigikogu.ee/api/votings/ebc3ed59-eb7b-4d6b-83f0-5c944eb0b2a1"
+   ],
+   "toendusmaterjal": "Euroopa Parlamendi valimise seaduse muudatus 414 SE (algatatud 21.03.2024, 45 Riigikogu liiget) võeti vastu 14.10.2026 (59 poolt, 28 vastu) ja avaldati RT-s 28.10.2026: EP valimistel langeb valimisiga 16-le ja kandideerimisiga 21-lt 18-le, esmakordselt 2029. a valimistel. ERR-i järgi hääletasid Keskerakond, Isamaa ja EKRE vastu. Riigikogu valimiste kandideerimisiga (21) ei ole muudetud. API järgi: 414 SE (14.10.2026): Keskerakonna fraktsioon vastu (4 vastu, 1 ei hääletanud, 2 puudus).",
+   "pohjendus": "Pool lubadusest (EP kandideerimisiga 18) on seadusega täidetud, Riigikogu osa mitte. Keskerakonna fraktsioon hääletas EP kandideerimisiga langetava eelnõu vastu; eelnõu langetas ka valimisea 16-le, mistõttu vastuhääle põhjus võib olla eelnõu teine osa (seda ei kontrollitud). [Hääletusandmed 12.12.2026: lisatud 414 SE lõpphääletus API-st; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-070",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41"
+   ],
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Lõpphääletus 854 SE (17.06.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus).",
+   "pohjendus": "Kohtute haldamise üleviimine ministeeriumist kohtusüsteemi on seadusena vastu võetud, kuid uus korraldus käivitub alles 1.01.2027; kohtuhaldusteenistuse sõltumatuse määra ei õnnestunud allikast kinnitada. Keskerakond oli opositsioonis ja tema fraktsioon tervikuna lõpphääletusel ei osalenud (kaks liiget hääletas vastu), seega toetust ega vastuseisu ei saa järeldada. [Hääletusandmed 12.12.2026: 854 SE lõpphääletusel fraktsioon ei osalenud; roll ROLLI EI SAA TÕENDADA → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-081",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1610026522/esimeses-kvartalis-tuli-ule-40-protsendi-elektritarbimisest-katta-impordiga",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://api.riigikogu.ee/api/votings/f993a690-f0f9-4e24-9fc3-3faa6cbd0803",
+    "https://api.riigikogu.ee/api/votings/edecf1a3-84cd-44bb-90c0-93f2c5d082e5",
+    "https://api.riigikogu.ee/api/votings/3068cb48-ce29-447d-bbbb-ccb3cc616ac1",
+    "https://api.riigikogu.ee/api/votings/a5e69a83-657e-49f5-9be9-1303573ea810",
+    "https://api.riigikogu.ee/api/votings/9709f981-ae0e-4a8b-9a7a-a89cca85b5b8",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-05-28&endDate=2024-05-28&membership=15&type=IS",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-09-25&endDate=2024-09-25&membership=15&type=IS",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-06-18&endDate=2025-06-18&membership=15&type=IS"
+   ],
+   "jarjepidevus": "VASTUOLUS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "Eleringi andmetel kattis taastuvelekter 2025. a 41% Eesti elektritarbimisest (2024: 39%); 2026. a I kvartalis 36%. Kliimaminister Sutt teatas 19.06.2025, et riik loobub 2030. a 100% sihist (prognoos 2030: 75–80%); valitsuse 8.01.2026 kinnitatud ENMAK 2035 jätab 100% ambitsiooni alles, kuid turupõhiselt pärast 2030. aastat. Keskerakonna fraktsioon hääletas vastu kõigile valitsuse seadustele, mis kiirendasid taastuvelektri tootmise rajamist: 308 SE (28.05.2024, meretuuleparkide loamenetlus): Keskerakonna fraktsioon vastu (1 poolt, 5 vastu); 359 SE (25.09.2024, ülekaaluka avaliku huviga taastuvenergiaprojektid): Keskerakonna fraktsioon vastu (6 vastu, 1 ei hääletanud); 556 SE (14.05.2025, tootjate võrguga liitumise tasu): Keskerakonna fraktsioon vastu (5 vastu, 1 ei hääletanud, 1 puudus); 541 SE (18.06.2025, planeerimise kiirendamine): Keskerakonna fraktsioon vastu (6 vastu, 1 ei hääletanud); 697 SE (25.02.2026, taastuvenergia direktiivi ülevõtmine): Keskerakonna fraktsioon vastu (4 vastu, 1 ei hääletanud, 2 puudus). Fraktsiooni esimees Lauri Laats ütles 28.05.2024, et Keskerakond toetab rohepööret aeglases tempos, ja 25.09.2024, et fraktsioon on meretuuleparkide kiirendatud arendamise vastu ning hääletab vastu, kuna tema muudatusettepanekuid ei arvestatud; Aleksandr Tšaplõgin nimetas 18.06.2025 taastuvenergia toetusskeemi tarbijatele kahjulikuks ja eelistas põlevkivi (stenogrammid).",
+   "pohjendus": "Sõnaselge tähtaeg on 2030, seega staatus jääb TÄHTAEG POLE SAABUNUD. Keskerakond on aga järjekindlalt hääletanud vastu seadustele, mille eesmärk oli kiirendada taastuvelektri tootmise kasvu, ning põhjendanud seda tarbijate kulude ja liiga kiire tempoga. See on vastuolus lubadusega jõuda 2030. aastaks taastuvelektri tootmises tarbimise tasemele; erakonna esindajate sõnavõtud näitavad teadlikku seisukohamuutust (eelistatakse aeglasemat üleminekut ja põlevkivi). [Hääletusandmed 12.12.2026: viis vastuhäält taastuvenergia kiirendamise seadustele koos põhjendustega; järjepidevus TÕENDAMATA → VASTUOLUS, roll → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-087",
+   "allikate_urlid": [
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://api.riigikogu.ee/api/votings/309fb771-5283-4943-a0da-08956412f7ae",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-06-12&endDate=2024-06-12&membership=15&type=IS"
+   ],
+   "toendusmaterjal": "Tuumaenergia analüüs jätkus: Riigikogu võttis 12.06.2024 vastu otsuse tuumaenergia kasutuselevõtu toetamiseks (41 poolt, 25 vastu) ja 17.06.2026 tuumaenergia ja -ohutuse seaduse 856 SE (63 poolt; Keskerakond 5 poolt, 1 puudus, 1 ei hääletanud). Riigikogu otsus tuumaenergia kasutuselevõtu toetamiseks: 431 OE (12.06.2024): Keskerakonna fraktsioon vastu (1 poolt, 4 vastu, 1 ei hääletanud); fraktsiooni esimees Lauri Laats põhjendas vastuhäält sellega, et enne edasiliikumist on vaja põhjalikke sotsiaal-majanduslikke analüüse (stenogramm 12.06.2024). Seadus: 856 SE (17.06.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus).",
+   "pohjendus": "Riiklik analüüs ei jäänud pooleli, vaid jõudis põhimõttelise otsuse ja seaduseni. Tulemuse saavutas valitsus; opositsioonis olnud Keskerakond hääletas seaduse poolt. Keskerakonna 2024. a vastuhääl otsusele tugines nõudele analüüs enne lõpule viia, mis ei ole vastuolus lubadusega analüüsi jätkata; 2026. a seaduse poolt hääletas fraktsioon tervikuna. [Hääletusandmed 12.12.2026: lisatud 431 OE vastuhääl koos põhjendusega ja 856 SE fraktsiooni seisukoht; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-092",
+   "allikate_urlid": [
+    "https://www.err.ee/1610052274/riigikogu-kiitis-heaks-laenude-andmebaasi-loomise",
+    "https://www.err.ee/1609673351/laenude-andmebaas-voib-toole-hakata-kolme-aasta-parast",
+    "https://api.riigikogu.ee/api/votings/5d5dbd18-c15b-4f74-aa84-01b8dc14e390",
+    "https://api.riigikogu.ee/api/volumes/drafts/9da932aa-06d9-4eaa-ad47-be8fdaddc7d3"
+   ],
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu võttis 10.06.2026 vastu krediidiandmete jagamise seaduse (73 poolt, 3 vastu); ERR-i järgi tulid poolthääled kõigist fraktsioonidest peale EKRE ja Keskerakonna. Registrit hakkab pidama rahandusministeeriumi määratud eraettevõtja; ministeeriumi 2025. a ajakava järgi algab andmete laadimine 2027. a sügisel ja täismahus töö 2028. a juunis. API järgi: 652 SE (10.06.2026): Keskerakonna fraktsioon ei osalenud hääletusel (6 ei hääletanud, 1 puudus).",
+   "pohjendus": "Kõiki krediidiandjaid hõlmav register on seadusega loodud, kuid ei tööta veel. Keskerakonna fraktsiooni liikmed ei hääletanud (6 ei hääletanud, 1 puudus), seega toetust ega vastuseisu ei saa järeldada ja järjepidevus jääb tõendamata; vastu võetud lahendus erineb lubatust selle poolest, et registrit peab eraettevõtja. [Hääletusandmed 12.12.2026: 652 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus OSALISELT KOOSKÕLAS → TÕENDAMATA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-098",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/votings/c61662d3-6fd6-4088-95a0-ad3b7d8234d6",
+    "https://api.riigikogu.ee/api/votings/a140bc7f-84c0-46f2-9293-61d2051c1721",
+    "https://api.riigikogu.ee/api/votings/2e80aa66-e6fd-4405-a915-2318f6677376",
+    "https://api.riigikogu.ee/api/votings/fff0ca3b-7d40-487d-84ea-8fd4d813629d",
+    "https://api.riigikogu.ee/api/votings/f8d773d1-0b3c-4ec9-81f0-c33d99cc2928",
+    "https://api.riigikogu.ee/api/votings/f5d5ac91-e8cb-471b-bb29-870a56346bfa"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Eesti sõjaline abi Ukrainale on kogu perioodi jätkunud: Kaitseministeeriumi 2026. a ülevaate järgi on Ukraina toetus vähemalt 0,25% SKP-st ja Eesti on välja õpetanud u 2000 Ukraina võitlejat; 2026. a riigieelarves on toetus 0,25% SKP-st (110,7 mln eurot) ja 2027. a eelarves 116,1 mln eurot. 2027. a eelarves on raha Ukraina ülesehituskonverentsi korraldamiseks. Keskerakonna fraktsioon hääletas poolt kõigil Ukraina toetamise lõpphääletustel: avaldus Ukraina NATO-liikmesuse toetuseks 90 AE (17.05.2023): Keskerakonna fraktsioon poolt (13 poolt, 1 ei hääletanud, 2 puudus); Ukraina laenu intressikulude katmine 258 OE (20.12.2023): Keskerakonna fraktsioon poolt (8 poolt, 5 puudus); riigigarantii Ukraina ülesehituseks 336 OE (20.12.2023): Keskerakonna fraktsioon poolt (8 poolt, 2 ei hääletanud, 3 puudus); agressioonikuriteo eritribunal 760 SE (11.02.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus); kahjunõuete komisjon 797 SE (11.03.2026): Keskerakonna fraktsioon poolt (4 poolt, 1 ei hääletanud, 2 puudus); avaldus Ukraina võidu toetuseks 1015 AE (30.09.2026): Keskerakonna fraktsioon poolt (4 poolt, 3 puudus).",
+   "pohjendus": "Sõjaline abi jätkub ja ülesehitust toetatakse, kuid Ukraina EL-i ja NATO liikmesuse eesmärk ei ole saavutatud, seega tegevus käib. Keskerakond oli opositsioonis; tulemust erakonnale ei omistata, kuid tema fraktsioon toetas kõiki Ukraina abi ja ülesehitust puudutavaid otsuseid, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Ukraina toetuse otsuste ja seaduste poolthääled; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K01",
+   "allikate_urlid": [
+    "https://www.err.ee/1608658603/ratas-lubas-uut-koalitsiooni-aidata-maksudebati-algatamisega",
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://api.riigikogu.ee/api/volumes/drafts/6f8ede94-80b7-4a76-a380-cf7707a6453c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/7467a9c2-7fbe-4698-8e6d-9bb2c35cd7aa?lang=et",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f",
+    "https://api.riigikogu.ee/api/votings/c2798a84-5a58-4abb-a203-42ecb5ae8682",
+    "https://api.riigikogu.ee/api/votings/5bda7642-6242-40da-8f4e-e6f1d9d28e4a",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d",
+    "https://api.riigikogu.ee/api/votings/1beff885-1597-46de-8277-4d15c4ee72d3"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Käibemaksu standardmäär tõusis valitsuskoalitsiooni otsustega 20%-lt 22%-le ja alates 01.07.2025 24%-le (EMTA; 2023. a koalitsioonilepe, ERR). Keskerakond oli opositsioonis ja esitas käibemaksu langetamise eelnõusid (10 OE, 885 SE, 1016 SE), mis lükati tagasi. Lõpphääletused: käibemaksutõus 147 SE (19.06.2023, usaldusküsimusega seotud): Keskerakonna fraktsioon vastu (12 vastu, 4 puudus); alkoholi- ja tubakaaktsiisi tõusud 145 SE (19.06.2023, usaldusküsimusega seotud): Keskerakonna fraktsioon vastu (13 vastu, 3 puudus); alkoholi-, tubaka- ja bensiiniaktsiisi tõusud 2025–2028 510 SE (11.12.2024): Keskerakonna fraktsioon vastu (6 vastu, 1 ei hääletanud); julgeolekumaks (sh käibemaksu tõus 2 protsendipunkti 1.07.2025) 512 SE (11.12.2024): Keskerakonna fraktsioon vastu (6 vastu, 1 ei hääletanud); 1.05.2026 kavandatud kütuse-, gaasi- ja elektriaktsiisi tõusude ärajätmine 857 SE (15.04.2026): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud, 1 puudus).",
+   "pohjendus": "Tarbimismaksud tõusid, kuid otsused tegi valitsuskoalitsioon; erakonna tegevus oli avaldusega kooskõlas. Keskerakonna fraktsioon hääletas kõigi tarbimismaksude tõusude vastu ja aktsiisitõusu ärajätmise poolt, seega on roll vastane (julgeolekumaksu seadus sisaldas ka tulu- ja kasumimaksu, kuid käibemaksutõus oli selle üks kolmest põhiosast). [Hääletusandmed 12.12.2026: tarbimismaksude tõusude vastuhääled ja aktsiisitõusu ärajätmise poolthääl; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K04",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/volumes/drafts/6f8ede94-80b7-4a76-a380-cf7707a6453c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/7467a9c2-7fbe-4698-8e6d-9bb2c35cd7aa?lang=et",
+    "https://www.err.ee/1608884843/koige-kallimaks-valimislubaduseks-osutus-reformierakonna-tulumaksureform",
+    "https://api.riigikogu.ee/api/votings/e6c941fd-14b3-4141-8224-b3cd34253849",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7",
+    "https://api.riigikogu.ee/api/votings/6349c58d-73df-4a98-8783-2c7569e6f37a"
+   ],
+   "toendusmaterjal": "Vt KESK-001 ja KESK-002. Rahandusministeeriumi hinnangul oli lubaduse aastane kulu u 430 mln € (ERR 14.02.2023). Lõpphääletused: 10 OE (12.09.2023, toit 5%): Keskerakonna fraktsioon poolt (15 poolt, 1 ei hääletanud); 272 OE (13.03.2024, EKRE ettepanek: toit ja ravimid 5%): Keskerakonna fraktsioon poolt (5 poolt, 1 ei hääletanud); 492 OE (07.11.2024, toit 5%): Keskerakonna fraktsioon poolt (5 poolt, 2 puudus). Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Tulemust ei ole saavutatud; erakond on esitanud toidu käibemaksu langetamise eelnõusid. [Hääletusandmed 12.12.2026: lisatud käibemaksuettepanekute lõpphääletuste viited; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-001",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012283/ajalooline-otsus-eesti-seadustas-samasooliste-abielu",
+    "https://www.err.ee/1608974087/ekre-tahab-peretoetuste-eelnou-tagasivotmist-ja-maksutousude-arajatmist",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/a33ce0a5-1e5e-4e4a-b407-98d816013427"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Kooseluseadust ei ole tühistatud. Riigikogu võttis 20.06.2023 vastu perekonnaseaduse muudatused (abieluvõrdsus) häältega 55 poolt, 34 vastu; jõustus 01.01.2024. ERR-i järgi hääletasid kõik 15 kohal olnud EKRE fraktsiooni liiget vastu (M. Helme ja R. Epler puudusid). EKRE nimetas 2023. a mais perekonnaseaduse muudatuste takistamist oma obstruktsiooni osaks. Lõpphääletus 207 SE (20.06.2023, usaldusküsimusega seotud eelnõu): EKRE fraktsioon vastu (15 vastu, 2 puudus).",
+   "pohjendus": "Tulemust ei ole saavutatud ja areng on olnud vastupidine (abielu avati samasoolistele paaridele), kuid vaikimisi tähtaeg (märts 2027) ei ole möödas. Erakonna hääletus oli lubadusega kooskõlas. EKRE enda tühistamiseelnõu selles koosseisus ei leitud. EKRE fraktsioon hääletas lubadusele vastupidise seaduse vastu, seega on roll vastane; eelnõu oli seotud valitsuse usaldusküsimusega. [Hääletusandmed 12.12.2026: 207 SE vastuhääl API-st (usaldusküsimusega seotud eelnõu); roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-034",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012283/ajalooline-otsus-eesti-seadustas-samasooliste-abielu",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/a33ce0a5-1e5e-4e4a-b407-98d816013427"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Riigikogu võttis 20.06.2023 (55 poolt, 34 vastu) vastu perekonnaseaduse muudatused, millega abielu avati samasoolistele paaridele alates 01.01.2024. Kõik 15 kohal olnud EKRE fraktsiooni liiget hääletasid vastu. Lõpphääletus 207 SE (20.06.2023, usaldusküsimusega seotud eelnõu): EKRE fraktsioon vastu (15 vastu, 2 puudus).",
+   "pohjendus": "Lubadus oli muutust ära hoida; muudatus võeti vastu ja jõustus, seega tulemus ei püsinud. Opositsioonis olnud EKRE hääletas vastu ja tegi obstruktsiooni. EKRE fraktsioon hääletas lubadusele vastupidise seaduse vastu, seega on roll vastane; eelnõu oli seotud valitsuse usaldusküsimusega. [Hääletusandmed 12.12.2026: 207 SE vastuhääl API-st (usaldusküsimusega seotud eelnõu); roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-004",
+   "allikate_urlid": [
+    "https://www.err.ee/1609169353/valitsus-loobus-soovist-e-haaletamisel-ise-reegleid-sattida",
+    "https://www.err.ee/1608931658/riigikohus-lukkas-koik-valimiskaebused-tagasi",
+    "https://www.err.ee/1609475912/teaduste-akadeemia-komisjon-vaga-korged-riskid-e-valimistel-puuduvad",
+    "https://www.err.ee/1609596575/ria-hinnangul-on-e-haaletussusteem-turvaline-ja-labipaistev",
+    "https://api.riigikogu.ee/api/volumes/drafts/3681dc0f-7868-4216-a3f7-c69183ecb122?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/7273a220-02f6-4252-a619-4b18fd0f9887",
+    "https://api.riigikogu.ee/api/votings/42bf2e09-0c16-4e1c-b227-478fdb5ad4b9"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Sõltumatut e-valimiste auditit, mille alusel otsustataks e-hääletamise jätkamine, ei ole tellitud. E-hääletuse riske hindas 2024. a Teaduste Akadeemia küberturbe komisjon koostöös valimisi korraldavate asutustega (31 ohust ühtki ei hinnatud kõrgeks); TalTechi teadlased analüüsisid auditeerimist 2025. a; OSCE ekspertkomisjon külastas Eestit 2025. a veebruaris. EKRE vaidlustas 2023. a e-hääletuse tulemuse Riigikohtus (kaebused jäeti rahuldamata) ja EKRE saadikud olid 2026. a valimisvaatlejate kaebeõiguse eelnõu 904 SE algatajate seas (tagasi lükatud 14.10.2026). Lõpphääletused: elektroonilise hääletamise regulatsiooni muutmine (sh Smart-ID kasutuselevõtu alus) 344 SE (07.05.2024): EKRE fraktsioon vastu (15 vastu, 1 puudus); Keskerakonna ettepanek e-hääletamine kiirkorras peatada 679 OE (10.11.2025): EKRE fraktsioon poolt (10 poolt); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Lubatud sõltumatut auditit ja sellel põhinevat otsust ei ole; tehtud riskihinnangud ei vasta lubaduse sisule. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis. EKRE fraktsioon hääletas e-hääletuse jätkamist ja laiendamist võimaldava seaduse vastu ning e-hääletuse peatamise ettepaneku poolt, mis on lubadusega kooskõlas; roll on vastane. [Hääletusandmed 12.12.2026: 344 SE vastuhääl ja 679 OE poolthääl; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-017",
+   "allikate_urlid": [
+    "https://www.err.ee/1609151260/ekre-esitab-riigieelarvele-ja-sellega-seotud-seadustele-ligi-2700-parandust",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/dd2945d3-f539-4e91-92e7-aec63e1a6267",
+    "https://api.riigikogu.ee/api/votings/d023603a-c1db-4d01-99c1-091ff444fd37",
+    "https://api.riigikogu.ee/api/votings/9819fc01-5c05-410c-a8a0-d3eafd377887",
+    "https://api.riigikogu.ee/api/votings/c0b8a3c7-13c9-4a22-a7f3-f3e15e1ca26b"
+   ],
+   "erakonna_roll": "VASTANE",
+   "usaldusvaarsus": "kõrge",
+   "toendusmaterjal": "ERR 1.11.2023: EKRE esitas 2024. a riigieelarvele ja seotud eelnõudele ligi 2700 muudatusettepanekut ning vastustas muu hulgas valitsuse kavandatud riigilõivude tõstmist. Riigilõivude langetamise kohta tõendit ei leitud. Riigilõive tõstnud seaduste lõpphääletused: 298 SE (06.12.2023, usaldusküsimusega seotud): EKRE fraktsioon vastu (13 vastu, 3 puudus); 417 SE (12.06.2024, kodakondsuse, dokumentide ja relvalubade lõivud): EKRE fraktsioon vastu (10 vastu, 3 ei hääletanud, 3 puudus); 502 SE (04.12.2024, sotsiaal- ja tervisevaldkonna tegevusload): EKRE fraktsioon vastu (7 vastu, 4 ei hääletanud); 735 SE (02.12.2025, riigihangete vaidlustamine): EKRE fraktsioon vastu (8 vastu, 2 puudus).",
+   "pohjendus": "Lõivude langetamist ei ole tõendatud, valitsus kavandas 2023. a hoopis tõstmist; EKRE oli sellele vastu. Hilisemaid lõivumäärasid ei kontrollitud. EKRE fraktsioon hääletas kõigi riigilõivude tõstmise seaduste vastu, mis on lubadusega kooskõlas; roll on vastane. [Hääletusandmed 12.12.2026: neli vastuhäält riigilõivude tõstmisele; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-037",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/9b5b3dcf-89a1-4434-805b-094c3f5ebbd4"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. EKRE fraktsiooni ettepanek kaotada ministeeriumide ja valitsusasutuste veebilehtede venekeelsed versioonid: 365 OE (10.04.2024): EKRE fraktsioon poolt (11 poolt, 1 ei hääletanud, 4 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Valitsuse keeleseaduse muudatuse lõpphääletus: 740 SE (17.06.2026): EKRE fraktsioon ei osalenud hääletusel (6 ei hääletanud, 3 puudus).",
+   "pohjendus": "Avaliku ruumi keelenõudeid ja nende järelevalvet on 2026. a seadusega karmistatud, kuid lubadus on sõnastatud üldiselt ja selle lõpptulemust (täielikult eestikeelne avalik ruum, keele staatuse tõus) ei saa mõõta. Muudatuse tegi valitsus; EKRE fraktsioon lõpphääletusel ei osalenud. EKRE algatas avaliku teabe eestikeelseks muutmise ettepaneku ja hääletas selle poolt, mis on lubadusega kooskõlas; valitsuse keeleseaduse lõpphääletusel fraktsioon ei osalenud, millest toetust ega vastuseisu ei järeldata. [Hääletusandmed 12.12.2026: oma ettepanek 365 OE ja 740 SE mitteosalemine; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-050",
+   "allikate_urlid": [
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e",
+    "https://api.riigikogu.ee/api/votings/1563c9e1-0bb2-4090-b52e-3e6f82b2d7ae"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Laste arvuga seotud tulumaksumäära vähendamist ei ole 2026. ega 2027. a riigieelarve kirjeldustes; 2026. a eelarvega kehtestati ühtne 700-eurone maksuvaba tulu ja loobuti kavandatud tulumaksutõusust. EKRE enda vastavat eelnõu ei õnnestunud leida. 2023. a maksupakett, mis muu hulgas kaotas lastega perede täiendava maksuvaba tulu: 148 SE (20.06.2023, usaldusküsimusega seotud koondeelnõu): EKRE fraktsioon vastu (15 vastu, 2 puudus). Teemapõhine hääletus: Isamaa ettepanek loobuda laste eest antava täiendava maksuvaba tulu kaotamisest 66 OE (25.10.2023): EKRE fraktsioon poolt (10 poolt, 2 ei hääletanud, 4 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Lubatud meedet ei ole kehtestatud; tähtaeg on vaikimisi märts 2027. EKRE hääletas lastega perede maksusoodustuse kaotamise vastu ja selle säilitamise ettepaneku poolt; 148 SE oli koondeelnõu, kuid 66 OE hääletus puudutas just seda soodustust. See on lubaduse suunaga kooskõlas, kuigi EKRE enda lapsepõhise tulumaksumäära eelnõu ei leitud. [Hääletusandmed 12.12.2026: 148 SE vastuhääl ja 66 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → VASTANE]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-053",
+   "allikate_urlid": [
+    "https://www.err.ee/1608974087/ekre-tahab-peretoetuste-eelnou-tagasivotmist-ja-maksutousude-arajatmist",
+    "https://www.err.ee/1608991508/ekre-esitab-ule-tuhande-muudatusettepaneku",
+    "https://www.err.ee/1609012529/ekre-palub-karisel-jatta-usaldushaaletusega-vastu-voetud-seadused-valja-kuulutamata",
+    "https://www.err.ee/1609506565/opositsioon-tegi-riigieelarve-eelnousse-kumneid-muudatusettepanekuid",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749",
+    "https://api.riigikogu.ee/api/votings/17a7d4c2-3756-40f7-b7f0-0c36a05df2b3",
+    "https://api.riigikogu.ee/api/votings/a2dc1216-566e-4c75-bcc3-368399ba6c80"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Valitsus algatas 2023. a kevadel peretoetuste vähendamise eelnõu. EKRE alustas mais 2023 obstruktsiooni, nõudis 11.05.2023 eelnõu tagasivõtmist ja esitas 29.05.2023 koos maksueelnõudega üle tuhande muudatusettepaneku. Valitsus sidus eelnõud usaldusküsimusega; EKRE palus presidendil seadused välja kuulutamata jätta. 2024. a eelarvele tegi EKRE ettepaneku suurendada laste ja perede programmi (2,3 mln + 5 mln eurot). Lõpphääletused: lasterikka pere toetuse vähendamine ja indekseerimisest loobumine 17 SE (14.06.2023, usaldusküsimusega seotud): EKRE fraktsioon vastu (16 vastu, 1 ei hääletanud); vanemahüvitise ülempiiri langetamine ja retsepti omaosaluse tõus 507 SE (20.11.2024): EKRE fraktsioon vastu (7 vastu, 4 ei hääletanud); uus lastele makstav toitjakaotustoetus 547 SE (19.03.2025): EKRE fraktsioon poolt (6 poolt, 1 erapooletu, 2 ei hääletanud, 2 puudus).",
+   "pohjendus": "Peretoetusi ei tõstetud, 2023. a neid vähendati. EKRE tegutses vähendamise vastu ja esitas eelarve muudatusettepanekuid, mis jäid toetuseta. Kärbe tehti seadusega 17 SE (vt tõendusmaterjal). EKRE fraktsioon hääletas peretoetusi vähendanud seaduste vastu ja uut toetust loonud seaduse poolt, mis on lubadusega kooskõlas; peamine roll on vastane. [Hääletusandmed 12.12.2026: 17 SE ja 507 SE vastuhääled, 547 SE poolthääl; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-054",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1609442435/valitsus-langetab-vanemapalga-ulempiiri-ja-haigushuvitised-saavad-lae",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf",
+    "https://api.riigikogu.ee/api/votings/17a7d4c2-3756-40f7-b7f0-0c36a05df2b3",
+    "https://api.riigikogu.ee/api/votings/1aefccee-c059-4aa1-9c8d-2bc367388e50"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Vanemahüvitis on endiselt sissetulekupõhine. Valitsus otsustas 2024. a septembris langetada vanemahüvitise ülempiiri kolmekordselt keskmiselt palgalt kahekordsele alates 2026; kehtiva perehüvitiste seaduse § 40 lg 1 järgi on ülempiir 1.01.2026 alates üle-eelmise aasta keskmise tulu kahekordne suurus. Vanemahüvitise tõstmise otsust ei leitud; EKRE vastavat eelnõu ei tuvastatud. Sotsiaalministeeriumi 2025. a ülevaate järgi oli 2025. a maksimaalne vanemahüvitis 5265,09 € (kolmekordne keskmine tulu); alates 1.01.2026 on ülempiir kahekordne keskmine tulu ning kaotati hüvitise vähendamine töötasu teenimisel. Vanemahüvitise ülempiiri langetanud seadus: 507 SE (20.11.2024): EKRE fraktsioon vastu (7 vastu, 4 ei hääletanud). Madala sissetulekuga vanemate vanemahüvitise arvutusaluse parandamine: 838 SE (15.04.2026): EKRE fraktsioon ei osalenud hääletusel (4 poolt, 3 ei hääletanud, 3 puudus).",
+   "pohjendus": "Vanemahüvitist ei ole tõstetud; ainus parameetri muudatus (ülempiiri langetamine 2026) liikus vastupidises suunas. Lubadusel pole tähtaega, seega vaikimisi tähtajani TÄHTAEG POLE SAABUNUD. Lubadus on üldine (summa ega mehhanism pole nimetatud). EKRE fraktsioon hääletas vanemahüvitise ülempiiri langetamise vastu, mis on lubadusega kooskõlas; 2026. a väiksema parandava muudatuse hääletusel fraktsioon ei osalenud. [Hääletusandmed 12.12.2026: 507 SE vastuhääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-056",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a?lang=et",
+    "https://treaties.un.org/doc/Publication/CN/2025/CN.360.2025-Eng.pdf",
+    "https://armscontrol.org/act/2026-01/news/countries-leave-mine-ban-treaty",
+    "https://www.err.ee/1609713528/riigikogu-haaletas-ottawa-konventsioonist-lahkumise-poolt",
+    "https://www.err.ee/1609721382/president-karis-kiitis-heaks-ettepaneku-lahkuda-ottawa-konventsioonist",
+    "https://vm.ee/en/news/foreign-minister-tsahkna-leaving-ottawa-convention-estonia-prepared-use-all-necessary-means",
+    "https://www.err.ee/1608847573/riigikogu-haaletas-jalavaemiinide-taaslubamist-voimaldava-eelnou-menetlusest-valja",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+   ],
+   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "toendusmaterjal": "Riigikogu võttis 4.06.2025 vastu valitsuse algatatud Ottawa konventsioonist väljaastumise seaduse (81 poolt, 1 vastu; Reformierakond 33, Eesti 200 13, SDE 6, Isamaa 8, Keskerakond 3, EKRE 5 poolt, vastu fraktsioonitu K. Grünthal). Eesti andis väljaastumisteate ÜRO peasekretärile üle 27.06.2025; väljaastumine jõustus 27.12.2025. Eelmises koosseisus esitasid EKRE saadikud ja A. Laaneots sama eesmärgiga eelnõu, mis lükati 12.01.2023 tagasi (30:21; EKRE tagasilükkamise vastu). Fraktsiooni tasemel: 642 SE (04.06.2025): EKRE fraktsioon jagunenud seisukohal (5 poolt, 2 ei hääletanud, 3 puudus); ükski EKRE fraktsiooni liige ei hääletanud vastu.",
+   "pohjendus": "Väljaastumine Ottawa konventsioonist on jõustunud (27.12.2025); seaduse algatas valitsus. Lõpphääletusel toetas eelnõu pool EKRE fraktsioonist (5), ükski ei hääletanud vastu ja ülejäänud ei hääletanud või puudusid; jagunenud seisukohast ei järeldata fraktsiooni toetust. EKRE saadikute samasisuline eelnõu pärineb eelmisest Riigikogu koosseisust, enne analüüsiperioodi. Seetõttu on järjepidevus hääletusandmete põhjal tõendamata. [Hääletusandmed 12.12.2026: 642 SE fraktsiooni seisukoht \"jagunenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → ROLLI EI SAA TÕENDADA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-060",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://api.riigikogu.ee/api/votings/d3d7ba41-1b80-4da7-a432-0c9573d40aaa"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele taastada sõjaväestatud piirivalve eraldi ametina koos kriisi- ja sõjaaja ülesannete, reservüksuste ja varustusega: 274 OE (03.04.2024): EKRE fraktsioon poolt (14 poolt, 1 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Kontrollimata: eraldi sõjaväestatud piirivalveameti taasloomise kohta otsust ei leitud; teemat ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 274 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-073",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://api.riigikogu.ee/api/votings/2bd892ee-c6a3-4efe-8df3-0fc830bd5b39"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele kohustada reservväelasi hoidma kodus tulirelvi koos laskemoonaga ning anda selleks vajadusel rahalist abi: 331 OE (03.06.2024): EKRE fraktsioon poolt (13 poolt, 3 ei hääletanud); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-088",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele koostada kuni 2045. aastani ulatuv riigikaitse arenguvisioon ja selle põhjal erakorraline riigikaitse arengukava: 322 OE (13.03.2024): EKRE fraktsioon poolt (12 poolt, 2 ei hääletanud, 2 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Kontrollimata: sõjalise riigikaitse arenguvisiooni 2045 ja erakorralise arengukava koostamist ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 322 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-071",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/b53c4759-e243-46e2-b3fc-23e1ae7d695b"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi läheb laskemoonale neljandik kaitse-eelarvest: 2025–2029 on eraldatud 3,4 mld eurot, millest umbes 2,3 mld on lepingutega kaetud; 2026. a oodatakse tarneid 600 mln euro eest. Isamaa ettepanek hankida aastatel 2025–2028 laskemoona 1,6 mld euro eest: 540 OE (21.01.2025): EKRE fraktsioon poolt (8 poolt, 1 ei hääletanud, 2 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Suuremahuline laskemoonahange on rahastatud ja käib; kas maht vastab täpselt kaitseväe juhataja 2022. a soovile, ei ole allikatest kontrollitav. EKRE fraktsioon hääletas suurema laskemoonahanke ettepaneku poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Isamaa laskemoonaettepaneku 540 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-083",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609602059/eelnou-uutesse-hoonetesse-tuleb-0-75-ruutmeetrit-varjendipinda-inimese-kohta",
+    "https://www.err.ee/1609703319/korteriuhistud-peavad-oma-keldrid-varjumiseks-korda-tegema",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Fraktsiooni tasemel: 662 SE (24.09.2025): EKRE fraktsioon ei osalenud hääletusel (3 poolt, 4 ei hääletanud, 3 puudus), st fraktsioon tervikuna hääletusel ei osalenud.",
+   "pohjendus": "Lubaduse esimene osa (varjendinõue uutele suurehitistele) kehtib alates 1.07.2026; teine osa (varjumiskohad olemasolevates hoonetes) on seadusega kohustuslik 1.07.2028-ks ja alles täitmisel. EKRE kohalolnud saadikud (3) hääletasid seaduse poolt. EKRE fraktsioonist hääletas varjendinõude seaduse poolt 3 liiget, ülejäänud ei hääletanud või puudusid; kuna fraktsioon tervikuna ei osalenud, ei saa toetust erakonnale omistada. [Hääletusandmed 12.12.2026: 662 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-084",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734",
+    "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e"
+   ],
+   "staatus": "ELLUVIIMISEL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Valitsuse eelnõu 990 SE (kinnisasja omandamise kitsendamise seaduse muutmine) sissejuhatuse järgi olid senised kitsendused seotud üksnes 1999. a haldusjaotusel põhineva piirangualaga, kuigi julgeoleku seisukohalt olulisi asukohti on mujal Eestis palju; seadusega ajakohastatakse piiranguala määratlust ja laiendatakse kitsendusi ning luuakse alus keelata pikaajalise elamisloata Venemaa ja Valgevene kodanikel ja nende ettevõtetel kinnisvara omandamine kogu Eestis. Lõpphääletus 990 SE (09.12.2026): EKRE fraktsioon poolt (6 poolt, 3 ei hääletanud); kokku 71 poolt, 1 vastu. Seadus ei olnud 12.12.2026 seisuga veel jõustunud (vt ISA-041: rakendub 2027. a algusest).",
+   "pohjendus": "Riigikogu võttis 9.12.2026 vastu seaduse, mis laiendab välismaalaste kinnisvara omandamise piiranguid julgeoleku seisukohalt oluliste asukohtade ümbruses ja Venemaa ning Valgevene kodanike suhtes, kuid see ei ole veel jõustunud ega rakendunud; seetõttu ELLUVIIMISEL (staatus ühtlustatud ISA-041-ga). EKRE fraktsioon hääletas poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: 990 SE poolthääl; staatus KONTROLLIMATU → ELLUVIIMISEL, järjepidevus → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-085",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Fraktsiooni tasemel: 668 SE (02.06.2026): EKRE fraktsioon ei osalenud hääletusel (3 vastu, 3 ei hääletanud, 3 puudus).",
+   "pohjendus": "Varasem hinnang tugines väitele, et seadus on menetluses; tegelikult võeti kriisiolukorra ja riigikaitse seadus vastu 2.06.2026. See määrab püsiva kriisiülesandega asutuste ja KOV-ide kohustused; jõustumist ja rakendusaktide valmimist ei kontrollitud, seetõttu ELLUVIIMISEL. EKRE fraktsioon tervikuna lõpphääletusel ei osalenud (3 vastu, 3 ei hääletanud, 3 puudus), mistõttu järjepidevust ei saa selle lubaduse osas hinnata. [Hääletusandmed 12.12.2026: 668 SE fraktsiooni seisukoht \"ei osalenud\" (varasem väide vastuhäälest parandatud); roll OTSUSTUSPROTSESSIST KÕRVAL → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-092",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Fraktsiooni tasemel: 668 SE (02.06.2026): EKRE fraktsioon ei osalenud hääletusel (3 vastu, 3 ei hääletanud, 3 puudus).",
+   "pohjendus": "2026. a seadus näeb ette valitsuse kriisiplaani, mis ühendab tsiviil- ja riigikaitselise kriisiplaneerimise; plaani valmimist ei kontrollitud. EKRE oli opositsioonis; tema fraktsioon tervikuna lõpphääletusel ei osalenud (3 vastu, 3 ei hääletanud, 3 puudus), seega vastuseisu ei saa erakonnale omistada. [Hääletusandmed 12.12.2026: 668 SE fraktsiooni seisukoht \"ei osalenud\" (varasem väide vastuhäälest parandatud); roll OTSUSTUSPROTSESSIST KÕRVAL → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-097",
+   "allikate_urlid": [
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://online.le.ee/2023/02/28/rahandusministeerium-erakondade-pensionilubadused/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://api.riigikogu.ee/api/votings/cc2ceb4e-15ce-4a3c-a2e3-44f99f5c89ae"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "13. pensioni kehtestamise kohta tõendit ei leitud. 2027. a eelarve eelnõus on teistsugune meede: ühekordne 200-eurone toetus üksi elavatele pensionäridele, kelle netopension on alla 1039 euro. Rahandusministeerium hindas lubaduse kuluks umbes 80 mln eurot aastas. Keskerakonna ettepanek maksta pensionäridele igal aastal ühekordset 100-eurost pensionilisa: 678 OE (03.11.2025): EKRE fraktsioon poolt (7 poolt, 2 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Lubatud meedet ei ole kehtestatud; tähtaeg vaikimisi märts 2027. EKRE fraktsioon hääletas iga-aastase lisapensioni ettepaneku poolt; see oli lubatust erinev (kõigile pensionäridele, väiksem summa), kuid samasuunaline. [Hääletusandmed 12.12.2026: Keskerakonna pensionilisa ettepaneku 678 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-098",
+   "allikate_urlid": [
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://www.err.ee/1609506565/opositsioon-tegi-riigieelarve-eelnousse-kumneid-muudatusettepanekuid",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://api.riigikogu.ee/api/votings/ea28df34-e50c-4ecd-8904-99b67457de6f",
+    "https://api.riigikogu.ee/api/votings/8ea5be32-8a9e-4207-9dfe-5697f5cefdc7"
+   ],
+   "toendusmaterjal": "Projekt jätkub: 2027. a riigieelarve eelnõus on Rail Balticule 445 mln eurot, põhitrass peaks valmima 2028–2034. EKRE esitas 2025. a riigieelarve eelnõule (oktoober 2024) muudatusettepanekud lõpetada Rail Balticu rahastamine ja suunata raha (sh 197 mln eurot CO2-kvoodi tulu) teedesse; ettepanekud ei leidnud toetust. EKRE fraktsiooni ettepanekud loobuda Rail Balticu elluviimisest ja astuda välja projektiga seotud lepingutest: 650 OE (24.09.2025): EKRE fraktsioon poolt (8 poolt, 2 puudus); 806 OE (25.03.2026): EKRE fraktsioon poolt (9 poolt, 1 ei hääletanud); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Tulemust ei ole saavutatud ja projekt jätkub; EKRE tegutses lubadusega kooskõlas eelarve muudatusettepanekute kaudu. [Hääletusandmed 12.12.2026: lisatud oma ettepanekute 650 OE ja 806 OE lõpphääletused; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-100",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://www.err.ee/1610058202/valitsuserakonnad-toetavad-eestisse-tuumajaama-rajamist",
+    "https://www.err.ee/1609224978/reformierakond-ja-ekre-leidsid-tuumaenergia-pooldamises-uhisosa",
+    "https://api.riigikogu.ee/api/votings/309fb771-5283-4943-a0da-08956412f7ae"
+   ],
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "toendusmaterjal": "Riigikogu võttis 12.06.2024 vastu otsuse 'Tuumaenergia Eestis kasutuselevõtu toetamine' (41 poolt, 25 vastu, 2 erapooletut; esitasid 55 saadikut). 17.06.2026 võeti vastu tuumaenergia ja -ohutuse seadus 856 SE (63 poolt, 10 vastu; EKRE fraktsioonist 3 poolt, 4 puudus, 2 ei hääletanud). EKRE (R. Epler) kinnitas toetust tuumaenergiale jaanuaris 2024. Fraktsiooni tasemel: 431 OE (12.06.2024): EKRE fraktsioon ei osalenud hääletusel (1 poolt, 12 ei hääletanud, 3 puudus); 856 SE (17.06.2026): EKRE fraktsioon ei osalenud hääletusel (3 poolt, 2 ei hääletanud, 4 puudus).",
+   "pohjendus": "Ettevalmistused on alanud ja õigusraam on vastu võetud. EKRE avaldas toetust ja fraktsiooni kohalolnud liikmed (3) hääletasid 2026. a seaduse poolt. Mõlemal otsustaval lõpphääletusel EKRE fraktsioon tervikuna ei osalenud, seega toetajaks ei saa erakonda hääletuse põhjal pidada; kooskõla hinnang tugineb erakonna avalikult väljendatud toetusele. [Hääletusandmed 12.12.2026: 431 OE ja 856 SE fraktsiooni seisukoht \"ei osalenud\"; roll TOETAJA → PASSIIVNE OSALEJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-103",
+   "allikate_urlid": [
+    "https://www.err.ee/1609564324/elektri-borsihind-jai-loppenud-aastal-mone-euro-vorra-tunamullusele-alla",
+    "https://www.err.ee/1609897921/elektri-borsihind-oli-eestis-tanavu-madalam-kui-mullu",
+    "https://www.err.ee/1610191780/toost-valjas-jaamad-ja-kesk-euroopa-kallis-elekter-viisid-elektri-hinna-noolena-ules",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609967633/ekre-volikogu-keskendus-riigikogu-valimistele",
+    "https://api.riigikogu.ee/api/votings/d71ed063-9cde-46cd-abba-ae21e1fa99d9"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Nord Pooli Eesti hinnapiirkonna aastakeskmine börsihind oli 2022. a 192,82 €/MWh (19,28 s/kWh), 2023. a 90,79, 2024. a 87,27 ja 2025. a 80,39 €/MWh (8,04 s/kWh); 2026. a jaanuar–november ERR-i hinnangul umbes 85 €/MWh. CO2 kulu kaotamise ega kaevandamis- ja keskkonnatasude vähendamise otsust ei leitud. EKRE volikogu 14.03.2026 avaldus kordab nõuet kaotada CO2 kulu ja vähendada põlevkivielektri tasusid. EKRE fraktsiooni ettepanek taotleda koos Läti, Leedu ja Poolaga Euroopa Komisjonilt energiatootjate ajutist vabastamist CO2-kvootide ostukohustusest: 619 OE (14.05.2025): EKRE fraktsioon poolt (8 poolt, 2 ei hääletanud); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Selget tähtaega pole (vaikimisi märts 2027) ja siht (~3 s/kWh) pole saavutatud: 2025. a börsihinna keskmine oli 8,04 s/kWh. Hind on 2022. a tipust langenud (täitmisprotsent arvutatud 2022. a aastakeskmise suhtes), kuid see tuleneb turuolukorrast, mitte lubatud meetmetest (CO2 kulu kaotamine, tasude vähendamine), mida ei ole rakendatud. EKRE on kogu perioodi opositsioonis. EKRE algatas CO2 kulu elektrihinnast eemaldamise ettepaneku, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma CO2-kvootide ettepaneku 619 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-105",
+   "allikate_urlid": [
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks",
+    "https://www.err.ee/1609667360/ligi-toiduainete-kaibemaksu-langetamine-taidaks-kaupmeeste-taskuid",
+    "https://www.err.ee/1609883530/riigikogu-ei-toetanud-toiduainete-kaibemaksu-langetamist",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f",
+    "https://api.riigikogu.ee/api/votings/e6c941fd-14b3-4141-8224-b3cd34253849",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7",
+    "https://api.riigikogu.ee/api/votings/6349c58d-73df-4a98-8783-2c7569e6f37a",
+    "https://api.riigikogu.ee/api/votings/9fac53f9-02dd-4656-a5d5-b1f93e473195"
+   ],
+   "toendusmaterjal": "Käibemaksu üldmäär tõusis 22%-le 1.01.2024 (seadus 147 SE, vastu võetud 19.06.2023 usaldushääletusel, 59:35) ja 24%-le 1.07.2025; toidule kehtib üldmäär. EKRE fraktsiooni algatatud eelnõu toidu käibemaksu langetamiseks 5%-le langes Riigikogus menetlusest välja (arutelu 17.04.2025). Keskerakonna eelnõu (9%) ei leidnud toetust detsembris 2025: 19 poolt (sh EKRE saadikuid), koalitsioon ei hääletanud; osa EKRE saadikuid jättis hääletamata. Lõpphääletused: 147 SE (19.06.2023, usaldusküsimusega seotud): EKRE fraktsioon vastu (15 vastu, 2 puudus); 10 OE (12.09.2023, Keskerakonna ettepanek 5%): EKRE fraktsioon poolt (15 poolt, 1 ei hääletanud, 1 puudus); 272 OE (13.03.2024, EKRE ettepanek toit ja ravimid 5%): EKRE fraktsioon poolt (13 poolt, 1 ei hääletanud, 2 puudus); 492 OE (07.11.2024, Keskerakonna ettepanek 5%): EKRE fraktsioon poolt (7 poolt, 4 puudus); 783 OE (18.03.2026, Keskerakonna ettepanek 9%): EKRE fraktsioon poolt (8 poolt, 1 ei hääletanud, 1 puudus). Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Tulemus on liikunud vastupidises suunas (toidu käibemaks 20% → 24%). EKRE esitas lubadusele vastava eelnõu, mis lükati tagasi; EKRE eelnõu numbrit allikates ei olnud. [Hääletusandmed 12.12.2026: lisatud lõpphääletuste viited ja fraktsiooni seisukohad; hinnang ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-106",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1608884843/koige-kallimaks-valimislubaduseks-osutus-reformierakonna-tulumaksureform",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7",
+    "https://api.riigikogu.ee/api/votings/6191dd74-4ca4-47b8-a907-55ef070b60b9"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. EKRE fraktsiooni ettepanekud: toiduainete ja ravimite käibemaksu langetamine 5%-le 272 OE (13.03.2024): EKRE fraktsioon poolt (13 poolt, 1 ei hääletanud, 2 puudus); vähiravimite käibemaksumäära langetamine 277 OE (19.03.2024): EKRE fraktsioon poolt (13 poolt, 2 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "Ravimite käibemaks on endiselt 9%; langetamist ei ole tehtud. Vaikimisi tähtaeg (märts 2027) ei ole möödas. Sama tulemuse kohta on Keskerakonna lubadus (KESK-002) hinnatud samuti TÄHTAEG POLE SAABUNUD. EKRE algatas ravimite käibemaksu langetamise ettepanekud ja hääletas nende poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepanekud 272 OE ja 277 OE; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-107",
+   "allikate_urlid": [
+    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks",
+    "https://www.err.ee/1609151260/ekre-esitab-riigieelarvele-ja-sellega-seotud-seadustele-ligi-2700-parandust",
+    "https://www.err.ee/1608941960/helme-maksumuudatused-karistavad-vaesemat-elanikkonda",
+    "https://www.err.ee/1610189782/helme-oigete-valikutega-saame-viia-palgad-ja-pensionid-tousule",
+    "https://api.riigikogu.ee/api/votings/5bda7642-6242-40da-8f4e-e6f1d9d28e4a",
+    "https://api.riigikogu.ee/api/votings/1beff885-1597-46de-8277-4d15c4ee72d3",
+    "https://api.riigikogu.ee/api/votings/45b88b4e-8a01-48fd-bff9-5c2e692f2163"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Aktsiise ei ole langetatud; 1.07.2025 tõusis bensiiniaktsiis 5% (ERR). EKRE esitas 2024. a riigieelarvele ja maksueelnõudele ligi 2700 muudatusettepanekut ja oli vastu kõigile maksu- ja aktsiisitõusudele; M. Helme kordas aktsiiside langetamise nõuet 9.04.2023 ja 8.11.2026. Lõpphääletused: alkoholi-, tubaka- ja bensiiniaktsiisi tõusud 2025–2028 510 SE (11.12.2024): EKRE fraktsioon vastu (9 vastu, 2 puudus); 1.05.2026 kavandatud kütuse-, gaasi- ja elektriaktsiisi tõusude ärajätmine 857 SE (15.04.2026): EKRE fraktsioon poolt (7 poolt, 2 ei hääletanud, 1 puudus); EKRE ettepanek tagada bensiini ja diislikütuse hind kuni 1,40 eurot liitrilt 874 OE (21.05.2026): EKRE fraktsioon poolt (6 poolt, 3 ei hääletanud) (Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda).",
+   "pohjendus": "Tulemus on liikunud vastupidises suunas; EKRE tegutses tõusude vastu. Aktsiisimäärade täpset rida ja EKRE võimalikku langetamiseelnõu ei kontrollitud. EKRE fraktsioon hääletas kütuseaktsiisi tõstmise vastu ja aktsiisitõusu ärajätmise poolt, mis on lubadusega kooskõlas; roll on vastane. [Hääletusandmed 12.12.2026: 510 SE vastuhääl, 857 SE ja 874 OE poolthääl; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-109",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/f221f647-113d-4efd-9bac-a0f5a2e6d370"
+   ],
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Lubaduse täpset sisu ei õnnestunud algtekstist tuvastada. Taust: 12.12.2022 vastu võetud seaduse (722 SE) järgi läheb kogu üldharidus klasside kaupa eesti keelele alates 1.09.2024. EKRE fraktsiooni ettepanek muuta põhikooli- ja gümnaasiumiseadust nii, et Ukraina sõjapõgenike laste õppekeel Eestis oleks ukraina keel: 279 OE (03.04.2024): EKRE fraktsioon poolt (14 poolt, 1 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda.",
+   "pohjendus": "EKRE 2024. a ettepanek näitab lubaduse sisu: Ukraina põgenike lapsed õpiksid ukraina keeles, mitte eesti- või venekeelsetes koolides. Seda ei ole tehtud: Riigikogu lükkas ettepaneku tagasi ja kehtiva seaduse järgi läheb kogu üldharidus eesti keelele. Selget tähtaega pole, seega vaikimisi märtsini 2027 TÄHTAEG POLE SAABUNUD. EKRE tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepanek 279 OE täpsustas lubaduse sisu; staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, järjepidevus → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-113",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/990f6e62-e315-47dd-9016-b91ed572c311",
+    "https://api.riigikogu.ee/api/votings/4240d070-4853-439a-a9a7-5ce627d27c1e",
+    "https://api.riigikogu.ee/api/votings/a021e6b4-32ab-4fe8-8f22-c1b06687dcf7"
+   ],
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Isamaa ettepanekud sulgeda Eesti ja Venemaa ajutine kontrolljoon: 562 OE (20.03.2025): EKRE fraktsioon poolt (6 poolt, 1 ei hääletanud, 4 puudus); 722 OE (11.11.2025): EKRE fraktsioon poolt (9 poolt, 1 ei hääletanud); 1012 OE (18.11.2026): EKRE fraktsioon poolt (7 poolt, 1 ei hääletanud, 1 puudus); kõik lükati tagasi.",
+   "pohjendus": "Kontrollimata: idapiiri sulgemise ja riigipiiril kontrolli kehtestamise kohta otsuseid ei õnnestunud allikast kontrollida; idapiiri füüsiline väljaehitamine jätkub (80% maismaapiirist kaetud 8/2026). EKRE fraktsioon hääletas kõigi kolme piiri sulgemise ettepaneku poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Isamaa piirisulgemise ettepanekute poolthääled; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA (staatus ei muutunud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K01",
+   "allikate_urlid": [
+    "https://www.err.ee/1608621238/helme-tarbimismaksude-langetamine-on-tohusam-kui-toetuste-maksmine",
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks",
+    "https://www.err.ee/1609667360/ligi-toiduainete-kaibemaksu-langetamine-taidaks-kaupmeeste-taskuid",
+    "https://www.err.ee/1609151260/ekre-esitab-riigieelarvele-ja-sellega-seotud-seadustele-ligi-2700-parandust",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f",
+    "https://api.riigikogu.ee/api/votings/c2798a84-5a58-4abb-a203-42ecb5ae8682",
+    "https://api.riigikogu.ee/api/votings/5bda7642-6242-40da-8f4e-e6f1d9d28e4a",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d",
+    "https://api.riigikogu.ee/api/votings/1beff885-1597-46de-8277-4d15c4ee72d3",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7"
+   ],
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Käibemaksu üldmäär tõusis 22%-le (2024) ja 24%-le (1.07.2025); bensiiniaktsiis tõusis 1.07.2025. EKRE oli tõusude vastu (obstruktsioon ja muudatusettepanekud 2023) ning esitas toidu käibemaksu langetamise eelnõu (langes välja 2025). Lõpphääletused: 147 SE (19.06.2023, käibemaksutõus, usaldusküsimusega seotud): EKRE fraktsioon vastu (15 vastu, 2 puudus); 145 SE (19.06.2023, alkoholi- ja tubakaaktsiis): EKRE fraktsioon vastu (15 vastu, 2 puudus); 510 SE (11.12.2024, aktsiisitõusud 2025–2028): EKRE fraktsioon vastu (9 vastu, 2 puudus); 512 SE (11.12.2024, julgeolekumaks sh käibemaksutõus): EKRE fraktsioon vastu (9 vastu, 2 puudus); 857 SE (15.04.2026, aktsiisitõusude ärajätmine): EKRE fraktsioon poolt (7 poolt, 2 ei hääletanud, 1 puudus); EKRE enda ettepanek 272 OE (13.03.2024, toidu ja ravimite käibemaks 5%): EKRE fraktsioon poolt (13 poolt, 1 ei hääletanud, 2 puudus).",
+   "pohjendus": "Maksud on tõusnud, mitte langenud; EKRE tegevus opositsioonis oli lubadusega kooskõlas. EKRE fraktsioon hääletas kõigi tarbimismaksude tõusude vastu, aktsiisitõusude ärajätmise poolt ja algatas käibemaksu langetamise ettepaneku, seega on roll peamine algataja. [Hääletusandmed 12.12.2026: tarbimismaksude tõusude vastuhääled, aktsiisitõusu ärajätmise poolthääl ja oma käibemaksuettepanek; roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K06",
+   "allikate_urlid": [
+    "https://www.err.ee/1608943427/vana-kuld-enamik-parteijuhte-hoidus-err-i-valimisdebatis-maksutousudest-raakimast",
+    "https://www.err.ee/1608941960/helme-maksumuudatused-karistavad-vaesemat-elanikkonda",
+    "https://www.err.ee/1609252917/ekre-hakkas-riigikogus-muraga-automaksu-eelnou-arutelu-takistama",
+    "https://www.err.ee/1609151260/ekre-esitab-riigieelarvele-ja-sellega-seotud-seadustele-ligi-2700-parandust",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76",
+    "https://api.riigikogu.ee/api/votings/43bd3a6b-5f76-4cb9-b3f2-d84edb50e5ed",
+    "https://api.riigikogu.ee/api/votings/bf23e99b-4b0c-468d-aba1-8d4562ddc487"
+   ],
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Pärast valimisi (9.04.2023) teatas Helme, et eelarve tasakaalustamiseks ei tohi kehtestada uusi makse ega maksutõuse; EKRE tegi 2023–2024 obstruktsiooni maksutõusude ja automaksu vastu (sh 14.02.2024 automaksu esimese lugemise takistamine). Lõpphääletused: mootorsõidukimaksu seadus 364 UA (29.07.2024, uuesti arutamine): EKRE fraktsioon vastu (10 vastu, 1 puudus); Isamaa ettepanekud automaksust loobuda 46 OE (11.10.2023): EKRE fraktsioon poolt (10 poolt, 4 ei hääletanud, 3 puudus) ja 374 OE (02.04.2024): EKRE fraktsioon poolt (11 poolt, 5 puudus).",
+   "pohjendus": "Ebamäärane lubadus: seisukoht, mitte mõõdetav lubadus; EKRE hilisem tegevus (vastuseis maksutõusudele) on sellega kooskõlas. EKRE fraktsioon hääletas automaksu kehtestamise vastu ja automaksust loobumise ettepanekute poolt, mis on maksutõusude vastase kampaanialubadusega kooskõlas; lubaduse eelarvepoliitiline osa jääb mõõdetamatuks. [Hääletusandmed 12.12.2026: automaksu seaduse vastuhääl ja automaksust loobumise ettepanekute poolthääled; roll OTSUSTUSPROTSESSIST KÕRVAL → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "849 SE: tasu eestikeelses üheaastases magistriõppes",
+   "fakt": "Riigikogu võttis 17.06.2026 vastu kõrgharidusseaduse muudatuse, mis lubab õppetasu eestikeelsetel alla 120 EAP magistriõppekavadel; Keskerakonna fraktsioon hääletas poolt (4 poolt, 0 vastu), EKRE fraktsioon ei osalenud.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de",
+    "https://www.err.ee/1609423222/kolvart-tasuta-korgharidus-toi-vastupidise-efekti"
+   ],
+   "kirjed": [
+    "KESK-055",
+    "EKRE-040"
+   ]
+  },
+  {
+   "teema": "Taastuvenergia kiirendamise seadused 2024–2026",
+   "fakt": "Keskerakonna fraktsioon hääletas vastu viiele taastuvenergia rajamist kiirendanud seadusele (308, 359, 556, 541, 697 SE).",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/f993a690-f0f9-4e24-9fc3-3faa6cbd0803",
+    "https://api.riigikogu.ee/api/votings/edecf1a3-84cd-44bb-90c0-93f2c5d082e5",
+    "https://api.riigikogu.ee/api/votings/3068cb48-ce29-447d-bbbb-ccb3cc616ac1",
+    "https://api.riigikogu.ee/api/votings/a5e69a83-657e-49f5-9be9-1303573ea810",
+    "https://api.riigikogu.ee/api/votings/9709f981-ae0e-4a8b-9a7a-a89cca85b5b8"
+   ],
+   "kirjed": [
+    "KESK-081"
+   ]
+  },
+  {
+   "teema": "Fraktsioon ei osalenud otsustaval hääletusel",
+   "fakt": "662 SE, 785 SE, 652 SE, 854 SE, 935 SE (KESK) ning 662 SE, 668 SE, 431 OE, 856 SE (EKRE) – fraktsiooni enamus ei hääletanud; toetust ega vastuseisu ei järeldata. 642 SE (Ottawa) EKRE seisukoht jagunenud.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab",
+    "https://api.riigikogu.ee/api/votings/5d5dbd18-c15b-4f74-aa84-01b8dc14e390",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41",
+    "https://api.riigikogu.ee/api/votings/dd8dc995-d509-4e74-99dd-466fce16074a",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e",
+    "https://api.riigikogu.ee/api/votings/309fb771-5283-4943-a0da-08956412f7ae",
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a",
+    "https://api.riigikogu.ee/api/votings/09291215-4097-4550-8200-b83d1cf7c72a"
+   ],
+   "kirjed": [
+    "KESK-021",
+    "KESK-046",
+    "KESK-060",
+    "KESK-070",
+    "KESK-092",
+    "EKRE-056",
+    "EKRE-083",
+    "EKRE-085",
+    "EKRE-092",
+    "EKRE-100"
+   ]
+  }
+ ],
+ "markused": "Kolmas voor (BRIEF3), Keskerakond ja EKRE. Fraktsiooni seisukoht on võetud failist data/rk_loppaaletused.json (fraktsiooni liikmed hääletuse hetkel; erakonnast lahkunud ja fraktsioonituks jäänud saadikud, nt Ratas, Kiik, Aab, Grünthal, Ernits, Valge, Põlluaas, Frosch, Kunnas, Laneman, on rühmas 'Fraktsioonitud' ja neid erakonnale ei omistata). Seisukoht 'ei osalenud' või 'jagunenud' ei ole käsitletud toetuse ega vastuseisuna; neil juhtudel on varasemad hinnangud, mis tuginesid üksikute saadikute häältele, muudetud TÕENDAMATA-ks (KESK-046, KESK-060, KESK-092, EKRE-056, EKRE-083) või roll PASSIIVNE OSALEJA-ks. Andmeprobleem: väli vastu_voetud (poolt > vastu) on vale Riigikogu otsuse eelnõude (OE) puhul, mis vajavad koosseisu häälteenamust (51): kõik siin kasutatud opositsiooni OE-ettepanekud on API eelnõukaardi järgi TAGASI_LYKATUD, kuigi CSV näitab 'jah'. Andmestik sisaldab ainult lõpphääletusi; esimesel lugemisel tagasi lükatud seaduseelnõud (nt KESK 5 SE, 885 SE, 1016 SE, 669 SE; EKRE 453 SE; ühiseelnõu 872 SE) selles ei ole, neid on käsitletud varasemate voorude allikate põhjal. Opositsiooni OE-ettepanekud on loetud erakonna enda tegevuseks (oma ettepanek = PEAMINE ALGATAJA, teise erakonna ettepanek = TOETAJA). Põhjendused on võetud Riigikogu API stenogrammidest (api/steno/verbatims); stenogrammid.riigikogu.ee ei olnud kättesaadav. Uued vastuolud: KESK-055 (849 SE poolthääl, staatus VASTUPIDISELT TEGUTSETUD, ühtlustatud SDE-043-ga) ja KESK-081 (5 vastuhäält taastuvenergia kiirendamise seadustele). KESK-045 osaline kooskõla (519 SE vastu muul põhjusel). Veebiotsinguid kasutati 1 (Keskerakonna seisukoht tasulise kõrghariduse kohta). Lüngad: Keskerakonna 7-liikmeline fraktsioon ei osalenud 2025–2026 paljudel lõpphääletustel, mistõttu paljude KESK lubaduste järjepidevus jääb tõendamata; EKRE fraktsioon jättis 2024. a lõhenemise järel samuti paljud hääletused vahele. Riigi Teatajast jõustumist eraldi ei kontrollitud (849 SE ja 854 SE RT-andmed on varasemates kirjetes; 990 SE ei olnud veel jõustunud)."
+}

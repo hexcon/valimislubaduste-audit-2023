@@ -1,0 +1,1298 @@
+{
+ "cluster": "D_tervis_oigus",
+ "patches": [
+  {
+   "id": "KESK-032",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 40,
+   "sihtvaartus": 80,
+   "mootuhik": "eurot aastas (täiskasvanu hambaravihüvitis)",
+   "tegelik_vaartus": 60,
+   "taitmise_protsent": 50.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Täiskasvanu hambaravihüvitis tõsteti 2024. aastast 40 eurolt 60 eurole (ERR 14.12.2023, 23.03.2025); Tervisekassa andmeil (10.02.2026) on täiskasvanu hüvitis 60 € (omaosalus ≥50%) ja soodusrühmadel 105 € (omaosalus ≥12,5%). Otsuse tegi valitsus, kuhu Keskerakond ei kuulunud.",
+   "allikate_urlid": [
+    "https://www.tervisekassa.ee/inimesele/hambaravi/hambaravihuvitis",
+    "https://www.err.ee/1609195111/tervisekassa-loodab-et-huvitise-tous-kasvatab-hambaravil-kaijate-hulka",
+    "https://www.err.ee/1609641395/suurem-hambaravihuvitis-kasvatas-huvi-hambaarsti-kulastada"
+   ],
+   "pohjendus": "Hüvitis liikus lubatud suunas (40 → 60 €), kuid kahekordistamist (80 €) ei ole saavutatud ja omaosaluse vähendamist täiskasvanutele ei toimunud; tähtaeg on vaikimisi 2027. a märts. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-059",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 40,
+   "sihtvaartus": 80,
+   "mootuhik": "eurot aastas (täiskasvanu hambaravihüvitis)",
+   "tegelik_vaartus": 60,
+   "taitmise_protsent": 50.0,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "2023. a koalitsioonilepe nägi ette hambaravihüvitise tõstmise; SDE terviseminister Riina Sikkut kavandas ettepanekud valitsusele 2023. a augusti lõpus (ERR 11.08.2023). Täiskasvanu hüvitis tõusis 2024. aastast 40 eurolt 60 eurole (ERR 14.12.2023, 23.03.2025). Tervisekassa (10.02.2026): täiskasvanu hüvitis 60 €, soodusrühmad 105 €. Pensionäride proteesihüvitise muutust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.tervisekassa.ee/inimesele/hambaravi/hambaravihuvitis",
+    "https://www.err.ee/1609195111/tervisekassa-loodab-et-huvitise-tous-kasvatab-hambaravil-kaijate-hulka",
+    "https://www.err.ee/1609641395/suurem-hambaravihuvitis-kasvatas-huvi-hambaarsti-kulastada",
+    "https://www.err.ee/1609059536/koalitsioon-hakkab-kaaluma-hambaravihuvitise-tostmist",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "pohjendus": "SDE ministri ajal tõsteti täiskasvanu hüvitist 50% võrra, kuid kahekordistamist ei saavutatud; proteesihüvitise osa on kontrollimata. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-031",
+   "tegelik_vaartus": 105,
+   "sihtvaartus": 170,
+   "mootuhik": "eurot aastas (eakate hambaravihüvitis)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Tervisekassa andmeil (leht uuendatud 10.02.2026) on vanadus- ja töövõimetuspensionäride ning üle 63-aastaste hambaravihüvitis 105 € aastas (omaosalus vähemalt 12,5%). Täiskasvanute üldhüvitis tõusis 2024. aastast 40 → 60 € (ERR). Eakate hüvitise 2023. a algtaset ei õnnestunud allikast kinnitada, seega täitmise protsenti ei arvutata.",
+   "allikate_urlid": [
+    "https://www.tervisekassa.ee/inimesele/hambaravi/hambaravihuvitis",
+    "https://www.err.ee/1609641395/suurem-hambaravihuvitis-kasvatas-huvi-hambaarsti-kulastada"
+   ],
+   "pohjendus": "Eakate hüvitis (105 €) jääb lubatud 170 eurost madalamaks; tähtaeg vaikimisi 2027. a märts. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-031",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tasuta iga-aastast baashambaravi ei ole kehtestatud: Tervisekassa andmeil (10.02.2026) hüvitatakse täiskasvanule kuni 60 € aastas ja patsient tasub vähemalt 50% (soodusrühmadel 105 €, omaosalus vähemalt 12,5%). Üldhüvitis tõusis 2024. aastast 40 → 60 €.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.tervisekassa.ee/inimesele/hambaravi/hambaravihuvitis",
+    "https://www.err.ee/1609641395/suurem-hambaravihuvitis-kasvatas-huvi-hambaarsti-kulastada"
+   ],
+   "pohjendus": "Lubatud tulemust (tasuta baashambaravi) ei ole saavutatud; hüvitis on kasvanud, kuid omaosalus püsib. Tähtaeg vaikimisi 2027. a märts. EKRE oli kogu perioodi opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-035",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tervisekassa andmeil on eriarsti visiiditasu kuni 20 € (tõus 5 eurolt alates 1.04.2025, ERR 27.03.2025); üle 63-aastased, vanadus- ja töövõimetuspensionärid jt soodusrühmad maksavad kuni 5 €. Visiiditasust vabastust vanuse alusel ei ole.",
+   "allikate_urlid": [
+    "https://tervisekassa.ee/en/people/service-fees-and-out-pocket-costs",
+    "https://www.err.ee/1609646450/visiiditasu-tousu-korval-hakkab-kehtima-erinevate-soodustuste-ragastik"
+   ],
+   "pohjendus": "Üle 65-aastaseid ei ole visiiditasust vabastatud; nende tasu ülempiir püsis 5 euro juures, samal ajal kui üldine tasu tõusis. Tähtaeg vaikimisi 2027. a märts. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-098",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tervisekassa andmeil on eriarsti visiiditasu kuni 20 € (tõus 5 eurolt alates 1.04.2025, ERR 27.03.2025); üle 63-aastased, vanadus- ja töövõimetuspensionärid jt soodusrühmad maksavad kuni 5 €. Visiiditasust vabastust vanuse alusel ei ole.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://tervisekassa.ee/en/people/service-fees-and-out-pocket-costs",
+    "https://www.err.ee/1609646450/visiiditasu-tousu-korval-hakkab-kehtima-erinevate-soodustuste-ragastik"
+   ],
+   "pohjendus": "Üle 75-aastased ei ole eriarsti visiiditasust vabastatud; nende tasu ülempiir on 5 eurot. Tähtaeg vaikimisi 2027. a märts. Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-110",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "Vaenu õhutamise kriminaliseerimise eelnõu 232 SE (valitsus, 12.06.2023) läbis esimese lugemise ja võeti Riigikogu andmeil 20.04.2026 menetlusest tagasi. Detsembris 2025 saatis justiits- ja digiminister Liisa Pakosta (Eesti 200) kooskõlastusele uue, kitsama eelnõu (avalik õhutamine vihkamisele, diskrimineerimisele või vägivallale, kui see ohustab avalikku turvalisust; vaenumotiiv raskendavaks asjaoluks). 12.12.2026 seisuga ei ole uus eelnõu Riigikogu menetluses ja seadust ei ole vastu võetud. SDE oli eelnõu algatamise ajal koalitsioonis; koalitsioon ei jõudnud 2024. a sisulises kokkuleppes ühele meelele.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?title=vaenu&lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://www.err.ee/1609886821/riik-plaanib-kuriteoks-muuta-ainult-kogu-uhiskonda-ohustava-vaenukone",
+    "https://www.err.ee/1609428382/voimuliit-ei-suuda-leppida-kokku-avaliku-vaenamise-kriminaliseerimises"
+   ],
+   "pohjendus": "Lubatud seadust ei ole vastu võetud; lubadusel puudub selgesõnaline tähtaeg ja SDE ise ei ole sellest loobunud, seega kehtib vaikimisi tähtaeg 2027. a märts (staatus ühtlustatud teiste erakondade sama teema kirjetega).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-078",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "Vaenu õhutamise kriminaliseerimise eelnõu 232 SE (valitsus, 12.06.2023) läbis esimese lugemise ja võeti Riigikogu andmeil 20.04.2026 menetlusest tagasi. Detsembris 2025 saatis justiits- ja digiminister Liisa Pakosta (Eesti 200) kooskõlastusele uue, kitsama eelnõu (avalik õhutamine vihkamisele, diskrimineerimisele või vägivallale, kui see ohustab avalikku turvalisust; vaenumotiiv raskendavaks asjaoluks). 12.12.2026 seisuga ei ole uus eelnõu Riigikogu menetluses ja seadust ei ole vastu võetud. Eelnõu algatas 2023. a Reformierakonna justiitsministri ajal valitsus; tagasivõtmise ajal (04.2026) koosnes valitsus Reformierakonnast ja Eesti 200-st.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609886821/riik-plaanib-kuriteoks-muuta-ainult-kogu-uhiskonda-ohustava-vaenukone",
+    "https://www.err.ee/1609428382/voimuliit-ei-suuda-leppida-kokku-avaliku-vaenamise-kriminaliseerimises",
+    "https://www.err.ee/1609001507/valitsus-kiitis-heaks-vaenukone-eelnou",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "pohjendus": "Seadust ei ole vastu võetud; tähtaeg vaikimisi 2027. a märts. Reformierakond algatas eelnõu, kuid tema juhitud valitsus võttis selle 2026. a tagasi ning uut eelnõu ei ole Riigikogule esitatud, mistõttu järjepidevus on osaline.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-075",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "Vaenu õhutamise kriminaliseerimise eelnõu 232 SE (valitsus, 12.06.2023) läbis esimese lugemise ja võeti Riigikogu andmeil 20.04.2026 menetlusest tagasi. Detsembris 2025 saatis justiits- ja digiminister Liisa Pakosta (Eesti 200) kooskõlastusele uue, kitsama eelnõu (avalik õhutamine vihkamisele, diskrimineerimisele või vägivallale, kui see ohustab avalikku turvalisust; vaenumotiiv raskendavaks asjaoluks). 12.12.2026 seisuga ei ole uus eelnõu Riigikogu menetluses ja seadust ei ole vastu võetud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609886821/riik-plaanib-kuriteoks-muuta-ainult-kogu-uhiskonda-ohustava-vaenukone",
+    "https://www.err.ee/1609428382/voimuliit-ei-suuda-leppida-kokku-avaliku-vaenamise-kriminaliseerimises",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Eesti 200 minister valmistas ette lubadusega sarnase (vägivallale õhutamist hõlmava, kitsama) eelnõu, kuid see ei ole jõudnud Riigikogusse ega seaduseks; tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-003",
+   "toendusmaterjal": "Valitsuse vaenukõne eelnõu 232 SE läbis esimese lugemise 2023. a ja jäi seisma; ERR-i järgi esitasid EKRE, Isamaa ja Keskerakond sadu muudatusettepanekuid ning koalitsioon ei leppinud sisus kokku. Eelnõu võeti Riigikogu andmeil 20.04.2026 menetlusest tagasi. Detsembris 2025 kooskõlastusele saadetud uus, kitsam eelnõu ei ole 12.12.2026 seisuga Riigikogu menetluses.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609428382/voimuliit-ei-suuda-leppida-kokku-avaliku-vaenamise-kriminaliseerimises",
+    "https://www.err.ee/1609886821/riik-plaanib-kuriteoks-muuta-ainult-kogu-uhiskonda-ohustava-vaenukone",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Vihakõne mõistet ei ole seni laiendatud (eelnõu võeti tagasi), kuid lubadus on vastuseisu kohta kogu ametiajal, seega jääb lõplik hinnang 2027. a märtsi. EKRE vastuseis eelnõule on dokumenteeritud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-069",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Euroopa Parlamendi valimise seaduse muudatus 414 SE (algatatud 21.03.2024, 45 Riigikogu liiget) võeti vastu 14.10.2026 (59 poolt, 28 vastu) ja avaldati RT-s 28.10.2026: EP valimistel langeb valimisiga 16-le ja kandideerimisiga 21-lt 18-le, esmakordselt 2029. a valimistel. ERR-i järgi hääletasid Keskerakond, Isamaa ja EKRE vastu. Riigikogu valimiste kandideerimisiga (21) ei ole muudetud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610166196/riigikogu-toetas-valimisea-langetamist-euroopa-parlamendi-valimistel",
+    "https://api.riigikogu.ee/api/volumes/drafts/b9fab890-fa21-4a69-9039-171a0015bc84?lang=et"
+   ],
+   "pohjendus": "Pool lubadusest (EP kandideerimisiga 18) on seadusega täidetud, Riigikogu osa mitte. Keskerakonna fraktsioon hääletas EP kandideerimisiga langetava eelnõu vastu; eelnõu langetas ka valimisea 16-le, mistõttu vastuhääle põhjus võib olla eelnõu teine osa (seda ei kontrollitud).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-063",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Euroopa Parlamendi valimise seaduse muudatus 414 SE võeti vastu 14.10.2026 (59 poolt, 28 vastu; poolt Reformierakond, Eesti 200 ja SDE): EP valimistel saavad hääletada 16-aastased alates 2029. a valimistest. Riigikogu valimistel on valimisiga endiselt 18 (põhiseaduse muutmist ei toimunud); 2027. a Riigikogu valimised toimuvad kehtiva korra alusel.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610166196/riigikogu-toetas-valimisea-langetamist-euroopa-parlamendi-valimistel",
+    "https://api.riigikogu.ee/api/volumes/drafts/b9fab890-fa21-4a69-9039-171a0015bc84?lang=et",
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Valimisõigus alates 16. eluaastast laienes kohalikelt valimistelt ka EP valimistele, kuid mitte Riigikogu valimistele; Eesti 200 hääletas laiendamise poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-061",
+   "staatus": "ELLUVIIMISEL",
+   "toendusmaterjal": "Riigikogu kiitis 7.05.2024 heaks seaduse (344 SE), mis lubab hääletada ka nutiseadmes; rakendamise otsustab valimiskomisjon. 2025. a kohalikel valimistel seda ei kasutatud. Vabariigi Valimiskomisjon otsustas lubada nutiseadmes hääletamise 2027. a Riigikogu valimistel, kuid Riigikohus tühistas otsuse 27.11.2026 (rakenduste levitamine Google Play ja Apple App Store kaudu ei võimalda piisavat järelevalvet); 2027. a valimistel saab e-hääletada vaid arvutis.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609334940/riigikogu-kiitis-heaks-e-haaletamise-regulatsiooni-muutva-seaduse",
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://www.err.ee/1609720656/sugisestel-valimistel-nutitelefoniga-haaletada-ei-saa",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Õiguslik alus on olemas, kuid tulemust (nutiseadmega hääletamine) ei ole ühelgi valimisel saavutatud ning Riigikohtu otsuse järel ei saavutata seda ka 2027. a märtsi valimistel; seepärast ei saa staatus olla osaliselt täidetud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-004",
+   "toendusmaterjal": "Sõltumatut e-valimiste auditit, mille alusel otsustataks e-hääletamise jätkamine, ei ole tellitud. E-hääletuse riske hindas 2024. a Teaduste Akadeemia küberturbe komisjon koostöös valimisi korraldavate asutustega (31 ohust ühtki ei hinnatud kõrgeks); TalTechi teadlased analüüsisid auditeerimist 2025. a; OSCE ekspertkomisjon külastas Eestit 2025. a veebruaris. EKRE vaidlustas 2023. a e-hääletuse tulemuse Riigikohtus (kaebused jäeti rahuldamata) ja EKRE saadikud olid 2026. a valimisvaatlejate kaebeõiguse eelnõu 904 SE algatajate seas (tagasi lükatud 14.10.2026).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609169353/valitsus-loobus-soovist-e-haaletamisel-ise-reegleid-sattida",
+    "https://www.err.ee/1608931658/riigikohus-lukkas-koik-valimiskaebused-tagasi",
+    "https://www.err.ee/1609475912/teaduste-akadeemia-komisjon-vaga-korged-riskid-e-valimistel-puuduvad",
+    "https://www.err.ee/1609596575/ria-hinnangul-on-e-haaletussusteem-turvaline-ja-labipaistev",
+    "https://api.riigikogu.ee/api/volumes/drafts/3681dc0f-7868-4216-a3f7-c69183ecb122?lang=et",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud sõltumatut auditit ja sellel põhinevat otsust ei ole; tehtud riskihinnangud ei vasta lubaduse sisule. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-005",
+   "toendusmaterjal": "Põhiseaduse muutmise eelnõu 872 SE (presidendi otsevalimine) algatati 7.04.2026 Keskerakonna ja EKRE fraktsiooni ning fraktsioonitute saadikute poolt; Riigikogu lükkas eelnõu tagasi 14.10.2026. Põhiseadust ei ole muudetud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e873e38c-bcbf-447e-b9b8-28342d22eccb?lang=et",
+    "https://www.err.ee/1609988427/keskerakond-ja-ekre-taotlevad-presidendi-otsevalimisi",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Otsevalimist ei ole seadustatud; EKRE kaasalgatas vastava eelnõu, mis lükati tagasi. Tähtaeg vaikimisi 2027. a märts.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-065",
+   "toendusmaterjal": "Vabariigi Presidendi valimise seaduse muudatus 684 SE (algatasid 37 Riigikogu liiget, sh Riigikogu esimees Lauri Hussar; vastu võetud 25.02.2026, RT 13.03.2026) muutis kandidaatide ülesseadmise aegu ja kandidaatide tutvustamist, kuid mitte valimiskogu häälteenamuse nõuet. Põhiseaduse muutmise eelnõu 872 SE (otsevalimine) lükati tagasi 14.10.2026.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/09a05211-fed0-4e95-bdb3-15b9a406ce64?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e873e38c-bcbf-447e-b9b8-28342d22eccb?lang=et",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Valimiskogus lihthäälteenamusega valimist ei ole kehtestatud; 2026. a presidendi valimise seaduse muudatus seda ei puudutanud. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-123",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Erakonnaseaduse ja krediidiasutuste seaduse muutmise seaduse eelnõu 585 SE algatas valitsus 25.02.2025 (SDE oli siis koalitsioonis kuni 11.03.2025); Riigikogu võttis selle vastu 6.05.2026, välja kuulutatud 20.05.2026, RT 27.05.2026. Seadus annab ERJK-le õiguse nõuda dokumente ja selgitusi erakondadelt, kandidaatidelt, seotud organisatsioonidelt ja kolmandatelt isikutelt, täpsustab keelatud annetuse mõistet ja laiendab seotud organisatsiooni mõistet. Opositsioonis algatas SDE fraktsioon 11.12.2025 eelnõu 777 SE (ERJK iga-aastane aruanne Riigikogule; esimene lugemine lõpetatud 11.02.2026). SDE fraktsiooni lõpphääletuse häält ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/bfb79854-be0c-4491-9f3f-ab5efb60b4ac?lang=et",
+    "https://www.err.ee/1610029399/president-kuulutas-valja-erjk-volitusi-laiendava-seaduse",
+    "https://www.err.ee/1610015977/uue-seadusega-kolmandate-riikide-kodanikud-enam-poliitannetusi-teha-ei-saa",
+    "https://api.riigikogu.ee/api/volumes/drafts/6d7fe13a-4244-4189-afa1-ca45cf6e2a2c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?title=erakonnaseadus&lang=et"
+   ],
+   "pohjendus": "ERJK volitusi laiendati seadusega, mille algatas valitsus SDE osalusel; SDE tegevus opositsioonis on lubadusega kooskõlas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-124",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2026. a mais välja kuulutatud erakonnaseaduse muudatus (585 SE) laiendas ERJK volitusi ja keelas annetused kolmandate riikide kodanikelt, kuid ERR-i ja eelnõu kokkuvõtte järgi ei kehtestanud ühe annetaja aastast ülempiiri. Menetluses on eelnõu 752 SE „oligarhia mõjuvõimu vähendamiseks poliitikas“ (algatatud 5.11.2025, esimene lugemine lõpetatud 26.02.2026); selle algatajat ja sisu ei õnnestunud avada.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029399/president-kuulutas-valja-erjk-volitusi-laiendava-seaduse",
+    "https://api.riigikogu.ee/api/volumes/drafts/bfb79854-be0c-4491-9f3f-ab5efb60b4ac?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?title=erakonnaseadus&lang=et"
+   ],
+   "pohjendus": "Annetuste ülempiiri ei ole kehtestatud; lubadusel puudub tähtaeg, seega vaikimisi 2027. a märts. SDE tegevust selles küsimuses ei õnnestunud tõendada.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-068",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 5.2392,
+   "sihtvaartus": 4.0392,
+   "mootuhik": "mln eurot aastas (erakondade riigieelarveline toetus)",
+   "tegelik_vaartus": 4.671,
+   "taitmise_protsent": 47.3,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "2023. a erakondade riigitoetus oli 5 239 200 eurot (ERR 13.12.2022). ERR 5.09.2024: valitsus kavandas kärpida erakondade riigitoetust 10% ehk 519 000 euro võrra ligikaudu 4,671 miljonile eurole järgmiseks aastaks; kärbet toetasid avalikult ka Eesti 200 haridusminister Kristina Kallas ja SDE regionaalminister Piret Hartman. Eelarvesse jõudnud lõplikku summat ning 2026.–2027. a taset ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608818239/erakonnad-saavad-tuleval-aasta-riigilt-toetust-5-2-miljonit-eurot",
+    "https://www.err.ee/1609444586/valitsus-karbib-ka-erakondade-riigipoolset-rahastamist",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Toetust vähendati valitsuse kava järgi umbes 0,57 mln euro võrra (2023. a tasemega võrreldes), mis on alla poole lubatud 1,2 mln eurost; tähtaeg vaikimisi 2027. a märts. Täitmise protsent põhineb kavandatud, mitte kontrollitud lõplikul summal.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-070",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga"
+   ],
+   "pohjendus": "Kohtute haldamise üleviimine ministeeriumist kohtusüsteemi on seadusena vastu võetud, kuid uus korraldus käivitub alles 1.01.2027; kohtuhaldusteenistuse sõltumatuse määra ei õnnestunud allikast kinnitada. Keskerakond oli opositsioonis; tema häält ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-057",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest"
+   ],
+   "pohjendus": "Vastu võetud seadus koondab kohtute tugiülesanded kohtuhaldusteenistusse ja lihtsustab menetlusreegleid, mis vastab lubaduse suunale; korraldus käivitub 2027. a, mõju kohtunike koormusele pole veel mõõdetav. Isamaa hääletust ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-077",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida. Menetlusaja eesmärki (umbes 100 päeva) seaduse kokkuvõte ega ERR ei nimeta.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et"
+   ],
+   "pohjendus": "Kohtumenetluse kiirendamise seadus on vastu võetud ja käivitub 2027. a, kuid kohtute koondamisest (maakohtute ühendamine) loobus valitsus 2026. a jaanuaris ning ~100-päevase menetlusaja saavutamist ei ole tõendatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-037",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikontrolli (ERR 5.11.2026) andmeil ületas 2026. a märtsis ambulatoorse eriarstiabi mediaanootamine paljudel erialadel 42-päevast maksimumi; üle 10 500 esmase visiidi broneeringu oli oodanud üle 60 päeva, neist üle kolmandiku üle 90 päeva. Tervisekassa 2025. a eelarve kasvas 5,8%, kuid ERR-i (24.12.2024) järgi pidid järjekorrad pikenema; Tervisekassa 2026. a puudujääk on alla 90 mln € ja tasakaalu loodetakse 2030. aastaks; tervishoiutöötajate palgakomponendi tõus lükati 2028. aastasse.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608889175/analuus-tervishoiulubadused-ehk-kes-palju-lubab-see-midagi-ikka-jouab",
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda",
+    "https://www.err.ee/1609559992/tervisekassa-eelarve-kasvab-kuid-ravijarjekorrad-pikenevad"
+   ],
+   "pohjendus": "Ravijärjekorrad ei ole lühenenud, vaid Riigikontrolli andmeil ületavad paljudel erialadel lubatud maksimumi; tervishoiu lisarahastus järjekordade lühendamiseks ei ole tulemust andnud. Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-033",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikontrolli (ERR 5.11.2026) andmeil ületas 2026. a märtsis ambulatoorse eriarstiabi mediaanootamine paljudel erialadel 42-päevast maksimumi; üle 10 500 esmase visiidi broneeringu oli oodanud üle 60 päeva, neist üle kolmandiku üle 90 päeva. Tervisekassa 2025. a eelarve kasvas 5,8%, kuid ERR-i (24.12.2024) järgi pidid järjekorrad pikenema; Tervisekassa 2026. a puudujääk on alla 90 mln € ja tasakaalu loodetakse 2030. aastaks; tervishoiutöötajate palgakomponendi tõus lükati 2028. aastasse.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi",
+    "https://www.err.ee/1609559992/tervisekassa-eelarve-kasvab-kuid-ravijarjekorrad-pikenevad"
+   ],
+   "pohjendus": "Lühikesi ravijärjekordi ei ole saavutatud: Riigikontrolli andmeil ületab ootamine paljudel erialadel 42-päevast maksimumi. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-062",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Terviseminister Riina Sikkut (SDE, 2023–2025) pakkus lisaraha allikana laste ravikulude katmist riigieelarvest; otsust ei järgnenud ja 2026. a loobus ka sotsiaalminister Joller sellest ettepanekust. Opositsioonis nõudis SDE 2027. a eelarves 40 mln € Tervisekassa reservidest ravikulude katteks (ei toetatud). Riigikontrolli (ERR 5.11.2026) andmeil ületas 2026. a märtsis ambulatoorse eriarstiabi mediaanootamine paljudel erialadel 42-päevast maksimumi; üle 10 500 esmase visiidi broneeringu oli oodanud üle 60 päeva, neist üle kolmandiku üle 90 päeva. Tervisekassa 2025. a eelarve kasvas 5,8%, kuid ERR-i (24.12.2024) järgi pidid järjekorrad pikenema; Tervisekassa 2026. a puudujääk on alla 90 mln € ja tasakaalu loodetakse 2030. aastaks; tervishoiutöötajate palgakomponendi tõus lükati 2028. aastasse. Riigikontrolli hinnangul on pikaajalise rahastuse küsimus lahendamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609435714/sikkut-jaab-tervishoiu-lisaraha-otsingutes-laste-ravikulude-riigi-kanda-jatmise-juurde",
+    "https://err.ee/1610218960/sotsiaaldemokraadid-haaletavad-riigieelarvele-vastu",
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi",
+    "https://www.err.ee/1610103439/joller-jatab-tervisekassa-rahamure-lahendamise-jargmisele-valitsusele",
+    "https://www.err.ee/1609559992/tervisekassa-eelarve-kasvab-kuid-ravijarjekorrad-pikenevad"
+   ],
+   "pohjendus": "Rahastamissüsteemi ei ole uuendatud ja järjekorrad on pikenenud; SDE minister tegi lubadusega kooskõlas ettepanekuid, mis ei leidnud valitsuses toetust. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-101",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 6.08.2026: riik maksab alates 2018. aastast Tervisekassale mittetöötavate pensionäride eest kindlat summat; sotsiaalminister Joller pakkus 2026. a kevadel sama põhimõtte laiendamist lastele (51 mln € 2029, 109 mln € 2032), kuid loobus ettepanekust ja jättis otsuse järgmisele valitsusele. Riigieelarve eraldiste suurendamise otsust 2023–2026 ei leitud; Tervisekassa on puudujäägis (ligi 90–105 mln € aastas).",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1610103439/joller-jatab-tervisekassa-rahamure-lahendamise-jargmisele-valitsusele",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda",
+    "https://www.err.ee/1609913290/tervisekassa-puudujaak-on-tanavu-105-miljonit-eurot"
+   ],
+   "pohjendus": "Kindlustatutega võrdsustatud isikute eest tehtavate riigieelarve eraldiste suurendamist ei ole otsustatud; vastav ettepanek jäeti 2026. a kõrvale. Tähtaeg vaikimisi 2027. a märts; Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-034",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Aprillis 2025 oli ravikindlustuseta umbes 6% elanikest (ligikaudu 84 000 inimest); sotsiaalministeerium kavandas vaid vabatahtliku kindlustuse lihtsustamist. 2026. a juulis kirjeldati endiselt, et märkimisväärne osa elanikest on kindlustuseta. Universaalset ravikindlustust ei ole kehtestatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609673726/ministeerium-plaanib-vabatahtliku-ravikindlustuse-kattesaadavamaks-teha",
+    "https://www.err.ee/1610084812/ossinovski-universaalne-ravikindlustus-ei-lahenda-tervishoiu-rahamuresid"
+   ],
+   "pohjendus": "Ravikindlustust ei ole laiendatud kõigile elanikele (staatus ühtlustatud SDE sama lubaduse kirjega). Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-041",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsus otsustas 2024. a jaanuaris koos mootorsõidukimaksuga tõsta puudetoetusi (sotsiaalkaitseminister S. Riisalo, Reformierakond): sügava puudega lapse toetus 242 → 270 €, raske puudega lapse toetus 161 → 180 € kuus (+12%); tööealise sügava puudega inimese toetus kuni 100 € (varem 43–53 €) ja raske puudega kuni 49–50 € neile, kellel on suurem liikumisvajadus; kehtivad alates 1.06.2025. Sotsiaalkindlustusameti andmeil (6.04.2026) on pensioniealise puudetoetus 41 € (sügav), 27 € (raske) ja 13 € (keskmine) kuus. Puuetega inimeste sotsiaaltoetuste seaduse muudatusega (561 SE, RT 12.06.2025) tõsteti puudega lapse vanusepiir 16-lt 18-le. Valitsuse eelnõu 1090 SE (Euroopa puudekaart, esimene lugemine 9.12.2026) toetuste määrasid ei muuda.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609225575/puudega-inimesed-saavad-automaksus-erisused-valitsus-tostab-ka-toetusi",
+    "https://www.err.ee/1609414291/toetuse-saajad-peavad-erivajadustega-inimeste-toetuste-kasvu-liiga-vaikeseks",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://api.riigikogu.ee/api/volumes/drafts/01dfeaec-e6cb-41a8-a6da-3c0066da1a19?lang=et"
+   ],
+   "pohjendus": "Puudetoetusi on tõstetud valikuliselt (lastel 12%, osal tööealistest kuni 130%), kuid määrasid ei ole üldiselt kahekordistatud; pensioniealiste toetus on endiselt 13–41 €. Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-105",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsus otsustas 2024. a jaanuaris koos mootorsõidukimaksuga tõsta puudetoetusi (sotsiaalkaitseminister S. Riisalo, Reformierakond): sügava puudega lapse toetus 242 → 270 €, raske puudega lapse toetus 161 → 180 € kuus (+12%); tööealise sügava puudega inimese toetus kuni 100 € (varem 43–53 €) ja raske puudega kuni 49–50 € neile, kellel on suurem liikumisvajadus; kehtivad alates 1.06.2025. Sotsiaalkindlustusameti andmeil (6.04.2026) on pensioniealise puudetoetus 41 € (sügav), 27 € (raske) ja 13 € (keskmine) kuus. Puuetega inimeste sotsiaaltoetuste seaduse muudatusega (561 SE, RT 12.06.2025) tõsteti puudega lapse vanusepiir 16-lt 18-le. Valitsuse eelnõu 1090 SE (Euroopa puudekaart, esimene lugemine 9.12.2026) toetuste määrasid ei muuda.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609225575/puudega-inimesed-saavad-automaksus-erisused-valitsus-tostab-ka-toetusi",
+    "https://www.err.ee/1609414291/toetuse-saajad-peavad-erivajadustega-inimeste-toetuste-kasvu-liiga-vaikeseks",
+    "https://api.riigikogu.ee/api/volumes/drafts/3807a6b2-d933-44d6-b38d-334d8d378d69?lang=et"
+   ],
+   "pohjendus": "Puudega laste toetusi on ajakohastatud (12% tõus alates 1.06.2025, puudega lapse vanusepiir 18 aastat), kuid tugiteenuste korralduse muutmist ei õnnestunud kontrollida. Isamaa oli opositsioonis; tema rolli otsustes ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-068",
+   "toendusmaterjal": "Valitsus otsustas 2024. a jaanuaris koos mootorsõidukimaksuga tõsta puudetoetusi (sotsiaalkaitseminister S. Riisalo, Reformierakond): sügava puudega lapse toetus 242 → 270 €, raske puudega lapse toetus 161 → 180 € kuus (+12%); tööealise sügava puudega inimese toetus kuni 100 € (varem 43–53 €) ja raske puudega kuni 49–50 € neile, kellel on suurem liikumisvajadus; kehtivad alates 1.06.2025. Sotsiaalkindlustusameti andmeil (6.04.2026) on pensioniealise puudetoetus 41 € (sügav), 27 € (raske) ja 13 € (keskmine) kuus. Puuetega inimeste sotsiaaltoetuste seaduse muudatusega (561 SE, RT 12.06.2025) tõsteti puudega lapse vanusepiir 16-lt 18-le. Valitsuse eelnõu 1090 SE (Euroopa puudekaart, esimene lugemine 9.12.2026) toetuste määrasid ei muuda. 2024. a jaanuaris tehtud tõstmisotsus (valitsuses ka SDE) ei puudutanud pensioniealiste puudetoetust.",
+   "allikate_urlid": [
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://www.err.ee/1609225575/puudega-inimesed-saavad-automaksus-erisused-valitsus-tostab-ka-toetusi",
+    "https://www.err.ee/1609414291/toetuse-saajad-peavad-erivajadustega-inimeste-toetuste-kasvu-liiga-vaikeseks",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "pohjendus": "Pensioniealiste puudetoetust ei ole kolmekordistatud (13–41 € kuus); toetuste tõus 2025. a puudutas lapsi ja tööealisi. Tähtaeg vaikimisi 2027. a märts. SDE rolli pensioniealiste toetuse küsimuses ei tuvastatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-072",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Valitsus (justiitsminister K. Laanet; koalitsioonis Reformierakond, Eesti 200, SDE) kiitis vilepuhujate kaitse eelnõu heaks 2023. a augustis. Riigikogu andmeil kehtib „Tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seadus“, mida täiendati 2025. a eelnõuga 584 SE (algatatud 25.02.2025, avaldatud RT-s 19.05.2025). Seadus kaitseb ELi õiguse rikkumistest teavitajaid; algse seaduse täpset vastuvõtmise kuupäeva ega Eesti 200 hääli ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609075610/valitsus-laks-vilepuhuja-kaitse-eelnouga-uuele-katsele",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Töökohal rikkumistest teavitajate kaitseks võeti valitsusperioodil vastu eraldi seadus (pärast valimisi heaks kiidetud valitsuse eelnõu); Eesti 200 oli seda algatanud valitsuses. Kaitse ulatus piirdub ELi õiguse rikkumistega.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-071",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "ERR 7.02.2024: Eesti 200 Riigikogu liige Liisa-Ly Pakosta palus 2023. a oktoobris Riigikogu juhatusel ja korruptsioonivastasel erikomisjonil luua platvorm Riigikogu liikmete lobikohtumiste registreerimiseks ja avalikustamiseks; juhatus (16.01.2024) jättis küsimuse komisjoni lahendada ja nõudis fraktsioonide konsensust. ERR 5.11.2024: korruptsioonivastane erikomisjon alustas 2014. a Riigikogu liikme hea tava uuendamist (sh lobikohtumised, mida fraktsioonid ja liikmed ise registreeriksid); avalikku registrit ei kavandatud. Hilisemat vastuvõtmist ei õnnestunud leida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609511794/riigikogu-liikme-hea-tava-uuenduskuuri-fookuses-on-kuluhuvitised-ja-lobistid",
+    "https://www.err.ee/1609245831/pakosta-soovib-avalikustada-riigikogu-liikmete-kohtumised-lobistidega",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Riigikogu liikme hea tava uuendamine koos lobikohtumiste reeglitega algas 2024. a novembris; vastuvõtmist ei leitud. Eesti 200 saadik tõstatas teema 2023. a. Hinnang on madala usaldusväärsusega, sest 2025.–2026. a seisu ei õnnestunud kontrollida.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-126",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 7.02.2024: Eesti 200 Riigikogu liige Liisa-Ly Pakosta palus 2023. a oktoobris Riigikogu juhatusel ja korruptsioonivastasel erikomisjonil luua platvorm Riigikogu liikmete lobikohtumiste registreerimiseks ja avalikustamiseks; juhatus (16.01.2024) jättis küsimuse komisjoni lahendada ja nõudis fraktsioonide konsensust. ERR 5.11.2024: korruptsioonivastane erikomisjon alustas 2014. a Riigikogu liikme hea tava uuendamist (sh lobikohtumised, mida fraktsioonid ja liikmed ise registreeriksid); avalikku registrit ei kavandatud. Hilisemat vastuvõtmist ei õnnestunud leida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609245831/pakosta-soovib-avalikustada-riigikogu-liikmete-kohtumised-lobistidega",
+    "https://www.err.ee/1609511794/riigikogu-liikme-hea-tava-uuenduskuuri-fookuses-on-kuluhuvitised-ja-lobistid"
+   ],
+   "pohjendus": "Avalikku Riigikogu liikmete lobikohtumiste registrit ei ole loodud (2024. a lõpu seisuga kavandati vaid fraktsioonide endi registreerimist); hilisemat otsust ei leitud. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-075",
+   "toendusmaterjal": "2023. a lõpus uuris Riigikogu komisjon fraktsioonide seisukohti lobistide registri kohta. ERR 7.02.2024: Eesti 200 Riigikogu liige Liisa-Ly Pakosta palus 2023. a oktoobris Riigikogu juhatusel ja korruptsioonivastasel erikomisjonil luua platvorm Riigikogu liikmete lobikohtumiste registreerimiseks ja avalikustamiseks; juhatus (16.01.2024) jättis küsimuse komisjoni lahendada ja nõudis fraktsioonide konsensust. ERR 5.11.2024: korruptsioonivastane erikomisjon alustas 2014. a Riigikogu liikme hea tava uuendamist (sh lobikohtumised, mida fraktsioonid ja liikmed ise registreeriksid); avalikku registrit ei kavandatud. Hilisemat vastuvõtmist ei õnnestunud leida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609156783/komisjon-uurib-riigikogu-fraktsioonidelt-lobistide-registri-kohta",
+    "https://www.err.ee/1609245831/pakosta-soovib-avalikustada-riigikogu-liikmete-kohtumised-lobistidega",
+    "https://www.err.ee/1609511794/riigikogu-liikme-hea-tava-uuenduskuuri-fookuses-on-kuluhuvitised-ja-lobistid"
+   ],
+   "pohjendus": "Lobistide registrit ega avalikku andmebaasi ei ole loodud (viimane leitud teave 11.2024). Tähtaeg vaikimisi 2027. a märts; Reformierakonna tegevust registri loomiseks ei tuvastatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-006",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu XV koosseisu seaduseelnõude loetelus (kontrollitud 12.12.2026) ei ole ühtegi vastu võetud eelnõu, mis seadustaks siduva rahvaalgatuse või kodanike algatatud rahvahääletuse; põhiseaduse muudatustest võeti vastu vaid kohalike valimiste hääleõigust puudutav 536 SE (2025). Riigikogu liikmete Jaak Valge ja Leo Kunnase eelnõu 757 SE, mis oleks nõudnud vähemalt 50 000 allkirjaga kollektiivse pöördumise korral olulise tähtsusega riikliku küsimuse arutelu, lükati tagasi 18.02.2026. Kehtiv kollektiivse pöördumise kord ei anna õigust algatada siduvat eelnõu.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f95162c-690e-4c63-b1c4-fdcfd0274e69?lang=et"
+   ],
+   "pohjendus": "Siduvat rahvaalgatust ega kodanike algatatud rahvahääletust ei ole seadustatud. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis. EKRE fraktsiooni enda eelnõu sel teemal XV koosseisus ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-068",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Riigikogu XV koosseisu seaduseelnõude loetelus (kontrollitud 12.12.2026) ei ole ühtegi vastu võetud eelnõu, mis seadustaks siduva rahvaalgatuse või kodanike algatatud rahvahääletuse; põhiseaduse muudatustest võeti vastu vaid kohalike valimiste hääleõigust puudutav 536 SE (2025). Riigikogu liikmete Jaak Valge ja Leo Kunnase eelnõu 757 SE, mis oleks nõudnud vähemalt 50 000 allkirjaga kollektiivse pöördumise korral olulise tähtsusega riikliku küsimuse arutelu, lükati tagasi 18.02.2026. Kehtiv kollektiivse pöördumise kord ei anna õigust algatada siduvat eelnõu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f95162c-690e-4c63-b1c4-fdcfd0274e69?lang=et"
+   ],
+   "pohjendus": "25 000 kodanikule eelnõu algatamise õigust andvat rahvaalgatust ei ole seadustatud. Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis ja tema eelnõu sel teemal ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-097",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "sihtvaartus": 75,
+   "tegelik_vaartus": 74,
+   "mootuhik": "rinnavähi sõeluuringule kutsutavate naiste ülempiir, eluaastat",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Terviseportaali andmeil kutsutakse 2026. a rinnavähi sõeluuringule paarisaastatel 1952–1976 sündinud naisi, st vanim kutsutav vanuserühm on 74-aastased. ERR 9.11.2026: sõeluuring algab nüüd 40. eluaastast (geneetilisel riskil põhinev personaliseeritud programm); ülempiiri muutmist ei mainita.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.terviseportaal.ee/haiguste-ennetus/soeluuringud/rinnavahk",
+    "https://www.err.ee/1610190547/rinnavahi-soeluuring-holmab-edaspidi-naisi-alates-40-eluaastast"
+   ],
+   "pohjendus": "Rinnavähi sõeluuringu ülempiir on 74 eluaastat, mitte lubatud 75; 2023. a algtaset ei kontrollitud, seega täitmise protsenti ei arvutata. Sõeluuringut on laiendatud nooremate suunas. Tähtaeg vaikimisi 2027. a märts; Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-085",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "sihtvaartus": 2500,
+   "mootuhik": "eurot kuus (eriõe töötasu)",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tervishoiu kollektiivlepingu (sõlmitud 03.2025) järgi on eriõdede ja ämmaemandate tunnitasu alammäär alates 1.04.2025 12,64 € ja alates 1.04.2026 13,27 € (täistööajaga ligikaudu 2200 € kuus). 2026. a sügisel kollektiivläbirääkimised ebaõnnestusid ning Tervisekassa lükkas järgmise palgakomponendi tõusu aprillist 2027 jaanuarisse 2028.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609642235/tervishoiutootajaid-ootab-tuleval-aastal-viieprotsendiline-alampalgatous",
+    "https://www.err.ee/1610149147/lahe-tervishoiu-palgatousude-puhul-peab-lahtuma-tegelikest-voimalustest",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Eriõe töötasu alammäär jääb lubatud 2500 eurost kuus allapoole ja järgmine tõus on edasi lükatud; tegelik keskmine palk (koos lisatasudega) on kontrollimata. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-100",
+   "toendusmaterjal": "Tervishoiutöötajate tunnitasu alammäärad tõusid 2025. ja 2026. a aprillis 5% (õed 12,79 €/h, eriõed 13,27 €/h alates 1.04.2026). 2026. a sügisel kollektiivläbirääkimised ebaõnnestusid ja Tervisekassa lükkas palgakomponendi järgmise tõusu jaanuarisse 2028; ERR-i järgi saavutatakse õdede keskmine palk suuresti ületundide ja öövahetustega. Töökoormuse ülevaatamise kohta tõendeid ei leitud.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609642235/tervishoiutootajaid-ootab-tuleval-aastal-viieprotsendiline-alampalgatous",
+    "https://www.err.ee/1610149147/lahe-tervishoiu-palgatousude-puhul-peab-lahtuma-tegelikest-voimalustest",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda"
+   ],
+   "pohjendus": "Ebamäärane lubadus: „õiglane sissetulek“ ja „piisav puhkeaeg“ ei ole mõõdetavad. Palga alammäärad on tõusnud, kuid järgmine tõus on edasi lükatud ja koormus püsib suur.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-087",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Sotsiaalministeeriumi vaimse tervise tegevuskava 2023–2026 koostati 2022. a juunist detsembrini; kava järgi sõltub edu jätkusuutlikust rahastusest, mis seotakse iga-aastase eelarveprotsessiga (püsirahastust kavas ei fikseerita). Valitsuse (Reformierakond, Eesti 200, SDE) algatatud sotsiaalhoolekande seaduse ja käibemaksuseaduse muudatus (500 SE, vastu võetud 20.11.2024, RT 11.12.2024) lisas omavalitsuste vaimse tervise teenuste raha igal aastal toetusfondi senise taotlusvooru asemel. ERR 7.08.2026: laste vaimse tervise abi on endiselt killustunud ja rahastus lahenduste elluviimiseks leidmata.",
+   "allikate_urlid": [
+    "https://www.sm.ee/sites/default/files/documents/2023-03/Vaimse%20tervise%20tegevuskava%202023-2026_l%C3%BChiversioon.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/fcd8ed32-2ac8-4436-b414-40741ab13b42?lang=et",
+    "https://www.err.ee/1610104114/ministeerium-otsib-lahendusi-laste-vaimse-tervise-abi-parandamiseks",
+    "https://www.err.ee/1608889175/analuus-tervishoiulubadused-ehk-kes-palju-lubab-see-midagi-ikka-jouab"
+   ],
+   "pohjendus": "Tegevuskava on olemas (koostatud enne valimisi) ja omavalitsuste vaimse tervise teenuste rahastus muudeti 2024. a seadusega püsivaks, kuid kava enda püsirahastust ei ole tagatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-063",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 7.08.2026: laste vaimse tervise abi on killustunud, kättesaadavus sõltub piirkonnast ja ootejärjekorrad on pikad; sotsiaalministeerium tellib kuni 100 000 € uuringu tulevase raviteekonna kavandamiseks (valmib 2027. a keskel), elluviimise rahastus on otsustamata. 2024. a seadusega (500 SE) muudeti omavalitsuste vaimse tervise teenuste rahastus iga-aastaseks.",
+   "allikate_urlid": [
+    "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+    "https://www.err.ee/1610104114/ministeerium-otsib-lahendusi-laste-vaimse-tervise-abi-parandamiseks",
+    "https://api.riigikogu.ee/api/volumes/drafts/fcd8ed32-2ac8-4436-b414-40741ab13b42?lang=et"
+   ],
+   "pohjendus": "Terviklikku laste ja noorte vaimse tervise abi süsteemi ei ole loodud; ministeerium alles kaardistab kitsaskohti. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-064",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "toendusmaterjal": "ERR 9.04.2023: Reformierakonna, Eesti 200 ja SDE koalitsioon ei kavandanud Tallinna haiglale raha (prioriteet julgeolek); tulevane terviseminister R. Sikkut (SDE) ütles, et SDE on haigla ehitamist põhimõtteliselt toetanud, kuid koalitsioonikõnelustel seda ei arutatud. ERR 5.05.2025: valitsus lükkas Tallinna haigla rahastamise otsuse taas edasi (linn pakkus jaotust 60% riik, 40% linn). ERR 13.02.2026: Tallinna linnavalitsus asus lõpetama haigla projekteerimislepingut, sest riigil puudub ametlik seisukoht rahastamise kohta; linn jätkab olemasolevate haiglate konsolideerimist. 2025. a lisaeelarvega (651 SE) eraldati raha Tallinna ühendhaigla aktsiakapitaliks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608936785/voimuliit-tallinna-haiglale-raha-ei-kavanda-sest-fookus-on-julgeolekul",
+    "https://www.err.ee/1609683896/valitsus-lukkas-tallinna-haigla-rahastamise-otsustamise-taas-edasi",
+    "https://www.err.ee/1609940675/linnavalitsus-lopetab-tallinna-haigla-projekteerimislepingu",
+    "https://www.err.ee/1609395106/eesti-200-ei-toeta-ossinovski-soovi-anda-tallinna-haiglale-300-miljonit"
+   ],
+   "pohjendus": "Riik ja Tallinn ei ole uue haigla rajamise lahenduses kokku leppinud ning linn lõpetas 2026. a projekteerimislepingu; tulemus on lubadusest kaugenenud. SDE toetas haiglat sõnades, kuid nõustus 2023. a koalitsioonis, et raha ei kavandata. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-033",
+   "toendusmaterjal": "Keskerakonna fraktsiooni ettepanek 53 OE (08.05.2023) koostada Tallinna Haigla rajamise tegevuskava lükati tagasi 28.09.2023. ERR 9.04.2023: Reformierakonna, Eesti 200 ja SDE koalitsioon ei kavandanud Tallinna haiglale raha (prioriteet julgeolek); tulevane terviseminister R. Sikkut (SDE) ütles, et SDE on haigla ehitamist põhimõtteliselt toetanud, kuid koalitsioonikõnelustel seda ei arutatud. ERR 5.05.2025: valitsus lükkas Tallinna haigla rahastamise otsuse taas edasi (linn pakkus jaotust 60% riik, 40% linn). ERR 13.02.2026: Tallinna linnavalitsus asus lõpetama haigla projekteerimislepingut, sest riigil puudub ametlik seisukoht rahastamise kohta; linn jätkab olemasolevate haiglate konsolideerimist. 2025. a lisaeelarvega (651 SE) eraldati raha Tallinna ühendhaigla aktsiakapitaliks.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/f4e43707-6e60-45ad-9b07-d145ffc471ad?lang=et",
+    "https://www.err.ee/1608936785/voimuliit-tallinna-haiglale-raha-ei-kavanda-sest-fookus-on-julgeolekul",
+    "https://www.err.ee/1609683896/valitsus-lukkas-tallinna-haigla-rahastamise-otsustamise-taas-edasi",
+    "https://www.err.ee/1609940675/linnavalitsus-lopetab-tallinna-haigla-projekteerimislepingu",
+    "https://www.err.ee/1609862928/loodav-koalitsioon-jatkab-tallinnale-kuuluvate-haiglate-konsolideerimisega"
+   ],
+   "pohjendus": "Tallinna Haiglat ei rajata: riik ei ole rahastust otsustanud ja linn lõpetas 2026. a projekteerimislepingu. Keskerakond algatas Riigikogus haigla tegevuskava ettepaneku, mis lükati tagasi. Tähtaeg vaikimisi 2027. a märts.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-088",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Abivahendite keskust ei ole loodud. Valitsuse eelnõu 1036 SE (abivahendite ja meditsiiniseadmete reform, algatatud 29.09.2026) ühtlustab abivahendite ja meditsiiniseadmete reeglid, asendab paberkaardid digitaalse vajaduse tõendamisega ja seab hinnalaed; kolmas lugemine on kavas 16.12.2026. Eelnõu kokkuvõte ei maini eraldi abivahendite keskust.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/38dd8731-5f0d-4e3b-966a-eaca337e2f57?lang=et",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud keskust ei ole loodud; abivahendisüsteemi reform on Riigikogus lõppfaasis, kuid see ei vasta otseselt lubatud keskusele. Tähtaeg vaikimisi 2027. a märts.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-025",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "ERR 28.08.2026: toimetulekupiiri tõsteti 2026. aastal (artiklis on täiskasvanu määrana nimetatud 231 € ja lapse määrana 277 €) ning see tõuseb 2027. a tarbijahinnaindeksi järgi; toimetulekutoetuse riigieelarve eraldis kasvas 36,7 mln eurolt (2025) 42,5 mln euroni (2026). Opositsioonis tegi SDE 2026. a mais ettepaneku tõsta toimetulekutoetus 350 euroni (või vähemalt 240 euroni), mida ei toetatud. 2023.–2025. a määrasid ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610121556/toimetulekutoetuse-saajaid-jaab-vahemaks-kuid-kulud-kasvavad",
+    "https://www.err.ee/1610040217/sotsiaaldemokraadid-uksikvanema-toetust-saab-tosta-eelarvet-muutmata"
+   ],
+   "pohjendus": "Toimetulekupiiri on tõstetud ja see on seotud hinnaindeksiga, seega lubatud suunas tulemus on saavutatud; SDE ei olnud 2026. a otsuse ajal valitsuses (roll ei ole tõendatud), kuid erakonna opositsioonitegevus on lubadusega kooskõlas. Tõusu ulatus ja täpne algtase on kontrollimata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-023",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "sihtvaartus": 886,
+   "tegelik_vaartus": 59.59,
+   "mootuhik": "eurot kuus (täisealise hooldajatoetus; siht = 2026. a alampalk)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 9.10.2026: 2025. a detsembris maksti hooldajatoetust 8111 inimesele keskmiselt 61,47 € kuus (täisealise hooldajale keskmiselt 59,59 €); toetuse suuruse ja tingimused määrab omavalitsus (täisealise hooldamisel 25–150 €). Ministeerium ei kavanda koduste hooldajate ühtset hüvitusmudelit; arendatakse veebiplatvormi ja nõustamist, hooldekoormuse uuring valmib 2026. a lõpus. Hooldereformi järel kasvas avaliku raha osa hooldekodu kuludes 2025. aastaks ligikaudu 53%-ni (varem ~20%). Sotsiaalkindlustusameti andmeil on töötasu alammäär 886 € kuus.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610160637/eestis-on-tuhandeid-koduseid-hooldajaid-riik-toetab-neid-keskmiselt-61-euroga",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates"
+   ],
+   "pohjendus": "Sügava puudega inimese hooldaja toetus on keskmiselt alla 60 € kuus, kaugel alampalgast (886 €); muudatust ei kavandata. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis. Algtaset ei kontrollitud, seega täitmise protsenti ei arvutata.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-072",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 9.10.2026: 2025. a detsembris maksti hooldajatoetust 8111 inimesele keskmiselt 61,47 € kuus (täisealise hooldajale keskmiselt 59,59 €); toetuse suuruse ja tingimused määrab omavalitsus (täisealise hooldamisel 25–150 €). Ministeerium ei kavanda koduste hooldajate ühtset hüvitusmudelit; arendatakse veebiplatvormi ja nõustamist, hooldekoormuse uuring valmib 2026. a lõpus. Hooldereformi järel kasvas avaliku raha osa hooldekodu kuludes 2025. aastaks ligikaudu 53%-ni (varem ~20%). Omastehooldajate eraldi seadust ega tasustatud puhkust ERR-i 2026. a ülevaade ei maini.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610160637/eestis-on-tuhandeid-koduseid-hooldajaid-riik-toetab-neid-keskmiselt-61-euroga"
+   ],
+   "pohjendus": "Omastehooldajate seadust ei ole vastu võetud ja ministeerium ei kavanda ühtset hüvitusmudelit. Tähtaeg vaikimisi 2027. a märts. SDE tegevust selles küsimuses valitsuses olles ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-070",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu muutis 17.06.2026 rahvusringhäälingu seadust (60 poolt, 25 vastu): ERR-i nõukogusse lisandus kolm eksperdikohta, et eksperte oleks rohkem kui fraktsioonide esindajaid ja tagatud sooline tasakaal. Eelnõu kaitsesid Reformierakonna, SDE ja Eesti 200 (M. Reinsaas) saadikud; EKRE, Isamaa ja Keskerakond olid vastu, opositsioon nägi selles valitsuse mõju kasvu. Fraktsioonide esindajaid nõukogust ei eemaldatud. Hiljem valis Riigikogu kultuurikomisjon ringhäälingunõukogusse uued liikmed (ERR, 2026).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610057596/riigikogu-suurendas-rahvusringhaalingu-noukogu-liikmete-arvu",
+    "https://www.err.ee/1610029438/ekspertide-arvu-suurendamine-err-i-noukogus-ei-meeldi-opositsioonile",
+    "https://www.err.ee/1610143900/kultuurikomisjon-valis-ringhaalingunoukogu-liikmeteks-kalmuse-tamme-ja-kopli",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Nõukogu koosseisus on ekspertide osakaal suurenenud ja nad on enamuses, kuid poliitikud jäid nõukogusse ning ekspertide valik jääb Riigikogu kultuurikomisjonile, seega on depolitiseerimine osaline.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-022",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "sihtvaartus": 886,
+   "tegelik_vaartus": 686.7,
+   "mootuhik": "eurot kuus (puuduva töövõimega inimese töövõimetoetus; siht = 2026. a alampalk)",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR 12.03.2026: töövõimetoetuse päevamäär on alates 1.04.2026 22,89 €; puuduva töövõimega inimese toetus on keskmiselt 686,70 € kuus (100% päevamäärast). Sotsiaalkindlustusameti andmeil on töötasu alammäär 886 € kuus. Toetust indekseeritakse igal aastal, kuid alampalgaga sidumist ei ole otsustatud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates"
+   ],
+   "pohjendus": "Puuduva töövõimega inimese toetus (686,70 €) on umbes 78% alampalgast, mistõttu lubadus ei ole täidetud; algtaset ei kontrollitud, seega täitmise protsenti ei arvutata. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-115",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsuse eelnõu 948 SE (võrdse kohtlemise seaduse muutmine, algatatud 15.06.2026; esimene lugemine lõpetatud 30.09.2026, teine lugemine kavas 16.12.2026) võtab üle kaks ELi direktiivi võrdõigusasutuste tugevdamiseks: soolise võrdõiguslikkuse ja võrdse kohtlemise volinik saaks esindada diskrimineerimise ohvreid kohtus, lahendada vaidlusi ning tema sõltumatust ja eelarvet tugevdatakse. Eelnõu kokkuvõttest ei selgu, kas diskrimineerimiskaitse laieneb väljaspool tööelu kõigile tunnustele. SDE oli eelnõu algatamise ajal opositsioonis.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/7e03646e-e419-48f7-b998-a9993b518556?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "pohjendus": "Voliniku volituste suurendamine on Riigikogu menetluses, kuid seadust ei ole vastu võetud; kaitse laiendamine kõigile tunnustele on kontrollimata. SDE rolli eelnõus ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-021",
+   "toendusmaterjal": "ERR 13.03.2026: Töötukassa muutis eksperdiarvamuse juhendit nii, et püsiva ja pöördumatu tervisekahjustusega (nt intellektipuue, dementsus) puuduva töövõimega inimestel (~2100 inimest) pikendatakse töövõime otsust automaatselt kuni vanaduspensionieani ilma iga viie aasta järel uue hindamiseta. Muudatus puudutab töövõime hindamist, mitte puude raskusastme tuvastamist. Puuetega inimeste sotsiaaltoetuste seaduse 2025. a muudatus (561 SE) tõstis puudega lapse vanusepiiri 18-le.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609966418/osa-pusiva-tervisemurega-inimestest-paaseb-toovoime-hindamise-kohustusest",
+    "https://api.riigikogu.ee/api/volumes/drafts/3807a6b2-d933-44d6-b38d-334d8d378d69?lang=et"
+   ],
+   "pohjendus": "Kontrollimata: puude korduva tõendamise nõude kaotamist ei õnnestunud kinnitada; sarnane muudatus tehti 2026. a vaid osa püsiva tervisekahjustusega inimeste töövõime hindamises.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-010",
+   "toendusmaterjal": "Riigikogu võttis 17.06.2026 vastu valitsuse algatatud nakkushaiguste ennetamise ja tõrje seaduse (51 poolt, 6 vastu); ERR-i järgi jääb vaktsineerimine vabatahtlikuks ja vanemad saavad lapse vaktsineerimisest keelduda. Kas seadus keelab kaudse sundvaktsineerimise (nt tööandja nõuded), ERR-i kokkuvõttest ei selgu.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610057671/riigikogu-vottis-vastu-nakkushaiguste-ennetamise-ja-torje-seaduse"
+   ],
+   "pohjendus": "Kontrollimata: uus seadus hoiab vaktsineerimise vabatahtlikuna, kuid otsese ja kaudse sundvaktsineerimise keelu olemasolu ei õnnestunud allikast kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-065",
+   "toendusmaterjal": "Riigikogu võttis vastu tubakaseaduse muudatuse 223 SE (algatatud 05.06.2023, RT 13.05.2025); menetluses on 1112 SE (tubakaseaduse ja riigilõivuseaduse muutmine, algatatud 26.11.2026). Nende sisu ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "pohjendus": "Ebamäärane lubadus: „lastele kättesaamatuks“ ei ole mõõdetav tulemus. Tubakaseadust on perioodil muudetud, kuid muudatuste sisu ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-073",
+   "pohjendus": "Ebamäärane lubadus: teenuste ja toetuste „kättesaadavuse parandamine“ ei ole mõõdetav. SDE nõudis opositsioonis erihoolekande järjekorra kaotamiseks lisaraha (ei toetatud); 9.12.2026 võeti vastu erihoolekandeteenuste seaduse muudatus 1001 SE, mille sisu ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-095",
+   "pohjendus": "Ebamäärane lubadus: koduhoolduse kättesaadavuse parandamisel puudub mõõdetav siht. Hooldereformi rahastus omavalitsustele on kasvanud, kuid koduteenuste mõju ei õnnestunud mõõta.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-102",
+   "pohjendus": "Ebamäärane lubadus: võrgu laiendamisel ei ole mõõdetavat sihti; palliatiivravi ja hospiitsi teenuste muutusi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-032",
+   "pohjendus": "Ebamäärane lubadus: lisaraha suurust ega EMO koormuse sihti ei ole määratud. Riigikontrolli andmeil kasvas püsiva perearstita inimeste arv 72 500-lt (2022) ligikaudu 110 700-ni.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-026",
+   "pohjendus": "Ebamäärane lubadus: „tegelike kuludega vastavusse viimine“ ei ole mõõdetav; Tervisekassa hinnamuutusi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-012",
+   "pohjendus": "Ebamäärane lubadus: „põhjendamatu salastamise“ lõpetamisel puudub mõõdetav tulemus.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-019",
+   "pohjendus": "Ebamäärane lubadus: „sisulise järelevalve“ sisu ei ole määratletud; vastavat seadusemuudatust ei tuvastatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-020",
+   "pohjendus": "Ebamäärane lubadus: väärtusavaldus ilma mõõdetava tulemuseta.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-016",
+   "pohjendus": "Ebamäärane lubadus: õigusabi „kättesaadavuse tagamisel“ puudub mõõdetav siht; muudatusi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-018",
+   "pohjendus": "Ebamäärane lubadus: tähtaegade lühendamise ja kokkuleppemenetluse osakaalu sihte ei ole määratud. 2026. a võeti vastu kohtumenetluse kiirendamise (854 SE) ja kriminaalmenetluse optimeerimise (560 SE) seadused, mille mõju kokkuleppemenetluste osakaalule ei kontrollitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-008",
+   "pohjendus": "Ebamäärane lubadus: konkreetset kohtuasja ega mehhanismi ei ole nimetatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-103",
+   "pohjendus": "Kontrollimata: isikliku sotsiaalteenuste eelarve piloodi käivitamist ei õnnestunud allikast kinnitada ega ümber lükata.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-016",
+   "pohjendus": "Kontrollimata: kodanikupalga piloodi kohta 2023–2026 allikaid ei leitud; seda ei saa käsitleda tõendina, et pilooti ei ole.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-042",
+   "pohjendus": "Kontrollimata: lastekaitsetöötajate arvu 1000 lapse kohta omavalitsuste lõikes ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-040",
+   "pohjendus": "Kontrollimata: riikliku matusetoetuse 2023–2026 suurust ega muutmist ei õnnestunud allikast kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-104",
+   "pohjendus": "Kontrollimata: sotsiaalteenuste suurima omaosaluse reeglite kehtestamist ei õnnestunud allikast kinnitada. ERR-i (9.10.2026) järgi kasvas avaliku raha osa hooldekodu kuludes 2025. aastaks ligikaudu 53%-ni.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1610160637/eestis-on-tuhandeid-koduseid-hooldajaid-riik-toetab-neid-keskmiselt-61-euroga"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-030",
+   "pohjendus": "Kontrollimata: abortide rahastamise muutmist ravikindlustusest ei õnnestunud allikast kinnitada ega ümber lükata.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-086",
+   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-036",
+   "pohjendus": "Kontrollimata: haiglavõrgu haiglate paiknemist maakonniti 2026. a ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-094",
+   "pohjendus": "Kontrollimata: patsiendilepingu ja isikliku terviseplaani kasutuselevõttu ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-028",
+   "pohjendus": "Kontrollimata: võõrutuskeskuste loomist ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-025",
+   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-099",
+   "pohjendus": "Kontrollimata: õe eriala vastuvõtu- ja perearsti residentuurikohtade arvu muutust ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-009",
+   "pohjendus": "Kontrollimata: vaktsineerimisnõude tõttu töö kaotanutele hüvitamise kohta otsust ei leitud; seda ei saa käsitleda tõendina, et otsust ei ole.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-029",
+   "pohjendus": "Kontrollimata: valveaegade ja valveapteekide olemasolu omavalitsuste kaupa ei õnnestunud kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-127",
+   "pohjendus": "Kontrollimata: 2026. a erakonnaseaduse muudatus (585 SE) määratles aktiivse kampaaniaperioodi, kuid ERR-i kokkuvõttes kampaaniakulude ülempiiri ega välireklaami piirangut ei ole; kehtivat õigust ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-116",
+   "pohjendus": "Kontrollimata: Välis-Eesti valimisringkonna loomist ei tuvastatud; menetluses oleva 981 SE sisu ei õnnestunud avada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-069",
+   "pohjendus": "Kontrollimata: kriminaalkorras karistatud erakonna riigitoetuse piirangut ei õnnestunud allikast kinnitada; 2026. a erakonnaseaduse muudatuse (585 SE) kokkuvõttes seda ei ole.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-125",
+   "pohjendus": "Kontrollimata: erakonna registreerimiseks nõutava liikmete arvu muutmist ei tuvastatud; 2026. a erakonnaseaduse muudatuse kokkuvõttes seda ei ole, kehtivat nõuet ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-128",
+   "pohjendus": "Kontrollimata: huvirühmade suuremate annetajate avalikustamise nõuet ei õnnestunud allikast kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-014",
+   "pohjendus": "Kontrollimata: rahapesujuhtumite uurimise uuesti algatamist ei õnnestunud allikast kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-114",
+   "pohjendus": "Kontrollimata: juhtorganite soolise tasakaalu nõude ülevõtmist ega valimisnimekirjade nõuet ei õnnestunud kontrollida; soolise võrdõiguslikkuse seaduse muudatuse eelnõu 807 SE lükati 8.04.2026 tagasi (algataja ja sisu kontrollimata).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-128",
+   "pohjendus": "Kontrollimata: sotsiaalse ettevõtluse õigusraamistiku loomist ei tuvastatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Hambaravihüvitis",
+   "fakt": "Täiskasvanu hambaravihüvitis tõusis 2024. aastast 40 eurolt 60 eurole aastas (omaosalus vähemalt 50%); kõrgendatud hüvitis (pensionärid, üle 63-aastased jt) on 105 eurot (omaosalus vähemalt 12,5%). Otsuse valmistas ette SDE terviseminister R. Sikkut koalitsioonilepe alusel.",
+   "allikad": [
+    "https://www.tervisekassa.ee/inimesele/hambaravi/hambaravihuvitis",
+    "https://www.err.ee/1609195111/tervisekassa-loodab-et-huvitise-tous-kasvatab-hambaravil-kaijate-hulka",
+    "https://www.err.ee/1609641395/suurem-hambaravihuvitis-kasvatas-huvi-hambaarsti-kulastada",
+    "https://www.err.ee/1609059536/koalitsioon-hakkab-kaaluma-hambaravihuvitise-tostmist"
+   ],
+   "kirjed": [
+    "KESK-031",
+    "KESK-032",
+    "SDE-059",
+    "EKRE-031"
+   ]
+  },
+  {
+   "teema": "Visiiditasu ja voodipäevatasu",
+   "fakt": "Eriarsti ja EMO visiiditasu ülempiir tõusis 1.04.2025 viielt eurolt 20 eurole. Üle 63-aastased, pensionärid ja mitu muud rühma maksavad kuni 5 eurot, kuid täielikku vabastust eakatele ei ole. Voodipäevatasu on kuni 5 eurot päevas, kuni 10 päeva.",
+   "allikad": [
+    "https://tervisekassa.ee/en/people/service-fees-and-out-pocket-costs",
+    "https://www.err.ee/1609646450/visiiditasu-tousu-korval-hakkab-kehtima-erinevate-soodustuste-ragastik",
+    "https://www.err.ee/1609645178/1-aprillist-touseb-eriarstiabi-visiiditasu-viielt-eurolt-20-eurole",
+    "https://www.err.ee/1609448003/sikkut-viib-valitsusse-ettepaneku-tosta-eriarsti-visiiditasu"
+   ],
+   "kirjed": [
+    "KESK-035",
+    "ISA-098"
+   ]
+  },
+  {
+   "teema": "Vaenukõne kriminaliseerimine",
+   "fakt": "Valitsuse vaenukõne eelnõu 232 SE (algatatud 12.06.2023) jäi pärast esimest lugemist seisma ja võeti 20.04.2026 menetlusest tagasi. Justiits- ja digiminister L. Pakosta (Eesti 200) saatis 12.2025 kooskõlastusele kitsama eelnõu (avalik õhutamine vihkamisele, diskrimineerimisele või vägivallale, kui see ohustab avalikku turvalisust; vaenumotiiv raskendavaks asjaoluks), kuid 12.12.2026 seisuga ei ole see Riigikogu menetluses ega seadust vastu võetud.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://www.err.ee/1609886821/riik-plaanib-kuriteoks-muuta-ainult-kogu-uhiskonda-ohustava-vaenukone",
+    "https://www.err.ee/1609428382/voimuliit-ei-suuda-leppida-kokku-avaliku-vaenamise-kriminaliseerimises",
+    "https://www.err.ee/1609001507/valitsus-kiitis-heaks-vaenukone-eelnou"
+   ],
+   "kirjed": [
+    "SDE-110",
+    "REF-078",
+    "E200-075",
+    "EKRE-003"
+   ]
+  },
+  {
+   "teema": "Valimis- ja kandideerimisiga",
+   "fakt": "14.10.2026 võeti vastu 414 SE: EP valimistel langeb valimisiga 16-le ja kandideerimisiga 18-le alates 2029. a valimistest (59:28; poolt REF, E200, SDE; vastu ISA, KESK, EKRE). Riigikogu valimiste vanusepiire ei ole muudetud.",
+   "allikad": [
+    "https://www.err.ee/1610166196/riigikogu-toetas-valimisea-langetamist-euroopa-parlamendi-valimistel",
+    "https://api.riigikogu.ee/api/volumes/drafts/b9fab890-fa21-4a69-9039-171a0015bc84?lang=et"
+   ],
+   "kirjed": [
+    "KESK-069",
+    "E200-063"
+   ]
+  },
+  {
+   "teema": "Nutiseadmega e-hääletamine",
+   "fakt": "Seadus (344 SE, 2024) lubab nutiseadmes hääletamist valimiskomisjoni otsusel; 2025. a valimistel seda ei kasutatud ja Riigikohus tühistas 27.11.2026 VVK otsuse lubada see 2027. a Riigikogu valimistel.",
+   "allikad": [
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://www.err.ee/1609334940/riigikogu-kiitis-heaks-e-haaletamise-regulatsiooni-muutva-seaduse",
+    "https://www.err.ee/1609720656/sugisestel-valimistel-nutitelefoniga-haaletada-ei-saa"
+   ],
+   "kirjed": [
+    "E200-061",
+    "REF-035"
+   ]
+  },
+  {
+   "teema": "E-hääletamise audit",
+   "fakt": "Sõltumatut e-valimiste auditit e-hääletuse jätkamise otsustamiseks ei ole tellitud; riskihinnangu tegi 2024. a Teaduste Akadeemia küberturbe komisjon.",
+   "allikad": [
+    "https://www.err.ee/1609475912/teaduste-akadeemia-komisjon-vaga-korged-riskid-e-valimistel-puuduvad",
+    "https://www.err.ee/1609596575/ria-hinnangul-on-e-haaletussusteem-turvaline-ja-labipaistev"
+   ],
+   "kirjed": [
+    "EKRE-004"
+   ]
+  },
+  {
+   "teema": "Presidendi valimiskord",
+   "fakt": "Otsevalimise põhiseaduse muudatus 872 SE lükati tagasi 14.10.2026; presidendi valimise seaduse muudatus 684 SE (2026) puudutas vaid kandidaatide ülesseadmist ja tutvustamist.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e873e38c-bcbf-447e-b9b8-28342d22eccb?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/09a05211-fed0-4e95-bdb3-15b9a406ce64?lang=et"
+   ],
+   "kirjed": [
+    "KESK-067",
+    "EKRE-005",
+    "E200-065"
+   ]
+  },
+  {
+   "teema": "Erakondade rahastamine ja ERJK",
+   "fakt": "Valitsuse eelnõu 585 SE (algatatud 25.02.2025) võeti vastu 6.05.2026 ja avaldati RT-s 27.05.2026: ERJK sai laiemad uurimisvolitused, kolmandate riikide kodanikud ei tohi annetada; annetuste ülempiiri ei kehtestatud. Erakondade riigitoetust kavandati 2025. aastaks kärpida 10% (~5,19 → ~4,67 mln €). EKRE eelnõu 599 SE (järelevalve Riigikontrollile) lükati 4.06.2025 tagasi.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/bfb79854-be0c-4491-9f3f-ab5efb60b4ac?lang=et",
+    "https://www.err.ee/1610029399/president-kuulutas-valja-erjk-volitusi-laiendava-seaduse",
+    "https://www.err.ee/1610015977/uue-seadusega-kolmandate-riikide-kodanikud-enam-poliitannetusi-teha-ei-saa",
+    "https://www.err.ee/1608818239/erakonnad-saavad-tuleval-aasta-riigilt-toetust-5-2-miljonit-eurot",
+    "https://www.err.ee/1609444586/valitsus-karbib-ka-erakondade-riigipoolset-rahastamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/dbfb50a1-1689-48bc-98cd-976320b500d8?lang=et"
+   ],
+   "kirjed": [
+    "REF-076",
+    "SDE-123",
+    "SDE-124",
+    "E200-068"
+   ]
+  },
+  {
+   "teema": "Kohtureform ja kohtuhaldus",
+   "fakt": "Kohtute seaduse muudatus 854 SE võeti vastu 17.06.2026 (56:8), RT 11.07.2026: kohtuhaldusteenistus, kohtute nõukogu, kohtute oma eelarveread ja menetluse lihtsustused; käivitub 1.01.2027. Maakohtute ühendamisest loobuti 01.2026.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest"
+   ],
+   "kirjed": [
+    "KESK-070",
+    "ISA-057",
+    "REF-077"
+   ]
+  },
+  {
+   "teema": "Tervishoiu rahastamine ja ravijärjekorrad",
+   "fakt": "Tervisekassa on puudujäägis (2026 alla 90 mln €, tasakaal kavas 2030); ravijärjekorrad on pikenenud: 2026. a märtsis ületas eriarstiabi mediaanootamine paljudel erialadel 42 päeva, üle 10 500 esmase broneeringu ootas üle 60 päeva (Riigikontroll). Laste ravikulude riigi kanda võtmise ettepanekud (Sikkut, Joller) jäid otsustamata.",
+   "allikad": [
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda",
+    "https://www.err.ee/1610103439/joller-jatab-tervisekassa-rahamure-lahendamise-jargmisele-valitsusele",
+    "https://www.err.ee/1609559992/tervisekassa-eelarve-kasvab-kuid-ravijarjekorrad-pikenevad",
+    "https://www.err.ee/1609913290/tervisekassa-puudujaak-on-tanavu-105-miljonit-eurot"
+   ],
+   "kirjed": [
+    "KESK-037",
+    "EKRE-033",
+    "SDE-062",
+    "ISA-101",
+    "E200-084"
+   ]
+  },
+  {
+   "teema": "Universaalne ravikindlustus",
+   "fakt": "Universaalset ravikindlustust ei ole kehtestatud; 2025. a oli kindlustuseta ~6% elanikest (~84 000).",
+   "allikad": [
+    "https://www.err.ee/1609673726/ministeerium-plaanib-vabatahtliku-ravikindlustuse-kattesaadavamaks-teha",
+    "https://www.err.ee/1610084812/ossinovski-universaalne-ravikindlustus-ei-lahenda-tervishoiu-rahamuresid"
+   ],
+   "kirjed": [
+    "KESK-034",
+    "SDE-058"
+   ]
+  },
+  {
+   "teema": "Puudetoetused",
+   "fakt": "Alates 1.06.2025 tõusid puudega laste toetused 12% (sügav 270 €, raske 180 €) ja suurema liikumisvajadusega tööealiste toetused (sügav kuni 100 €); pensioniealiste puudetoetus on 13/27/41 €. Puudega lapse vanusepiir tõsteti 18-le (561 SE, 2025).",
+   "allikad": [
+    "https://www.err.ee/1609225575/puudega-inimesed-saavad-automaksus-erisused-valitsus-tostab-ka-toetusi",
+    "https://www.err.ee/1609414291/toetuse-saajad-peavad-erivajadustega-inimeste-toetuste-kasvu-liiga-vaikeseks",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://api.riigikogu.ee/api/volumes/drafts/3807a6b2-d933-44d6-b38d-334d8d378d69?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/01dfeaec-e6cb-41a8-a6da-3c0066da1a19?lang=et"
+   ],
+   "kirjed": [
+    "KESK-041",
+    "ISA-105",
+    "SDE-068"
+   ]
+  },
+  {
+   "teema": "Rikkumisest teavitajate kaitse",
+   "fakt": "Valitsuse vilepuhujate kaitse eelnõu kiideti heaks 08.2023; kehtib tööalasest ELi õiguse rikkumisest teavitaja kaitse seadus, mida täiendati 2025 (584 SE).",
+   "allikad": [
+    "https://www.err.ee/1609075610/valitsus-laks-vilepuhuja-kaitse-eelnouga-uuele-katsele",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "kirjed": [
+    "E200-072"
+   ]
+  },
+  {
+   "teema": "Lobitöö läbipaistvus Riigikogus",
+   "fakt": "Riigikogu lobiregistrit ei ole loodud; korruptsioonivastane erikomisjon alustas 11.2024 Riigikogu liikme hea tava uuendamist koos lobikohtumiste registreerimisega fraktsioonide endi poolt, vastuvõtmist ei leitud.",
+   "allikad": [
+    "https://www.err.ee/1609511794/riigikogu-liikme-hea-tava-uuenduskuuri-fookuses-on-kuluhuvitised-ja-lobistid",
+    "https://www.err.ee/1609245831/pakosta-soovib-avalikustada-riigikogu-liikmete-kohtumised-lobistidega",
+    "https://www.err.ee/1609156783/komisjon-uurib-riigikogu-fraktsioonidelt-lobistide-registri-kohta"
+   ],
+   "kirjed": [
+    "REF-075",
+    "SDE-126",
+    "E200-071"
+   ]
+  },
+  {
+   "teema": "Rahvaalgatus ja rahvahääletus",
+   "fakt": "Siduvat rahvaalgatust ega kodanike algatatud rahvahääletust ei ole XV koosseisus seadustatud; 50 000 allkirja korral arutelu nõudnud 757 SE lükati 18.02.2026 tagasi.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f95162c-690e-4c63-b1c4-fdcfd0274e69?lang=et"
+   ],
+   "kirjed": [
+    "EKRE-006",
+    "KESK-068"
+   ]
+  },
+  {
+   "teema": "Vähi sõeluuringud",
+   "fakt": "2026. a kutsutakse rinnavähi sõeluuringule 1952–1976 sündinud naisi (ülempiir 74 a); 2026. a sügisest algab personaliseeritud sõeluuring 40. eluaastast.",
+   "allikad": [
+    "https://www.terviseportaal.ee/haiguste-ennetus/soeluuringud/rinnavahk",
+    "https://www.err.ee/1610190547/rinnavahi-soeluuring-holmab-edaspidi-naisi-alates-40-eluaastast"
+   ],
+   "kirjed": [
+    "ISA-097"
+   ]
+  },
+  {
+   "teema": "Tervishoiutöötajate palk",
+   "fakt": "Kollektiivlepingu järgi õe tunnitasu alammäär 12,79 € ja eriõel 13,27 € alates 1.04.2026; 2026. a sügisel läbirääkimised ebaõnnestusid ja palgakomponendi tõus lükati 2028. aasta jaanuarisse.",
+   "allikad": [
+    "https://www.err.ee/1609642235/tervishoiutootajaid-ootab-tuleval-aastal-viieprotsendiline-alampalgatous",
+    "https://www.err.ee/1610149147/lahe-tervishoiu-palgatousude-puhul-peab-lahtuma-tegelikest-voimalustest",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda"
+   ],
+   "kirjed": [
+    "E200-085",
+    "ISA-100"
+   ]
+  },
+  {
+   "teema": "Vaimne tervis",
+   "fakt": "Vaimse tervise tegevuskava 2023–2026 on olemas; omavalitsuste vaimse tervise teenuste rahastus muudeti 2024. a (500 SE) iga-aastaseks toetusfondi osaks. 2026. a seisuga on laste vaimse tervise abi killustunud ja ministeerium tellib uuringu.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/fcd8ed32-2ac8-4436-b414-40741ab13b42?lang=et",
+    "https://www.err.ee/1610104114/ministeerium-otsib-lahendusi-laste-vaimse-tervise-abi-parandamiseks",
+    "https://www.sm.ee/sites/default/files/documents/2023-03/Vaimse%20tervise%20tegevuskava%202023-2026_l%C3%BChiversioon.pdf"
+   ],
+   "kirjed": [
+    "E200-087",
+    "SDE-063"
+   ]
+  },
+  {
+   "teema": "Tallinna Haigla",
+   "fakt": "Riik ei ole uue Tallinna haigla rahastust otsustanud (edasi lükatud 2025); Tallinn asus 13.02.2026 lõpetama projekteerimislepingut. 2023. a koalitsioon (REF, E200, SDE) raha ei kavandanud.",
+   "allikad": [
+    "https://www.err.ee/1608936785/voimuliit-tallinna-haiglale-raha-ei-kavanda-sest-fookus-on-julgeolekul",
+    "https://www.err.ee/1609683896/valitsus-lukkas-tallinna-haigla-rahastamise-otsustamise-taas-edasi",
+    "https://www.err.ee/1609940675/linnavalitsus-lopetab-tallinna-haigla-projekteerimislepingu"
+   ],
+   "kirjed": [
+    "SDE-064",
+    "KESK-033"
+   ]
+  },
+  {
+   "teema": "Abivahendid",
+   "fakt": "Abivahendite keskust ei ole loodud; abivahendite ja meditsiiniseadmete reformi eelnõu 1036 SE on 12.2026 kolmandal lugemisel.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/38dd8731-5f0d-4e3b-966a-eaca337e2f57?lang=et"
+   ],
+   "kirjed": [
+    "E200-088"
+   ]
+  },
+  {
+   "teema": "Toimetulekupiir",
+   "fakt": "Toimetulekupiiri tõsteti 2026. aastal ja 2027. aastal tõuseb see tarbijahinnaindeksi järgi; riigieelarve eraldis 36,7 → 42,5 mln € (2025 → 2026).",
+   "allikad": [
+    "https://www.err.ee/1610121556/toimetulekutoetuse-saajaid-jaab-vahemaks-kuid-kulud-kasvavad"
+   ],
+   "kirjed": [
+    "SDE-025"
+   ]
+  },
+  {
+   "teema": "Omastehooldajad ja hooldajatoetus",
+   "fakt": "Hooldajatoetus oli 12.2025 keskmiselt 61,47 € kuus (omavalitsuste määrata); omastehooldajate seadust ega ühtset hüvitusmudelit ei ole ega kavandata. Avaliku raha osa hooldekodu kuludes ~53% (2025).",
+   "allikad": [
+    "https://www.err.ee/1610160637/eestis-on-tuhandeid-koduseid-hooldajaid-riik-toetab-neid-keskmiselt-61-euroga"
+   ],
+   "kirjed": [
+    "EKRE-023",
+    "SDE-072"
+   ]
+  },
+  {
+   "teema": "ERR-i nõukogu",
+   "fakt": "17.06.2026 lisati ERR-i nõukogusse kolm eksperdikohta (60:25), et eksperte oleks rohkem kui fraktsioonide esindajaid; poliitilisi kohti ei kaotatud.",
+   "allikad": [
+    "https://www.err.ee/1610057596/riigikogu-suurendas-rahvusringhaalingu-noukogu-liikmete-arvu",
+    "https://www.err.ee/1610029438/ekspertide-arvu-suurendamine-err-i-noukogus-ei-meeldi-opositsioonile"
+   ],
+   "kirjed": [
+    "E200-070"
+   ]
+  },
+  {
+   "teema": "Töövõimetoetus",
+   "fakt": "Alates 1.04.2026 on töövõimetoetuse päevamäär 22,89 €; puuduva töövõimega inimese toetus keskmiselt 686,70 € kuus, alampalk 886 €.",
+   "allikad": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates"
+   ],
+   "kirjed": [
+    "EKRE-022"
+   ]
+  },
+  {
+   "teema": "Võrdne kohtlemine",
+   "fakt": "Valitsuse eelnõu 948 SE (võrdõigusvoliniku volituste tugevdamine) on 12.2026 teisel lugemisel.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/7e03646e-e419-48f7-b998-a9993b518556?lang=et"
+   ],
+   "kirjed": [
+    "SDE-115"
+   ]
+  }
+ ],
+ "markused": "Veebiotsinguid kasutati 25 (limiit 25). Peamine esmaallikas oli Riigikogu avaandmete API (XV koosseisu eelnõude loetelu ja üksikute eelnõude kirjed); mõne eelnõu kirje (752 SE, 819 SE, 981 SE) ja hääletuse 0008d9af… fraktsioonilise jaotuse avamine ebaõnnestus, mistõttu 854 SE (kohtureform) ja 585 SE (ERJK) erakondlikke hääli ei kontrollitud. Ühtlustused: vaenukõne lubadused (SDE-110, REF-078, E200-075) on kõik TÄHTAEG POLE SAABUNUD, sest 232 SE võeti 20.04.2026 tagasi, kuid ükski lubanud erakond ei ole lubadusest loobunud; ravikindlustuse universaalsuse lubadused (KESK-034, SDE-058) ühtlustatud. Nutihääletus: REF-035 jääb TÄITMATA (lubadus seotud „järgmiste valimistega“), E200-061 muudeti ELLUVIIMISEL (seadus olemas, tulemust pole; Riigikohus tühistas 27.11.2026 VVK otsuse, seega 2027. a valimistel nutihääletust ei ole). Lüngad: hambaravihüvitise soodusrühmade 2023. a algtase, pensioniealiste puudetoetuse algtase, töövõimetoetuse ja hooldajatoetuse algtase, erakondade riigitoetuse lõplik 2025.–2026. a summa (kasutatud valitsuse kavandatud 4,671 mln €), Riigikogu liikme hea tava uuendamise seis pärast 11.2024, elulõpu tahteavalduse seaduse seis, matusetoetus, sooline tasakaal juhtorganites, rikkumisest teavitaja seaduse vastuvõtmise kuupäev. KESK-069 jarjepidevus VASTUOLUS põhineb ERR-i teatel, et Keskerakond hääletas EP kandideerimisiga langetava 414 SE vastu; eelnõu langetas ka valimisea 16-le, mistõttu vastuhääle põhjus võis olla see osa."
+}

@@ -1,0 +1,1287 @@
+{
+ "haaletused": [
+  {
+   "eelnou_nr": "17 SE",
+   "nimetus": "Perehüvitiste seaduse ning perehüvitiste seaduse, perekonnaseaduse ja töölepingu seaduse muutmise seaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-04-24",
+   "vastuvotmise_kuupaev": "2023-06-14",
+   "joustumise_kuupaev": "2024-01-01",
+   "usaldushaaletus": true,
+   "koondeelnou": false,
+   "poolt_kokku": 56,
+   "vastu_kokku": 37,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (35 poolt, 2 puudus)",
+    "Eesti 200": "poolt (13 poolt, 1 ei hääletanud)",
+    "SDE": "poolt (8 poolt, 1 ei hääletanud)",
+    "Isamaa": "vastu (8 vastu)",
+    "Keskerakond": "vastu (13 vastu, 2 puudus, 1 ei hääletanud)",
+    "EKRE": "vastu (16 vastu, 1 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Lasterikka pere toetus kehtestati alates 01.01.2024 tasemel 450 eurot kuus (3–6 last) ja 650 eurot (7 ja enam last); eelnõu seletuse järgi on need 150 ja 250 eurot kõrgemad kui 2022. aastal, kuid madalamad 2023. a alguses kehtinud määradest (varasemad määrad selles andmestikus allikast kontrollimata). Loobuti toetuse indekseerimisest alates 2024. a maist ja kaotati toetuse järkjärguline vähenemine (kehtetu alates 01.07.2023). Elatisabi tõusis 100-lt 200 eurole kuus.",
+   "seotud_lubaduste_teemad": [
+    "lasterikaste perede toetused",
+    "peretoetused",
+    "elatisabi"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/19b5c317-2cd1-47d2-a40b-633f2c3f8c13?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-13&endDate=2023-06-15&lang=et"
+   ],
+   "markused": "Seotud usaldusküsimusega. 2023. a kevadel seoti maksu- ja toetuste eelnõud valitsuse usaldusküsimusega, sest opositsioon (EKRE, Keskerakond, Isamaa) kasutas ulatuslikku obstruktsiooni; usaldusküsimusega seotud eelnõu puhul muudatusettepanekuid ei hääletata ja poolthääl tähendab ühtlasi usaldust valitsusele. Koalitsioonisaadiku poolthäält ei saa seetõttu käsitleda toetusena igale üksiksättele. Välja kuulutatud 27.06.2023, Riigi Teatajas 06.07.2023. Osa sätteid jõustus 01.07.2023."
+  },
+  {
+   "eelnou_nr": "145 SE",
+   "nimetus": "Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning sellega seotud seaduste muutmise seadus (täispealkiri pikem)",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-05-11",
+   "vastuvotmise_kuupaev": "2023-06-19",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": true,
+   "koondeelnou": false,
+   "poolt_kokku": 57,
+   "vastu_kokku": 35,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (34 poolt, 3 puudus)",
+    "Eesti 200": "poolt (14 poolt)",
+    "SDE": "poolt (9 poolt)",
+    "Isamaa": "vastu (7 vastu, 1 puudus)",
+    "Keskerakond": "vastu (13 vastu, 3 puudus)",
+    "EKRE": "vastu (15 vastu, 2 puudus)"
+   },
+   "sisu_kokkuvote": "Kehtestas alkoholi- ja tubakaaktsiisi tõusud järgnevateks aastateks; eesmärgina nimetatud aktsiisitulu suurendamine ja aktsiisi reaalväärtuse languse pidurdamine. Konkreetsed määrad ja jõustumiskuupäevad selles andmestikus allikast kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "alkoholiaktsiis",
+    "tubakaaktsiis",
+    "aktsiisid"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/c2798a84-5a58-4abb-a203-42ecb5ae8682?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/8e58c015-e547-499c-b579-87c45a8bb9c1?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-19&endDate=2023-06-21&lang=et"
+   ],
+   "markused": "Seotud usaldusküsimusega. 2023. a kevadel seoti maksu- ja toetuste eelnõud valitsuse usaldusküsimusega, sest opositsioon (EKRE, Keskerakond, Isamaa) kasutas ulatuslikku obstruktsiooni; usaldusküsimusega seotud eelnõu puhul muudatusettepanekuid ei hääletata ja poolthääl tähendab ühtlasi usaldust valitsusele. Koalitsioonisaadiku poolthäält ei saa seetõttu käsitleda toetusena igale üksiksättele. Välja kuulutatud 27.06.2023, RT 01.07.2023."
+  },
+  {
+   "eelnou_nr": "147 SE",
+   "nimetus": "Käibemaksuseaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-05-11",
+   "vastuvotmise_kuupaev": "2023-06-19",
+   "joustumise_kuupaev": "2024-01-01",
+   "usaldushaaletus": true,
+   "koondeelnou": false,
+   "poolt_kokku": 59,
+   "vastu_kokku": 35,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (36 poolt, 1 puudus)",
+    "Eesti 200": "poolt (14 poolt)",
+    "SDE": "poolt (9 poolt)",
+    "Isamaa": "vastu (8 vastu)",
+    "Keskerakond": "vastu (12 vastu, 4 puudus)",
+    "EKRE": "vastu (15 vastu, 2 puudus)"
+   },
+   "sisu_kokkuvote": "Käibemaksu standardmäär tõusis 20%-lt 22%-le alates 01.01.2024. Majutusteenuse 9% soodusmäär otsustati kaotada alates 01.01.2025.",
+   "seotud_lubaduste_teemad": [
+    "käibemaks",
+    "käibemaksu tõus 22%",
+    "majutuse käibemaks"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/fa4c510e-bdc4-4248-8fe1-1f6bb21ad1c6?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-19&endDate=2023-06-21&lang=et"
+   ],
+   "markused": "Seotud usaldusküsimusega. 2023. a kevadel seoti maksu- ja toetuste eelnõud valitsuse usaldusküsimusega, sest opositsioon (EKRE, Keskerakond, Isamaa) kasutas ulatuslikku obstruktsiooni; usaldusküsimusega seotud eelnõu puhul muudatusettepanekuid ei hääletata ja poolthääl tähendab ühtlasi usaldust valitsusele. Koalitsioonisaadiku poolthäält ei saa seetõttu käsitleda toetusena igale üksiksättele. Välja kuulutatud 27.06.2023, RT 01.07.2023. Majutuse määra hilisemaid muudatusi ei kontrollitud."
+  },
+  {
+   "eelnou_nr": "148 SE",
+   "nimetus": "Tulumaksuseaduse ja kaitseväeteenistuse seaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-05-11",
+   "vastuvotmise_kuupaev": "2023-06-20",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": true,
+   "koondeelnou": true,
+   "poolt_kokku": 58,
+   "vastu_kokku": 33,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (35 poolt, 2 puudus)",
+    "Eesti 200": "poolt (14 poolt)",
+    "SDE": "poolt (9 poolt)",
+    "Isamaa": "vastu (8 vastu)",
+    "Keskerakond": "vastu (10 vastu, 6 puudus)",
+    "EKRE": "vastu (15 vastu, 2 puudus)"
+   },
+   "sisu_kokkuvote": "Eelnõu seletuse järgi: kulukate maksusoodustuste kärpimine, tulumaksumäära tõstmine ja ühtlustamine ning astmelise maksuvaba tulu (nn maksuküüru) asendamine ühetaolise maksuvaba tuluga. Konkreetseid määrasid, summasid (sh pensionäride maksuvaba tulu) ja jõustumisaegu ei õnnestunud selles andmestikus esmasallikast kinnitada. ERR-i järgi lükkas 2024. a juuli koalitsioonilepe maksuküüru kaotamise aasta võrra edasi ning ühetaoline 700-eurone maksuvaba tulu rakendus 2026. aastast.",
+   "seotud_lubaduste_teemad": [
+    "tulumaks",
+    "maksuküür",
+    "ühetaoline maksuvaba tulu",
+    "maksusoodustused",
+    "pensioni tulumaksuvabastus",
+    "pankade avansiline tulumaks"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/7a857bd6-b8da-467a-8b6c-c693e3d3fcdd?lang=et",
+    "https://www.err.ee/1609400953/pevkur-jatkab-kaitseministrina-maksukuuru-kaotamine-lukkub-edasi",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+   ],
+   "markused": "Seotud usaldusküsimusega. KOONDEELNÕU: ühes eelnõus mitu eri maksumuudatust, poolthääl ei tähenda toetust igale osale. 2023. a kevadel seoti maksu- ja toetuste eelnõud valitsuse usaldusküsimusega, sest opositsioon (EKRE, Keskerakond, Isamaa) kasutas ulatuslikku obstruktsiooni; usaldusküsimusega seotud eelnõu puhul muudatusettepanekuid ei hääletata ja poolthääl tähendab ühtlasi usaldust valitsusele. Koalitsioonisaadiku poolthäält ei saa seetõttu käsitleda toetusena igale üksiksättele. Välja kuulutatud 27.06.2023, RT 30.06.2023. Hääletus toimus 19.06 alanud erakorralise istungi jätkuna 20.06.2023 (API eelnõukirjes vastuvõtmise kuupäev 19.06.2023). Kas see eelnõu sisaldas ka pankade avansilise tulumaksu määra tõusu ja keskmise pensioni maksuvabastuse külmutamist: KONTROLLIMATU."
+  },
+  {
+   "eelnou_nr": "146 SE",
+   "nimetus": "Hasartmängumaksu seaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2023-06-20",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": null,
+   "koondeelnou": false,
+   "poolt_kokku": 58,
+   "vastu_kokku": 22,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Hasartmängumaksu seaduse muudatus 2023. a maksupaketi osana; sisu (määrad) selles andmestikus kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "hasartmängumaks"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-19&endDate=2023-06-21&lang=et",
+    "https://api.riigikogu.ee/api/votings/92fdf388-ec3f-4c04-8d77-1154cdfaa30c?lang=et"
+   ],
+   "markused": "Hääletuse koondarvud pärinevad hääletuste loetelust; nimelist hääletuskirjet ei õnnestunud avada, seega erakondlik jaotus null. Usaldusküsimusega sidumine kinnitamata (null), kuigi eelnõu kuulus samasse 2023. a juuni maksupaketti."
+  },
+  {
+   "eelnou_nr": "207 SE",
+   "nimetus": "Perekonnaseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-05-15",
+   "vastuvotmise_kuupaev": "2023-06-20",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": true,
+   "koondeelnou": false,
+   "poolt_kokku": 55,
+   "vastu_kokku": 34,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (32 poolt, 4 puudus, 1 ei hääletanud)",
+    "Eesti 200": "poolt (14 poolt)",
+    "SDE": "poolt (9 poolt)",
+    "Isamaa": "vastu (8 vastu)",
+    "Keskerakond": "vastu (11 vastu, 5 puudus)",
+    "EKRE": "vastu (15 vastu, 2 puudus)"
+   },
+   "sisu_kokkuvote": "Abielu võivad sõlmida kaks täisealist isikut soost sõltumata (abieluvõrdsus). Kooseluleping jääb alternatiivina alles; lisati kooseluseaduse rakendamiseks vajalikud sätted, kooselulepingu lihtsustatud ümbervormistamine abieluks ning täpsustati põlvnemise ja lapsendamise reegleid samasooliste paaride jaoks. Jõustumiskuupäev selles andmestikus kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "abieluvõrdsus",
+    "perekonnaseadus",
+    "kooseluseaduse rakendusaktid"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/a33ce0a5-1e5e-4e4a-b407-98d816013427?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/5fcbb8fd-b3d9-47a4-b5c1-ed9959bf0c9c?lang=et"
+   ],
+   "markused": "Seotud usaldusküsimusega. 2023. a kevadel seoti maksu- ja toetuste eelnõud valitsuse usaldusküsimusega, sest opositsioon (EKRE, Keskerakond, Isamaa) kasutas ulatuslikku obstruktsiooni; usaldusküsimusega seotud eelnõu puhul muudatusettepanekuid ei hääletata ja poolthääl tähendab ühtlasi usaldust valitsusele. Koalitsioonisaadiku poolthäält ei saa seetõttu käsitleda toetusena igale üksiksättele. Välja kuulutatud 27.06.2023, RT 06.07.2023."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Umbusaldusavaldus peaminister Kaja Kallasele",
+   "algataja": "opositsioon",
+   "algatamise_kuupaev": "2023-06",
+   "vastuvotmise_kuupaev": "2023-06-20",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 34,
+   "vastu_kokku": 57,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Umbusaldusavaldus ei saanud vajalikku 51 häält.",
+   "seotud_lubaduste_teemad": [
+    "valitsuse usaldus"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2023-06-19&endDate=2023-06-21&lang=et"
+   ],
+   "markused": "Hääletus, mitte eelnõu; erakondlik jaotus kontrollimata."
+  },
+  {
+   "eelnou_nr": "306 SE",
+   "nimetus": "2024. aasta riigieelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-09-27",
+   "vastuvotmise_kuupaev": "2023-12-08",
+   "joustumise_kuupaev": "2024-01-01",
+   "usaldushaaletus": true,
+   "koondeelnou": true,
+   "poolt_kokku": 58,
+   "vastu_kokku": 31,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (36 poolt, 1 puudus)",
+    "Eesti 200": "poolt (14 poolt)",
+    "SDE": "poolt (7 poolt, 1 puudus, 1 ei hääletanud)",
+    "Isamaa": "vastu (6 vastu, 2 puudus)",
+    "Keskerakond": "vastu (10 vastu, 3 puudus)",
+    "EKRE": "vastu (12 vastu, 4 puudus)",
+    "fraktsioonitud": "jagunenud (1 poolt, 3 vastu)"
+   },
+   "sisu_kokkuvote": "2024. a riigieelarve: tulud ca 16,8 mld eurot, kulud ca 17,7 mld eurot; struktuurne puudujääk ca 1,2% SKP-st. Prioriteetidena nimetatud sõjaline ja laiapindne julgeolek, rohereformid, haridus, eelarve jätkusuutlikkus ja Ukraina toetamine. Kaitsekulude osakaal SKP-st selles andmestikus kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "riigieelarve 2024",
+    "eelarvepuudujääk",
+    "kaitsekulud"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2023-12-04&endDate=2023-12-21&lang=et"
+   ],
+   "markused": "Seotud usaldusküsimusega (kiri 23.11.2023) opositsiooni obstruktsiooni tõttu. KOONDEELNÕU (eelarve). Jõustumiskuupäev on eelarveaasta algus. Samal nädalal võeti vastu eelarvega seotud eelnõud: 302 SE liiklusseadus jt (51–33), 296 SE maapõueseadus (51–31), 298 SE riigilõivuseadus jt (55–27), 300 SE keskkonnatasud jt (57–32), 301 SE looduskaitseseadus jt (59–32), 304 SE riigieelarve seadus jt (59–29), 305 SE kõrgemate riigiteenijate ametipalgad (59–23); nende sisu ja usaldusküsimusega sidumist eraldi ei kontrollitud. Välja kuulutatud 14.12.2023, RT 19.12.2023."
+  },
+  {
+   "eelnou_nr": "344 SE",
+   "nimetus": "Riigikogu valimise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2023-11-13",
+   "vastuvotmise_kuupaev": "2024-05-07",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Muudeti elektroonilise hääletamise reegleid eesmärgiga hoida usaldust e-hääletuse vastu; lisati õiguslik alus Smart-ID kasutamiseks isiku tuvastamisel. Nutiseadmega hääletamise (m-hääletuse) sätteid allikast kinnitada ei õnnestunud.",
+   "seotud_lubaduste_teemad": [
+    "e-hääletus",
+    "valimisseadused"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/aeb27fa7-e2b3-47a7-b096-54da0ea85730?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=valimise%20seaduse&membershipNumber=15"
+   ],
+   "markused": "Lõpphääletuse arve ei kontrollitud (API-s kolm lõpphääletuse kirjet). Välja kuulutatud 17.05.2024, RT 24.05.2024. Opositsiooni valimisseaduste eelnõud (nt 4, 11, 18, 21, 74, 166, 246, 287, 290, 292, 412, 530, 904 SE) on tagasi lükatud; 981 SE (Riigikogu valimise seaduse muutmine, algatatud 18.06.2026) on teisel lugemisel. ERJK-d puudutavaid otsuseid ei õnnestunud kontrollida."
+  },
+  {
+   "eelnou_nr": "431 OE",
+   "nimetus": "Riigikogu otsus „Tuumaenergia Eestis kasutuselevõtu toetamine“",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2024-06-12",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 41,
+   "vastu_kokku": 25,
+   "erapooletuid": 2,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Riigikogu põhimõtteline otsus toetada tuumaenergia kasutuselevõttu Eestis.",
+   "seotud_lubaduste_teemad": [
+    "tuumaenergia",
+    "energeetika"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2024-06-10&endDate=2024-06-14&lang=et"
+   ],
+   "markused": "Nimelist hääletuskirjet ei õnnestunud avada (päring ebaõnnestus korduvalt), erakondlik jaotus ja algatajad null."
+  },
+  {
+   "eelnou_nr": "364 SE",
+   "nimetus": "Mootorsõidukimaksu seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-01-22",
+   "vastuvotmise_kuupaev": "2024-07-29",
+   "joustumise_kuupaev": "2025-01-01",
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 54,
+   "vastu_kokku": 28,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (30 poolt, 5 puudus, 2 ei hääletanud)",
+    "Eesti 200": "poolt (10 poolt, 3 puudus)",
+    "SDE": "poolt (7 poolt, 2 puudus)",
+    "Isamaa": "vastu (7 vastu, 1 puudus)",
+    "Keskerakond": "vastu (4 vastu, 3 puudus)",
+    "EKRE": "vastu (10 vastu, 1 puudus)",
+    "fraktsioonitud": "jagunenud (7 poolt, 7 vastu, 2 puudus)"
+   },
+   "sisu_kokkuvote": "Alates 2025. aastast kehtestati mootorsõidukimaks kahes osas: iga-aastane maks registris olevatelt sõidukitelt (sõiduautol baasosa, CO2-osa ja massiosa; kogub Maksu- ja Tolliamet) ning registreerimistasu sõiduautode ja kaubikute registreerimisel (sõltub CO2-st ja vanusest; kogub Transpordiamet).",
+   "seotud_lubaduste_teemad": [
+    "automaks",
+    "mootorsõidukimaks",
+    "registreerimistasu"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e1de3711-afda-4ffe-b99f-6541625f98f2?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-07-22&endDate=2024-07-30&lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=Mootors%C3%B5idukimaksu&membershipNumber=15"
+   ],
+   "markused": "Menetluskäik: I lugemine lõpetati 14.02.2024, II lugemine 05.06.2024, esimest korda vastu võetud 12.06.2024 (selle hääletuse arve ei õnnestunud eelnõuga üheselt siduda). President jättis seaduse välja kuulutamata (otsus nr 437, 25.06.2024; põhjendust selles andmestikus ei kontrollitud). Riigikogu hääletas 15.07.2024 muutmata kujul uuesti vastuvõtmise üle, eelnõu suunati muutmisele ja võeti muudetuna vastu 29.07.2024 erakorralisel istungil; opositsiooni muudatusettepanekud hääletati maha. Välja kuulutatud 09.08.2024, RT 17.08.2024. Usaldusküsimusega ei seotud. Fraktsioonitute hulgas on erakonda vahetanud saadikud (osa hääletab koos SDE, osa koos Isamaa või Reformierakonnaga)."
+  },
+  {
+   "eelnou_nr": "443 SE",
+   "nimetus": "Tulumaksuseaduse muutmise seadus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2024-07-29",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 55,
+   "vastu_kokku": 10,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Vastu võetud samal erakorralisel istungil mootorsõidukimaksuga. Sisu selles andmestikus esmasallikast KONTROLLIMATU; ajaliselt langeb kokku koalitsioonileppega (19.07.2024), mille järgi maksuküüru kaotamine lükati aasta võrra edasi.",
+   "seotud_lubaduste_teemad": [
+    "tulumaks",
+    "maksuküür"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2024-07-22&endDate=2024-07-30&lang=et",
+    "https://www.err.ee/1609400953/pevkur-jatkab-kaitseministrina-maksukuuru-kaotamine-lukkub-edasi"
+   ],
+   "markused": "Seos maksuküüru edasilükkamisega on oletus, mitte kinnitatud fakt."
+  },
+  {
+   "eelnou_nr": "437 SE",
+   "nimetus": "Maamaksuseaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-05-13",
+   "vastuvotmise_kuupaev": "2024-06-19",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 56,
+   "vastu_kokku": 20,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (33 poolt, 4 puudus)",
+    "Eesti 200": "poolt (12 poolt, 1 puudus)",
+    "SDE": "poolt (5 poolt, 3 puudus, 1 ei hääletanud)",
+    "Isamaa": "vastu (6 vastu, 2 puudus)",
+    "Keskerakond": "vastu (6 vastu)",
+    "EKRE": "vastu (2 vastu, 7 puudus, 2 ei hääletanud)",
+    "fraktsioonitud": "jagunenud (6 poolt, 6 vastu, 4 puudus, 1 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Laiendas kohalike omavalitsuste otsustusõigust maamaksu kehtestamisel (suurem maksuautonoomia). Määrade ülempiire ja koduomaniku maksuvabastuse muutusi selles andmestikus esmasallikast kinnitada ei õnnestunud.",
+   "seotud_lubaduste_teemad": [
+    "maamaks",
+    "kodualuse maa maksuvabastus",
+    "kohalike omavalitsuste tulubaas"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/17dd1bc7-1b7a-48c4-92e6-af961db10825?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/6f5b83e6-e182-461a-a16b-ca6a58b2da7b?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=Maamaksuseaduse&membershipNumber=15",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-06-17&endDate=2024-06-20&lang=et"
+   ],
+   "markused": "Välja kuulutatud 29.06.2024, RT 30.06.2024. Hilisemad opositsiooni eelnõud on tagasi lükatud: 489 SE (muudatuse osaline kehtetuks tunnistamine, 09.09.2024), 721 SE (15.09.2025) ja 792 SE (13.01.2026) koduomaniku maamaksuvabastuse taastamiseks. 297 SE (maamaksuseaduse ja maksukorralduse seaduse muutmine, algatatud 25.09.2023) on API järgi presidendile saadetud; selle vastuvõtmise kuupäeva ei kontrollitud."
+  },
+  {
+   "eelnou_nr": "456 SE",
+   "nimetus": "Riigi 2024. aasta lisaeelarve seadus (negatiivne lisaeelarve)",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-06-05",
+   "vastuvotmise_kuupaev": "2024-06-19",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 61,
+   "vastu_kokku": 12,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (33 poolt, 4 puudus)",
+    "Eesti 200": "poolt (10 poolt, 2 puudus, 1 ei hääletanud)",
+    "SDE": "poolt (6 poolt, 3 puudus)",
+    "Isamaa": "jagunenud (5 poolt, 1 vastu, 2 puudus)",
+    "Keskerakond": "vastu (6 vastu)",
+    "EKRE": "ei osalenud valdavalt (1 vastu, 7 puudus, 3 ei hääletanud)",
+    "fraktsioonitud": "jagunenud (7 poolt, 4 vastu, 4 puudus, 2 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Eesmärk viia valitsussektori puudujääk 2024. aastal alla 3% SKP-st. Pakett kokku 183 mln eurot (eelarvepositsiooni paranemine 173 mln): ca 115 mln kokkuhoidu ja 68 mln tulumeetmeid; kulusid vähendati 104 mln, investeeringuid 23 mln ja tulusid suurendati 42 mln euro võrra.",
+   "seotud_lubaduste_teemad": [
+    "negatiivne lisaeelarve",
+    "eelarvepuudujääk",
+    "kärped"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/cdc1680c-1a1e-4250-a7c4-cac2e9643e48?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/a17529fc-9cd3-46a0-bc61-2f0ef5c7edb4?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-06-17&endDate=2024-06-20&lang=et"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Välja kuulutatud 25.06.2024, RT 26.06.2024. Tähelepanuväärne: opositsioonis olnud Isamaa fraktsioonist hääletas enamik poolt."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Kristen Michalile volituste andmine valitsuse moodustamiseks",
+   "algataja": "Vabariigi President (peaministrikandidaadi ettepanek)",
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2024-07-22",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 64,
+   "vastu_kokku": 27,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Riigikogu andis peaministrikandidaadile volitused valitsuse moodustamiseks.",
+   "seotud_lubaduste_teemad": [
+    "valitsuse moodustamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2024-07-22&endDate=2024-07-30&lang=et"
+   ],
+   "markused": "Erakondlik jaotus kontrollimata."
+  },
+  {
+   "eelnou_nr": "512 SE",
+   "nimetus": "Julgeolekumaksu seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-09-26",
+   "vastuvotmise_kuupaev": "2024-12-11",
+   "joustumise_kuupaev": "2025-07-01",
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 53,
+   "vastu_kokku": 27,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (29 poolt, 4 puudus, 4 ei hääletanud)",
+    "Eesti 200": "poolt (11 poolt, 1 puudus, 1 ei hääletanud)",
+    "SDE": "poolt (6 poolt, 3 puudus)",
+    "Isamaa": "vastu (7 vastu, 1 ei hääletanud)",
+    "Keskerakond": "vastu (6 vastu, 1 ei hääletanud)",
+    "EKRE": "vastu (9 vastu, 2 puudus)",
+    "fraktsioonitud": "jagunenud (7 poolt, 5 vastu, 2 puudus, 2 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Ajutine julgeolekumaks kuni 2028. aasta lõpuni riigikaitse ja julgeolekuinvesteeringute rahastamiseks, kolmes osas: 2% käibelt (käibemaksumäär 24%) alates 01.07.2025, 2% füüsilise isiku tulult alates 01.01.2026 ja 2% ettevõtete kasumilt alates 01.01.2026.",
+   "seotud_lubaduste_teemad": [
+    "julgeolekumaks",
+    "käibemaks 24%",
+    "tulumaks",
+    "ettevõtete kasumimaks",
+    "kaitsekulude rahastamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/34d9788f-38ac-4530-b10b-ad2447b3ecac?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-12-09&endDate=2024-12-19&lang=et",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "markused": "Usaldusküsimusega ei seotud (API kirjes viide puudub). Välja kuulutatud 18.12.2024, RT 02.01.2025. Seadus tunnistati kehtetuks 645 SE-ga (juuni 2025) enne tulu- ja kasumiosa rakendumist; käibemaksu 24% jäi alaliseks. Opositsiooni eelnõu 595 SE julgeolekumaksu seaduse kehtetuks tunnistamiseks (12.03.2025) lükati tagasi."
+  },
+  {
+   "eelnou_nr": "510 SE",
+   "nimetus": "Alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning teiste seaduste muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-09-26",
+   "vastuvotmise_kuupaev": "2024-12-11",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 57,
+   "vastu_kokku": 27,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (32 poolt, 4 puudus, 1 ei hääletanud)",
+    "Eesti 200": "poolt (12 poolt, 1 puudus)",
+    "SDE": "poolt (6 poolt, 3 puudus)",
+    "Isamaa": "vastu (7 vastu, 1 ei hääletanud)",
+    "Keskerakond": "vastu (6 vastu, 1 ei hääletanud)",
+    "EKRE": "vastu (9 vastu, 2 puudus)",
+    "fraktsioonitud": "jagunenud (7 poolt, 5 vastu, 3 puudus, 1 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Alkoholi, tubakatoodete ja bensiini aktsiisi tõusud aastateks 2025–2028; lisaks varem seaduses olnud 2025. ja 2026. a jaanuari tõusudele lisati alkoholile ja tubakale täiendav 5% tõus juulis 2025 ja jaanuaris 2026.",
+   "seotud_lubaduste_teemad": [
+    "aktsiisid",
+    "kütuseaktsiis",
+    "alkoholiaktsiis",
+    "tubakaaktsiis"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/5bda7642-6242-40da-8f4e-e6f1d9d28e4a?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/1783ac7f-bc7e-4ec8-a4e1-3d102059eaa5?lang=en",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "markused": "Algataja nimi API kirjes tühi; eelarvega seotud eelnõu, algataja eeldatavasti Vabariigi Valitsus. Välja kuulutatud 18.12.2024, RT 02.01.2025. Diisli-, gaasi- ja elektriaktsiisi muutusi ei kontrollitud. 2026. a opositsiooni aktsiisilangetuse eelnõud (1017, 1020, 1029 SE) on tagasi lükatud."
+  },
+  {
+   "eelnou_nr": "513 SE",
+   "nimetus": "2025. aasta riigieelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2024-09-26",
+   "vastuvotmise_kuupaev": "2024-12-11",
+   "joustumise_kuupaev": "2025-01-01",
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 56,
+   "vastu_kokku": 29,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (31 poolt, 4 puudus, 2 ei hääletanud)",
+    "Eesti 200": "poolt (12 poolt, 1 puudus)",
+    "SDE": "poolt (6 poolt, 3 puudus)",
+    "Isamaa": "vastu (7 vastu, 1 ei hääletanud)",
+    "Keskerakond": "vastu (7 vastu)",
+    "EKRE": "vastu (9 vastu, 2 puudus)",
+    "fraktsioonitud": "jagunenud (7 poolt, 6 vastu, 1 puudus, 2 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Tulud ca 17,7 mld (+5,2%), kulud ca 18,2 mld eurot (+3,5%); investeeringud 0,9 mld; maksukoormus 35,8% SKP-st. ERR-i andmetel sõjalised kaitsekulud 3,3% SKP-st, valitsussektori puudujääk ca 3% SKP-st; keskmine vanaduspension ja sügava puudega inimeste toetused tõusid.",
+   "seotud_lubaduste_teemad": [
+    "riigieelarve 2025",
+    "kaitsekulud",
+    "maksukoormus",
+    "pensionid"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/42a31e76-2dd5-4b85-8253-49fdcf3999c3?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Välja kuulutatud 18.12.2024, RT 23.12.2024. ERR nimetab mittehääletanutena mh koalitsioonist Signe Kivi ja Aivar Sõerdi."
+  },
+  {
+   "eelnou_nr": "536 SE",
+   "nimetus": "Eesti Vabariigi põhiseaduse muutmise seadus (hääleõigus kohalikel valimistel)",
+   "algataja": "61 Riigikogu liiget",
+   "algatamise_kuupaev": "2024-11-07",
+   "vastuvotmise_kuupaev": "2025-03-26",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 93,
+   "vastu_kokku": 7,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (37 poolt)",
+    "Eesti 200": "poolt (11 poolt)",
+    "SDE": "poolt (9 poolt)",
+    "Isamaa": "poolt (8 poolt)",
+    "Keskerakond": "vastu (7 vastu)",
+    "EKRE": "poolt (10 poolt, 1 puudus)",
+    "fraktsioonitud": "poolt (18 poolt)"
+   },
+   "sisu_kokkuvote": "Põhiseaduse § 156 muudatus, millega piirati kohaliku omavalitsuse volikogu valimistel hääleõiguslike isikute ringi, jättes hääleõigusest ilma kolmandate riikide (sh Venemaa ja Valgevene) kodanikud. Algne eelnõu nägi hääleõiguse ette Eesti ja EL-i kodanikele, kodakondsuseta isikutele ning NATO liikmesriikide kodanikele; lõppteksti täpset sõnastust (sh kodakondsuseta isikute üleminekukord) selles andmestikus esmasallikast kinnitada ei õnnestunud.",
+   "seotud_lubaduste_teemad": [
+    "kolmandate riikide kodanike hääleõigus",
+    "põhiseaduse muutmine",
+    "kohalikud valimised"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/9da6f9ae-74b7-4888-991e-ae0fad4c08c5?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/08e7338e-6684-4af8-bf2d-faa95a01c954?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2025-03-25&endDate=2025-03-26&lang=et"
+   ],
+   "markused": "Kiireloomulisena vastu võetud põhiseaduse muudatus (nõuab 4/5 enamust kiireloomuliseks tunnistamisel ja 2/3 vastuvõtmiseks). I lugemine lõpetati 20.11.2024, II lugemine 25.02.2025. Välja kuulutatud 08.04.2025, RT 11.04.2025. Kõik 7 vastuhäält Keskerakonna fraktsioonist. Hääletus toimus päev pärast uute ministrite vannet; fraktsioonide suurused API kirjes (Eesti 200 – 11, fraktsioonitud – 18) kajastavad üleminekuhetke ja võivad olla ebatäpsed. Seotud rakendusseadus: 639 SE kohaliku omavalitsuse volikogu valimise seaduse muutmine, vastu võetud 17.12.2025 (75 poolt, 1 vastu); sisu kontrollimata."
+  },
+  {
+   "eelnou_nr": "645 SE",
+   "nimetus": "Ettevõtlustulu lihtsustatud maksustamise seaduse ja tulumaksuseaduse muutmise ning julgeolekumaksu seaduse kehtetuks tunnistamise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2025-05-12",
+   "vastuvotmise_kuupaev": "2025-06-18",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 46,
+   "vastu_kokku": 33,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (32 poolt, 3 puudus, 2 ei hääletanud)",
+    "Eesti 200": "poolt (12 poolt, 1 ei hääletanud)",
+    "SDE": "vastu (6 vastu, 3 puudus)",
+    "Isamaa": "vastu (6 vastu, 1 puudus, 1 ei hääletanud)",
+    "Keskerakond": "vastu (6 vastu, 1 ei hääletanud)",
+    "EKRE": "vastu (5 vastu, 3 puudus, 2 ei hääletanud)",
+    "fraktsioonitud": "valdavalt vastu (2 poolt, 10 vastu, 1 puudus, 4 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Tunnistas kehtetuks julgeolekumaksu seaduse (jäid ära ettevõtete kasumi maksustamine ja füüsilise isiku tulu maksustamine esimesest eurost). Selle asemel: üldine tulumaksumäär 24% alates 2026 ja ettevõtte (jaotatud kasumi) tulumaks samuti kõrgemaks alates 2026; 01.07.2025 rakendunud 24% käibemaksumäär muudeti alaliseks.",
+   "seotud_lubaduste_teemad": [
+    "julgeolekumaks",
+    "käibemaks 24%",
+    "tulumaks 24%",
+    "ettevõtete kasumimaks",
+    "maksutõusude tühistamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e661c725-e0f9-4cea-b02c-02c385e9f0ac?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2025-06-09&endDate=2025-06-19&lang=et"
+   ],
+   "markused": "KOONDEELNÕU: ühendab maksutõusu tühistamise (kasumimaks, esimesest eurost maksustamine) ja ajutise tõusu alaliseks muutmise (käibemaks 24%, tulumaks 24%), seega ei näita poolt- ega vastuhääl seisukohta üksikosade kaupa. Esimene suurem maksuhääletus pärast SDE lahkumist valitsusest: SDE hääletas vastu. Välja kuulutatud 26.06.2025, RT 08.07.2025. API kokkuvõttes ettevõtte tulumaksu määrana nimetatud 22% alates 2026 (sõnastus ebaselge, kontrollida Riigi Teatajast). 2026. aastaks kavandatud tulumaksu tõus tühistati hiljem 734 SE-ga."
+  },
+  {
+   "eelnou_nr": "651 SE",
+   "nimetus": "Riigi 2025. aasta lisaeelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2025-05-19",
+   "vastuvotmise_kuupaev": "2025-06-18",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 47,
+   "vastu_kokku": 23,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (32 poolt, 3 puudus, 2 ei hääletanud)",
+    "Eesti 200": "poolt (13 poolt)",
+    "SDE": "vastu (4 vastu, 3 puudus, 2 ei hääletanud)",
+    "Isamaa": "vastu (5 vastu, 1 puudus, 2 ei hääletanud)",
+    "Keskerakond": "vastu (7 vastu)",
+    "EKRE": "ei osalenud (3 puudus, 7 ei hääletanud)",
+    "fraktsioonitud": "valdavalt vastu (2 poolt, 7 vastu, 1 puudus, 7 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Tulud +26,6 mln, kulud +46,5 mln, investeeringud +32,5 mln eurot; 44,2 mln eurot laiapindse riigikaitse projektidele. Finantseerimistehingud: 25 mln investeerimisfondile ning Eesti Energia ja Tallinna ühendhaigla aktsiakapitaliks.",
+   "seotud_lubaduste_teemad": [
+    "lisaeelarve 2025",
+    "laiapindne riigikaitse",
+    "Tallinna haigla"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/70db6597-9274-4edf-8897-2c0602eb1036?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Välja kuulutatud 26.06.2025, RT 01.07.2025."
+  },
+  {
+   "eelnou_nr": "694 SE",
+   "nimetus": "Mootorsõidukimaksu seaduse ja liiklusseaduse muutmise seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2025-09-08",
+   "vastuvotmise_kuupaev": "2025-11-12",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Lisati alus mootorsõidukimaksu vähendamiseks lapsevanemale või hooldajale: kuni 100 eurot lapse kohta maksuperioodis, kuid mitte üle maksukohustuse; rakendub automaatselt ja jaguneb vanemate vahel; seletuse järgi kehtib juba 2025. a maksu suhtes.",
+   "seotud_lubaduste_teemad": [
+    "automaks",
+    "lastega perede soodustus"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/d62afe1c-3c4c-4d52-b023-8f10e3a16574?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=Mootors%C3%B5idukimaksu&membershipNumber=15"
+   ],
+   "markused": "Lõpphääletuse arve ei kontrollitud (hääletuse uuid 33e4425b-f2b6-479c-9bef-c0e8bd0e963e). Välja kuulutatud 13.11.2025, RT 14.11.2025. Lapse vanusepiiri täpne sõnastus kontrollimata. Varasem muudatus 677 SE (algatatud 16.06.2025) on samuti vastu võetud ja avaldatud; sisu kontrollimata."
+  },
+  {
+   "eelnou_nr": "488, 538, 571, 592, 647, 712, 782, 850, 982, 1010 SE (tagasi lükatud); 1096, 1100 SE (menetluses)",
+   "nimetus": "Mootorsõidukimaksu seaduse kehtetuks tunnistamise eelnõud",
+   "algataja": "opositsioonifraktsioonid (algatajaid eelnõude kaupa ei kontrollitud)",
+   "algatamise_kuupaev": "2024-09-09",
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Opositsioon on alates 2024. a septembrist esitanud vähemalt kümme eelnõu automaksu (ja registreerimistasu) kaotamiseks; API andmetel on kõik seni hääletatud eelnõud tagasi lükatud. 12.12.2026 seisuga on menetluses 1096 SE (16.11.2026) ja 1100 SE (19.11.2026). Lisaks otsuse eelnõu 374 OE (02.04.2024: 28 poolt, 0 vastu – ei saanud vajalikku koosseisu häälteenamust).",
+   "seotud_lubaduste_teemad": [
+    "automaksu kaotamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=Mootors%C3%B5idukimaksu&membershipNumber=15",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-04-01&endDate=2024-04-12&lang=et"
+   ],
+   "markused": "Koondkirje; üksikhääletuste arve ja algatajaid ei kontrollitud. Mootorsõidukimaks kehtib 12.12.2026 seisuga."
+  },
+  {
+   "eelnou_nr": "734 SE",
+   "nimetus": "Ettevõtlustulu lihtsustatud maksustamise seaduse ja tulumaksuseaduse muutmise ning julgeolekumaksu seaduse kehtetuks tunnistamise seaduse ja tulumaksuseaduse muutmise seadus",
+   "algataja": null,
+   "algatamise_kuupaev": "2025-09-25",
+   "vastuvotmise_kuupaev": "2025-12-03",
+   "joustumise_kuupaev": "2026-01-01",
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 70,
+   "vastu_kokku": 14,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (35 poolt, 2 ei hääletanud)",
+    "Eesti 200": "poolt (12 poolt, 1 ei hääletanud)",
+    "SDE": "vastu (7 vastu, 2 puudus)",
+    "Isamaa": "poolt (5 poolt, 2 puudus, 1 ei hääletanud)",
+    "Keskerakond": "poolt (6 poolt, 1 puudus)",
+    "EKRE": "poolt (7 poolt, 2 puudus, 1 ei hääletanud)",
+    "fraktsioonitud": "jagunenud (5 poolt, 7 vastu, 1 puudus, 4 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Muutis 2025. a juunis vastu võetud seadust (645 SE) ja tulumaksuseadust. ERR-i andmetel 2026. a eelarve kohta jäi 2026. aastaks kavandatud tulumaksu kahe protsendipunkti suurune tõus ära ning rakendus ühetaoline 700-eurone maksuvaba tulu (maksuküüru kaotamine). Eelnõu enda teksti ja seletust ei õnnestunud avada, seega sisu on kinnitatud vaid kaudselt.",
+   "seotud_lubaduste_teemad": [
+    "tulumaksu tõusu ärajätmine",
+    "maksuküür",
+    "ühetaoline maksuvaba tulu 700 eurot",
+    "maksutõusude tagasipööramine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/6bfb0272-5089-4509-a0bf-c2ad62117bbc?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=Julgeolekumaksu&membershipNumber=15",
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-01&endDate=2025-12-18&lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+   ],
+   "markused": "Planeeritud maksutõusu tagasipööramine: opositsioonist hääletasid poolt Isamaa, Keskerakond ja EKRE, vastu SDE. Algataja ja jõustumiskuupäev esmasallikast kontrollimata (jõustumine 01.01.2026 tuleneb ERR-i kirjeldusest 2026. a eelarve kohta). API eelnõukirje päring ebaõnnestus korduvalt."
+  },
+  {
+   "eelnou_nr": "728 SE",
+   "nimetus": "Hasartmänguseaduse ja teiste seaduste muutmise seadus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2025-12-03",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 51,
+   "vastu_kokku": 31,
+   "erapooletuid": 1,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (34 poolt, 1 erapooletu, 2 ei hääletanud)",
+    "Eesti 200": "poolt (13 poolt)",
+    "SDE": "vastu (5 vastu, 3 puudus, 1 ei hääletanud)",
+    "Isamaa": "vastu (5 vastu, 2 puudus, 1 ei hääletanud)",
+    "Keskerakond": "vastu (6 vastu, 1 puudus)",
+    "EKRE": "vastu (8 vastu, 2 puudus)",
+    "fraktsioonitud": "jagunenud (4 poolt, 7 vastu, 1 puudus, 5 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Hasartmängude regulatsiooni ja maksustamise muudatus; sisu selles andmestikus esmasallikast kontrollimata. 2026. a lisaeelarve seletus viitab kaughasartmängu maksuerandist tekkinud laekumise puudujäägile Kultuurkapitalis, mis kaeti ettevõtjate vabatahtlike maksete ja riigi lisarahaga.",
+   "seotud_lubaduste_teemad": [
+    "hasartmängumaks",
+    "kaughasartmäng",
+    "Kultuurkapitali rahastamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/5152cb64-0844-4c94-9a15-05995e0f131f?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-01&endDate=2025-12-18&lang=et",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+   ],
+   "markused": "Menetluses on uued hasartmängumaksu seaduse muudatused 984 SE (02.09.2026) ja 1106 SE (25.11.2026), mõlemad teisel lugemisel."
+  },
+  {
+   "eelnou_nr": "733 SE",
+   "nimetus": "Riigi 2025. aasta teise lisaeelarve seadus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2025-12-03",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 49,
+   "vastu_kokku": 17,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Sisu kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "lisaeelarve 2025"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-01&endDate=2025-12-18&lang=et"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Erakondlik jaotus kontrollimata."
+  },
+  {
+   "eelnou_nr": "737 SE",
+   "nimetus": "2026. aasta riigieelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2025-09-25",
+   "vastuvotmise_kuupaev": "2025-12-10",
+   "joustumise_kuupaev": "2026-01-01",
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 51,
+   "vastu_kokku": 37,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (36 poolt, 1 ei hääletanud)",
+    "Eesti 200": "poolt (13 poolt)",
+    "SDE": "vastu (7 vastu, 2 puudus)",
+    "Isamaa": "vastu (7 vastu, 1 ei hääletanud)",
+    "Keskerakond": "vastu (5 vastu, 1 puudus, 1 ei hääletanud)",
+    "EKRE": "vastu (9 vastu, 1 ei hääletanud)",
+    "fraktsioonitud": "valdavalt vastu (2 poolt, 9 vastu, 1 puudus, 5 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Maht ca 20,9 mld eurot; tulud 18,6 mld, kulud 19,5 mld, investeeringud 1,3 mld; valitsussektori puudujääk 4,5% SKP-st (EL-i kaitsekulude erandi piires), võlg 25,9% SKP-st. ERR-i andmetel kaitsekulud üle 5% SKP-st (+844,5 mln eurot), ühetaoline 700-eurone maksuvaba tulu, tulumaksu tõus jäi ära, maksukoormus langeb 36,6%-lt 35,2%-le SKP-st, õpetajate keskmine palk tõuseb 10% (2403 eurot ametikoha kohta).",
+   "seotud_lubaduste_teemad": [
+    "riigieelarve 2026",
+    "kaitsekulud 5% SKP-st",
+    "maksuküür",
+    "õpetajate palk",
+    "eelarvepuudujääk",
+    "riigivõlg"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/cac6c58a-c884-423d-99b4-994b670b649a?lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Välja kuulutatud 15.12.2025, RT 18.12.2025. Seotud: 736 SE riigieelarve seaduse muutmine (03.12.2025: 53–33)."
+  },
+  {
+   "eelnou_nr": "672 OE",
+   "nimetus": "Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele toiduainete käibemaksu langetamiseks 9-le protsendile“",
+   "algataja": "opositsioon (algatajat ei kontrollitud)",
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 19,
+   "vastu_kokku": 0,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Opositsiooni otsuse-eelnõu toiduainete käibemaksu langetamiseks 9%-le; hääletusel 11.12.2025 sai 19 poolthäält ega kogunud vajalikku koosseisu häälteenamust.",
+   "seotud_lubaduste_teemad": [
+    "toiduainete käibemaks"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-01&endDate=2025-12-18&lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "markused": "Ei võetud vastu (vastuvotmise_kuupaev null). 2026. a sügisel lükati tagasi ka opositsiooni käibemaksuseaduse eelnõud 1011, 1016, 1021 SE; nende sisu ei kontrollitud."
+  },
+  {
+   "eelnou_nr": "856 SE",
+   "nimetus": "Tuumaenergia ja -ohutuse seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2026-03-19",
+   "vastuvotmise_kuupaev": "2026-06-17",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 63,
+   "vastu_kokku": 10,
+   "erapooletuid": 1,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (36 poolt, 1 ei hääletanud)",
+    "Eesti 200": "poolt (9 poolt, 1 puudus, 3 ei hääletanud)",
+    "SDE": "vastu (6 vastu, 3 puudus)",
+    "Isamaa": "ei toetanud (1 erapooletu, 4 puudus, 3 ei hääletanud)",
+    "Keskerakond": "poolt (5 poolt, 1 puudus, 1 ei hääletanud)",
+    "EKRE": "poolt (3 poolt, 4 puudus, 2 ei hääletanud)",
+    "fraktsioonitud": "valdavalt poolt (10 poolt, 4 vastu, 1 puudus, 3 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Lõi tuumaenergia rahumeelse kasutamise tervikliku õigusraamistiku: tuumakäitiste kavandamine, ehitamine, käitamine, dekomissioneerimine ja radioaktiivsete jäätmete lõppladustamine; tuumaohutusloa süsteem ja riiklik järelevalve; käitaja täielik vastutus ohutuse ja lõpetamiskulude eest; riiklik dekomissioneerimisfond.",
+   "seotud_lubaduste_teemad": [
+    "tuumaenergia",
+    "tuumaregulaator",
+    "energeetika"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/0a147092-2c9f-4a38-9c4f-61d2d985b313?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-08&endDate=2026-06-19&lang=et"
+   ],
+   "markused": "Välja kuulutatud 02.07.2026, RT 11.07.2026. Jätk 2024. a põhimõttelisele otsusele (431 OE)."
+  },
+  {
+   "eelnou_nr": "910 SE",
+   "nimetus": "Riigi 2026. aasta lisaeelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2026-05-11",
+   "vastuvotmise_kuupaev": "2026-06-17",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 49,
+   "vastu_kokku": 31,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (34 poolt, 3 ei hääletanud)",
+    "Eesti 200": "poolt (12 poolt, 1 puudus)",
+    "SDE": "vastu (7 vastu, 1 puudus, 1 ei hääletanud)",
+    "Isamaa": "vastu (7 vastu, 1 puudus)",
+    "Keskerakond": "vastu (6 vastu, 1 puudus)",
+    "EKRE": "jagunenud (3 vastu, 3 puudus, 3 ei hääletanud)",
+    "fraktsioonitud": "valdavalt vastu (3 poolt, 8 vastu, 1 puudus, 6 ei hääletanud)"
+   },
+   "sisu_kokkuvote": "Tulud −24 mln, kulud +4,4 mln, investeeringud −1,5 mln eurot; 26,3 mln eurot kulusid nihutati 2028. aastasse või hiljem; uusi vajadusi kaeti 29,2 mln eest, sh 10,98 mln Eesti.ai algatusele ja 17 mln idapiiri väljaehitamiseks; ca 0,94 mln Kultuurkapitalile kaughasartmängu maksuerandist tekkinud puudujäägi katteks.",
+   "seotud_lubaduste_teemad": [
+    "lisaeelarve 2026",
+    "idapiir",
+    "tehisintellekt",
+    "Kultuurkapital"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/535c7221-1ea4-4918-8957-4c17dc1ea036?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/8016218a-d6e9-4242-b77b-0d9619abf147?lang=et",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). ERR-i andmetel ei toetanud rahanduskomisjon eelnõu ning Reformierakonna endised rahandusministrid Aivar Sõerd ja Mart Võrklaev ei hääletanud. Välja kuulutatud 29.06.2026, RT 03.07.2026. Teine lisaeelarve 1019 SE (algatatud 21.09.2026; tulud +14,1 mln peamiselt vanglate rendist) on API loetelu järgi vastu võetud, hääletusarve ei kontrollitud."
+  },
+  {
+   "eelnou_nr": "881 SE",
+   "nimetus": "Alkoholiseaduse, alkoholi-, tubaka-, kütuse- ja elektriaktsiisi seaduse ning riigilõivuseaduse muutmise seadus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2026-06-16",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 53,
+   "vastu_kokku": 0,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Sisu kontrollimata (aktsiisimäärade muutmist ei kinnitatud).",
+   "seotud_lubaduste_teemad": [
+    "aktsiisid"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-08&endDate=2026-06-19&lang=et"
+   ],
+   "markused": "Erakondlik jaotus kontrollimata; 22 saadikut puudus."
+  },
+  {
+   "eelnou_nr": "740 SE",
+   "nimetus": "Keeleseaduse, riigilõivuseaduse ning põhikooli- ja gümnaasiumiseaduse muutmise seadus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": "2026-06-17",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 59,
+   "vastu_kokku": 0,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Sisu kontrollimata; seotud eesti keele nõuete ja koolikorraldusega.",
+   "seotud_lubaduste_teemad": [
+    "eesti keel",
+    "eestikeelne haridus"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-08&endDate=2026-06-19&lang=et"
+   ],
+   "markused": "Eestikeelsele õppele ülemineku põhiseadus võeti vastu eelmise Riigikogu koosseisu ajal (enne 05.03.2023) – see väide tugineb üldteadmisele ja on selles andmestikus allikaga KONTROLLIMATA."
+  },
+  {
+   "eelnou_nr": "928 SE",
+   "nimetus": "Kliimakindla majanduse seadus",
+   "algataja": null,
+   "algatamise_kuupaev": "2026-05-21",
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kliimaseaduse eelnõu on Riigikogu menetluses: esimene lugemine lõpetatud, teisel lugemisel. 12.12.2026 seisuga vastu võtmata. ERR-i andmetel nimetas energeetika- ja keskkonnaminister Keldo septembris 2026 kliimaseaduse vastuvõtmist üheks prioriteediks.",
+   "seotud_lubaduste_teemad": [
+    "kliimaseadus",
+    "kliimaeesmärgid"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=kliimakindla&membershipNumber=15",
+    "https://www.err.ee/1610138380/keldo-saab-keskkonnaministriks-ja-vahtras-majandusministriks"
+   ],
+   "markused": "Algataja ja sisu (eesmärgid, aastaarvud) kontrollimata – eelnõukirje päring ebaõnnestus."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Umbusaldusavaldus Vabariigi Valitsusele (peaminister Kristen Michal)",
+   "algataja": "34 Riigikogu liiget (Isamaa, EKRE, Keskerakond jt)",
+   "algatamise_kuupaev": "2026-10",
+   "vastuvotmise_kuupaev": "2026-10-19",
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": 34,
+   "vastu_kokku": 0,
+   "erapooletuid": 0,
+   "haaletus_erakonniti": {
+    "Reformierakond": "ei osalenud",
+    "Eesti 200": "ei osalenud",
+    "SDE": "ei osalenud (ei liitunud avaldusega ega hääletanud)",
+    "Isamaa": "poolt",
+    "Keskerakond": "poolt",
+    "EKRE": "poolt",
+    "fraktsioonitud": "jagunenud (Tõnis Mölder ei osalenud; ülejäänute jaotus kontrollimata)"
+   },
+   "sisu_kokkuvote": "Umbusaldusavaldus vähemusvalitsusele ei saanud vajalikku 51 häält (34 poolt).",
+   "seotud_lubaduste_teemad": [
+    "valitsuse usaldus",
+    "vähemusvalitsus"
+   ],
+   "allikad": [
+    "https://www.err.ee/1610170441/valitsuse-umbusaldamine-ei-leidnud-riigikogu-toetust"
+   ],
+   "markused": "Erakondlik jaotus tuletatud ERR-i kirjeldusest, mitte nimelisest hääletuskirjest. Varasem: umbusaldus rahandusminister Ligile 15.06.2026 sai 41 poolthäält (allikas: hääletuste loetelu 2026-06-08..19)."
+  },
+  {
+   "eelnou_nr": "1037 SE",
+   "nimetus": "2027. aasta riigieelarve seadus",
+   "algataja": "Vabariigi Valitsus",
+   "algatamise_kuupaev": "2026-09-29",
+   "vastuvotmise_kuupaev": "2026-12-09",
+   "joustumise_kuupaev": "2027-01-01",
+   "usaldushaaletus": false,
+   "koondeelnou": true,
+   "poolt_kokku": 50,
+   "vastu_kokku": 48,
+   "erapooletuid": 2,
+   "haaletus_erakonniti": {
+    "Reformierakond": "poolt (36 poolt)",
+    "Eesti 200": "poolt (12 poolt)",
+    "SDE": "vastu (9 vastu)",
+    "Isamaa": "vastu (7 vastu, 1 puudus)",
+    "Keskerakond": "vastu (7 vastu)",
+    "EKRE": "vastu (9 vastu)",
+    "fraktsioonitud": "valdavalt vastu (2 poolt: Jufereva-Skuratovski, Laneman; 16 vastu; 2 erapooletut: Mölder, Sarapuu)"
+   },
+   "sisu_kokkuvote": "Maht 21,3 mld eurot; tulud ca 19,4 mld, kulud ca 20,2 mld, investeeringud ca 1,2 mld; nominaalne puudujääk 4% SKP-st, võlakoormus 28,3% SKP-st. Kaitsekulud üle 5% SKP-st (ca 2,33 mld eurot). Maksukoormus langeb 35,5%-lt 35,2%-le SKP-st. Pensionid tõusevad 5,1% (keskmine pension prognoosi järgi 904 eurot), alla 1039-eurose netopensioniga üksi elavale pensionärile ühekordne 200 eurot. Õpetajate palga alammäär tõuseb 3% ehk 2030 eurole.",
+   "seotud_lubaduste_teemad": [
+    "riigieelarve 2027",
+    "kaitsekulud 5% SKP-st",
+    "pensionid",
+    "üksi elava pensionäri toetus",
+    "õpetajate palga alammäär",
+    "riigivõlg",
+    "eelarvepuudujääk"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/776c8e2a-5c25-469a-863f-f1abcb5470b8?lang=et",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610150392/loe-taismahus-valitsus-sai-kokku-2027-aasta-eelarve",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-12-08&endDate=2026-12-10&lang=et"
+   ],
+   "markused": "KOONDEELNÕU (eelarve). Vastu võetud vähemusvalitsuse 50 häälega (Reformierakond 36, Eesti 200 12 ja kaks Reformierakonnaga liitunud fraktsioonitut); tulemuse määras kahe fraktsioonitu erapooletus. 12.12.2026 seisuga presidendile saadetud, välja kuulutamine kontrollimata. Rail Balticu, meretuuleparkide ja ravikindlustuse ridu eelarves ei kontrollitud."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Kaitsekulude tase (% SKP-st) – eelarveotsused",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kinnitatud vaid eelarvete kaudu: 2025. a eelarves sõjalised kaitsekulud 3,3% SKP-st; 2026. ja 2027. a eelarves üle 5% SKP-st (2027: ca 2,33 mld eurot). Eraldi valitsuse otsuseid (nt 2025. a otsus tõsta kaitsekulud 5%-ni) ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "kaitsekulud"
+   ],
+   "allikad": [
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Õpetajate palk – otsused",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kinnitatud: 2026. a eelarves õpetajate keskmine palk +10% (2403 eurot); 2027. a eelarves alammäär +3% ehk 2030 eurot, keskmine 2497 eurot. 2024.–2025. a alammäärasid ja 2024. a streigi tulemust ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "õpetajate palk"
+   ],
+   "allikad": [
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Pensionid: indekseerimine, erakorralised tõusud ja keskmise pensioni tulumaksuvabastus",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kinnitatud: 2027. a pensionitõus 5,1%, keskmine pension 904 eurot, üksi elavale pensionärile ühekordne 200 eurot. Keskmise pensioni tulumaksuvabastuse muutmist (2023. a pakett) ega 2024.–2026. a indekseerimisi ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "pensionid",
+    "pensioni tulumaksuvabastus"
+   ],
+   "allikad": [
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Pangamaks / pankade avansiline tulumaks",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Otsuseid ja opositsiooni pangamaksu eelnõude hääletusi ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "pangamaks"
+   ],
+   "allikad": [],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Meretuuleparkide toetusskeem",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Otsuseid ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "meretuulepargid",
+    "taastuvenergia toetused"
+   ],
+   "allikad": [],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Rail Baltica rahastamine",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Otsuseid ei kontrollitud; 2025. a eelarve kohta mainib ERR investeeringuid Rail Balticusse summat täpsustamata.",
+   "seotud_lubaduste_teemad": [
+    "Rail Baltica"
+   ],
+   "allikad": [
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Hooldereform",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Reformi seadus ja rahastamisotsused kontrollimata. 09.12.2026 võeti vastu 1001 SE (erihoolekandeteenused; 61 poolt, 0 vastu), sisu kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "hooldereform",
+    "erihoolekanne"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings?startDate=2026-12-08&endDate=2026-12-10&lang=et"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Ravikindlustuse muudatused",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kontrollimata. Opositsiooni eelnõu 983 SE (ravikindlustuse seaduse muutmine, 18.06.2026) on tagasi lükatud; valitsuse 1036 SE (abivahendite ja meditsiiniseadmete reform, 29.09.2026) on kolmandal lugemisel.",
+   "seotud_lubaduste_teemad": [
+    "ravikindlustus",
+    "tervishoiu rahastamine"
+   ],
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Eestikeelsele õppele üleminek",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Üleminekut käivitanud seadust ja selle hilisemaid muudatusi ei kontrollitud.",
+   "seotud_lubaduste_teemad": [
+    "eestikeelne haridus"
+   ],
+   "allikad": [],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  },
+  {
+   "eelnou_nr": null,
+   "nimetus": "Erakondade rahastamise järelevalve (ERJK)",
+   "algataja": null,
+   "algatamise_kuupaev": null,
+   "vastuvotmise_kuupaev": null,
+   "joustumise_kuupaev": null,
+   "usaldushaaletus": false,
+   "koondeelnou": false,
+   "poolt_kokku": null,
+   "vastu_kokku": null,
+   "erapooletuid": null,
+   "haaletus_erakonniti": null,
+   "sisu_kokkuvote": "Kontrollimata.",
+   "seotud_lubaduste_teemad": [
+    "ERJK",
+    "erakondade rahastamine"
+   ],
+   "allikad": [],
+   "markused": "KONTROLLIMATU: veebiotsingu limiit sai enne selle teema uurimist täis; kirje on lisatud lünga nähtavaks tegemiseks, mitte tõendina."
+  }
+ ],
+ "markused": "Seisuga 2026-12-12. Esmasallikas: Riigikogu avaandmete API (api.riigikogu.ee) hääletus- ja eelnõukirjed; teisene allikas ERR. Erakondlik jaotus on loendatud nimelistest hääletuskirjetest automaatse lugemise teel; koondarvud (poolt/vastu) klapivad ametlike koondväljadega, kuid fraktsioonisisesed arvud võivad üksikjuhtudel ±1 eksida ning vajavad enne avaldamist ristkontrolli. 'Puudus' = ei registreerunud; 'ei hääletanud' = oli kohal, kuid ei hääletanud. Võti 'fraktsioonitud' = fraktsioonidesse mittekuuluvad saadikud, kelle seas on erakonda vahetanud liikmeid (hääletavad sageli koos SDE, Isamaa või Reformierakonnaga). 'erapooletuid' = ametlik erapooletute arv. SDE oli valitsuses kuni 10.03.2025, seega enne seda antud SDE poolthääled on koalitsioonihääled. Riigi Teataja lehti ei avatud: jõustumiskuupäevad on võetud eelnõude seletustest või jäetud nulliks. Veebiotsingu limiit ammendus töö käigus, mistõttu osa teemasid on märgitud KONTROLLIMATUKS ega ole tõend. Usaldusküsimusega seoti 2023. aastal 17, 145, 147, 148, 207 SE ja 2024. a eelarve 306 SE (146 SE puhul kinnitamata). Koondeelnõuna on märgitud eelarved ja mitut maksumuudatust ühendavad eelnõud; koondeelnõu poolthäält ei tohi lugeda toetuseks igale üksikosale."
+}

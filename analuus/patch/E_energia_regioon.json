@@ -1,0 +1,1450 @@
+{
+ "cluster": "E_energia_regioon",
+ "patches": [
+  {
+   "id": "EKRE-103",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 19.28,
+   "tegelik_vaartus": 8.04,
+   "taitmise_protsent": 69.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Nord Pooli Eesti hinnapiirkonna aastakeskmine börsihind oli 2022. a 192,82 €/MWh (19,28 s/kWh), 2023. a 90,79, 2024. a 87,27 ja 2025. a 80,39 €/MWh (8,04 s/kWh); 2026. a jaanuar–november ERR-i hinnangul umbes 85 €/MWh. CO2 kulu kaotamise ega kaevandamis- ja keskkonnatasude vähendamise otsust ei leitud. EKRE volikogu 14.03.2026 avaldus kordab nõuet kaotada CO2 kulu ja vähendada põlevkivielektri tasusid.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609564324/elektri-borsihind-jai-loppenud-aastal-mone-euro-vorra-tunamullusele-alla",
+    "https://www.err.ee/1609897921/elektri-borsihind-oli-eestis-tanavu-madalam-kui-mullu",
+    "https://www.err.ee/1610191780/toost-valjas-jaamad-ja-kesk-euroopa-kallis-elekter-viisid-elektri-hinna-noolena-ules",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609967633/ekre-volikogu-keskendus-riigikogu-valimistele"
+   ],
+   "pohjendus": "Selget tähtaega pole (vaikimisi märts 2027) ja siht (~3 s/kWh) pole saavutatud: 2025. a börsihinna keskmine oli 8,04 s/kWh. Hind on 2022. a tipust langenud (täitmisprotsent arvutatud 2022. a aastakeskmise suhtes), kuid see tuleneb turuolukorrast, mitte lubatud meetmetest (CO2 kulu kaotamine, tasude vähendamine), mida ei ole rakendatud. EKRE on kogu perioodi opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K04",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Eurostati andmetel (nrg_pc_204, kodutarbija 2500–4999 kWh, kõik maksud) oli Eesti elektri lõpphind 2025. a II poolaastal 0,2303 €/kWh, mis on EL-i 27 liikmesriigi seas 9. madalaim (odavamad: HU, MT, BG, HR, SK, LT, SI, FI). Kütusehindade võrdlust ei kontrollitud.",
+   "allikate_urlid": [
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&time=2025-S2",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Elektri osas ei ole tulemus saavutatud: Eesti kodutarbija elektrihind on EL-is 9. madalaim, mitte madalaim. Kütusehinna osa jäi kontrollimata. EKRE on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-085",
+   "pohjendus": "Ebamäärane lubadus: 'miinimumvajadus' ja 'taskukohane hind' pole määratletud. Universaalteenuse lõpetamise eelnõu läbis 2023. a lõpus esimese lugemise ja Enefit teavitas 2024. a aprillis kliente teenuse eeldatavast lõppemisest 1.07.2024; lõplikku vastuvõtmist selles voorus ei kinnitatud. Eraldi kõigile kehtivat elektri miinimumvajaduse hinnameedet ei leitud.",
+   "allikate_urlid": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest"
+   ],
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-072",
+   "toendusmaterjal": "Konkurentsiameti 2023. a aastaraamatu järgi läbis esimese lugemise eelnõu, mis lõpetaks universaalteenuse 2024. a mais. Baltic Timesi (9.04.2024) järgi oli eelnõu teisel lugemisel ja teenus võis lõppeda 1.07.2024; Enefit teavitas 15.04.2024 kliente eeldatavast lõppemisest 1.07.2024 ja automaatsest üleviimisest börsipaketile. Rahandusminister Võrklaev (Reformierakond) soovis 2023. a lõpetamist kaaluda varem.",
+   "allikate_urlid": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://www.baltictimes.com/estonian_parliament_wants_to_terminate_electricity_sale_as_universal_service_in_the_summer",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest",
+    "https://news.err.ee/1609044521/finance-minister-wants-to-weigh-ending-universal-service-two-years-early",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Kontrollimata: allikad näitavad, et valitsus kavandas universaalteenuse lõpetamist 2024. a keskel, mis on lubadusega vastupidises suunas, kuid seaduse lõplikku vastuvõtmist ja teenuse tegelikku lõppkuupäeva ning Isamaa hääletust ei õnnestunud avatud allikatest kinnitada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-K04",
+   "toendusmaterjal": "Universaalteenuse hinnastamise sellist muudatust (tarbija maksab börsihinna ja universaalteenuse hinna seast odavama) ei leitud; selle asemel kavandati 2023–2024 universaalteenuse lõpetamist (eelnõu Riigikogus, eeldatav lõpp 2024. a keskel).",
+   "allikate_urlid": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest",
+    "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi"
+   ],
+   "pohjendus": "Kontrollimata: lubatud hinnastamise muudatust ei leitud ja valitsus kavandas universaalteenuse lõpetamist, kuid teenuse lõppemist ega Isamaa tegevust selles küsimuses ei õnnestunud lõplikult kinnitada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-077",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "BRELL-leping Venemaa ja Valgevenega lõppes 7.02.2025; Balti riigid lahkusid Venemaa sagedusalast 8.02.2025 ja töötasid saartalitlusel; 9.02.2025 sünkroniseeriti Eesti, Läti ja Leedu elektrisüsteemid Poola kaudu Mandri-Euroopa võrguga (Euroopa Komisjoni teatel 10 kuud enne algset tähtaega, EL-i CEF-i toetus üle 1,23 mld euro).",
+   "allikate_urlid": [
+    "https://estonia.representation.ec.europa.eu/uudised/balti-riigid-uhinesid-mandri-euroopa-elektrivorguga-2025-02-09_et",
+    "https://www.err.ee/1609599554/balti-riigid-lahkusid-venemaaga-uhisest-elektrivorgust",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Sünkroniseerimine Mandri-Euroopaga toimus 9.02.2025, seega lubatud tulemus on saavutatud. Otsused ja elluviimine toimusid Reformierakonna, Eesti 200 ja SDE valitsuse ajal; Isamaa oli opositsioonis, tema eraldi panust ei tõendatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-023",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Kliimaministeeriumi koostatud tuumaenergia ja -ohutuse seaduse eelnõu (856 SE) saatis valitsus Riigikokku 19.03.2026; Riigikogu võttis selle vastu 17.06.2026 (63 poolt, 10 vastu, 1 erapooletu; Reformierakond 36 poolt). Seadus loob tuumakäitiste loa- ja järelevalvesüsteemi ning dekomissioneerimisfondi; kavandatud jõustumine ja regulaatori loomine 1.01.2027.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/0a147092-2c9f-4a38-9c4f-61d2d985b313?lang=et",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist",
+    "https://www.err.ee/1609972097/tuumaenergia-ja-ohutuse-seaduse-eelnou-liigub-edasi-riigikogusse",
+    "https://www.err.ee/1609880731/kliimaministeerium-sai-valmis-tuumaenergiaseaduse-eelnou"
+   ],
+   "pohjendus": "Õigusraamistik on seadusena vastu võetud, kuid kavandatud jõustumine ja pädevuste (regulaatori) loomine on 1.01.2027, seega lõpptulemus pole veel saavutatud. Eelnõu valmistas ette Reformierakonna juhitud ministeerium ja fraktsioon hääletas poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-087",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Tuumaenergia analüüs jätkus: Riigikogu võttis 12.06.2024 vastu otsuse tuumaenergia kasutuselevõtu toetamiseks (41 poolt, 25 vastu) ja 17.06.2026 tuumaenergia ja -ohutuse seaduse 856 SE (63 poolt; Keskerakond 5 poolt, 1 puudus, 1 ei hääletanud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+   ],
+   "pohjendus": "Riiklik analüüs ei jäänud pooleli, vaid jõudis põhimõttelise otsuse ja seaduseni. Tulemuse saavutas valitsus; opositsioonis olnud Keskerakond hääletas seaduse poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-100",
+   "toendusmaterjal": "Riigikogu võttis 12.06.2024 vastu otsuse 'Tuumaenergia Eestis kasutuselevõtu toetamine' (41 poolt, 25 vastu, 2 erapooletut; esitasid 55 saadikut). 17.06.2026 võeti vastu tuumaenergia ja -ohutuse seadus 856 SE (63 poolt, 10 vastu; EKRE fraktsioonist 3 poolt, 4 puudus, 2 ei hääletanud). EKRE (R. Epler) kinnitas toetust tuumaenergiale jaanuaris 2024.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://www.err.ee/1610058202/valitsuserakonnad-toetavad-eestisse-tuumajaama-rajamist",
+    "https://www.err.ee/1609224978/reformierakond-ja-ekre-leidsid-tuumaenergia-pooldamises-uhisosa"
+   ],
+   "pohjendus": "Ettevalmistused on alanud ja õigusraam on vastu võetud. EKRE avaldas toetust ja fraktsiooni kohalolnud liikmed hääletasid 2026. a seaduse poolt; 2024. a otsuse fraktsioonipõhist hääletust ei tuvastatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-075",
+   "toendusmaterjal": "Riigikogu võttis 12.06.2024 vastu otsuse 'Tuumaenergia Eestis kasutuselevõtu toetamine' (41 poolt, 25 vastu, 2 erapooletut). 17.06.2026 vastu võetud tuumaenergia ja -ohutuse seaduse 856 SE hääletusel ei toetanud Isamaa fraktsioon seadust (1 erapooletu, 4 puudus, 3 ei hääletanud); vastu hääletas fraktsioonidest ainsana SDE. Reinsalu sõnul ei välista Isamaa tuumajaama, kuid nõuab enne põhjalikku energeetikakava. 2027. a eelarves on tuumaenergia ettevalmistuseks 2,5 mln eurot.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga"
+   ],
+   "pohjendus": "Uuringud, põhimõtteline otsus ja seadus on olemas. Isamaa fraktsioon 2026. a seadust ei toetanud (ei hääletanud poolt), kuid lubadus puudutas uuringute ja analüüside toetamist, mille kohta Isamaa vastutegevust ei tuvastatud; järjepidevus jääb tõendamata.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-093",
+   "toendusmaterjal": "Koalitsiooniprogramm 2025–2027 näeb ette tuumajaama eriplaneeringu ja regulaatori loomise 1.01.2027. Tuumaenergia ja -ohutuse seadus 856 SE võeti vastu 17.06.2026 (Eesti 200 fraktsioonist 9 poolt, 1 puudus, 3 ei hääletanud). Investeerimisotsust ega riigiabi otsust ei ole.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Õigusraamistik on vastu võetud, investeerimisotsust ei ole. ERR-i (18.06.2026) hinnangul vajaks jaam tõenäoliselt riigi tuge, mistõttu tingimuse (tasuvus turuhindadel, eraraha) täitmine on lahtine.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-084",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Valitsus kiitis kliimakindla majanduse seaduse eelnõu (928 SE) heaks 21.05.2026, esimene lugemine lõpetati 9.06.2026; 12.12.2026 seisuga on eelnõu teisel lugemisel ja vastu võtmata. Eelnõusse lisati sõltumatu mehhanism eesmärkide täitmise seireks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029888/valitsus-kiitis-heaks-kliimakindla-majanduse-seaduse",
+    "https://www.riigikogu.ee/pressiteated/menetlusse-voeti-kliimakindla-majanduse-seaduse-eelnou/",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=kliimakindla&membershipNumber=15",
+    "https://www.err.ee/1610197159/tiit-maran-kliimaseaduse-kolav-nimi-ei-asenda-sisu-puudumist",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+   ],
+   "pohjendus": "Kliimaseadus on koostatud ja Riigikogu menetluses, kuid vastu võtmata. Keskerakond on opositsioonis; tema seisukohta eelnõu suhtes ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-081",
+   "tegelik_vaartus": 41,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Eleringi andmetel kattis taastuvelekter 2025. a 41% Eesti elektritarbimisest (2024: 39%); 2026. a I kvartalis 36%. Kliimaminister Sutt teatas 19.06.2025, et riik loobub 2030. a 100% sihist (prognoos 2030: 75–80%); valitsuse 8.01.2026 kinnitatud ENMAK 2035 jätab 100% ambitsiooni alles, kuid turupõhiselt pärast 2030. aastat.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1610026522/esimeses-kvartalis-tuli-ule-40-protsendi-elektritarbimisest-katta-impordiga",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2030, seega lõplik hinnang pole võimalik. Taastuvelektri osakaal tarbimisest kasvas 39%-lt (2024) 41%-ni (2025), kuid valitsus loobus 2025. a 2030. a sihist; Keskerakond oli opositsioonis ega osalenud otsuses.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-078",
+   "tegelik_vaartus": 41,
+   "toendusmaterjal": "Eleringi andmetel kattis taastuvelekter 2025. a 41% elektritarbimisest (2024: 39%). Valitsus loobus 20.02.2025 meretuuleparkide kuni 2,6 mld euro toetusskeemist (SDE oli veel valitsuses; SDE esimees Läänemets kiitis ministeeriumi dokumente ja toetas hajutatud tootmist). 19.06.2025 teatas kliimaminister Sutt (Reformierakond) 2030. a 100% sihist loobumisest; ENMAK 2035 (8.01.2026) lükkab sihi pärast 2030. aastat.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1609610900/2-6-miljardi-euroga-meretuule-toetamine-jaab-ara",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035"
+   ],
+   "pohjendus": "Tähtaeg 2030 pole saabunud. Taastuvelektri osakaal tõusis 41%-ni, kuid riik loobus 2030. a 100% sihist pärast SDE valitsusest lahkumist (märts 2025); meretuule toetusskeemist loobuti veel SDE valitsuses olles, kuid SDE enda poolt- või vastuseisu otsusele ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-073",
+   "tegelik_vaartus": 63,
+   "toendusmaterjal": "Eleringi andmetel tarbiti 2025. a 8,3 TWh ja toodeti 5,3 TWh, kodumaine tootmine kattis 63% tarbimisest ja 37% imporditi; 2026. a I kvartalis kaeti impordiga 41%. Reinsalu nõudis 27.01.2025 tarbimisega võrdset kodumaist tootmist koos juhitavate võimsustega.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1610026522/esimeses-kvartalis-tuli-ule-40-protsendi-elektritarbimisest-katta-impordiga",
+    "https://www.err.ee/1609587992/reinsalu-valitsuse-energeetika-arengukava-plaan-ei-taida-eesmarke",
+    "https://www.err.ee/1609731405/reinsalu-harra-sutt-planeerigu-meretuuleparke-hispaaniasse"
+   ],
+   "pohjendus": "Tähtaeg (2030) on tulevikus. Kodumaine tootmine kattis 2025. a 63% tarbimisest, Eesti on elektri netoimportija. Isamaa avalikud seisukohad on eesmärgiga kooskõlas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-092",
+   "toendusmaterjal": "Koalitsiooniprogramm 2025–2027 näeb ette maismaa taastuvenergia vähempakkumise kuni 2 TWh aastas. 2025. a kattis kodumaine tootmine 63% tarbimisest (37% import) ja taastuvelekter 41% tarbimisest; Eesti on netoimportija.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://www.err.ee/1608853262/lauri-hussar-valimistel-otsustatakse-kas-eesti-laheb-edasi-voi-tagasi",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Tähtaeg (ca 2030–2031) on tulevikus; seni on Eesti elektri netoimportija ja taastuvtootmise kasv mõõdukas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K04",
+   "toendusmaterjal": "Koalitsiooniprogramm 2025–2027 näeb ette maismaa taastuvenergia vähempakkumise kuni 2 TWh aastas. 2025. a imporditi 37% tarbitud elektrist (Elering), taastuvelekter kattis 41% tarbimisest.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf"
+   ],
+   "pohjendus": "Tähtaeg on 2030; praegu on Eesti elektri netoimportija.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-076",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR-i (31.05.2025) järgi lubab koalitsioonileping hoida põlevkivijaamu töökorras, kuni lisandub uus juhitav võimsus; Elering hindab, et Narva jaamu tuleb reservis hoida kuni 2035. a, kulu (kuni 50 mln eurot aastas) kantakse alates 2025. a Eleringi reservi kaudu tarbijatele. ENMAK 2035 (8.01.2026) näeb vanimate põlevkiviplokkide järkjärgulist sulgemist pärast uute paindlike gaasijaamade rajamist. Novembris 2024 võttis Eesti Energia 693 MW vanemaid plokke börsilt ära, kuid need jäid käivitusvalmis.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota",
+    "https://www.err.ee/1609533163/eesti-energia-vottis-vanemad-polevkiviplokid-elektriborsilt-ara",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Põlevkivivõimsust hoitakse otsuse kohaselt reservis, kuni uus juhitav võimsus valmib (Eleringi hinnangul kuni 2035), seega tulemus on elluviimisel. Otsused tegi valitsus; Isamaa oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-082",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR-i (31.05.2025) järgi lubab koalitsioonileping hoida põlevkivijaamu töökorras, kuni lisandub uus juhitav võimsus; Elering hindab, et Narva jaamu tuleb reservis hoida kuni 2035. a. ENMAK 2035 näeb vanimate põlevkiviplokkide järkjärgulist sulgemist pärast uute gaasijaamade rajamist. 2025. a kattis põlevkivielekter umbes 14% tarbimisest (2024: 17%).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://www.err.ee/1609901311/ligi-pool-mullu-eestis-tarbitud-elektrist-tuli-soomest",
+    "https://www.err.ee/1608828700/keskerakond-lubab-noudepohist-tasuta-uhistransporti-ja-2-2-maanteid",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+   ],
+   "pohjendus": "Põlevkivielektri võimekust säilitatakse reservina kuni uute juhitavate võimsuste valmimiseni; tulemus on elluviimisel. Otsused tegi valitsus, Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-082",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Põlevkivielektri osakaal tarbimisest langes 2024. a 17%-lt 2025. a 14%-le, taastuvelektri osakaal tõusis 39%-lt 41%-le. ENMAK 2035 (8.01.2026) näeb ette vanimate põlevkiviplokkide järkjärgulise sulgemise pärast uute gaasijaamade rajamist; Narva jaamu hoitakse reservis kuni ca 2035. Uute kaevanduste avamise kohta otsuseid ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609901311/ligi-pool-mullu-eestis-tarbitud-elektrist-tuli-soomest",
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Põlevkivi osakaal elektritarbimises väheneb ja taastuvelektri oma kasvab, kuid asendamine ei ole lõpule jõudnud; kaevanduste osa jäi kontrollimata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-102",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Seisvaid plokke turule ei toodud; vastupidi, Eesti Energia võttis 26.11.2024 Eesti elektrijaama plokid 3, 4, 6 ja 8 (kokku 693 MW) keskkonnaloa heitmepiirangute tõttu börsilt ära, jättes need käivitusvalmis reservi. Alates 2025. a hoitakse vanu jaamu Eleringi reservi kaudu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609533163/eesti-energia-vottis-vanemad-polevkiviplokid-elektriborsilt-ara",
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609967633/ekre-volikogu-keskendus-riigikogu-valimistele"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027) ja tulemus liikus vastupidises suunas: turult võeti 693 MW maha. EKRE on opositsioonis, seetõttu VASTUPIDISELT TEGUTSETUD ei rakendu.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-019",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "Elektrituruseadusesse lisati nõue, et tootmisliitumise taotleja maksab võrguettevõtjale tagatise; Riigikohus (2.12.2024) pidas tagatisnõuet põhiseaduspäraseks, kuid tunnistas kehtetuks 60-päevase tähtaja juba taotluse esitanud arendajatele. Võrgu mittekasutamise tasu kehtestamist ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609539127/riigikohus-tunnistas-elektrituruseaduse-osaliselt-pohiseaduse-vastaseks",
+    "https://www.err.ee/1608967279/elering-kehtestas-liitunutele-tagatise-maksmist-leevendava-erandi"
+   ],
+   "pohjendus": "Tagatisraha nõue on seadusena kehtestatud (osaliselt kohtu poolt korrigeeritud), mittekasutamise tasu kohta tõendeid ei leitud; seega lubadus on osaliselt täidetud. Algataja jäi allikast tuvastamata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-088",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "2022. a otsuse järgi võis põllumajandus kasutada eriotstarbelist diislikütust EL-i miinimummääraga 21 €/1000 l kuni 30.04.2024 ning 1.05.2024 pidi määr tõusma 107 euroni. Maksu- ja Tolliameti määrade tabeli järgi on eriotstarbelise diislikütuse aktsiisimäär alates 1.05.2025 ja 1.07.2025 jätkuvalt 21 €/1000 l (tavadiislikütus 428 €/1000 l).",
+   "allikate_urlid": [
+    "https://www.err.ee/1608698239/rahandusminister-teeb-ettepaneku-jatta-kevadine-aktsiisitous-ara",
+    "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia"
+   ],
+   "pohjendus": "Eriotstarbelise diislikütuse määr on 2025–2026 EL-i miinimumtasemel 21 €/1000 l, seega lubatud tulemus kehtib. 107 euro tõusu ärajätmise täpset õigusakti ei tuvastatud. Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-093",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "2022. a otsuse järgi võis põllumajandus kasutada eriotstarbelist diislikütust EL-i miinimummääraga 21 €/1000 l kuni 30.04.2024 ning 1.05.2024 pidi määr tõusma 107 euroni. Maksu- ja Tolliameti järgi on eriotstarbelise diislikütuse aktsiisimäär alates 1.05.2025 ja 1.07.2025 jätkuvalt 21 €/1000 l.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608698239/rahandusminister-teeb-ettepaneku-jatta-kevadine-aktsiisitous-ara",
+    "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia",
+    "https://api.riigikogu.ee/api/votings?startDate=2024-12-11&endDate=2024-12-11&lang=et",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve"
+   ],
+   "pohjendus": "Määr on 2025–2026 EL-i miinimumtasemel, seega tulemus on saavutatud. SDE oli valitsuses 2023–märts 2025, kuid tema osalust määra säilitamise otsuses ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-069",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "2022. a otsuse järgi kehtis põllumajanduse eriotstarbelisele diislikütusele EL-i miinimummäär 21 €/1000 l kuni 30.04.2024, seejärel pidi määr tõusma 107 euroni. Maksu- ja Tolliameti järgi on eriotstarbelise diislikütuse aktsiisimäär alates 1.05.2025 ja 1.07.2025 endiselt 21 €/1000 l. Rahandusministri kohta on 2023–2026 hoidnud Reformierakond.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608698239/rahandusminister-teeb-ettepaneku-jatta-kevadine-aktsiisitous-ara",
+    "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia",
+    "https://www.err.ee/1610014414/ligi-diislikutuse-aktsiisilangetust-ei-tule"
+   ],
+   "pohjendus": "Määr on hoitud EL-i miinimumtasemel kuni auditi kuupäevani; 2027. a I kvartali määra ei kontrollitud. Tõusu ärajätmise õigusakti ja Reformierakonna osa selles ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-084",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 11.4,
+   "tegelik_vaartus": 11.0,
+   "taitmise_protsent": 11.8,
+   "toendusmaterjal": "Raiemaht oli 2022. a 11,4 mln m³ (2021: 10,9 mln) ja statistilise metsainventuuri hinnangul 2024. a ligi 11 mln m³; viimase kümne aasta jooksul on raiutud rohkem, kui juurde kasvas. Kliimaministeerium teatas augustis 2025, et uus arengukava (2035) pikaajalist raiemahtu ei määra (2023. a eelnõu soovitas 9–11 mln m³).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609757784/eesti-metsa-tagavara-on-hakanud-stabiliseeruma",
+    "https://www.err.ee/1610184481/erkki-keldo-hektar-on-otsus-tihumeeter-on-tulemus",
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Raiemaht on püsinud umbes 11 mln m³ juures (siht 8 mln), langus 2022. a tasemest on väike; riik pikaajalist raiemahu sihti ei sea. 2025. ja 2026. a raiemahtu ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-065",
+   "toendusmaterjal": "2023. a alguses Riigikogusse saadetud arengukava aastani 2030 jäi vastu võtmata. Kliimaministeerium teatas augustis 2025, et uus arengukava ulatub 2035. aastani ega sea pikaajalist raiemahtu; Riigikogu pidi selle kinnitama 2025. a jooksul, kinnitamist ei tuvastatud. Statistilise metsainventuuri järgi raiuti 2024. a ligi 11 mln m³ ja viimase kümne aasta jooksul rohkem, kui juurde kasvas.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609757784/eesti-metsa-tagavara-on-hakanud-stabiliseeruma",
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
+    "https://www.err.ee/1608950794/kallas-metsanduse-arengukava-voetakse-senisel-kujul-vastu"
+   ],
+   "pohjendus": "Arengukava aastani 2050 ei ole vastu võetud (uus kava ulatub 2035. aastani) ja raie on kümnendi lõikes ületanud juurdekasvu; tähtaeg (märts 2027) pole möödas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-102",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kliimaministeeriumi 2025. a augustis ette valmistatud uus metsanduse arengukava ulatub 2035. aastani; sajaaastase strateegia algatamist ei leitud. Ministeeriumi esindaja sõnul on isegi kümneaastane vaade metsa jaoks lühike.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Sajaaastase vaatega strateegiat ei ole algatatud; selge tähtaeg puudub (vaikimisi märts 2027). Eesti 200 osa metsapoliitikas ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-107",
+   "toendusmaterjal": "Metsanduse arengukava aastani 2030 läbis Riigikogus 2023. a jaanuaris esimese lugemise, kuid jäi vastu võtmata; Isamaa (keskkonnakomisjoni esimees Andres Metsoja) teatas 14.02.2023, et ei toeta vastuvõtmist tollases koosseisus. Kliimaministeerium valmistas 2025. a augustis ette uut, 2035. aastani ulatuvat arengukava ilma pikaajalise raiemahu sihita; 3.11.2026 avaldatud ministri arvamusloos arengukava kinnitamist ei mainita ja selle vastuvõtmist ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610184481/erkki-keldo-hektar-on-otsus-tihumeeter-on-tulemus",
+    "https://www.err.ee/1608884732/isamaa-ei-toeta-metsanduse-arengukava-vastuvotmist-praeguses-riigikogus",
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-080",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Riigiteede teehoiukava 2026–2029 (taristuminister Kuldar Leis, Reformierakond) näeb ette Tallinna–Pärnu ja Tallinna–Tartu maantee täieliku neljarajaliseks ehitamise 2035. aastaks (376 mln eurot nelja aasta jooksul); ehitus käib 45 km Pärnu ja 20 km Tartu suunal. Jõhvi–Narva lõik võib neljarajaliseks saada alles kümnendi pärast. Teehoiu maht 2026: 281 mln eurot, sh 85 mln automaksust.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1609924970/leis-lubab-ehitada-kumne-aastaga-nii-parnu-kui-ka-tartu-maantee-neljarajaliseks",
+    "https://www.err.ee/1609830651/tee-johvi-ja-narva-vahel-voib-neljarajaliseks-saada-alles-kumnendi-parast",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1609836402/opositsioon-soovib-riigieelarvesse-maksulangetusi-ja-lapsetoetuse-tousu"
+   ],
+   "pohjendus": "Investeeringud neljarajalistesse teedesse jätkuvad (Pärnu ja Tartu suunal ehitus käib), seega elluviimisel; Narva suund on kaugemas tulevikus. Otsused teeb valitsus, Isamaa on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-073",
+   "toendusmaterjal": "Lubadust tutvustas T. Aas ERR-is 22.12.2022. Teehoiukava 2026–2029 järgi valmivad Tallinna–Pärnu ja Tallinna–Tartu maantee 2+2 lahendusena 2035. aastaks; Jõhvi–Narva lõik võib neljarajaliseks saada alles kümnendi pärast.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1609830651/tee-johvi-ja-narva-vahel-voib-neljarajaliseks-saada-alles-kumnendi-parast",
+    "https://www.err.ee/1608828700/keskerakond-lubab-noudepohist-tasuta-uhistransporti-ja-2-2-maanteid"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2030 ja see pole saabunud, kuid kehtiva teehoiukava järgi valmivad Tartu ja Pärnu suund alles 2035 ning Narva suund hiljem, mistõttu 2030. a siht on ametlike plaanide järgi saavutamatu. Keskerakond on opositsioonis.",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K09",
+   "toendusmaterjal": "Lubadust tutvustas T. Aas ERR-is 22.12.2022 (PPP ja laenud). Teehoiukava 2026–2029 rahastab 2+2 teid eelarvest ja automaksu laekumisest (85 mln eurot aastas), PPP-projekte ei nimetata; Tartu ja Pärnu suund valmivad 2035.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1608828700/keskerakond-lubab-noudepohist-tasuta-uhistransporti-ja-2-2-maanteid"
+   ],
+   "pohjendus": "Tähtaeg (2030) pole saabunud; ehituse kiirendamist PPP või laenude abil ei ole toimunud ning kehtiv kava näeb valmimist 2035. Keskerakond on opositsioonis.",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-037",
+   "toendusmaterjal": "2024. a alguses teatati, et lähiaastail uusi neljarajalisi Tallinna–Tartu lõike ei ehitata. Riigiteede teehoiukava 2026–2029 (taristuminister Kuldar Leis, Reformierakond) näeb ette Pärnu ja Tartu maantee täieliku neljarajaliseks ehitamise 2035. aastaks (376 mln eurot nelja aasta jooksul; ehitus 45 km Pärnu ja 20 km Tartu suunal); Jõhvi–Narva lõik võib valmida alles kümnendi pärast.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1609924970/leis-lubab-ehitada-kumne-aastaga-nii-parnu-kui-ka-tartu-maantee-neljarajaliseks",
+    "https://www.err.ee/1609227435/riik-ei-ehita-lahiaastail-uhtki-uut-neljarajalist-tallinna-tartu-maantee-loiku",
+    "https://www.err.ee/1609830651/tee-johvi-ja-narva-vahel-voib-neljarajaliseks-saada-alles-kumnendi-parast"
+   ],
+   "pohjendus": "Ehitus jätkub lõikude kaupa, lõppeesmärk jääb aastasse 2035 või hilisemaks. (Parandus: taristuminister Leis on Reformierakonna, mitte Eesti 200 liige.)",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-081",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Tapa–Tartu elektrifitseerimise esimene etapp (kontaktvõrgu mastid) on valmis, ohutussüsteemi asendamine käib ja hilineb (ERR 2.07.2026). Uued Škoda elektrirongid võivad Tallinna–Tartu liinil sõita alates 1.02.2027; sõiduaeg lüheneb jaanuarist 1 h 55 min-ni ja 2027. a suvest kiireimal rongil 1 h 45 min-ni. 160 km/h lubatakse alles pärast kõigi kooskõlastuste olemasolu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068099/tapa-tartu-raudtee-elektrifitseerimine-venib",
+    "https://www.err.ee/1610184352",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Kiire ühenduse väljaehitamine on pooleli ja hilineb, kuid töö käib ning elektrirongide liiklus on kavandatud 2027. a algusesse. Isamaa on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-108",
+   "staatus": "ELLUVIIMISEL",
+   "toendusmaterjal": "Tapa–Tartu elektrifitseerimine ja ohutussüsteemi uuendamine hilineb; elektrirongid võivad Tallinna–Tartu liinil sõita alates 1.02.2027. Uued rongid võivad hiljem sõita kuni 160 km/h, kuid see lubatakse alles pärast kõiki kooskõlastusi (mitte järk-järgult alates 140 km/h). Tartu–Valga ja Tapa–Narva ohutussüsteemide asendamine 2029–2030 kõige varem.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068099/tapa-tartu-raudtee-elektrifitseerimine-venib",
+    "https://www.err.ee/1610184352",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "160 km/h sihi tähtaeg (2030) pole möödas ja vajalikud tööd käivad. 2025. a vahesihi (135 km/h) täitmist allikad ei kinnita; elektrifitseerimise viivituse tõttu kiiruse tõstmine nihkus 2027. aastasse.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-109",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Turba–Rohuküla lõigud on projekteeritud (ehitus hinnanguliselt 115 mln eurot), kuid riik pole ehituseks raha eraldanud (ERR 12.02.2024). 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks ja maade omandamist enne EL-i rahastusotsust mõttetuks; Turba–Risti lõik võib edasi minna, kui eelarve raha annab.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ehitust ei ole jätkatud ega rahastatud; selge tähtaeg puudub (vaikimisi märts 2027). Eesti 200 eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-082",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehituseks raha eraldatud ei ole. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks. Riigikogu kõiki fraktsioone ühendav toetusrühm saatis 13.03.2026 valitsusele kirja raudtee riikliku tähtsusega projektiks nimetamiseks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Raudtee pole valminud ega ehitus käimas; tähtaega pole (vaikimisi märts 2027). Isamaa on opositsioonis; erakonnapõhist panust peale toetusrühma kuulumise ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-013",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud (ERR 12.02.2024); 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea"
+   ],
+   "pohjendus": "Raudteeühendust Rohukülani ei ole taastatud ega ehitust rahastatud; tähtaega pole (vaikimisi märts 2027). SDE eraldi tegevust valitsuses olles ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-075",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud; taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks ja maade omandamist enne EL-i rahastusotsust ennatlikuks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2027 ja see pole saabunud, kuid ehitus pole alanud ega rahastatud, seega rong Haapsallu 2027. a ei jõua. Keskerakond on opositsioonis.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-012",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "tegelik_vaartus": 115,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "ERR-i (10.05.2023) järgi kärpis 2023. a kevadel ametisse astunud valitsus (Reformierakond, Eesti 200, SDE) teehoiu rahastust nii, et 2023.–2025. a tolmuvabu katteid ei rajata ja piirdutakse tolmutõrjega; ootel oli ligi 1600 km riigi kruusateid. SDE hääletas 2024. a riigieelarve (306 SE) poolt. Teehoiukava 2026–2029 näeb ette 460 km kruusateede tolmuvabaks muutmist nelja aasta jooksul (keskmiselt ~115 km aastas).",
+   "allikate_urlid": [
+    "https://www.err.ee/1608973508/lahiaastail-tolmuvabasid-teekatteid-ei-rajata-piirdutakse-tolmutorjega",
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et"
+   ],
+   "pohjendus": "Lubatud 200 km aastas ei ole ühelgi aastal täidetud; SDE osalusel moodustatud valitsus kärpis 2023. a teehoiuraha nii, et tolmuvabu katteid 2023–2025 ei ehitatud, ja SDE toetas 2024. a eelarvet. Hilisem kava (~115 km aastas) jääb sihist alla.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-074",
+   "staatus": "TÄITMATA",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "ERR-i (10.05.2023) järgi ei rajatud valitsuse teehoiukärbete tõttu 2023.–2025. a riigi kruusateedele tolmuvabu katteid. Teehoiukava 2026–2029 näeb ette 460 km kruusateede tolmuvabaks muutmist nelja aasta jooksul; iga-aastast eurosummat ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608973508/lahiaastail-tolmuvabasid-teekatteid-ei-rajata-piirdutakse-tolmutorjega",
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot"
+   ],
+   "pohjendus": "Iga-aastast 25 mln euro eraldist ei tehtud vähemalt 2023.–2025. a, mil tolmuvabu katteid ei ehitatud; seega on lubadus juba möödunud aastate osas täitmata. Keskerakond on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-122",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Valitsus kiitis 23.05.2024 heaks regionaalminister Piret Hartmani (SDE) esitatud tulumaksuseaduse muudatused: omavalitsustele laekuv osa pensionitulu tulumaksust tõuseb 2,5%-lt 10,23%-le ja muu tulu tulumaksu osa langeb 11,89%-lt 10,23%-le, üleminek 2025–2027, tulubaasi langus kompenseeritakse kuni 2035. Riigikohus jättis 30.06.2025 Saue valla taotluse need muudatused põhiseadusvastaseks tunnistada rahuldamata, seega muudatused kehtivad. 2026. a sügisel valmistas ministeerium ette eelnõu, millega toetusfondi sihtotstarbeline osa (~122 mln eurot) liidetakse tulubaasi alates 2027. Töökohtade paiknemist arvestavat muudatust ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1609736394/mari-liis-viirsalu-mida-tahendab-riigikohtu-otsus-omavalitsuste-rahaasjadele",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609836402/opositsioon-soovib-riigieelarvesse-maksulangetusi-ja-lapsetoetuse-tousu"
+   ],
+   "pohjendus": "Omavalitsuste tulubaasi põhimõtteid muudeti ja pensionitulu arvestatakse nüüd varasemast oluliselt rohkem, kuid töö- ja elukohtade paiknemise arvestamist ei tuvastatud; seega osaliselt täidetud. Muudatused tegi valitsus, Isamaa oli opositsioonis ja tema seisukohta ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-118",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "SDE regionaalministri Hartmani algatatud tulumaksu jaotuse muudatus (heaks kiidetud 23.05.2024, kehtib alates 2025) jagab tulubaasi ümber, kuid on valitsuse sõnul eelarveneutraalne (kogu tulubaas ei suurene). 2026. a sügise eelnõu kohaselt liidetakse toetusfondi ~122 mln eurot alates 2027 tulubaasi; tasandusfondi lisaraha ei kavandata. Laenupiiri muutmist ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://www.err.ee/1609736394/mari-liis-viirsalu-mida-tahendab-riigikohtu-otsus-omavalitsuste-rahaasjadele",
+    "https://www.err.ee/1608941402/koalitsioonilepe-kaibe-ja-tulumaks-tousevad-kaks-protsenti",
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Tulubaasi on ümber jagatud, kuid kogumahu ega tasandusfondi suurendamist ei tuvastatud; laenupiiri osa jäi kontrollimata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-091",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Kontrollitud allikates sellist muudatust ei ole: 2024. a tulumaksu jaotuse muudatus ja 2026. a rahastamiseelnõu ei sisalda tulumaksu jagamist mitme elukoha omavalitsuse vahel.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://www.err.ee/1608894917/analuus-riigivalitsemine-erakondade-valimisprogrammides"
+   ],
+   "pohjendus": "Lahendust ei ole kehtestatud; tähtaega pole (vaikimisi märts 2027). SDE eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-125",
+   "pohjendus": "Ebamäärane lubadus: 'lahendus valglinnastumise probleemidele' pole mõõdetav. 2024. a tulumaksu jaotuse muudatus jagas tulubaasi ümber nõrgema tulubaasiga omavalitsustele, kuid selle seost valglinnastumisega allikad ei käsitle.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-080",
+   "pohjendus": "Ebamäärane lubadus: mõõdik puudub. Faktina: 2024. a muudatus jagas omavalitsuste tulumaksutulu ümber eelarveneutraalselt ja 2026. a eelnõu järgi liidetakse toetusfondi osa alates 2027 tulubaasi, andes omavalitsustele suurema otsustusvabaduse.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://www.err.ee/1608894917/analuus-riigivalitsemine-erakondade-valimisprogrammides"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-077",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Suursaarte uue parvlaeva ehitushanke võitis Poola laevatehas CRIST (leping 50 mln eurot); laev peaks valmima 2028. a lõpuks ja hakkab sõitma Virtsu–Kuivastu liinil. 2022. a ei kasutanud riik optsiooni olemasolevate parvlaevade ostmiseks.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
+    "https://www.err.ee/1609191388/riik-otsib-uue-parvlaeva-ehitajat",
+    "https://www.err.ee/1608734266/riik-ei-osta-parvlaevu-enda-omandisse"
+   ],
+   "pohjendus": "Üks uus laev on tellitud ja ehitusleping sõlmitud, kuid laev valmib alles 2028; tulemus on elluviimisel. Otsused tegi valitsus, Keskerakond oli opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-083",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Paldiski pump-hüdroakumulatsioonijaamale (Energiasalv) on väljastatud ehitusluba; arendaja sõnul jaama ilma riigi toeta ei ehitata (taotletud miinimumtulu garantii kuni 35 mln eurot aastas 15 aastaks). Novembris 2024 ei olnud valitsus toetuse kohta otsust teinud; kliimaminister Sutt märkis 2025. a juunis, et pump-hüdrojaamad vajavad pikema tasuvusajaga rahastuslahendusi. Ehituse algust ega toetusotsust ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609516966/elektrihinda-langetavaid-salvestusvoimsusi-rajatakse-visalt",
+    "https://www.err.ee/1608821107/ttja-valjastas-ehitusloa-paldiski-pump-hudrojaamale",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota"
+   ],
+   "pohjendus": "Projekt ei ole ehitusfaasi jõudnud ja riigi toetusotsust pole; tähtaega pole (vaikimisi märts 2027). Keskerakond on opositsioonis.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-076",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": null,
+   "tegelik_vaartus": 20.8,
+   "toendusmaterjal": "Euroopa Keskkonnaameti andmetel oli 2024. a lõpus kaitse all 20,8% Eesti maismaast (koos suurjärvedega, 1 650 123 ha); 30% sihist jääb puudu umbes 9 protsendipunkti ja EEA hinnangul vajab tempo kiirendamist. Kliimaministeerium kavandas 2024. a kaitsealade laiendamist; 2025. a määras valitsus majandatava metsa osakaaluks 70% metsamaast. Merealade kaitse osakaalu ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.eea.europa.eu/en/europe-environment-2025/countries/estonia/terrestrial-protected-areas/",
+    "https://www.err.ee/1609422679/kliimaministeerium-plaanib-kaitsealade-laiendamist-ja-neis-lageraiekeelde",
+    "https://www.err.ee/1609694970/valitsus-maarab-majandatava-metsa-mahuks-70-protsenti-metsamaast"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027); maismaast on kaitse all 20,8%, siht 30% pole saavutatud. SDE eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-063",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 20.8,
+   "toendusmaterjal": "Euroopa Keskkonnaameti andmetel oli 2024. a lõpus kaitse all 20,8% Eesti maismaast; 30% sihist jääb puudu umbes 9 protsendipunkti. Kliimaministeerium kavandas 2024. a kaitsealade laiendamist; 2025. a määras valitsus majandatava metsa osakaaluks 70% metsamaast (st kaitse ülempiir 30% metsamaast). Merealade osa ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.eea.europa.eu/en/europe-environment-2025/countries/estonia/terrestrial-protected-areas/",
+    "https://www.err.ee/1609694970/valitsus-maarab-majandatava-metsa-mahuks-70-protsenti-metsamaast",
+    "https://www.err.ee/1609422679/kliimaministeerium-plaanib-kaitsealade-laiendamist-ja-neis-lageraiekeelde"
+   ],
+   "pohjendus": "30% sihti ei ole saavutatud (maismaa 20,8%) ja kaitsealade laiendamise kohta on vaid plaanid, mitte vastu võetud otsused; tähtaega pole (vaikimisi märts 2027). Staatus ühtlustatud SDE-076-ga.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-101",
+   "staatus": "TÄITMATA",
+   "toendusmaterjal": "ERR-i 23.04.2026 ülevaate järgi kehtib pesitsusrahu (aprill–juuli) riigimetsas, kuid kõigile metsadele kohustuslikku kuupäevapõhist raierahu seaduses ei ole; looduskaitsjad nõuavad selle seadustamist. Kliimaministeeriumi 2025. a oktoobri metsaseaduse muudatuste pakett (majandatava metsa 70% piir, lageraie 7 ha→5 ha, trahvid) raierahu ei sisalda ja oli kooskõlastamisel.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610004250/kevadine-raie-tekitab-pingeid-majandushuvide-ja-looduskaitse-vahel",
+    "https://www.err.ee/1609841517/metsaseaduse-muudatus-toob-majandatava-metsa-mahu-piiri-ja-trahvimaarade-tousu",
+    "https://www.err.ee/1608937694/lindude-pesitsusrahu-seadustamine-ootab-uue-valitsuse-heakskiitu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubatud tähtaeg (2024) on möödas ja kohustuslikku kevadist raierahu kõigile metsadele ei ole kehtestatud (riigimetsa pesitsusrahu oli olemas juba varem). Eesti 200 eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-111",
+   "staatus": "ELLUVIIMISEL",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Regionaal- ja põllumajandusminister Hendrik Johannes Terras (Eesti 200) viib edasi riigi ühtse piletiplatvormi loomist: analüüside etapp lõppes juulis 2025, prototüüp peaks valmima 2026. a lõpuks; rahastus on otsustamata. Ministeerium avaldas 2026. a jaanuaris ühistranspordireformi kontseptsiooni.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609742466/terras-liigub-edasi-riigi-uhtse-piletisusteemi-loomisega",
+    "https://www.err.ee/1609245918/riik-hakkab-valja-tootama-uhtset-reisipiletite-platvormi",
+    "https://www.agri.ee/sites/default/files/documents/2026-01/%C3%BChistranspordireform-kontseptsioon-2026-01.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ühtse piletisüsteemi arendus on käimas Eesti 200 ministri juhtimisel, kuid süsteem ega ühtne liinivõrk ei ole veel kasutusel.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-074",
+   "toendusmaterjal": "Valitsus loobus 20.02.2025 meretuuleparkide kuni 2,6 mld euro toetusskeemist. Kliimaminister Sutt teatas 12.08.2025, et meretuuleparke vähempakkumisega enam ei rajata ning uuritakse finantsgarantiisid; asekantsler Uiga hinnangul uusi meretuuleparke lähema 10–20 aasta jooksul tõenäoliselt ei rajata. Reinsalu kritiseeris 2025. a meretuule riiklikku toetamist.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609768614/sutt-meretuuleparke-edaspidi-vahempakkumisega-ei-rajata",
+    "https://www.err.ee/1609610900/2-6-miljardi-euroga-meretuule-toetamine-jaab-ara",
+    "https://www.err.ee/1609587992/reinsalu-valitsuse-energeetika-arengukava-plaan-ei-taida-eesmarke",
+    "https://www.err.ee/1609731405/reinsalu-harra-sutt-planeerigu-meretuuleparke-hispaaniasse"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-116",
+   "staatus": "TÄITMATA",
+   "toendusmaterjal": "ERR-i (14.03.2025) järgi oli Eestis üle 120 000 majapidamise ilma püsiva kiire internetiühenduseta. Justiits- ja digiminister Pakosta hindas 25.08.2025, et maapiirkondade valguskaabliühenduste rajamine pole olnud tulemuslik (liitunud umbes veerand majapidamistest); uus ~45 mln euro meede peaks jõudma vähemalt 10 000 aadressini. EL-i gigabitiühenduse siht on 2030.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Tähtaeg (2025) on möödas ja 2025. a seisuga puudus kiire püsiühendus enam kui 120 000 majapidamisel, seega pealinnaga võrdväärset ühendust kogu Eestis ei tagatud. Eesti 200 eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-099",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "2023. a koalitsioonilepe (Reformierakond, Eesti 200, SDE) seadis eesmärgiks lõpetada puidu põletamine tööstuslikus elektritootmises ja Narva katla puidupõletuse toetuse. Eleringi andmetel said biomassi, biogaasi ja jäätmete põhised tootjad 2025. a taastuvenergiatoetust 24 mln eurot (kokku 71,1 mln); puidu osa eraldi ei esitata. 2025. a analüüsis Enefit Power Auvere plokkide üleviimist puidugraanulitele.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608947185/uus-valitsus-keelab-hakkepuidu-poletamise-auvere-elektrijaamas",
+    "https://www.err.ee/1609929077/taastuvenergia-tootjad-said-mullu-toetusi-70-miljoni-euro-eest",
+    "https://www.err.ee/1609641869/enefit-power-uurib-kas-polevkivijaama-voiks-kutta-puiduga",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Biomassist elektri tootmist toetatakse endiselt (24 mln eurot 2025), seega lubatud tulemust ei ole saavutatud; selget tähtaega pole (vaikimisi märts 2027). Eesti 200 eraldi tegevust ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-083",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "SDE juhatuse liikme Ossinovski sõnul seadis 2023. a koalitsioonilepe eesmärgiks lõpetada puidu põletamine tööstuslikus elektritootmises ning Narva katla puidupõletuse toetus pidi ise lõppema. Enefit Power analüüsis 2025. a Auvere tolmpõletusplokkide üleviimist puidugraanulitele; ministeerium pidas seda mõistlikuks, kui see langetab hinda.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608947185/uus-valitsus-keelab-hakkepuidu-poletamise-auvere-elektrijaamas",
+    "https://www.err.ee/1609641869/enefit-power-uurib-kas-polevkivijaama-voiks-kutta-puiduga"
+   ],
+   "pohjendus": "Kontrollimata: puidupõletuse tegelikku lõppemist Narva jaamades ei õnnestunud allikatest kinnitada. SDE viis eesmärgi 2023. a koalitsioonileppesse, mis on lubadusega kooskõlas.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-080",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "Taastuvenergia tootjatele maksti 2025. a tarbijatelt kogutud toetusraha 69,6 mln eurot (kogu toetus 71,1 mln); taastuvenergia tasu kaotamist ega selle asendamist CO2 kvoodimüügi tuluga ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609929077/taastuvenergia-tootjad-said-mullu-toetusi-70-miljoni-euro-eest"
+   ],
+   "pohjendus": "Taastuvenergia tasu kogutakse tarbijatelt edasi; selget tähtaega pole (vaikimisi märts 2027). SDE eraldi tegevust valitsuses olles ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-078",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Riigikogu võttis 20.05.2026 vastu planeerimisseaduse muudatused (51 poolt, 7 vastu, 1 erapooletu), mis kaotavad kohaliku omavalitsuse eriplaneeringu (nt tuulepargid planeeritakse detailplaneeringuga; ERR-i andmetel kestab eriplaneering keskmiselt ~4 ja detailplaneering ~2,2 aastat), kaotavad maakonnaplaneeringu kehtestamise etapi ning võimaldavad menetlustähtaegu seada; jõustuvad 2026. a teisel poolel ja osaliselt 2027. a alguses.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "pohjendus": "Planeerimismenetlust kiirendav seadus, mis puudutab ka tuuleparke, on vastu võetud. Mõju tegelikule menetlusajale pole veel mõõdetav. Isamaa oli opositsioonis; fraktsiooni hääletust ei tuvastatud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-015",
+   "toendusmaterjal": "Riigikogu võttis 20.05.2026 vastu planeerimisseaduse muudatused (51:7:1): kohaliku omavalitsuse eriplaneering kaotatakse ja nt tuulepargid planeeritakse detailplaneeringuga (ERR-i andmetel keskmiselt ~2,2 aastat eriplaneeringu ~4 aasta asemel); menetlustähtaegade järelevalve Maa- ja Ruumiametile; jõustumine 2026. a II poolel. Asukohavalikust ehitusloani kuluva aja statistikat ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse",
+    "https://www.err.ee/1608799270/riik-plaanib-lihtsustada-taastuvenergia-planeeringute-menetlust"
+   ],
+   "pohjendus": "Seadusemuudatused on vastu võetud ja jõustumas, kuid kahe aasta piiri tegelik saavutamine (asukohavalikust ehitusloani) ei ole tõendatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-070",
+   "toendusmaterjal": "1.05.2024 tõusis elektriaktsiis 45%. Isamaa fraktsioon algatas 10.03.2026 eelnõu 1. maiks kavandatud aktsiisitõusude ärajätmiseks; valitsus jättis 2026. a aprillis kütuse-, gaasi- ja elektriaktsiisi 1.05.2026 tõusu ära (elektriaktsiis jäi 2,1 €/MWh). Isamaa eelnõu 1020 SE diislikütuse aktsiisi ajutiseks langetamiseks 330 eurole lükati 9.12.2026 esimesel lugemisel tagasi. Energiamaksude ajutist langetamist ei toimunud.",
+   "allikate_urlid": [
+    "https://kpmg.com/ee/et/insights/2026/04/infokuller.html",
+    "https://www.err.ee/1610014414/ligi-diislikutuse-aktsiisilangetust-ei-tule",
+    "https://www.err.ee/1609963181/keskerakond-ja-isamaa-tahavad-kutuste-aktsiisitousu-ara-jatta",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/",
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+   ],
+   "pohjendus": "Energiamakse ajutiselt ei langetatud (2026. a kavandatud tõus jäeti küll ära); tähtaega pole. Isamaa on algatanud vastavaid eelnõusid, mis on lubadusega kooskõlas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-055",
+   "pohjendus": "Ebamäärane lubadus: toidujulgeoleku ja isevarustatuse tase ning kriisivarude maht pole määratletud; mõõdetavat tulemust ei saa hinnata.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-071",
+   "pohjendus": "Ebamäärane lubadus: lubati 'otsida võimalusi', mõõdetavat tulemust pole. Kriisiaegse üldise energiatoetuse laiendamist kõigile kodutarbijatele 2023–2026 ei tuvastatud, kuid seda eraldi ei kontrollitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-115",
+   "pohjendus": "Ebamäärane lubadus: mõõdikuta väärtuslubadus; erakonna avalikud seisukohad on sellega samas suunas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-131",
+   "pohjendus": "Ebamäärane lubadus: üldine eesmärk ilma mõõdikuta.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K07",
+   "pohjendus": "Ebamäärane lubadus: 300 mln eurot jagunes mitme eesmärgi vahel ilma jaotuse ja tähtajata. Faktina: teehoiu maht oli 2026. a 281 mln eurot (teehoiukava 2026–2029), kuid lubatud lisaraha seost sellega ei saa tuvastada.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-104",
+   "pohjendus": "Kontrollimata: toidu keskkonnamõju kohustusliku märgistuse kehtestamist 2026. aastaks ei õnnestunud allikatest kontrollida (otsingupiirang).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-105",
+   "pohjendus": "Kontrollimata: taimse menüü kohustuslikkust avaliku sektori toitlustushangetes ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-113",
+   "pohjendus": "Kontrollimata: EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-114",
+   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-115",
+   "pohjendus": "Kontrollimata: põlevkivi ressursitasu jaotuse muutmist Ida-Virumaa kasuks ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-101",
+   "pohjendus": "Kontrollimata: Kiisa avariireservelektrijaama staatuse muutmist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-104",
+   "pohjendus": "Kontrollimata: Eesti Energia dividendipoliitikat ei õnnestunud kontrollida. Teadaolevalt suurendas riik 2025. a Eesti Energia aktsiakapitali (2025. a lisaeelarve 651 SE), mis lubaduse täitmist ei näita; tootmiskulupõhist müüki ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/70db6597-9274-4edf-8897-2c0602eb1036?lang=et",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-079",
+   "pohjendus": "Kontrollimata: mikrotootja staatuse seadustamist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-091",
+   "pohjendus": "Kontrollimata: laevade Eesti lipu alla toomise programmi ja veeteetasu muutusi ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-108",
+   "pohjendus": "Kontrollimata: väärtusliku põllumajandusmaa kaitse seaduse menetlust ei õnnestunud kinnitada; otsing andis vaid maaparandusseaduse eelnõu viiteid, mille sisu ei avanenud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-109",
+   "pohjendus": "Kontrollimata: Natura 2000 toetuste ja looduskaitsepiirangute hüvitiste muutusi ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-110",
+   "pohjendus": "Kontrollimata: mahetoitlustamise kohustuse kehtestamist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-111",
+   "pohjendus": "Kontrollimata: asendusmaa andmise võimaluse loomist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-112",
+   "pohjendus": "Kontrollimata: raadatava metsamaa asendusmetsastamise nõuet ei leitud; 2025. a oktoobri metsaseaduse muudatuste pakett (eelnõu) seda allikate järgi ei sisalda.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609841517/metsaseaduse-muudatus-toob-majandatava-metsa-mahu-piiri-ja-trahvimaarade-tousu",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-113",
+   "pohjendus": "Kontrollimata: kaevandamise taluvustasu kehtestamist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-114",
+   "pohjendus": "Kontrollimata: kaalupõhise jäätmeveotasu toetamist ei õnnestunud allikatest kontrollida; 2025. a jäätmete kogumise seaduse sisu ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-116",
+   "pohjendus": "Kontrollimata: noorte põllumajandustootjate starditoetuse muutusi 2023–2026 ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-117",
+   "pohjendus": "Kontrollimata: talude asendusteenistuse toetamist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-118",
+   "pohjendus": "Kontrollimata: jahiseaduse jahipiirkonna miinimumsuuruse ja öösihikute sätete muutumist ei õnnestunud kontrollida (Riigi Teataja tekst ei avanenud).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-119",
+   "pohjendus": "Kontrollimata: harrastuskalapüügilubade korra muutmist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-123",
+   "pohjendus": "Kontrollimata: maamaksu hüvitamist keskkonnapiirangute eest ei õnnestunud kontrollida; 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust, kuid hüvitamise sätet selles ei tuvastatud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/17dd1bc7-1b7a-48c4-92e6-af961db10825?lang=et",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-124",
+   "pohjendus": "Kontrollimata: riigiasutuste Tallinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-126",
+   "pohjendus": "Kontrollimata: pikaajalist taristuehituse kava ei tuvastatud; olemas on nelja-aastane riigiteede teehoiukava 2026–2029, mis ei ole lubatud pikaajaline kava.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-078",
+   "pohjendus": "Kontrollimata: Tallinna tasuta ühistranspordi laiendamist kõigile (sh mitteresidentidele) ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-086",
+   "pohjendus": "Kontrollimata: metsapindala suurendamist 75 000 ha võrra ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-089",
+   "pohjendus": "Kontrollimata: biogaasi tootmisvõimekuse eesmärgi seadmist ei õnnestunud allikatest kontrollida; ENMAK 2035 seab taastuvgaasi sihiks kolmandiku gaasitarbimisest 2035. aastaks, kuid see ei ole 1 TWh siht.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-090",
+   "pohjendus": "Kontrollimata: väärtusliku põllumaa kaitse seaduse menetlust ei õnnestunud kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K06",
+   "pohjendus": "Kontrollimata: võrgutasude nullimist ega taastuvenergia hinnalage ei leitud, kuid eraldi kontrolli ei tehtud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-016",
+   "pohjendus": "Kontrollimata: meretuuleparkide ühendloa kehtestamist ei õnnestunud allikatest kontrollida; 2026. a planeerimisseaduse muudatuste kirjeldus seda ei maini.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse",
+    "https://www.err.ee/1608998518/kliimaministeerium-lihtsustab-meretuuleparkidele-lubade-valjastamist"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-070",
+   "pohjendus": "Kontrollimata: toiduga varustamise elutähtsaks teenuseks määramist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-014",
+   "pohjendus": "Kontrollimata: maakonnaliinide tihendamist ja üleriigilist nõudetransporti ei õnnestunud allikatest kontrollida; ministeerium avaldas 2026. a jaanuaris ühistranspordireformi kontseptsiooni, mille sisu ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-079",
+   "pohjendus": "Kontrollimata: kuni 30 kW tootjate tasuta võrguga liitumist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-081",
+   "pohjendus": "Kontrollimata: elektrihinna- või küttetoetuse maksmist 2023–2026 ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-085",
+   "pohjendus": "Kontrollimata: kaitsealadel lageraie keelustamist ei tuvastatud: 2024. a kavandas ministeerium kaitsealade laiendamist ja lageraiekeelde, kuid 2025. a oktoobri metsaseaduse muudatuste paketi kirjelduses seda ei ole; vastuvõetud keeldu ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609841517/metsaseaduse-muudatus-toob-majandatava-metsa-mahu-piiri-ja-trahvimaarade-tousu",
+    "https://www.err.ee/1609422679/kliimaministeerium-plaanib-kaitsealade-laiendamist-ja-neis-lageraiekeelde",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-086",
+   "pohjendus": "Kontrollimata: erametsaomanike looduskaitsepiirangute hüvitiste muutusi ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-087",
+   "pohjendus": "Kontrollimata: RMK dividendide kasutuse muutmist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-088",
+   "pohjendus": "Kontrollimata: maapiirkondade töökohtade loomise programmi ja tulemusi ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-089",
+   "pohjendus": "Kontrollimata: maakonnalinnade lisarahastust ei leitud; 2024. ja 2026. a omavalitsuste rahastamise muudatuste kirjeldused seda ei maini.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-090",
+   "pohjendus": "Kontrollimata: hajaasustusprogrammi rahastuse muutust ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-092",
+   "pohjendus": "Kontrollimata: riigiasutuste töökohtade väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-094",
+   "pohjendus": "Kontrollimata: jahiseaduse jahipiirkonna miinimumsuuruse muutumist ei õnnestunud kontrollida (Riigi Teataja tekst ei avanenud).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-095",
+   "pohjendus": "Kontrollimata: koolitoidu programmi koostamist ei õnnestunud allikatest kontrollida.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-072",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "pohjendus": "Lubadusel pole sõnaselget tähtaega (vaikimisi märts 2027) ja tulemus liikus vastupidises suunas: 2024. a algusest kehtib maakonnaliinidel pilet (vähemalt 1,50 eurot või kuukaart 25 eurot), tasuta sõit jäi alla 20- ja vähemalt 63-aastastele. Otsuse tegi koalitsioon, Keskerakond oli opositsioonis, mistõttu erakonna vastutegevust ei ole ja staatus on ühtlustatud teiste tähtajata lubaduste reegliga.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-095",
+   "staatus": "ELLUVIIMISEL",
+   "toendusmaterjal": "Elering on alustanud Estlink 3 mereosa keskkonnamõju hindamist ja planeerimist; Eleringi juhi sõnul (5.05.2026) tehakse investeerimisotsus 2031–2032 ja valmimine nihkub umbes aastasse 2038. Koalitsiooniprogramm 2025–2027 lubab otsustada Estlink 3 ja Eesti–Läti neljanda ühenduse ajakava ja koridorid.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610014909/kilk-estlink-3-rajamise-otsus-tehakse-alles-aastal-2031",
+    "https://www.err.ee/1609650821/elering-alustas-estlink-3-elektrikaabli-mereosa-keskkonnamoju-hindamisega",
+    "https://en.wikipedia.org/wiki/Estlink",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Ettevalmistus (keskkonnamõju hindamine, planeerimine) on alanud, kuid ühendused valmivad alles järgmisel kümnendil. Staatus ühtlustatud REF-021-ga (sama tulemus).",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Tuumaenergia otsus ja seadus",
+   "fakt": "Riigikogu võttis 12.06.2024 vastu otsuse 431 OE tuumaenergia kasutuselevõtu toetamiseks (41:25:2) ja 17.06.2026 tuumaenergia ja -ohutuse seaduse 856 SE (63:10:1; SDE vastu, Isamaa ei toetanud, teised fraktsioonid poolt). Regulaator ja jõustumine on kavandatud 1.01.2027; investeerimisotsust pole.",
+   "allikad": [
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist"
+   ],
+   "kirjed": [
+    "REF-022",
+    "REF-023",
+    "KESK-087",
+    "EKRE-100",
+    "ISA-075",
+    "E200-093"
+   ]
+  },
+  {
+   "teema": "Kliimaseadus (928 SE)",
+   "fakt": "Kliimakindla majanduse seaduse eelnõu 928 SE kiideti valitsuses heaks 21.05.2026, esimene lugemine lõpetati 9.06.2026; 12.12.2026 seisuga on see teisel lugemisel ja vastu võtmata.",
+   "allikad": [
+    "https://www.err.ee/1610029888/valitsus-kiitis-heaks-kliimakindla-majanduse-seaduse",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=kliimakindla&membershipNumber=15",
+    "https://www.err.ee/1610197159/tiit-maran-kliimaseaduse-kolav-nimi-ei-asenda-sisu-puudumist"
+   ],
+   "kirjed": [
+    "REF-018",
+    "E200-097",
+    "SDE-074",
+    "SDE-075",
+    "KESK-084"
+   ]
+  },
+  {
+   "teema": "Taastuvelekter ja elektribilanss 2030",
+   "fakt": "Taastuvelekter kattis 2025. a 41% tarbimisest (2024: 39%), kodumaine tootmine 63% ja import 37%. 19.06.2025 loobus valitsus 2030. a 100% sihist; ENMAK 2035 (8.01.2026) lükkab selle turupõhiselt pärast 2030. aastat.",
+   "allikad": [
+    "https://www.err.ee/1609922156/eestis-tousis-mullu-elektritarbimine-protsendi-vorra",
+    "https://www.err.ee/1609725780/riik-loobub-sihist-2030-aastaks-sada-protsenti-taastuvelektrit-toota",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035"
+   ],
+   "kirjed": [
+    "REF-014",
+    "KESK-081",
+    "SDE-078",
+    "ISA-073",
+    "E200-092",
+    "E200-K04"
+   ]
+  },
+  {
+   "teema": "Elektri hinnatase",
+   "fakt": "Börsihinna aastakeskmine langes 192,82 €/MWh-lt (2022) 80,39 €/MWh-le (2025); kodutarbija lõpphind 2025. a II poolaastal 0,2303 €/kWh, EL-is 9. madalaim.",
+   "allikad": [
+    "https://www.err.ee/1609897921/elektri-borsihind-oli-eestis-tanavu-madalam-kui-mullu",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&time=2025-S2"
+   ],
+   "kirjed": [
+    "EKRE-103",
+    "EKRE-K04"
+   ]
+  },
+  {
+   "teema": "Desünkroniseerimine Venemaa võrgust",
+   "fakt": "Balti riigid lahkusid BRELL-ist 7.–8.02.2025 ja sünkroniseerusid Mandri-Euroopaga 9.02.2025.",
+   "allikad": [
+    "https://estonia.representation.ec.europa.eu/uudised/balti-riigid-uhinesid-mandri-euroopa-elektrivorguga-2025-02-09_et",
+    "https://www.err.ee/1609599554/balti-riigid-lahkusid-venemaaga-uhisest-elektrivorgust"
+   ],
+   "kirjed": [
+    "ISA-077"
+   ]
+  },
+  {
+   "teema": "Põlevkivi ja juhitav võimsus",
+   "fakt": "Põlevkivijaamu hoitakse koalitsioonilepingu alusel reservis kuni uute juhitavate võimsuste valmimiseni (Elering: kuni ~2035), kulu tarbijatele alates 2025; 11/2024 võeti 693 MW vanemaid plokke börsilt ära. Põlevkivi osakaal tarbimises 14% (2025).",
+   "allikad": [
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://www.err.ee/1609533163/eesti-energia-vottis-vanemad-polevkiviplokid-elektriborsilt-ara",
+    "https://www.err.ee/1609901311/ligi-pool-mullu-eestis-tarbitud-elektrist-tuli-soomest"
+   ],
+   "kirjed": [
+    "ISA-076",
+    "KESK-082",
+    "SDE-082",
+    "EKRE-102"
+   ]
+  },
+  {
+   "teema": "Elektri universaalteenus",
+   "fakt": "Valitsus kavandas universaalteenuse lõpetamist 2024. a keskel (eelnõu Riigikogus; Enefit teavitas eeldatavast lõpust 1.07.2024); lõplikku vastuvõtmist ei õnnestunud kinnitada.",
+   "allikad": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest"
+   ],
+   "kirjed": [
+    "ISA-072",
+    "ISA-K04",
+    "KESK-085"
+   ]
+  },
+  {
+   "teema": "Põllumajanduse eriotstarbelise diislikütuse aktsiis",
+   "fakt": "Eriotstarbelise diislikütuse määr oli kuni 30.04.2024 EL-i miinimumis 21 €/1000 l ja pidi tõusma 107 euroni; Maksu- ja Tolliameti järgi on see 2025–2026 endiselt 21 €/1000 l.",
+   "allikad": [
+    "https://www.err.ee/1608698239/rahandusminister-teeb-ettepaneku-jatta-kevadine-aktsiisitous-ara",
+    "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia"
+   ],
+   "kirjed": [
+    "KESK-088",
+    "SDE-093",
+    "REF-069"
+   ]
+  },
+  {
+   "teema": "Raiemaht ja metsanduse arengukava",
+   "fakt": "Raiemaht oli 2022. a 11,4 mln m³ ja 2024. a ligi 11 mln m³; arengukava aastani 2030 jäi 2023. a vastu võtmata, uus kava ulatub 2035. aastani ega sea raiemahu sihti, selle kinnitamist ei tuvastatud.",
+   "allikad": [
+    "https://www.err.ee/1609757784/eesti-metsa-tagavara-on-hakanud-stabiliseeruma",
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
+    "https://www.err.ee/1610184481/erkki-keldo-hektar-on-otsus-tihumeeter-on-tulemus"
+   ],
+   "kirjed": [
+    "SDE-084",
+    "REF-065",
+    "ISA-107",
+    "E200-102"
+   ]
+  },
+  {
+   "teema": "Neljarajalised maanteed",
+   "fakt": "Teehoiukava 2026–2029: Tallinna–Pärnu ja Tallinna–Tartu maantee täielikult 2+2 aastaks 2035 (376 mln eurot nelja aastaga, ehitus 45 km + 20 km); Jõhvi–Narva lõik alles umbes kümnendi pärast.",
+   "allikad": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1609924970/leis-lubab-ehitada-kumne-aastaga-nii-parnu-kui-ka-tartu-maantee-neljarajaliseks",
+    "https://www.err.ee/1609830651/tee-johvi-ja-narva-vahel-voib-neljarajaliseks-saada-alles-kumnendi-parast"
+   ],
+   "kirjed": [
+    "ISA-080",
+    "KESK-073",
+    "KESK-K09",
+    "REF-037",
+    "EKRE-099",
+    "E200-107"
+   ]
+  },
+  {
+   "teema": "Tallinna–Tartu raudtee kiirus",
+   "fakt": "Tapa–Tartu elektrifitseerimine hilineb; elektrirongid alates 1.02.2027, sõiduaeg 1 h 55 min (2027 suvest 1 h 45 min); 160 km/h alles pärast kooskõlastusi.",
+   "allikad": [
+    "https://www.err.ee/1610068099/tapa-tartu-raudtee-elektrifitseerimine-venib",
+    "https://www.err.ee/1610184352"
+   ],
+   "kirjed": [
+    "ISA-081",
+    "E200-108"
+   ]
+  },
+  {
+   "teema": "Haapsalu–Rohuküla raudtee",
+   "fakt": "Liin on projekteeritud, kuid ehituseks raha eraldatud ei ole; taristuminister pidas 2026. a aprillis rahastust kaheldavaks.",
+   "allikad": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea"
+   ],
+   "kirjed": [
+    "E200-109",
+    "ISA-082",
+    "SDE-013",
+    "KESK-075"
+   ]
+  },
+  {
+   "teema": "Kruusateede tolmuvabaks muutmine",
+   "fakt": "2023.–2025. a tolmuvabu katteid teehoiukärbete tõttu ei rajatud; teehoiukava 2026–2029 näeb ette 460 km nelja aastaga.",
+   "allikad": [
+    "https://www.err.ee/1608973508/lahiaastail-tolmuvabasid-teekatteid-ei-rajata-piirdutakse-tolmutorjega",
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot"
+   ],
+   "kirjed": [
+    "SDE-012",
+    "KESK-074"
+   ]
+  },
+  {
+   "teema": "Omavalitsuste tulubaas",
+   "fakt": "Valitsus kiitis 23.05.2024 heaks tulumaksu jaotuse muudatuse (pensionitulu osa 2,5%→10,23%, muu tulu 11,89%→10,23%, üleminek 2025–2027, eelarveneutraalne); Riigikohus jättis 30.06.2025 selle vaidlustuse rahuldamata. 2026. a eelnõu liidab toetusfondi osa alates 2027 tulubaasi.",
+   "allikad": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1609736394/mari-liis-viirsalu-mida-tahendab-riigikohtu-otsus-omavalitsuste-rahaasjadele",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus"
+   ],
+   "kirjed": [
+    "ISA-122",
+    "SDE-118",
+    "SDE-091",
+    "E200-046",
+    "ISA-125",
+    "KESK-080"
+   ]
+  },
+  {
+   "teema": "Saarte parvlaevad",
+   "fakt": "Uue suursaarte parvlaeva ehitab CRIST (50 mln eurot), valmib 2028. a lõpuks Virtsu–Kuivastu liinile.",
+   "allikad": [
+    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil"
+   ],
+   "kirjed": [
+    "KESK-077"
+   ]
+  },
+  {
+   "teema": "Paldiski pump-hüdrojaam",
+   "fakt": "Ehitusluba on olemas, kuid riigi toetusotsust ega ehituse algust ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609516966/elektrihinda-langetavaid-salvestusvoimsusi-rajatakse-visalt",
+    "https://www.err.ee/1608821107/ttja-valjastas-ehitusloa-paldiski-pump-hudrojaamale"
+   ],
+   "kirjed": [
+    "KESK-083"
+   ]
+  },
+  {
+   "teema": "Kaitstavate alade osakaal",
+   "fakt": "2024. a lõpus oli kaitse all 20,8% maismaast (EEA); 30% sihini puudu ~9 protsendipunkti.",
+   "allikad": [
+    "https://www.eea.europa.eu/en/europe-environment-2025/countries/estonia/terrestrial-protected-areas/"
+   ],
+   "kirjed": [
+    "REF-063",
+    "SDE-076"
+   ]
+  },
+  {
+   "teema": "Raierahu",
+   "fakt": "Kõigile metsadele kohustuslikku kevadist raierahu seaduses ei ole (2026. a aprilli seisuga); riigimetsas kehtib pesitsusrahu aprillist juulini.",
+   "allikad": [
+    "https://www.err.ee/1610004250/kevadine-raie-tekitab-pingeid-majandushuvide-ja-looduskaitse-vahel"
+   ],
+   "kirjed": [
+    "E200-101"
+   ]
+  },
+  {
+   "teema": "Ühtne piletisüsteem",
+   "fakt": "Riigi ühtse piletiplatvormi analüüs lõppes 07/2025, prototüüp 2026. a lõpuks (minister Terras, Eesti 200).",
+   "allikad": [
+    "https://www.err.ee/1609742466/terras-liigub-edasi-riigi-uhtse-piletisusteemi-loomisega"
+   ],
+   "kirjed": [
+    "E200-111"
+   ]
+  },
+  {
+   "teema": "Meretuuleparkide toetus",
+   "fakt": "Valitsus loobus 20.02.2025 meretuule 2,6 mld euro toetusskeemist; 08/2025 teatati, et vähempakkumisi ei tule ja uusi parke lähikümnenditel tõenäoliselt ei rajata.",
+   "allikad": [
+    "https://www.err.ee/1609610900/2-6-miljardi-euroga-meretuule-toetamine-jaab-ara",
+    "https://www.err.ee/1609768614/sutt-meretuuleparke-edaspidi-vahempakkumisega-ei-rajata"
+   ],
+   "kirjed": [
+    "ISA-074",
+    "SDE-078",
+    "REF-016"
+   ]
+  },
+  {
+   "teema": "Kiire internet maapiirkondades",
+   "fakt": "2025. a märtsis oli üle 120 000 majapidamise ilma kiire püsiühenduseta; minister pidas senist programmi ebatõhusaks.",
+   "allikad": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks"
+   ],
+   "kirjed": [
+    "E200-116"
+   ]
+  },
+  {
+   "teema": "Puidu energiakasutus ja taastuvenergia tasu",
+   "fakt": "Taastuvenergiatoetust maksti 2025. a 71,1 mln eurot (tarbijatelt kogutud 69,6 mln), sh biomassile, biogaasile ja jäätmetele 24 mln; 2023. a koalitsioonilepe seadis eesmärgiks puidupõletuse lõpetamise tööstuslikus elektritootmises.",
+   "allikad": [
+    "https://www.err.ee/1609929077/taastuvenergia-tootjad-said-mullu-toetusi-70-miljoni-euro-eest",
+    "https://www.err.ee/1608947185/uus-valitsus-keelab-hakkepuidu-poletamise-auvere-elektrijaamas"
+   ],
+   "kirjed": [
+    "E200-099",
+    "SDE-083",
+    "SDE-080"
+   ]
+  },
+  {
+   "teema": "Planeerimismenetluse kiirendamine",
+   "fakt": "Planeerimisseaduse muudatused võeti vastu 20.05.2026 (51:7:1): KOV eriplaneering kaotatakse, tuulepargid detailplaneeringuga; jõustumine 2026. a II poolel.",
+   "allikad": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse"
+   ],
+   "kirjed": [
+    "ISA-078",
+    "REF-015",
+    "E200-094"
+   ]
+  },
+  {
+   "teema": "Maakondlik tasuta ühistransport",
+   "fakt": "Alates 2024. a kehtib maakonnaliinidel pilet (vähemalt 1,50 eurot / kuukaart 25 eurot); tasuta sõit jäi alla 20- ja vähemalt 63-aastastele.",
+   "allikad": [
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe"
+   ],
+   "kirjed": [
+    "KESK-072",
+    "E200-106",
+    "ISA-083"
+   ]
+  },
+  {
+   "teema": "Estlink 3 ja Läti ühendus",
+   "fakt": "Elering alustas Estlink 3 keskkonnamõju hindamist; investeerimisotsus 2031–2032, valmimine ~2038.",
+   "allikad": [
+    "https://www.err.ee/1610014909/kilk-estlink-3-rajamise-otsus-tehakse-alles-aastal-2031"
+   ],
+   "kirjed": [
+    "REF-021",
+    "E200-095"
+   ]
+  }
+ ],
+ "markused": "Veebiotsingu eelarve (25) kasutati ära; edasised kontrollid ainult WebFetchiga teadaolevatel URL-idel. Lüngad: elektri universaalteenuse lõppemise seadust ja kuupäeva ei õnnestunud kinnitada (ISA-072, ISA-K04 jäid kontrollimatuks); 431 OE fraktsioonipõhine hääletus pole kättesaadav (API päring ebaõnnestus); jahiseaduse ja väärtusliku põllumaa sätete Riigi Teataja tekst ei avanenud; riigiasutuste töökohtade väljaviimise kohta leiti vaid 2016–2019 materjale. Vastuolud: ISA-075 algtekst väitis kaudset Isamaa toetust 2026. a tuumaseadusele, haaletused.json järgi Isamaa fraktsioon seda ei toetanud – parandatud. REF-037 algtekst nimetas taristuminister Leisi Eesti 200 liikmeks, koalitsioonid.json järgi on ta Reformierakonnast – parandatud. Taastuvelektri osakaalu kohta erinevad allikad: Eleringi järgi 41% tarbimisest (2025), Electricity Mapsi põhjal arvutatuna ~29% – kasutatud Eleringi andmeid. EKRE-103 täitmisprotsent (69%) põhineb 2022. a hinnatipul ja peegeldab turuolukorda, mitte lubatud meetmeid. KESK-072 muudeti TÄITMATA-st TÄHTAEG POLE SAABUNUD-iks, et rakendada ühtset tähtajata lubaduste reeglit (sama käsitlus nagu EKRE-102)."
+}

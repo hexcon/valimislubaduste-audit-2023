@@ -1,0 +1,268 @@
+{
+ "cluster": "Z_faktikontroll",
+ "patches": [
+  {
+   "id": "REF-024",
+   "tegelik_vaartus": -1.2,
+   "taitmise_protsent": -20.0,
+   "toendusmaterjal": "Statistikaameti andmetel oli valitsussektori puudujääk 2023. a 2,7%, 2024. a 1,7% ja 2025. a 1,2% SKP-st. 2027. a eelarve (vastu võetud 9.12.2026) on 4% SKP-st puudujäägis. Reformierakonna juhatuse 2026. a juuni plaan näeb puudujäägi vähendamist 2,5%-ni alles pärast 2029. a. Riigieelarvete lõpphääletused (Riigikogu API): 2024. a eelarve 306 SE (8.12.2023) – Reformierakond 36, Eesti 200 14, SDE 7 poolt; 2025. a eelarve 513 SE (11.12.2024) – REF 31, E200 12, SDE 6 poolt; 2026. a eelarve 737 SE (10.12.2025; puudujääk 4,5% SKP) – REF 36, E200 13 poolt, SDE vastu; 2027. a eelarve 1037 SE (9.12.2026; puudujääk 4% SKP) – REF 36, E200 12 poolt, SDE vastu. Viimane tegelik näitaja: valitsussektori puudujääk 2025. a 1,2% SKP-st (Statistikaamet 25.03.2026); 2026. ja 2027. a 4,5% ja 4% on eelarvekavad, mitte tegelikud tulemused.",
+   "pohjendus": "Tasakaalu ei ole saavutatud ja perioodi viimane eelarve suurendab puudujääki; erakond on ise tasakaalu sihi edasi lükanud. Programmi tingimus (tugevam majanduskasv) ei täitunud. Programmi lk 26 seob tasakaalu sihi sõnaselgelt tavapärasest tugevama majanduskasvuga, mistõttu erinevus E200-050-st (tingimusteta lubadus) on põhjendatud. [Faktikontroll 12.12.2026: tegelik_vaartus -4,0 (2027. a eelarvekava) asendati 2025. a tegeliku väärtusega -1,2 ja arvutati täitmisprotsent (-20)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-050",
+   "tegelik_vaartus": -1.2,
+   "taitmise_protsent": null,
+   "allikate_urlid": [
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609885057/uuest-aastast-joustuvad-maksumuudatused-vahendavad-riigi-maksutulu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et",
+    "https://api.riigikogu.ee/api/votings/42a31e76-2dd5-4b85-8253-49fdcf3999c3?lang=et",
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6?lang=et",
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16?lang=et",
+    "https://stat.ee/en/news/government-budgetary-position-improved-last-year-government-debt-increased"
+   ],
+   "toendusmaterjal": "2026. a riigieelarve võeti vastu 10.12.2025 (51 poolt, 37 vastu) 4,5% SKP suuruse puudujäägiga ja võlakoormusega 25,9% SKP; 2027. a eelarve 9.12.2026 (50 poolt, 48 vastu) 4% puudujäägiga ja võlakoormusega 28,3% SKP. 2026. a maksumuudatused vähendasid maksutulu prognoosi järgi 780 mln euro võrra. Eelarved võttis vastu Reformierakonna ja Eesti 200 koalitsioon; kaitsekulud tõusid üle 5% SKP. Riigieelarvete lõpphääletused (Riigikogu API): 2024. a eelarve 306 SE (8.12.2023) – Reformierakond 36, Eesti 200 14, SDE 7 poolt; 2025. a eelarve 513 SE (11.12.2024) – REF 31, E200 12, SDE 6 poolt; 2026. a eelarve 737 SE (10.12.2025; puudujääk 4,5% SKP) – REF 36, E200 13 poolt, SDE vastu; 2027. a eelarve 1037 SE (9.12.2026; puudujääk 4% SKP) – REF 36, E200 12 poolt, SDE vastu. Tegelik valitsussektori puudujääk (Statistikaamet 25.03.2026): 2023. a 2,7%, 2024. a 1,7%, 2025. a 1,2% SKP-st; 2026.–2027. a näitajad on eelarvekavad.",
+   "pohjendus": "Erakond hääletas kõigi nelja perioodi eelarve poolt; valitsussektor oli kogu perioodi puudujäägis ning 2026.–2027. a eelarvete puudujääk (4,5% ja 4% SKP) kasvas majanduskasvu taastumise ajal, mis on vastuolus lubadusega hoida eelarve üle majandustsükli tasakaalus. Põhjendusena on toodud kaitsekulude järsk kasv (EL-i eelarvereeglite kaitsekulude erand). Erinevus REF-024-st (TÄITMATA): Reformierakonna lubadus oli programmis seotud tugevama majanduskasvu tingimusega, mis ei täitunud, ja erakond lükkas sihi ise edasi (ametlik loobumine); Eesti 200 lubadus oli tingimusteta. [Faktikontroll 12.12.2026: tegelik_vaartus -4,0 (2027. a eelarvekava) asendati 2025. a tegeliku väärtusega -1,2; staatus jääb, sest see tugineb erakonna hääletustele puudujäägiga eelarvete poolt]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-001",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 136.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610170981/karl-lumiste-reservvaelane-on-oluline-kuid-alatasustatud",
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Kaitseministrid olid kogu perioodi Reformierakonnast (H. Pevkur); eelarved võttis vastu Reformierakonna juhitud koalitsioon.",
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel sisuliselt 2023. aastal (2,98%) ja on alates 2024. aastast ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane lõppenud aasta NATO näitaja (2024), lähtetase 2022. aasta näitaja. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-070",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 136.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. EKRE oli opositsioonis ja hääletas riigieelarvete (koondeelnõud) vastu; kaitsekulude osa kohta eraldi hääletust ei ole.",
+   "mootuhik": "% SKPst (2024, NATO)",
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel sisuliselt 2023. aastal (2,98%) ja on alates 2024. aastast ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane lõppenud aasta NATO näitaja (2024), lähtetase 2022. aasta näitaja. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K03",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": null,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608794770/ekre-kampaania-fookuses-on-hinnatous-immigratsioon-ja-kaitsevoime",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Laiapõhjalise riigikaitse 0,5% SKP rahastuse kohta vt elanikkonnakaitse rahastuse rühm; hinnatõusu ja rände osa ei ole mõõdetavalt sõnastatud.",
+   "mootuhik": "% SKPst (2024, NATO)",
+   "pohjendus": "Mõõdetavast osast on kaitsekulude siht täidetud valitsuse otsustega; ülejäänu ei ole kontrollitav. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-057",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 136.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf",
+    "https://www.kaitseministeerium.ee/et/eesmargid-tegevused/kaitse-eelarve",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Keskerakond oli kogu perioodi opositsioonis ja hääletas riigieelarvete (koondeelnõud) vastu; kaitsekulude kohta eraldi hääletust ei ole.",
+   "pohjendus": "Kaitsekulud on 2023. aastast ligikaudu 3% SKP-st (NATO: 2,98%), alates 2024 üle 3% ja 2026–2027 eelarvetes üle 5%. Tulemuse saavutas valitsuskoalitsioon; opositsioonierakonnale seda ei omistata. Koondeelarve vastuhäält ei saa lugeda vastuseisuks kaitsekuludele, seega järjepidevus jääb tõendamata. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-026",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 136.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Eesti 200 kuulus kõik eelarved vastu võtnud koalitsiooni.",
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel sisuliselt 2023. aastal (2,98%) ja on alates 2024. aastast ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane lõppenud aasta NATO näitaja (2024), lähtetase 2022. aasta näitaja. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-038",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": null,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609636289/michal-ilmselt-tousevad-lahiaastatel-kaitsekulud-ule-viie-protsendi-skp-st",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/",
+    "https://www.err.ee/1609506565/opositsioon-tegi-riigieelarve-eelnousse-kumneid-muudatusettepanekuid",
+    "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Isamaa nõudis 2025. a eelarvemenetluses kaitsele 100 mln eurot lisaks; Seeder ütles 21.01.2023, et kulud võivad vajadusel ületada 3% SKP-st.",
+   "pohjendus": "Kaitsekulud on valimistest alates kasvanud (NATO: 2022 2,14% → 2024 3,31%, 2025 hinnang 3,42%; 2026–2027 eelarvetes üle 5%). Otsused tegi valitsuskoalitsioon; Isamaa toetas kasvu ja nõudis kiiremat tempot. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-K01",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 136.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. Isamaa oli opositsioonis; erakond nõudis eelarvemenetluses kaitsele lisaraha.",
+   "pohjendus": "Lubatud 3% tase saavutati NATO andmetel sisuliselt 2023. aastal (2,98%) ja on alates 2024. aastast ületatud; 2026–2027 eelarvetes üle 5% SKP-st. tegelik_vaartus on viimane lõppenud aasta NATO näitaja (2024), lähtetase 2022. aasta näitaja. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-096",
+   "tegelik_vaartus": 3.31,
+   "taitmise_protsent": 86.0,
+   "allikate_urlid": [
+    "https://nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/documents/2026-05/Riigikaitse%20toetajate%20infokiri%20vol%20IV%20.pdf",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.err.ee/1609401385/uus-valitsus-tostab-kaibemaksu-ja-tulumaksu-24-protsendile",
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve",
+    "https://nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "toendusmaterjal": "NATO peasekretäri 2025. a aastaaruande (püsihindades) järgi olid Eesti kaitsekulud 2022: 2,14%, 2023: 2,98%, 2024: 3,31% ja 2025 (hinnang): 3,42% SKP-st (NATO 2025. a juuni aruandes olid samad näitajad 3,00%, 3,37% ja 3,38%); Kaitseministeeriumi andmeil 2025. a 1,38 mld eurot ehk 3,3% SKP-st. 2026. a riigieelarves (vastu võetud 10.12.2025; Kaitseministeeriumi andmeil 2,4 mld eurot ehk 5,43% SKP-st) ja 2027. a eelarves (9.12.2026, ca 2,33 mld eurot) on kaitsekulud üle 5% SKP-st. 2023. ja 2024. a koalitsioonilepped (SDE allkirjaga) seadsid alampiiriks 3% SKP-st; 2025. a eelarve võeti vastu SDE osalusel, 2026. a eelarve ajal oli SDE opositsioonis ja hääletas vastu.",
+   "pohjendus": "3% alampiir on täidetud. 3,5% tase igal neljal aastal ei ole täidetud: NATO uuendatud andmetel 2023 2,98%, 2024 3,31%, 2025 (hinnang) 3,42%; alles 2026. a eelarves üle 5%. Seega on täidetud oluline osa, kuid mitte kogu lubadus. [Faktikontroll 12.12.2026: tegelik_vaartus 3,38 (NATO 2025. a hinnang, avaldatud enne aasta lõppu) asendati 2024. a NATO näitajaga 3,31 uuendatud aruandest; täitmisprotsent arvutati ümber; staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-061",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "mootuhik": "kutsealust aastas",
+   "pohjendus": "Lubatud 4500 kutsealust aastas ei ole saavutatud: 2026. a kutsutakse ühekordselt u 1200 ja 2027. aastaks on määrusega kavandatud 4100 ehk alla lubatu. Konkreetne otsus lubatud taseme saavutamiseks puudub, seetõttu (ühtlustatult teiste tähtajata lubadustega) TÄHTAEG POLE SAABUNUD, mitte ELLUVIIMISEL. Lähtetase on artikli 'umbes 4000 aastas'; 2026. a ühekordne langus (kava u 1200) on kirjeldatud tõendites. EKRE oli opositsioonis. [Faktikontroll 12.12.2026: tegelik_vaartus 1200 oli ERR-i 14.11.2025 teatatud 2026. a kutse kava (ühekordne erand), mitte kontrollitud tegelik arv; väli tühjendati, staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-053",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "mootuhik": "% SKP-st (riigi kõrghariduse rahastus)",
+   "pohjendus": "2027. a eelarvekava järgi on riigi kõrghariduse rahastus ligikaudu 0,7% SKP-st, mitte 1,5%, ja lähiaastatel see külmutatakse. Vaikimisi tähtaeg pole möödas. Osakaal on arvutatud kahe allika põhjal ja on ligikaudne. Keskerakond oli opositsioonis. [Faktikontroll 12.12.2026: tegelik_vaartus 0,7 põhines 2027. a eelarvekaval ja eelarve SKP-eeldusel; väli tühjendati, staatus ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-034",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "pohjendus": "1% taset hoiti kuni 2026. aastani, kuid 2027. a eelarves on see 0,97% ja valitsuse enda hinnangul langeb osakaal edasi. Lubadus on seega täidetud osaliselt; Reformierakonna juhitud valitsus koostas ja erakond kiitis heaks eelarve, mis 1% alla jääb. [Faktikontroll 12.12.2026: tegelik_vaartus 0,97 oli 2027. a eelarve kavandatud osakaal, mitte tegelik täitmine; väli tühjendati (2026. a eelarves 1%, täitmisandmeid ei kontrollitud); staatus tugineb vastuvõetud 2027. a eelarveotsusele ja ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-054",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "pohjendus": "1% tase püsis kuni 2026. aastani, 2027. a eelarves langeb see 0,97%-le. Staatus on ühtlustatud sama tulemust lubanud REF-034-ga. Keskerakond oli opositsioonis, mistõttu tulemust talle ei omistata. [Faktikontroll 12.12.2026: tegelik_vaartus 0,97 oli 2027. a eelarve kavandatud osakaal, mitte tegelik täitmine; väli tühjendati (2026. a eelarves 1%, täitmisandmeid ei kontrollitud); staatus tugineb vastuvõetud 2027. a eelarveotsusele ja ei muutunud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-068",
+   "tegelik_vaartus": 4.7748,
+   "taitmise_protsent": 38.7,
+   "allikate_urlid": [
+    "https://www.err.ee/1608818239/erakonnad-saavad-tuleval-aasta-riigilt-toetust-5-2-miljonit-eurot",
+    "https://www.err.ee/1609444586/valitsus-karbib-ka-erakondade-riigipoolset-rahastamist",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://adr-docs.karlerss.com/2mSTf33jGZuRLf3UDYTHynkpwoTYaWzg/2026. aasta toetused erakondadele.pdf"
+   ],
+   "toendusmaterjal": "2023. a erakondade riigitoetus oli 5 239 200 eurot (ERR 13.12.2022). ERR 5.09.2024: valitsus kavandas kärpida erakondade riigitoetust 10% ehk 519 000 euro võrra ligikaudu 4,671 miljonile eurole järgmiseks aastaks; kärbet toetasid avalikult ka Eesti 200 haridusminister Kristina Kallas ja SDE regionaalminister Piret Hartman. Siseministri käskkirja nr 1-3/90 (19.12.2025) järgi on 2026. a erakondade riigieelarveline toetus kokku 4 774 800 eurot (sh 4 714 800 eurot Riigikogu erakondadele ja 60 000 eurot kahele künnise alla jäänud erakonnale); 2023. a võrreldav kogusumma 5 239 200 eurot sisaldas samuti künnise alla jäänud erakonna toetust.",
+   "pohjendus": "Toetust on 2023. a tasemega võrreldes vähendatud 464 400 euro võrra (2026: 4,7748 mln eurot), mis on 38,7% lubatud 1,2 mln euro kärpest; vaikimisi tähtaeg (märts 2027) pole möödas. [Faktikontroll 12.12.2026: kavandatud 2025. a summa 4,671 mln asendati 2026. a käskkirjajärgse tegeliku summaga 4,7748 mln; täitmisprotsent 47,3 → 38,7]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-012",
+   "staatus": "TÄITMATA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "allikate_urlid": [
+    "https://www.err.ee/1608973508/lahiaastail-tolmuvabasid-teekatteid-ei-rajata-piirdutakse-tolmutorjega",
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "toendusmaterjal": "ERR-i (10.05.2023) järgi kärpis 2023. a kevadel ametisse astunud valitsus teehoiu rahastust nii, et 2023.–2025. a tolmuvabu katteid ei rajata ja piirdutakse tolmutõrjega; ootel oli ligi 1600 km riigi kruusateid. Artikkel ei nimeta otsuse dokumenti ega vastutavat ministrit. 2023.–2027. a koalitsioonilepe (SDE allkirjaga) kruusateid ega tolmuvabu katteid ei maini. SDE hääletas 2024. a riigieelarve (306 SE, koondeelnõu, usaldusküsimus) poolt. Teehoiukava 2026–2029 (ERR) mainib 460 km kruusateede tolmuvabaks muutmist, kuid see on kava, mitte tegelik tulemus. Taristuminister oli 23.07.2024–11.03.2025 SDE esindaja V. Svet; tema otsust kruusateede kohta ei tuvastatud.",
+   "pohjendus": "Lubatud 200 km aastas ei ole 2023.–2025. aastal täidetud (tolmuvabu katteid ei rajatud), seega on iga-aastane siht möödunud aastate osas täitmata (ühtlustatud KESK-074-ga). VASTUPIDISELT TEGUTSETUD ei ole põhjendatud: ainus SDE enda tegevus on hääletus koondeelarve poolt, mis ei tõenda toetust igale eelarvereale; kärpeotsust ei ole seotud SDE ministri ega SDE allkirjastatud leppega. Hilisema kava ~115 km aastas oli kava, mitte tegelik väärtus. [Faktikontroll 12.12.2026: staatus VASTUPIDISELT TEGUTSETUD → TÄITMATA, jarjepidevus VASTUOLUS → TÕENDAMATA, vastuolu_liik → null, tegelik_vaartus 115 (kava) → null]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-051",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "pohjendus": "2024. aastal EOK riiklik toetus ei kasvanud 2 mln euro võrra, vaid vähenes veidi (13,69 → 13,57 mln) ja 2025. aastal veel (13,23 mln). Sõnaselge tähtaeg (2024) on möödas. Toetuse summad kinnitas Reformierakonna kultuuriminister käskkirjadega, mistõttu erakonna tegevus ei olnud lubadusega kooskõlas; põhjuseks oli eelarve kokkuhoid. 2026. a summat ei kontrollitud. Sama reegli järgi kui E200-018 (erakonna ministri otsusega lubatud lisaraha asemel kärbe): toetuse summad kinnitas Reformierakonna kultuuriminister käskkirjadega nr 267 (22.12.2023) ja nr 218 (23.12.2024) ning programmi lk 40 lubas vähemalt 2 mln eurot lisa alates 2024. aastast. [Faktikontroll 12.12.2026: staatus TÄITMATA → VASTUPIDISELT TEGUTSETUD, erakonna_roll PASSIIVNE OSALEJA → PEAMINE ALGATAJA, sest toetust vähendas erakonna ministri dokumenteeritud otsus]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-056",
+   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "pohjendus": "Lubadusel ei ole sõnaselget tähtaega ja ametlikku loobumist ei tuvastatud, seega staatus on vaikimisi tähtajani TÄHTAEG POLE SAABUNUD; perioodi viimane, juba vastu võetud eelarve igakuist lisa ette ei näe, mistõttu täitmine enne märtsi 2027 on ebatõenäoline. Erakond juhtis valitsust ja rahandusministeeriumi, kuid ei algatanud muudatust; tegevusetus ja koondeelarve poolthäälega säilinud senine kord ei ole lubaduse-spetsiifiline vastutegevus, seega järjepidevust ei saa hinnata VASTUOLUS. [Faktikontroll 12.12.2026: jarjepidevus VASTUOLUS → TÕENDAMATA ja erakonna_roll PEAMINE ALGATAJA → PASSIIVNE OSALEJA, sest ainus tõend oli koondeelarve hääletus ja tegevusetus]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-078",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "pohjendus": "Tähtaeg (2024) möödus ja esimese ja teise lapse toetus on 80 eurot. 14.06.2023 seadus (17 SE), mille poolt Eesti 200 hääletas, vähendas lasterikka pere toetust, kuid ei muutnud esimese ja teise lapse toetust; seega ei ole see lubaduse-spetsiifiline vastutegevus. Sama reegel rakendub E200-080 ja SDE-023 puhul, kus 17 SE tühistas just lubatud indekseerimise ja hinnang VASTUPIDISELT TEGUTSETUD jääb kehtima. [Faktikontroll 12.12.2026: jarjepidevus VASTUOLUS → TÕENDAMATA, vastuolu_liik koalitsioonikompromiss → null]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Sõltumatu faktikontroll 12.12.2026. Kontrolliti valim.json kõik 62 kirjet (igaühe kohta avati vähemalt üks viidatud URL) ning kogu andmestiku (715) erakondadevahelist kooskõla ja prognooside kasutamist tegeliku väärtusena. Valimi 62 kirjest parandati 7 (REF-024, REF-051, REF-056, E200-050, E200-078, KESK-057, SDE-012); valimiväliselt 12 kirjet (kaitsekulude prognoos 6 kirjes + SDE-096, EKRE-061, KESK-053, REF-034, KESK-054, E200-068). Ühtne vastuolureegel: VASTUPIDISELT TEGUTSETUD ainult siis, kui erakonna enda dokumenteeritud otsus (lubadusespetsiifiline hääletus, ministri otsus, allkirjastatud koalitsioonilepe) viis tulemuse lubatule vastupidises suunas; lubadust täitva eelnõu mahahääletamine või sihist loobumine = jarjepidevus VASTUOLUS ja staatus tulemuse järgi; tegevusetus või koondeelarve poolthääl ilma lubadusespetsiifilise tõendita = jarjepidevus TÕENDAMATA. Lahtised küsimused (patši ei tehtud): REF-009 (tähtaeg möödas, OSALISELT vs TÄITMATA), E200-052 (TÄIDETUD tugineb vaid 2023. a kõneluste teatele), KESK-069 (vastuhääle põhjus teadmata, VASTUOLUS jäeti), REF-050 (ERR: 23 REF-i häält, Riigikogu API: 27), REF-062 (ERR 20.04.2023 järgi läks riigihalduse koordineerimine rahandusministrile), KESK-045/SDE-007 (baasmäär 410 € kinnitamata). Valitsuste ajajoon (17.04.2023, 23.07.2024, 11.03.2025) kinnitati ERR-i allikatega. WebSearch: 4 päringut."
+}

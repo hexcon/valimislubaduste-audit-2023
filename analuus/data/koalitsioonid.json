@@ -1,0 +1,729 @@
+{
+ "valitsused": [
+  {
+   "nimi": "Kaja Kallase II valitsus (ametist lahkuv, valimiste ajal ametis)",
+   "peaminister": "Kaja Kallas",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "erakonnad": [
+    "Reformierakond",
+    "Isamaa",
+    "SDE"
+   ],
+   "allikad": [
+    "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande",
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+   ],
+   "markused": "Auditiperioodi sisse jääb 2023-03-05 kuni 2023-04-16 (43 päeva). Lõpp = päev, mil järgmine valitsus andis vande."
+  },
+  {
+   "nimi": "Kaja Kallase III valitsus",
+   "peaminister": "Kaja Kallas",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "erakonnad": [
+    "Reformierakond",
+    "Eesti 200",
+    "SDE"
+   ],
+   "allikad": [
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
+    "https://www.err.ee/1609404112/president-nimetas-kristen-michali-valitsuse-ametisse",
+    "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+   ],
+   "markused": "Ametivanne 17.04.2023. Kallase tagasiastumise täpset kuupäeva (juuli 2024) selles andmestikus allikaga ei kinnitatud; valitsus jätkas kuni Michali valitsuse vandeni 23.07.2024."
+  },
+  {
+   "nimi": "Kristen Michali valitsus, I koosseis (kolmikliit)",
+   "peaminister": "Kristen Michal",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-11",
+   "erakonnad": [
+    "Reformierakond",
+    "Eesti 200",
+    "SDE"
+   ],
+   "allikad": [
+    "https://www.err.ee/1609404112/president-nimetas-kristen-michali-valitsuse-ametisse",
+    "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande",
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+   ],
+   "markused": "Riigikogu andis volitused ja president nimetas valitsuse ametisse 22.07.2024, vanne 23.07.2024. SDE ministrid vabastati 11.03.2025; formaalselt sama valitsus jätkas, uut valitsust ei moodustatud."
+  },
+  {
+   "nimi": "Kristen Michali valitsus, II koosseis (Reformierakond ja Eesti 200)",
+   "peaminister": "Kristen Michal",
+   "algus": "2025-03-11",
+   "lopp": null,
+   "erakonnad": [
+    "Reformierakond",
+    "Eesti 200"
+   ],
+   "allikad": [
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist",
+    "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega",
+    "https://www.err.ee/1610106349/stoicescu-ja-kiili-lahkumised-jatavad-voimuliidu-vahemusse",
+    "https://www.err.ee/1610170441/valitsuse-umbusaldamine-ei-leidnud-riigikogu-toetust",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "markused": "Uued ministrid nimetati 24.03.2025, vanne 25.03.2025. Alates 09.–10.08.2026 on koalitsioonil 50 kohta 101-st (vähemusvalitsus). Umbusaldusavaldus 19.10.2026 ei saanud vajalikku toetust (34 poolt). Valitsus oli 09.12.2026 ametis (2027. a eelarve vastuvõtmine); 12.12.2026 seisuga muutusest teateid ei leitud."
+  }
+ ],
+ "ministrid": [
+  {
+   "nimi": "Kaja Kallas",
+   "erakond": "Reformierakond",
+   "ametikoht": "peaminister",
+   "ministeerium": "Riigikantselei",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Annely Akkermann",
+   "erakond": "Reformierakond",
+   "ametikoht": "rahandusminister",
+   "ministeerium": "Rahandusministeerium",
+   "algus": null,
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande",
+   "markused": "Asendas 2022. a sügisel Keit Pentus-Rosimannust; ametisse asumise täpne kuupäev kontrollimata. Allikas kinnitab vaid algse koosseisu."
+  },
+  {
+   "nimi": "Urmas Kruuse",
+   "erakond": "Reformierakond",
+   "ametikoht": "maaeluminister",
+   "ministeerium": "Maaeluministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Signe Riisalo",
+   "erakond": "Reformierakond",
+   "ametikoht": "sotsiaalkaitseminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Hanno Pevkur",
+   "erakond": "Reformierakond",
+   "ametikoht": "kaitseminister",
+   "ministeerium": "Kaitseministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Tõnis Lukas",
+   "erakond": "Isamaa",
+   "ametikoht": "haridus- ja teadusminister",
+   "ministeerium": "Haridus- ja Teadusministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Urmas Reinsalu",
+   "erakond": "Isamaa",
+   "ametikoht": "välisminister",
+   "ministeerium": "Välisministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Lea Danilson-Järg",
+   "erakond": "Isamaa",
+   "ametikoht": "justiitsminister",
+   "ministeerium": "Justiitsministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Kristjan Järvan",
+   "erakond": "Isamaa",
+   "ametikoht": "ettevõtlus- ja infotehnoloogiaminister",
+   "ministeerium": "Majandus- ja Kommunikatsiooniministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Riina Solman",
+   "erakond": "Isamaa",
+   "ametikoht": "riigihalduse minister",
+   "ministeerium": "Rahandusministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Piret Hartman",
+   "erakond": "SDE",
+   "ametikoht": "kultuuriminister",
+   "ministeerium": "Kultuuriministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Madis Kallas",
+   "erakond": "SDE",
+   "ametikoht": "keskkonnaminister",
+   "ministeerium": "Keskkonnaministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Riina Sikkut",
+   "erakond": "SDE",
+   "ametikoht": "majandus- ja taristuminister",
+   "ministeerium": "Majandus- ja Kommunikatsiooniministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Peep Peterson",
+   "erakond": "SDE",
+   "ametikoht": "tervise- ja tööminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Lauri Läänemets",
+   "erakond": "SDE",
+   "ametikoht": "siseminister",
+   "ministeerium": "Siseministeerium",
+   "algus": "2022-07-18",
+   "lopp": "2023-04-17",
+   "allikas": "https://www.err.ee/1608660310/president-nimetas-uue-valitsuse-ametisse-ja-ministrid-andsid-vande"
+  },
+  {
+   "nimi": "Kaja Kallas",
+   "erakond": "Reformierakond",
+   "ametikoht": "peaminister",
+   "ministeerium": "Riigikantselei",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Mart Võrklaev",
+   "erakond": "Reformierakond",
+   "ametikoht": "rahandusminister",
+   "ministeerium": "Rahandusministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Hanno Pevkur",
+   "erakond": "Reformierakond",
+   "ametikoht": "kaitseminister",
+   "ministeerium": "Kaitseministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Kalle Laanet",
+   "erakond": "Reformierakond",
+   "ametikoht": "justiitsminister",
+   "ministeerium": "Justiitsministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-03-25",
+   "allikas": "https://www.err.ee/1609292622/galerii-president-nimetas-timpsoni-ministriametisse",
+   "markused": "President vabastas ametist 25.03.2024."
+  },
+  {
+   "nimi": "Madis Timpson",
+   "erakond": "Reformierakond",
+   "ametikoht": "justiitsminister",
+   "ministeerium": "Justiitsministeerium",
+   "algus": "2024-03-25",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1609292622/galerii-president-nimetas-timpsoni-ministriametisse",
+   "markused": "Algus = presidendi nimetamise päev; ametivanne Riigikogus järgmisel nädalal (täpne kuupäev kontrollimata)."
+  },
+  {
+   "nimi": "Heidy Purga",
+   "erakond": "Reformierakond",
+   "ametikoht": "kultuuriminister",
+   "ministeerium": "Kultuuriministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Kristen Michal",
+   "erakond": "Reformierakond",
+   "ametikoht": "kliimaminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Signe Riisalo",
+   "erakond": "Reformierakond",
+   "ametikoht": "sotsiaalkaitseminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Margus Tsahkna",
+   "erakond": "Eesti 200",
+   "ametikoht": "välisminister",
+   "ministeerium": "Välisministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Kristina Kallas",
+   "erakond": "Eesti 200",
+   "ametikoht": "haridus- ja teadusminister",
+   "ministeerium": "Haridus- ja Teadusministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Tiit Riisalo",
+   "erakond": "Eesti 200",
+   "ametikoht": "majandus- ja infotehnoloogiaminister",
+   "ministeerium": "Majandus- ja Kommunikatsiooniministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Lauri Läänemets",
+   "erakond": "SDE",
+   "ametikoht": "siseminister",
+   "ministeerium": "Siseministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Riina Sikkut",
+   "erakond": "SDE",
+   "ametikoht": "terviseminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse"
+  },
+  {
+   "nimi": "Madis Kallas",
+   "erakond": "SDE",
+   "ametikoht": "regionaalminister",
+   "ministeerium": "Regionaal- ja Põllumajandusministeerium",
+   "algus": "2023-04-17",
+   "lopp": "2024-04-16",
+   "allikas": "https://www.err.ee/1609328079/piret-hartman-astus-regionaalministri-ametisse",
+   "markused": "Lahkus ametist 16.04.2024."
+  },
+  {
+   "nimi": "Piret Hartman",
+   "erakond": "SDE",
+   "ametikoht": "regionaalminister",
+   "ministeerium": "Regionaal- ja Põllumajandusministeerium",
+   "algus": "2024-04-29",
+   "lopp": "2024-07-23",
+   "allikas": "https://www.err.ee/1609328079/piret-hartman-astus-regionaalministri-ametisse",
+   "markused": "Ametivanne 29.04.2024."
+  },
+  {
+   "nimi": "Kristen Michal",
+   "erakond": "Reformierakond",
+   "ametikoht": "peaminister",
+   "ministeerium": "Riigikantselei",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Jürgen Ligi",
+   "erakond": "Reformierakond",
+   "ametikoht": "rahandusminister",
+   "ministeerium": "Rahandusministeerium",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Hanno Pevkur",
+   "erakond": "Reformierakond",
+   "ametikoht": "kaitseminister",
+   "ministeerium": "Kaitseministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2026-09-15",
+   "allikas": "https://www.postimees.ee/8546571",
+   "markused": "Teatas tagasiastumisest 02.09.2026 pärast Riigikontrolli auditit; president vabastas 15.09.2026."
+  },
+  {
+   "nimi": "Martin Herem",
+   "erakond": "Reformierakond (Reformierakonna kvoot; ERR-i 12.09.2026 andmetel polnud siis erakonna liige)",
+   "ametikoht": "kaitseminister",
+   "ministeerium": "Kaitseministeerium",
+   "algus": "2026-09-15",
+   "lopp": null,
+   "allikas": "https://www.postimees.ee/8546571",
+   "markused": "President nimetas 15.09.2026, vanne Riigikogus 16.09.2026."
+  },
+  {
+   "nimi": "Heidy Purga",
+   "erakond": "Reformierakond",
+   "ametikoht": "kultuuriminister",
+   "ministeerium": "Kultuuriministeerium",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Erkki Keldo",
+   "erakond": "Reformierakond",
+   "ametikoht": "majandus- ja tööstusminister",
+   "ministeerium": "Majandus- ja Kommunikatsiooniministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2026-09-15",
+   "allikas": "https://www.err.ee/1610138380/keldo-saab-keskkonnaministriks-ja-vahtras-majandusministriks"
+  },
+  {
+   "nimi": "Erkki Keldo",
+   "erakond": "Reformierakond",
+   "ametikoht": "energeetika- ja keskkonnaminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2026-09-15",
+   "lopp": null,
+   "allikas": "https://www.postimees.ee/8546571",
+   "markused": "Liikus majandus- ja tööstusministri kohalt."
+  },
+  {
+   "nimi": "Liina Vahtras",
+   "erakond": "Reformierakond",
+   "ametikoht": "majandus- ja tööstusminister",
+   "ministeerium": "Majandus- ja Kommunikatsiooniministeerium",
+   "algus": "2026-09-15",
+   "lopp": null,
+   "allikas": "https://www.postimees.ee/8546571",
+   "markused": "President nimetas 15.09.2026, vanne 16.09.2026."
+  },
+  {
+   "nimi": "Yoko Alender",
+   "erakond": "Reformierakond",
+   "ametikoht": "kliimaminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-24",
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega",
+   "markused": "Vabastati peaministri ettepanekul 24.03.2025."
+  },
+  {
+   "nimi": "Andres Sutt",
+   "erakond": "Reformierakond",
+   "ametikoht": "energeetika- ja keskkonnaminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2025-03-25",
+   "lopp": "2026-09-15",
+   "allikas": "https://www.err.ee/1610132725/sutt-teatas-ministriametist-taandumisest",
+   "markused": "Nimetati 24.03.2025, vanne 25.03.2025. Teatas taandumisest 09.09.2026; president vabastas 15.09.2026."
+  },
+  {
+   "nimi": "Signe Riisalo",
+   "erakond": "Reformierakond",
+   "ametikoht": "sotsiaalkaitseminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-24",
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega",
+   "markused": "Vabastati peaministri ettepanekul 24.03.2025."
+  },
+  {
+   "nimi": "Karmen Joller",
+   "erakond": "Reformierakond",
+   "ametikoht": "sotsiaalminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2025-03-25",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega",
+   "markused": "Nimetati 24.03.2025, vanne 25.03.2025. Ühendab senise tervise- ja sotsiaalkaitseministri vastutusala."
+  },
+  {
+   "nimi": "Kuldar Leis",
+   "erakond": "Reformierakond",
+   "ametikoht": "taristuminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2025-03-25",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega"
+  },
+  {
+   "nimi": "Margus Tsahkna",
+   "erakond": "Eesti 200",
+   "ametikoht": "välisminister",
+   "ministeerium": "Välisministeerium",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Kristina Kallas",
+   "erakond": "Eesti 200",
+   "ametikoht": "haridus- ja teadusminister",
+   "ministeerium": "Haridus- ja Teadusministeerium",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Liisa Pakosta",
+   "erakond": "Eesti 200",
+   "ametikoht": "justiits- ja digiminister",
+   "ministeerium": "Justiits- ja Digiministeerium",
+   "algus": "2024-07-23",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609404454/galerii-uus-valitsus-andis-ametivande"
+  },
+  {
+   "nimi": "Igor Taro",
+   "erakond": "Eesti 200",
+   "ametikoht": "siseminister",
+   "ministeerium": "Siseministeerium",
+   "algus": "2025-03-25",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega"
+  },
+  {
+   "nimi": "Hendrik Johannes Terras",
+   "erakond": "Eesti 200",
+   "ametikoht": "regionaal- ja põllumajandusminister",
+   "ministeerium": "Regionaal- ja Põllumajandusministeerium",
+   "algus": "2025-03-25",
+   "lopp": null,
+   "allikas": "https://www.err.ee/1609642229/otse-kell-15-30-karis-kohtub-uute-ministrikandidaatidega"
+  },
+  {
+   "nimi": "Lauri Läänemets",
+   "erakond": "SDE",
+   "ametikoht": "siseminister",
+   "ministeerium": "Siseministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-11",
+   "allikas": "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+  },
+  {
+   "nimi": "Riina Sikkut",
+   "erakond": "SDE",
+   "ametikoht": "terviseminister",
+   "ministeerium": "Sotsiaalministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-11",
+   "allikas": "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+  },
+  {
+   "nimi": "Piret Hartman",
+   "erakond": "SDE",
+   "ametikoht": "regionaal- ja põllumajandusminister",
+   "ministeerium": "Regionaal- ja Põllumajandusministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-11",
+   "allikas": "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+  },
+  {
+   "nimi": "Vladimir Svet",
+   "erakond": "SDE",
+   "ametikoht": "taristuminister",
+   "ministeerium": "Kliimaministeerium",
+   "algus": "2024-07-23",
+   "lopp": "2025-03-11",
+   "allikas": "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+  }
+ ],
+ "erakonnad": [
+  {
+   "erakond": "Reformierakond",
+   "paevi_valitsuses": 1379,
+   "paevi_opositsioonis": 0,
+   "osakaal_valitsuses_protsent": 100.0,
+   "ministeeriumid": [
+    "peaminister (kogu periood)",
+    "Rahandusministeerium",
+    "Kaitseministeerium",
+    "Kultuuriministeerium (alates 17.04.2023)",
+    "Justiitsministeerium (17.04.2023–23.07.2024)",
+    "Kliimaministeerium (alates 17.04.2023; 23.07.2024–11.03.2025 jagatud SDE taristuministriga)",
+    "Sotsiaalministeerium (sotsiaalkaitseminister kuni 24.03.2025, kogu ministeerium alates 25.03.2025)",
+    "Maaeluministeerium (kuni 17.04.2023)",
+    "Majandus- ja Kommunikatsiooniministeerium (alates 23.07.2024)"
+   ],
+   "markused": "Valitsuses kogu auditiperioodi, peaministrierakond kõigis koosseisudes."
+  },
+  {
+   "erakond": "Eesti 200",
+   "paevi_valitsuses": 1336,
+   "paevi_opositsioonis": 43,
+   "osakaal_valitsuses_protsent": 96.9,
+   "ministeeriumid": [
+    "Välisministeerium",
+    "Haridus- ja Teadusministeerium",
+    "Majandus- ja Kommunikatsiooniministeerium (17.04.2023–23.07.2024)",
+    "Justiits- ja Digiministeerium (alates 23.07.2024)",
+    "Siseministeerium (alates 25.03.2025)",
+    "Regionaal- ja Põllumajandusministeerium (alates 25.03.2025)"
+   ],
+   "markused": "Valitsuses alates 17.04.2023 (ametivande päev). 2023-03-05 kuni 2023-04-16 ei olnud valitsuses (ega ka eelmises Riigikogus)."
+  },
+  {
+   "erakond": "SDE",
+   "paevi_valitsuses": 737,
+   "paevi_opositsioonis": 642,
+   "osakaal_valitsuses_protsent": 53.4,
+   "ministeeriumid": [
+    "Siseministeerium",
+    "Sotsiaalministeerium (tervise- ja tööminister / terviseminister)",
+    "Kultuuriministeerium (kuni 17.04.2023)",
+    "Keskkonnaministeerium (kuni 17.04.2023)",
+    "Majandus- ja Kommunikatsiooniministeerium (majandus- ja taristuminister kuni 17.04.2023)",
+    "Regionaal- ja Põllumajandusministeerium (17.04.2023–11.03.2025)",
+    "Kliimaministeerium (taristuminister 23.07.2024–11.03.2025)"
+   ],
+   "markused": "Valitsuses 2023-03-05 kuni 2025-03-10 (kolmes järjestikuses koosseisus); peaminister teatas koalitsiooni lõpetamisest 10.03.2025, ministrid vabastati 11.03.2025. Seejärel opositsioonis; 19.10.2026 umbusaldusavaldusega ei liitunud ega hääletanud."
+  },
+  {
+   "erakond": "Isamaa",
+   "paevi_valitsuses": 43,
+   "paevi_opositsioonis": 1336,
+   "osakaal_valitsuses_protsent": 3.1,
+   "ministeeriumid": [
+    "Välisministeerium",
+    "Haridus- ja Teadusministeerium",
+    "Justiitsministeerium",
+    "Majandus- ja Kommunikatsiooniministeerium (ettevõtlus- ja IT-minister)",
+    "Rahandusministeerium (riigihalduse minister)"
+   ],
+   "markused": "Valitsuses ainult ametist lahkuvas Kallase II valitsuses 2023-03-05 kuni 2023-04-16; seejärel opositsioonis."
+  },
+  {
+   "erakond": "Keskerakond",
+   "paevi_valitsuses": 0,
+   "paevi_opositsioonis": 1379,
+   "osakaal_valitsuses_protsent": 0.0,
+   "ministeeriumid": [],
+   "markused": "Kogu perioodi opositsioonis."
+  },
+  {
+   "erakond": "EKRE",
+   "paevi_valitsuses": 0,
+   "paevi_opositsioonis": 1379,
+   "osakaal_valitsuses_protsent": 0.0,
+   "ministeeriumid": [],
+   "markused": "Kogu perioodi opositsioonis."
+  }
+ ],
+ "fraktsioonide_muutused": [
+  {
+   "kuupaev": "2023-03-05",
+   "kirjeldus": "Valimistulemus ja XV Riigikogu fraktsioonide algsuurused: Reformierakond 37, EKRE 17, Keskerakond 16, Eesti 200 14, SDE 9, Isamaa 8. Kallase III koalitsioonil 60 kohta.",
+   "allikas": "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et"
+  },
+  {
+   "kuupaev": "2023-09",
+   "kirjeldus": "Tõnis Mölder lahkus Keskerakonnast ja fraktsioonist pärast Mihhail Kõlvarti esimeheks valimist; liitus Isamaaga, lahkus sealt veebruaris 2024; fraktsioonitu. Täpne päev kontrollimata.",
+   "allikas": "https://www.err.ee/1610024602/riigikogus-on-nuud-enim-aknaaluseid-saadikuid-sel-sajandil"
+  },
+  {
+   "kuupaev": "2023-11",
+   "kirjeldus": "Maria Jufereva-Skuratovski lahkus Keskerakonnast ja liitus Reformierakonnaga (fraktsiooni mittekuuluv, hääletab koos Reformierakonnaga). Täpne päev kontrollimata.",
+   "allikas": "https://www.err.ee/1610024602/riigikogus-on-nuud-enim-aknaaluseid-saadikuid-sel-sajandil"
+  },
+  {
+   "kuupaev": null,
+   "kirjeldus": "Jaanus Karilaid lahkus Keskerakonnast ja liitus Isamaaga (enne 05.01.2024; täpne kuupäev kontrollimata). Keskerakonna fraktsioon kahanes sellega 13-le.",
+   "allikas": "https://www.err.ee/1609213009/kuus-riigikogu-keskerakondlast-lahkus-parteist-neist-neli-liitub-sotsidega"
+  },
+  {
+   "kuupaev": "2024-01-05",
+   "kirjeldus": "Keskerakonnast lahkus kuus Riigikogu liiget: Tanel Kiik, Jaak Aab, Andre Hanimägi ja Ester Karuse liitusid SDE-ga, Enn Eesmaa ja Kersti Sarapuu jäid parteituks. Keskerakonna fraktsioon 13 -> 7.",
+   "allikas": "https://www.err.ee/1609213009/kuus-riigikogu-keskerakondlast-lahkus-parteist-neist-neli-liitub-sotsidega"
+  },
+  {
+   "kuupaev": "2024-01",
+   "kirjeldus": "Jüri Ratas lahkus Keskerakonnast ja liitus Isamaaga (täpne päev kontrollimata); Keskerakonna fraktsioon 6. Juulis 2024 siirdus Ratas Euroopa Parlamenti, asendusliige Vladimir Arhipov tõi fraktsiooni tagasi 7 liikmeni.",
+   "allikas": "https://www.err.ee/1609371401/praeguses-riigikogus-on-17-fraktsioonitut-saadikut"
+  },
+  {
+   "kuupaev": null,
+   "kirjeldus": "Kalle Grünthal lahkus EKRE-st ja fraktsioonist (enne juunit 2024; täpne kuupäev kontrollimata).",
+   "allikas": "https://www.err.ee/1609371401/praeguses-riigikogus-on-17-fraktsioonitut-saadikut"
+  },
+  {
+   "kuupaev": "2024-06",
+   "kirjeldus": "Züleyxa Izmailova arvati Eesti 200-st välja ja liitus SDE-ga; Eesti 200 fraktsioon 14 -> 13. Täpne päev kontrollimata.",
+   "allikas": "https://www.err.ee/1609369010/zuleyxa-izmailova-liitus-sotsiaaldemokraatidega"
+  },
+  {
+   "kuupaev": "2024-06-14",
+   "kirjeldus": "EKRE lõhenemine: fraktsioonist lahkusid Ants Frosch, Henn Põlluaas ja Jaak Valge (juuni algus), 14.06.2024 Alar Laneman ja Leo Kunnas. EKRE fraktsioon 17 -> 11. Frosch ja Põlluaas liitusid hiljem Isamaaga, Laneman Reformierakonnaga. Fraktsioonituid kokku 17.",
+   "allikas": "https://www.err.ee/1609371401/praeguses-riigikogus-on-17-fraktsioonitut-saadikut"
+  },
+  {
+   "kuupaev": "2025-01-17",
+   "kirjeldus": "ERR-i kokkuvõte: koalitsiooni (REF+E200+SDE) tegelik häälte arv kasvanud 60-lt 66-le; SDE 9 -> de facto 14, Reformierakond 37 -> de facto 39, Isamaa 8 -> de facto 11, Keskerakonna fraktsioon 7, Eesti 200 13.",
+   "allikas": "https://www.err.ee/1609574620/praeguse-riigikogu-koosseisu-ajal-on-koalitsiooni-positsioon-paranenud"
+  },
+  {
+   "kuupaev": "2025-03-11",
+   "kirjeldus": "SDE lahkus valitsusest; koalitsioonile (Reformierakond + Eesti 200) jäi de facto 52 häält (37+2 fraktsioonivälist + 13).",
+   "allikas": "https://www.err.ee/1610106349/stoicescu-ja-kiili-lahkumised-jatavad-voimuliidu-vahemusse"
+  },
+  {
+   "kuupaev": "2025-04",
+   "kirjeldus": "EKRE saadiku Kert Kingo mandaat lõppes (Riigikohus ei võtnud 31.03.2025 kaebust menetlusse); asendusliikmena tuli Riigikokku juba 29.04.2024 EKRE-st lahkunud Peeter Ernits, kes on fraktsioonitu ja taasliitus Keskerakonnaga. EKRE fraktsioon 11 -> 10. Täpne vahetuse päev kontrollimata.",
+   "allikas": "https://www.err.ee/1609693736/peeter-ernits-taasliitus-keskerakonnaga"
+  },
+  {
+   "kuupaev": "2026-05-14",
+   "kirjeldus": "Varro Vooglaid teatas lahkumisest EKRE fraktsioonist; EKRE fraktsioon 10 -> 9. Fraktsioonituid 18, mis on selle sajandi suurim arv.",
+   "allikas": "https://www.err.ee/1610024602/riigikogus-on-nuud-enim-aknaaluseid-saadikuid-sel-sajandil"
+  },
+  {
+   "kuupaev": "2026-08-09",
+   "kirjeldus": "Kalev Stoicescu lahkus Eesti 200-st; Eesti 200 fraktsioon 13 -> 12.",
+   "allikas": "https://www.err.ee/1610106349/stoicescu-ja-kiili-lahkumised-jatavad-voimuliidu-vahemusse"
+  },
+  {
+   "kuupaev": "2026-08-10",
+   "kirjeldus": "Meelis Kiili lahkus Reformierakonnast ja fraktsioonist; Reformierakonna fraktsioon 37 -> 36. Koalitsioonil 50 häält 101-st ehk vähemusvalitsus.",
+   "allikas": "https://www.err.ee/1610106403/meelis-kiili-lahkub-reformierakonnast"
+  },
+  {
+   "kuupaev": "2026-09-10",
+   "kirjeldus": "Riigikogu veebilehe seis: fraktsioonidesse mittekuuluvaid liikmeid 20 (Aab, Eesmaa, Ernits, Frosch, Grünthal, Hanimägi, Izmailova, Jufereva-Skuratovski, Karilaid, Karuse, Kiik, Kiili, Kunnas, Laneman, Mölder, Põlluaas, Sarapuu, Stoicescu, Valge, Vooglaid). Fraktsioonid: Reformierakond 36, Eesti 200 12, SDE 9, EKRE 9, Isamaa 8, Keskerakond 7.",
+   "allikas": "https://www.riigikogu.ee/riigikogu/fraktsioonid/fraktsiooni-mittekuuluvad-riigikogu-liikmed/"
+  },
+  {
+   "kuupaev": "2026-10-19",
+   "kirjeldus": "Opositsiooni (34 allkirja: Isamaa, EKRE, Keskerakond jt) umbusaldusavaldus valitsusele ei saanud vajalikku 51 häält: 34 poolt, vastu ja erapooletuid 0; SDE ega Tõnis Mölder ei osalenud.",
+   "allikas": "https://www.err.ee/1610170441/valitsuse-umbusaldamine-ei-leidnud-riigikogu-toetust"
+  },
+  {
+   "kuupaev": "2026-12-09",
+   "kirjeldus": "2027. aasta riigieelarve võeti vastu 50 poolthäälega 48 vastu; fraktsioonitud Tõnis Mölder ja Kersti Sarapuu jäid erapooletuks.",
+   "allikas": "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+  }
+ ],
+ "markused": "Periood 2023-03-05 kuni 2026-12-12, mõlemad otspäevad kaasa arvatud, kokku 1379 päeva. Loendusreegel: erakond loetakse valitsuses olevaks alates päevast, mil tema ministritega valitsus andis Riigikogu ees ametivande, kuni päevani enne seda, mil järgmine valitsus vande andis või president erakonna ministrid ametist vabastas. Ametist lahkuv Kallase II valitsus loetakse valitsuseks kuni 2023-04-16 (43 päeva), seetõttu on Isamaal 43 valitsuspäeva ja Eesti 200-l valimispäevast kuni 16.04.2023 opositsiooni/valitsusevälised päevad. SDE viimane valitsuspäev on 2025-03-10 (ministrid vabastati 11.03.2025). Lõikude pikkused: Kallas II 43, Kallas III 463, Michal kolmikliit 231, Michal kaksikliit 642 päeva. Väljal 'lopp' on valitsuste ja ministrite puhul ametist vabastamise või järgmise valitsuse vande päev (see päev ise enam valitsuspäevana ei loe). Fraktsioonist lahkunud saadik ei saa Riigikogu kodukorra järgi teise fraktsiooniga liituda, mistõttu erakonda vahetanud saadikud on vormiliselt fraktsioonitud; 'de facto' arvud näitavad tegelikku hääletuskäitumist. Kontrollimata: Akkermanni ametisse astumise päev 2022, Timpsoni ametivande päev, mitme fraktsioonist lahkumise täpne päev, Kaja Kallase tagasiastumisavalduse päev juulis 2024. valitsus.ee koosseisulehte ei õnnestunud avada, ministrite andmed tuginevad ERR-ile ja Postimehele. Martin Heremi erakondlik kuuluvus: nimetatud Reformierakonna kvoodis; liikmesus 12.12.2026 seisuga kontrollimata."
+}

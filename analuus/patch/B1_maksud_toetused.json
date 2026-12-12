@@ -1,0 +1,1316 @@
+{
+ "cluster": "B1_maksud_toetused",
+ "patches": [
+  {
+   "id": "E200-037",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "2023. a juunis vastu võetud seadus nägi ette ühetaolise 700-eurose maksuvaba tulu alates 2025; 2024. a sügisel lükati see eelarveolukorra tõttu aasta võrra edasi. Alates 1.01.2026 kehtib kõigile 700 eurot kuus maksuvaba tulu, mis sissetuleku kasvades ei vähene (MTA). Tulumaksumäär on samal ajal 22% (2023: 20%). 148 SE lõpphääletusel 20.06.2023 hääletasid kõik 14 Eesti 200 fraktsiooni liiget poolt (usaldusküsimus). Edasilükkamine 2026. aastasse lepiti 2024. a kokku kõigi kolme koalitsioonierakonna (Reformierakond, Eesti 200, SDE) vahel.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609885057/uuest-aastast-joustuvad-maksumuudatused-vahendavad-riigi-maksutulu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et"
+   ],
+   "pohjendus": "Maksuküür kadus 1.01.2026, enne vaikimisi tähtaega. Eesti 200 hääletas otsustava seaduse (148 SE) poolt. Ühtlustatud hinnang: sama fakti puhul on Reformierakonna (REF-027) ja SDE (SDE-017) järjepidevus samuti KOOSKÕLAS; aastane edasilükkamine oli kõigi kolme ühine otsus ega ole lubadusega vastuolus, tulumaksumäära tõus on eraldi lubaduse (E200-036) küsimus.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K01",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Alates 1.01.2026 kehtib ühetaoline 700-eurone maksuvaba tulu; kaotamine lükati 2024. a sügisel aasta võrra edasi ning tulumaksumäär tõusis 20%-lt 22%-le. 148 SE (20.06.2023) poolt hääletasid kõik 14 Eesti 200 saadikut.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et"
+   ],
+   "pohjendus": "Ühetaoline tulumaksusüsteem (ühtne määr ja tulust sõltumatu 700-eurone maksuvaba tulu) kehtib 1.01.2026. Erakond hääletas selle poolt; edasilükkamine oli koalitsiooni ühine otsus. Hinnang ühtlustatud REF-027 ja SDE-017-ga.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-017",
+   "jarjepidevus": "KOOSKÕLAS",
+   "pohjendus": "Maksuküür kadus 2026. aastast. SDE hääletas 148 SE poolt (9/9) ja nõustus 2024. a koalitsioonis edasilükkamisega; 734 SE (3.12.2025), mille vastu SDE hääletas, puudutas tulumaksu tõusu ärajätmist, mitte maksuküüru kaotamist, mis oli seadustatud juba varem. Programmis maksuküüru kaotamisega seotud astmelise määra puudumist hinnatakse eraldi (SDE-016). Hinnang ühtlustatud REF-027 ja E200-037-ga.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-018",
+   "staatus": "TÄITMATA",
+   "sihtvaartus": 860,
+   "mootuhik": "eurot kuus (keskmine vanaduspension vs pensioniealise maksuvaba tulu)",
+   "tegelik_vaartus": 776,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "148 SE (20.06.2023) sidus pensioniealise maksuvaba tulu keskmise vanaduspensioniga. Valitsuse eelnõu 416 SE (algatatud 11.04.2024) kaotas selle seose ja fikseeris pensioniealise maksuvaba tulu alates 2025 776 eurole kuus; Riigikogu võttis selle vastu 4.06.2024 (47 poolt, 22 vastu; Keskerakonna fraktsioonist 6 vastu, Isamaa 6 vastu, EKRE 6 vastu; Reformierakond 28, Eesti 200 11 ja SDE 5 poolt), RT 19.06.2024. Keskmine vanaduspension on 817 € (1.04.2025) ja 860 € (1.04.2026), seega ületav osa maksustatakse.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/552d9b48-679b-491d-98cb-f797371c2d9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/9df25af5-dfc9-4744-a68f-207a0903685a?lang=et",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-passed-three-acts-and-two-resolutions/",
+    "https://www.err.ee/1609309605/valitsus-saatis-riigikokku-vanaduspensionite-tulumaksumaara-eelnou",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "pohjendus": "Keskmine pension ei ole alates 1.04.2025 täies ulatuses tulumaksuvaba ja seadus ei seo maksuvaba tulu enam keskmise pensioniga, seega lubaduse sisu (hoida) on perioodil katkenud. Otsuse tegi valitsuskoalitsioon; Keskerakond hääletas 416 SE vastu, mis on lubadusega kooskõlas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-053",
+   "toendusmaterjal": "Valitsus otsustas 6.–7.03.2024 loobuda keskmise vanaduspensioni tulumaksuvabastuse sidumisest keskmise pensioniga; alates 2025. a on pensioniealise maksuvaba tulu fikseeritud 776 eurole kuus. Keskmine vanaduspension on alates 1.04.2026 860 eurot. Otsus seadustati valitsuse eelnõuga 416 SE, mille Riigikogu võttis vastu 4.06.2024 (47 poolt, 22 vastu; Reformierakonna fraktsioonist 28 poolt, 4 ei hääletanud, 5 puudus), RT 19.06.2024. Sama hääletusel olid poolt ka Eesti 200 (11) ja SDE (5).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609274577/valitsus-loobub-lubadusest-hoida-keskmine-vanaduspension-tulumaksuvaba",
+    "https://www.err.ee/1609273518/jargmisest-aastast-jaab-pensioni-tulumaksuvaba-piir-pusima-776-eurole",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/volumes/drafts/552d9b48-679b-491d-98cb-f797371c2d9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/9df25af5-dfc9-4744-a68f-207a0903685a?lang=et",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-passed-three-acts-and-two-resolutions/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-106",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 9,
+   "sihtvaartus": 5,
+   "mootuhik": "% (ravimite käibemaksumäär)",
+   "tegelik_vaartus": 9,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. EKRE algatatud ravimite käibemaksu eelnõu ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1608884843/koige-kallimaks-valimislubaduseks-osutus-reformierakonna-tulumaksureform",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Ravimite käibemaks on endiselt 9%; langetamist ei ole tehtud. Vaikimisi tähtaeg (märts 2027) ei ole möödas. Sama tulemuse kohta on Keskerakonna lubadus (KESK-002) hinnatud samuti TÄHTAEG POLE SAABUNUD.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-061",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 9,
+   "sihtvaartus": 5,
+   "mootuhik": "% (ravimite käibemaksumäär)",
+   "tegelik_vaartus": 9,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. SDE oli valitsuses 17.04.2023–11.03.2025; ravimite määra langetamise eelnõu ega koalitsioonikokkulepet selle kohta ei leitud.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Retseptiravimite käibemaks on 9%, mitte 5%; vaikimisi tähtaeg pole möödas. SDE tegevust selles küsimuses ei tuvastatud. Hinnang ühtlustatud KESK-002, KESK-003 ja EKRE-106-ga.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-002",
+   "tegelik_vaartus": 9,
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=käibemaksuseaduse&startDate=2023-04-01&size=100",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-003",
+   "tegelik_vaartus": 9,
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-004",
+   "tegelik_vaartus": 9,
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-051",
+   "toendusmaterjal": "147 SE (19.06.2023; 59 poolt, 35 vastu; kõik 9 SDE fraktsiooni liiget poolt, seotud usaldusküsimusega) tõstis ajakirjandusväljaannete käibemaksu 5%-lt 9%-le alates 1.01.2025 ja standardmäära (kehtib ka kultuurisündmustele) 20%-lt 22%-le alates 2024; julgeolekumaksu seadus (512 SE, 11.12.2024; SDE 6 poolt) tõstis standardmäära 24%-le alates 1.07.2025. Raamatute määr on jäänud 9%-le. EMTA 2026: ajakirjandus ja raamatud 9%, standardmäär 24%.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://www.err.ee/1609401385/uus-valitsus-tostab-kaibemaksu-ja-tulumaksu-24-protsendile",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-015",
+   "toendusmaterjal": "Soodusmäära ei kehtestatud. Üldine käibemaksumäär, mis kehtib ka jalgratastele, tõusis 20%-lt 22%-le (147 SE, 19.06.2023: 59 poolt, 35 vastu; kõik 9 SDE fraktsiooni liiget poolt) ning 1.07.2025 24%-le (2024. a koalitsioonilepe, millele SDE alla kirjutas; 8.05.2025 muudeti tõus tähtajatuks, siis oli SDE juba opositsioonis). Julgeolekumaksu seaduse (512 SE, 11.12.2024), millega standardmäär tõusis 24%-le, poolt hääletas SDE fraktsioonist 6 liiget (3 puudus).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://www.err.ee/1609401385/uus-valitsus-tostab-kaibemaksu-ja-tulumaksu-24-protsendile",
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-042",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "algvaartus": 20,
+   "sihtvaartus": 5,
+   "mootuhik": "% (parandus- ja remonditeenuste käibemaksumäär)",
+   "tegelik_vaartus": 24,
+   "taitmise_protsent": -26.7,
+   "toendusmaterjal": "Parandus- ja remonditeenustele kehtib standardmäär. Eesti 200 hääletas 147 SE poolt (19.06.2023, 14/14; standardmäär 20%→22% alates 2024, usaldusküsimus), julgeolekumaksu seaduse 512 SE poolt (11.12.2024, 11 poolt; 24% alates 1.07.2025) ja 645 SE poolt (18.06.2025, 12 poolt; 24% muudeti tähtajatuks). EMTA 2026: standardmäär 24%, parandusteenustele erimäära ei ole.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://news.err.ee/1609687289/government-makes-vat-rise-permanent",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Lubati nende teenuste maksu langetada 5%-le, kuid erakond hääletas kolmel korral sama teenuse maksumäära tõstmise ja püsivaks muutmise poolt. Hinnang ühtlustatud SDE jalgrataste käibemaksu lubadusega (SDE-015), kus sama asjaolu (hääletus standardmäära tõstmise poolt) on hinnatud samuti VASTUPIDISELT TEGUTSETUD. Esimene hääletus oli seotud usaldusküsimusega.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-080",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Perehüvitiste seaduse muudatus 17 SE (vastu võetud 14.06.2023, 56 poolt, 37 vastu, seotud usaldusküsimusega; Eesti 200 fraktsioonist 13 poolt, 1 ei hääletanud) jättis ära lasterikka pere toetuse 1.05.2024 kavandatud indekseerimise pensioniindeksiga ja vähendas toetust alates 2024. Kehtivas seaduses (redaktsioon 1.09.2026) on kõik lastega seotud perehüvitised kindlad summad; indekseerimist ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Programm lubas indekseerida kõik lastetoetused, kuid erakond hääletas ainsa seaduses juba ette nähtud lastega perede toetuse indekseerimise tühistamise poolt. Hinnang ühtlustatud SDE samasisulise lubadusega (SDE-023), mille puhul sama hääletus on aluseks hinnangule VASTUPIDISELT TEGUTSETUD. Eelnõu oli seotud valitsuse usaldusküsimusega.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-019",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "pohjendus": "Programmis kirjeldatud tulupõhist ajutist kaitsemaksu ei ole kehtestatud: 2024. a vastu võetud julgeolekumaksu tulu- ja kasumiosa tunnistati kehtetuks enne jõustumist. Lubadusel ei ole sõnaselget tähtaega ja SDE ei ole sellest loobunud (hääletas opositsioonis tulupõhise osa kaotamise vastu), seega on staatus vaikimisi tähtajani (märts 2027) TÄHTAEG POLE SAABUNUD. Valitsuses toetas SDE programmist erinevat, käibemaksu sisaldavat lahendust.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-008",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Keskerakonna fraktsiooni otsuse eelnõud pangandussektori ajutise solidaarsusmaksu kohta: 367 OE (24.01.2024; tagasi lükatud 08.05.2024), 487 OE (09.09.2024, maks aastateks 2025–2027; tagasi lükatud 22.10.2024), 535 OE (04.11.2024; tagasi lükatud 18.02.2025) ning pankade kasumi maksustamise muutmise eelnõu 1038 OE (29.09.2026; saadetud esimesele lugemisele). Sama pealkirjaga 746 OE (21.10.2025, tagasi lükatud) algatajat ei õnnestunud avada. Valitsuse maksupaketiga (148 SE, vastu võetud 20.06.2023; Keskerakond vastu) tõsteti krediidiasutuste avansilise tulumaksu määr 14%-lt 18%-le; EMTA järgi on määr 18% 2025. ja 2026. aastal.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/00a235ab-aa23-450d-940c-6044687ca678?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/3359d6c4-f706-48d0-a75d-fe09358ee35f?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/b5bd5071-264b-4788-8b80-7bf6421f767c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/a5133c4d-87c0-4e13-bb86-4ac2e7bd3be2?lang=et",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Pankade maksukoormust suurendati koalitsiooni otsusega (avansiline tulumaks 14%→18% alates 2025), mis vastab osaliselt lubatud tulemusele (pangad panustavad riigieelarvesse rohkem); Keskerakonna pakutud eraldi solidaarsusmaksu ei kehtestatud ja tegelikku laekumise muutust ei kontrollitud. Erakonna roll tulemuses puudub (opositsioon), kuid tema tegevus (solidaarsusmaksu eelnõud) on lubadusega kooskõlas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K08",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Vt KESK-008: fraktsiooni solidaarsusmaksu ettepanekud 367 OE, 487 OE ja 535 OE lükati tagasi; 1038 OE on menetluses. Valitsuse maksupaketiga (148 SE, vastu võetud 20.06.2023; Keskerakond vastu) tõsteti krediidiasutuste avansilise tulumaksu määr 14%-lt 18%-le; EMTA järgi on määr 18% 2025. ja 2026. aastal.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/volumes/drafts/00a235ab-aa23-450d-940c-6044687ca678?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/3359d6c4-f706-48d0-a75d-fe09358ee35f?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/b5bd5071-264b-4788-8b80-7bf6421f767c?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/a5133c4d-87c0-4e13-bb86-4ac2e7bd3be2?lang=et",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Pankade maksukoormust suurendati koalitsiooni otsusega (avansiline tulumaks 14%→18% alates 2025), mis vastab osaliselt lubatud tulemusele (pangad panustavad riigieelarvesse rohkem); Keskerakonna pakutud eraldi solidaarsusmaksu ei kehtestatud ja tegelikku laekumise muutust ei kontrollitud. Erakonna roll tulemuses puudub (opositsioon), kuid tema tegevus (solidaarsusmaksu eelnõud) on lubadusega kooskõlas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-024",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "toendusmaterjal": "Üksikvanema lapse toetus oli 1.01.2023–31.08.2026 80 € ja on alates 1.09.2026 100 € kuus (perehüvitiste seaduse muudatus, RT I, 11.07.2026, 8; Reformierakonna ja Eesti 200 muudatusettepanek 2026. a lisaeelarve menetluses). Eelnõu 876 SE (aprill 2026) nimetas lähtetasemena 80 €, mis oli tollal õige – allikate vastuolu puudub. Indekseerimist seaduses ei ole.",
+   "allikate_urlid": [
+    "https://www.sotsiaalkindlustusamet.ee/perehuvitised-ja-muud-toetused/peretoetused",
+    "https://api.riigikogu.ee/api/volumes/drafts/1ab00cd6-56c7-4fa5-952f-ddf930a8efc7?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1610040037/pillak-tostame-uksikvanema-toetust-20-euro-vorra"
+   ],
+   "algvaartus": 80,
+   "tegelik_vaartus": 100,
+   "taitmise_protsent": 100.0,
+   "pohjendus": "Summa siht (100 €) on 1.09.2026 saavutatud, indekseerimine mitte, seega osaliselt täidetud. Tõusu viis ellu valitsuskoalitsioon; Keskerakonna osalust ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-079",
+   "algvaartus": 80,
+   "tegelik_vaartus": 100,
+   "taitmise_protsent": 28.6,
+   "erakonna_roll": "KAASALGATAJA",
+   "toendusmaterjal": "Üksikvanema lapse toetus jäi 2024. aastal 80 eurole (ERR). Alates 1.09.2026 on see 100 € kuus (RT I, 11.07.2026, 8; Reformierakonna ja Eesti 200 muudatusettepanek 2026. a lisaeelarve menetluses). 150 € taset ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1610040037/pillak-tostame-uksikvanema-toetust-20-euro-vorra"
+   ],
+   "pohjendus": "Programmi tähtaeg (2024) möödus ilma tõusuta. 2026. a tõstis koalitsioon toetuse Eesti 200 osalusel 100 eurole, mis on 28,6% lubatud kasvust.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-054",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 63.6,
+   "toendusmaterjal": "Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest. Indekseerimine toimub aprillis, seega 1.01.2027 kehtib 860 €.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608853364/reformierakond-keskerakond-ja-sde-pensionid-tousku-vahemalt-1000-euroni",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg (1.01.2027) ei ole 12.12.2026 seisuga saabunud, seetõttu ei saa anda lõplikku hinnangut TÄITMATA; vastu võetud 2027. a eelarve järgi jääb keskmine pension tähtpäeval 860 eurole ehk u 140 € sihist allapoole ja ka 2027. a aprilli tõusuga (u 904 €) sihti ei saavutata. Algväärtusena on ühtlustatult kõigi erakondade pensionilubaduste puhul kasutatud valimiste ajal kehtinud väärtust (u 615 €).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-017",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 63.6,
+   "mootuhik": "€ kuus (keskmine vanaduspension)",
+   "toendusmaterjal": "Keskerakonna fraktsiooni eelnõu 5 SE (algatatud 12.04.2023): pensionide erakorraline lisatõus 50 € nelja aasta jooksul lisaks indekseerimisele; tagasi lükatud 13.09.2023. Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/78fd23f5-45a2-4aa2-bb94-790dc21ed934?lang=et",
+    "https://www.sotsiaalkindlustusamet.ee/pension-ja-seotud-huvitised/muud-pensioniga-seotud-huvitised-ja-toetused/uksi-elava-pensionari",
+    "https://www.err.ee/1608850093/keskerakond-kinnitas-valimisprogrammi-ja-nimekirja",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve"
+   ],
+   "pohjendus": "Tähtaeg on 2027; keskmine pension on 860 € ja 2027. a eelarve prognoosi järgi u 904 € alates aprillist, seega sihti tõenäoliselt ei saavutata, kuid tähtaeg pole möödas. Erakonna eelnõu (5 SE) oli lubadusega kooskõlas ja lükati tagasi.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K02",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 63.6,
+   "mootuhik": "€ kuus (keskmine vanaduspension)",
+   "toendusmaterjal": "Vt KESK-017 (eelnõu 5 SE, tagasi lükatud 13.09.2023). Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest. Suhe keskmisesse brutopalka (arvutuslik): 817 € / 2092 € (2025. a keskmine palk) ≈ 39%; 860 € / 2196 € (2026 III kv) ≈ 39%.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://api.riigikogu.ee/api/volumes/drafts/78fd23f5-45a2-4aa2-bb94-790dc21ed934?lang=et",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.stat.ee/en/news/average-wages-increased-56-last-year",
+    "https://www.err.ee/1610211793/keskmine-palk-oli-kolmandas-kvartalis-2196-eurot"
+   ],
+   "pohjendus": "1000 € siht ei ole saavutatud (tähtaeg 2027); pensioni ja keskmise palga suhe on arvutuslikult u 39%, s.o veidi alla lubatud 40%.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-095",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 41.8,
+   "toendusmaterjal": "Keskmine vanaduspension: umbes 700 eurot pärast 1.04.2023 indekseerimist (ERR-i pealkiri), 817 eurot 2025, 860 eurot alates 1.04.2026. 2027. a eelarve eelnõu järgi on 44-aastase staažiga keskmine pension hinnanguliselt 904 eurot. Rahandusministeerium hindas lubaduse kuluks 415 mln eurot 2024. a ja 1250 mln eurot 2026. a. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://online.le.ee/2023/02/28/rahandusministeerium-erakondade-pensionilubadused/",
+    "https://www.err.ee/1608884843/koige-kallimaks-valimislubaduseks-osutus-reformierakonna-tulumaksureform"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-066",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 41.8,
+   "toendusmaterjal": "Keskmine vanaduspension pärast indekseerimist: 1.04.2023 – 700 €, 2024 – 774 €, 1.04.2025 – 817 €, 1.04.2026 – 860 €. Statistikaameti 2025. a keskmine brutopalk oli 2092 € (pension ligikaudu 41% sellest, oma arvutus). Tõusud tulenesid seadusjärgsest indekseerimisest; erakorralist baasosa tõusu pärast valimisi ei tehtud. Keskmise pensioni tulumaksuvabastus on 2025–2026 fikseeritud 776 eurole, mis on keskmisest pensionist väiksem. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1609610084/keskmine-vanaduspension-touseb-817-euroni",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.stat.ee/et/avasta-statistikat/valdkonnad/tooelu/palk-ja-toojoukulu/keskmine-brutokuupalk",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-K05",
+   "algvaartus": 615.35,
+   "tegelik_vaartus": 860,
+   "taitmise_protsent": 41.8,
+   "toendusmaterjal": "Keskmine vanaduspension on alates 1.04.2026 860 €; rahvapensioni määr 414,10 €. Mõlemad muutused tulenevad korralisest indekseerimisest. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023).",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853235/lauri-laanemets-eesti-inimeste-toimetulek-on-meie-rahvuslik-julgeolek",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-056",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "toendusmaterjal": "2027. a riigieelarves on üksi elava pensionäri toetus endiselt ühekordne 200 eurot aastas (eelarve 18 mln eurot). SKA järgi makstakse üksi elava pensionäri toetust 200 € kord aastas; igakuist pensionilisa ei ole seadustatud. 2027. a eelarve (Reformierakond 36 poolt) säilitab ühekordse vormi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.sotsiaalkindlustusamet.ee/pension-ja-seotud-huvitised/muud-pensioniga-seotud-huvitised-ja-toetused/uksi-elava-pensionari"
+   ],
+   "pohjendus": "Lubadusel ei ole sõnaselget tähtaega ja ametlikku loobumist ei tuvastatud, seega staatus on vaikimisi tähtajani TÄHTAEG POLE SAABUNUD; perioodi viimane, juba vastu võetud eelarve igakuist lisa ette ei näe, mistõttu täitmine enne märtsi 2027 on ebatõenäoline. Järjepidevus VASTUOLUS: erakond juhtis kogu perioodi valitsust ja rahandusministeeriumi, kuid ei algatanud muudatust; staatust VASTUPIDISELT TEGUTSETUD ei kasutata, sest otsest vastupidist otsust ei leitud (eelarve säilitab senise korra).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-021",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Valitsuse eelnõu 935 SE (kogumispensionide seaduse ja maksukorralduse seaduse muudatus, algatatud 1.06.2026) lühendab II sambast lahkunute taasliitumise ootamisaega 10 aastalt 5 aastale ja lubab osalist väljavõtmist (osaline väljavõtmine alates 2028). Riigikogu võttis selle vastu 30.09.2026 (56 poolt, 0 vastu, 1 erapooletu; Reformierakond 35, Eesti 200 12, SDE 3 poolt; Isamaa, Keskerakond ja EKRE ei hääletanud), RT 16.10.2026; ERR-i järgi oli taasliitumise osa kavandatud jõustuma 1. novembril.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/7ca41d4f-deac-4e3f-b9ee-869dc4eb760f?lang=et",
+    "https://api.riigikogu.ee/api/votings/dd8dc995-d509-4e74-99dd-466fce16074a?lang=et",
+    "https://www.err.ee/1610040202/teise-samba-muudatus-toob-riigile-nelja-aastaga-160-miljonit-eurot-lisakulu",
+    "https://www.err.ee/1610156524/mart-vorklaev-varasem-taasliitumine-teise-pensionisambaga-loob-kindlust",
+    "https://www.err.ee/1610040157/teise-samba-taasliitumispiirang-luheneb-viiele-aastale"
+   ],
+   "pohjendus": "Lahkunud saavad uuesti liituda viie aasta möödudes (2021. a lahkunud seega alates 2026), mis täidab lubaduse sisu osaliselt; eraldi erakorralist taasliitumisakent kõigile lahkunutele ei loodud. Muudatuse tegi valitsuskoalitsioon; Keskerakonna fraktsioon lõpphääletusel ei hääletanud ja oma eelnõu ei tuvastatud. Jõustumise täpset kuupäeva Riigi Teatajast ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-022",
+   "staatus": "ENNE VALIMISI TÄIDETUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Kogumispensionide seaduse muudatus 711 SE (valitsuse eelnõu) võeti vastu 14.12.2022 ja avaldati RT-s 31.12.2022: II samba makset saab vabatahtlikult tõsta 2%-lt 4%-le või 6%-le (avaldus eelneva aasta 30. novembriks, uus määr alates 1. jaanuarist). EMTA järgi said inimesed 2024. aastal avalduse esitada ja valik 2/4/6% kehtib alates 2025.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/4573abab-b17f-4b49-baf9-c3a2d3b68400?lang=et",
+    "https://www.err.ee/1608609856/eelnou-loob-voimaluse-teise-sambasse-rohkem-raha-koguda",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Täiendavate vabatahtlike sissemaksete võimalus II sambasse seadustati enne 5.03.2023 valimisi (rakendus 2024–2025), seega ENNE VALIMISI TÄIDETUD.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-041",
+   "toendusmaterjal": "II samba makse määra 2/4/6% valik seadustati juba 14.12.2022 (711 SE) ja rakendus 2025. Pärast valimisi: Valitsuse eelnõu 935 SE (kogumispensionide seaduse ja maksukorralduse seaduse muudatus, algatatud 1.06.2026) lühendab II sambast lahkunute taasliitumise ootamisaega 10 aastalt 5 aastale ja lubab osalist väljavõtmist (osaline väljavõtmine alates 2028). Riigikogu võttis selle vastu 30.09.2026 (56 poolt, 0 vastu, 1 erapooletu; Reformierakond 35, Eesti 200 12, SDE 3 poolt; Isamaa, Keskerakond ja EKRE ei hääletanud), RT 16.10.2026; ERR-i järgi oli taasliitumise osa kavandatud jõustuma 1. novembril.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1610040157/teise-samba-taasliitumispiirang-luheneb-viiele-aastale",
+    "https://api.riigikogu.ee/api/volumes/drafts/7ca41d4f-deac-4e3f-b9ee-869dc4eb760f?lang=et",
+    "https://api.riigikogu.ee/api/votings/dd8dc995-d509-4e74-99dd-466fce16074a?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/4573abab-b17f-4b49-baf9-c3a2d3b68400?lang=et"
+   ],
+   "pohjendus": "Perioodi jooksul muudeti kogumispensioni paindlikumaks (taasliitumine 5 aasta järel, osaline väljavõtmine), Reformierakonna fraktsiooni toel; maksemäära valik on rakendunud (seadustatud enne valimisi).",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-026",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Valitsuse eelnõu 294 SE (ravikindlustuse seaduse täiendamine, algatatud 25.09.2023) annab Tervisekassale aluse maksta vanemapuhkuselt tööle naasnud vanemale esimesel tööaastal haigus- ja hooldushüvitist eelmise aasta sotsiaalmaksuga maksustatud tulu või jagatava vanemahüvitise alusel (soodsama järgi), mitte töötasu alammäära alusel. Riigikogu võttis selle vastu 23.11.2023 (54 poolt, 30 vastu; Reformierakond 33, Eesti 200 14, SDE 7 poolt; Isamaa 8, Keskerakond 8, EKRE 12 vastu), RT 15.12.2023; muudatus rakendus 1.07.2024. Punkt oli ka 2023. a koalitsioonileppes.",
+   "allikate_urlid": [
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://api.riigikogu.ee/api/volumes/drafts/e1ecaab5-94b8-4e12-a9d9-f96b129bc901?lang=et",
+    "https://api.riigikogu.ee/api/votings/15d5b5fc-18f6-402d-8d11-859e8259869d?lang=et",
+    "https://www.err.ee/1609039298/valmis-toole-naasvate-vanemate-haigushuvitise-lahendus",
+    "https://www.err.ee/1609181959/onne-pillak-vaikelaste-vanemate-haigus-ja-hooldushuvitisest"
+   ],
+   "pohjendus": "Lubatud muudatus seadustati ja rakendus 2024. aastal; SDE oli koalitsioonis ja hääletas poolt.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-006",
+   "staatus": "TÄIDETUD",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "VASTUOLUS",
+   "toendusmaterjal": "Valitsuse eelnõu 294 SE (ravikindlustuse seaduse täiendamine, algatatud 25.09.2023) annab Tervisekassale aluse maksta vanemapuhkuselt tööle naasnud vanemale esimesel tööaastal haigus- ja hooldushüvitist eelmise aasta sotsiaalmaksuga maksustatud tulu või jagatava vanemahüvitise alusel (soodsama järgi), mitte töötasu alammäära alusel. Riigikogu võttis selle vastu 23.11.2023 (54 poolt, 30 vastu; Reformierakond 33, Eesti 200 14, SDE 7 poolt; Isamaa 8, Keskerakond 8, EKRE 12 vastu), RT 15.12.2023; muudatus rakendus 1.07.2024.",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/e1ecaab5-94b8-4e12-a9d9-f96b129bc901?lang=et",
+    "https://api.riigikogu.ee/api/votings/15d5b5fc-18f6-402d-8d11-859e8259869d?lang=et",
+    "https://www.err.ee/1609039298/valmis-toole-naasvate-vanemate-haigushuvitise-lahendus",
+    "https://www.err.ee/1609181959/onne-pillak-vaikelaste-vanemate-haigus-ja-hooldushuvitisest"
+   ],
+   "pohjendus": "Lubatud tulemus saavutati valitsuskoalitsiooni seadusega. Isamaa fraktsioon (8 liiget) hääletas lõpphääletusel selle seaduse vastu; hääletus toimus 2023. a sügisel, mil opositsioon vastustas valitsuse eelnõusid laiemalt, ning vastuhääle põhjust allikad ei selgita. Staatus TÄIDETUD kirjeldab tulemust; järjepidevus VASTUOLUS tugineb erakonna enda hääletusele.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-054",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Vanemahüvitis on endiselt sissetulekupõhine. Valitsus otsustas 2024. a septembris langetada vanemahüvitise ülempiiri kolmekordselt keskmiselt palgalt kahekordsele alates 2026; kehtiva perehüvitiste seaduse § 40 lg 1 järgi on ülempiir 1.01.2026 alates üle-eelmise aasta keskmise tulu kahekordne suurus. Vanemahüvitise tõstmise otsust ei leitud; EKRE vastavat eelnõu ei tuvastatud. Sotsiaalministeeriumi 2025. a ülevaate järgi oli 2025. a maksimaalne vanemahüvitis 5265,09 € (kolmekordne keskmine tulu); alates 1.01.2026 on ülempiir kahekordne keskmine tulu ning kaotati hüvitise vähendamine töötasu teenimisel.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1609442435/valitsus-langetab-vanemapalga-ulempiiri-ja-haigushuvitised-saavad-lae",
+    "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+   ],
+   "pohjendus": "Vanemahüvitist ei ole tõstetud; ainus parameetri muudatus (ülempiiri langetamine 2026) liikus vastupidises suunas. Lubadusel pole tähtaega, seega vaikimisi tähtajani TÄHTAEG POLE SAABUNUD. Lubadus on üldine (summa ega mehhanism pole nimetatud).",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-028",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Perehüvitiste seaduse (redaktsioon 1.09.2026) § 33 lg 1 järgi on vanemahüvitise õigus lapse vanemal, vanema abikaasal või registreeritud elukaaslasel, lapsendajal, eestkostjal ja hoolduspere vanemal; vanavanemat õigustatud isikute hulgas ei ole.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1608897593/analuus-erakondade-perekonnapoliitika-lubadused"
+   ],
+   "pohjendus": "Vanemahüvitist ei saa maksta vanavanemale; muudatust ei ole tehtud, vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-081",
+   "toendusmaterjal": "Perehüvitiste seaduse (redaktsioon 1.09.2026) järgi on isa vanemahüvitis 30 päeva (§ 36 lg 2), ema vanemahüvitis kuni 100 päeva (§ 35 lg 3) ja jagatav vanemahüvitis 475 päeva (§ 37 lg 1); kummalegi vanemale kuue kuu pikkust jagamatut osa ei ole. Koalitsiooniprogramm 2025–2027 jagamatu osa pikendamist ei nimeta.",
+   "allikate_urlid": [
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-026",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu lükkas 1.12.2025 tagasi SDE algatatud alushariduse seaduse muutmise eelnõu 675 SE, mis oleks taganud igale lapsele tasuta lasteaiakoha alates 1.09.2026 (39 tagasilükkamise poolt, 25 vastu). Nimelise hääletuse järgi hääletasid tagasilükkamise vastu (ehk eelnõu toetuseks) SDE 6, EKRE 8, Keskerakond 4 ja Isamaa 1 saadik; tagasilükkamise poolt Reformierakond ja Eesti 200 (ERR-i andmetel 23 Reformierakonna saadikut). Kehtiva korra järgi otsustab kohatasu omavalitsus, ülempiir on 20% töötasu alammäärast; tasud on u 10–123 € kuus. Tallinna linnavolikogu kaotas kohatasu linna munitsipaallasteaedades alates 1.09.2026 (kohalik otsus).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609873761/reformierakond-haaletas-vastu-lasteaia-kohatasude-kaotamisele-ule-eesti",
+    "https://api.riigikogu.ee/api/votings/e9ee9927-7e9e-4e90-b59a-9920a66faa80?lang=et",
+    "https://www.err.ee/1610053030/septembrist-on-tallinna-munitsipaallasteaiad-ja-hoiud-pealinlastele-tasuta"
+   ],
+   "pohjendus": "Riiklikult tagatud tasuta lasteaiakohta ei ole; vastav eelnõu lükati tagasi. Keskerakonna kohal olnud saadikud toetasid eelnõu (4 tagasilükkamise vastu, 3 ei hääletanud). Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-052",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Riigikogu lükkas 1.12.2025 tagasi SDE algatatud alushariduse seaduse muutmise eelnõu 675 SE, mis oleks taganud igale lapsele tasuta lasteaiakoha alates 1.09.2026 (39 tagasilükkamise poolt, 25 vastu). Nimelise hääletuse järgi hääletasid tagasilükkamise vastu (ehk eelnõu toetuseks) SDE 6, EKRE 8, Keskerakond 4 ja Isamaa 1 saadik; tagasilükkamise poolt Reformierakond ja Eesti 200 (ERR-i andmetel 23 Reformierakonna saadikut). Kehtiva korra järgi otsustab kohatasu omavalitsus, ülempiir on 20% töötasu alammäärast; tasud on u 10–123 € kuus. Tallinna linnavolikogu kaotas kohatasu linna munitsipaallasteaedades alates 1.09.2026 (kohalik otsus).",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609873761/reformierakond-haaletas-vastu-lasteaia-kohatasude-kaotamisele-ule-eesti",
+    "https://api.riigikogu.ee/api/votings/e9ee9927-7e9e-4e90-b59a-9920a66faa80?lang=et",
+    "https://www.err.ee/1610053030/septembrist-on-tallinna-munitsipaallasteaiad-ja-hoiud-pealinlastele-tasuta"
+   ],
+   "pohjendus": "Riigi tasandil kohatasu ei vähendatud (otsustab omavalitsus, ülempiir 20% alampalgast). Tallinna kohalik otsus kaotada kohatasu alates 1.09.2026 vähendab tasu osale peredest, kuid see ei ole riikliku poliitika muutus. EKRE fraktsioon toetas tasuta lasteaia eelnõu (8 tagasilükkamise vastu). Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-050",
+   "toendusmaterjal": "Riigikogu lükkas 1.12.2025 tagasi SDE algatatud alushariduse seaduse muutmise eelnõu 675 SE, mis oleks taganud igale lapsele tasuta lasteaiakoha alates 1.09.2026 (39 tagasilükkamise poolt, 25 vastu). Nimelise hääletuse järgi hääletasid tagasilükkamise vastu (ehk eelnõu toetuseks) SDE 6, EKRE 8, Keskerakond 4 ja Isamaa 1 saadik; tagasilükkamise poolt Reformierakond ja Eesti 200 (ERR-i andmetel 23 Reformierakonna saadikut). Kehtiva korra järgi otsustab kohatasu omavalitsus, ülempiir on 20% töötasu alammäärast; tasud on u 10–123 € kuus. Tallinna linnavolikogu kaotas kohatasu linna munitsipaallasteaedades alates 1.09.2026 (kohalik otsus). Reformierakonna fraktsiooni esimees Õnne Pillak ütles, et iga omavalitsus otsustab ise, kas tasu võtta.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609873761/reformierakond-haaletas-vastu-lasteaia-kohatasude-kaotamisele-ule-eesti",
+    "https://www.err.ee/1610053030/septembrist-on-tallinna-munitsipaallasteaiad-ja-hoiud-pealinlastele-tasuta",
+    "https://api.riigikogu.ee/api/votings/e9ee9927-7e9e-4e90-b59a-9920a66faa80?lang=et"
+   ],
+   "pohjendus": "Riiklikku kohatasu kaotamist ei ole ning erakond hääletas tasuta lasteaiakoha eelnõu tagasilükkamise poolt ja teatas, et otsus on omavalitsuste pädevuses – see on käsitletav lubadusest loobumisena (TÄITMATA). VASTUPIDISELT TEGUTSETUD ei ole kasutatud, sest tagasi lükatud eelnõu nägi ette kohest, mitte järkjärgulist kaotamist.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-010",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 400,
+   "sihtvaartus": 800,
+   "mootuhik": "€ aastas töötaja kohta",
+   "tegelik_vaartus": 400,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tööandja võib töötaja tervise edendamise ja spordikulusid hüvitada erisoodustusmaksuta kuni 400 eurot aastas töötaja kohta; piir on ERR-i (13.01.2026) järgi olnud muutumatu alates 2018. Alates 2025 laienes maksuvaba kulude ring hambaravile, füsioteraapiale ning toitumisnõustaja ja vaimse tervise spetsialisti teenustele (ERR 14.12.2024; EMTA 2025: sport, massaaž ja teatud terviseteenused). Kindlustusseltside liit tegi 2026. a ettepaneku tõsta piir 1200 eurole; valitsuse otsust ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609909120/kindlustusseltside-liit-soovib-tootajate-tervisekulude-huvitise-kasvu",
+    "https://www.err.ee/1609551454/tootajate-terviseteenuste-eest-tasumine-muutub-tooandja-jaoks-paindlikumaks",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Piir on endiselt 400 € aastas; tõstmist 800 eurole ei ole tehtud. Vaikimisi tähtaeg pole möödas. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-006",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "algvaartus": 400,
+   "sihtvaartus": 800,
+   "mootuhik": "€ aastas töötaja kohta",
+   "tegelik_vaartus": 400,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tööandja võib töötaja tervise edendamise ja spordikulusid hüvitada erisoodustusmaksuta kuni 400 eurot aastas töötaja kohta; piir on ERR-i (13.01.2026) järgi olnud muutumatu alates 2018. Alates 2025 laienes maksuvaba kulude ring hambaravile, füsioteraapiale ning toitumisnõustaja ja vaimse tervise spetsialisti teenustele (ERR 14.12.2024; EMTA 2025: sport, massaaž ja teatud terviseteenused). Kindlustusseltside liit tegi 2026. a ettepaneku tõsta piir 1200 eurole; valitsuse otsust ei ole. Kultuurikulusid maksuvaba ringi ei lisatud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609909120/kindlustusseltside-liit-soovib-tootajate-tervisekulude-huvitise-kasvu",
+    "https://www.err.ee/1609551454/tootajate-terviseteenuste-eest-tasumine-muutub-tooandja-jaoks-paindlikumaks",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Piir on 400 € aastas ja kultuurikulud ei ole hõlmatud; 2025. a laiendati vaid terviseteenuste ringi. SDE oli valitsuses 2023–märts 2025, kuid piiri tõstmise algatust ei tuvastatud. Vaikimisi tähtaeg pole möödas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-040",
+   "algvaartus": 400,
+   "tegelik_vaartus": 400,
+   "taitmise_protsent": 0.0,
+   "toendusmaterjal": "Tööandja võib töötaja tervise edendamise ja spordikulusid hüvitada erisoodustusmaksuta kuni 400 eurot aastas töötaja kohta; piir on ERR-i (13.01.2026) järgi olnud muutumatu alates 2018. Alates 2025 laienes maksuvaba kulude ring hambaravile, füsioteraapiale ning toitumisnõustaja ja vaimse tervise spetsialisti teenustele (ERR 14.12.2024; EMTA 2025: sport, massaaž ja teatud terviseteenused). Kindlustusseltside liit tegi 2026. a ettepaneku tõsta piir 1200 eurole; valitsuse otsust ei ole.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://www.err.ee/1608850090/eesti-200-avalikustas-valimisprogrammi",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609909120/kindlustusseltside-liit-soovib-tootajate-tervisekulude-huvitise-kasvu",
+    "https://www.err.ee/1609551454/tootajate-terviseteenuste-eest-tasumine-muutub-tooandja-jaoks-paindlikumaks"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-024",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Tööandja võib töötaja tervise edendamise ja spordikulusid hüvitada erisoodustusmaksuta kuni 400 eurot aastas töötaja kohta; piir on ERR-i (13.01.2026) järgi olnud muutumatu alates 2018. Alates 2025 laienes maksuvaba kulude ring hambaravile, füsioteraapiale ning toitumisnõustaja ja vaimse tervise spetsialisti teenustele (ERR 14.12.2024; EMTA 2025: sport, massaaž ja teatud terviseteenused). Kindlustusseltside liit tegi 2026. a ettepaneku tõsta piir 1200 eurole; valitsuse otsust ei ole.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609909120/kindlustusseltside-liit-soovib-tootajate-tervisekulude-huvitise-kasvu",
+    "https://www.err.ee/1609551454/tootajate-terviseteenuste-eest-tasumine-muutub-tooandja-jaoks-paindlikumaks",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "pohjendus": "Alates 2025 on oluline osa tervise edendamise kuludest (hambaravi, füsioteraapia, vaimne tervis jm) erisoodustusmaksust vabastatud, kuid ainult 400-eurose aastapiiri ulatuses; täielikku vabastust ei ole. Muudatuse tegi valitsuskoalitsioon (Rahandusministeerium); EKRE rolli ei tuvastatud. Seaduse/määruse täpset menetlust ei kontrollitud.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-011",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR-i 13.07.2026 artikli järgi ei ole riik andnud omavalitsustele õigust turismimaksu kehtestada; Majandus- ja Kommunikatsiooniministeeriumi turismi valdkonnajuhi sõnul ei ole teema ministeeriumi töölaual ning omavalitsused ei saa makse kehtestada seadust muutmata. Kohalike maksude seaduse muudatust selle kohta ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610076559/tallinn-turismimaksu-ei-poolda-parnu-naeb-selles-aga-head-voimalust"
+   ],
+   "pohjendus": "Turismimaksu kehtestamise õigust omavalitsustele ei ole antud; vaikimisi tähtaeg pole möödas. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-020",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "ERR-i 13.07.2026 artikli järgi ei ole riik andnud omavalitsustele õigust turismimaksu kehtestada; Majandus- ja Kommunikatsiooniministeeriumi turismi valdkonnajuhi sõnul ei ole teema ministeeriumi töölaual ning omavalitsused ei saa makse kehtestada seadust muutmata. Kohalike maksude seaduse muudatust selle kohta ei leitud. Ka ummikumaksu õigust ei ole antud (kehtiva korra kohta vt sama allikas).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610076559/tallinn-turismimaksu-ei-poolda-parnu-naeb-selles-aga-head-voimalust"
+   ],
+   "pohjendus": "Omavalitsustele ei ole antud õigust kehtestada turismi- ega ummikumaksu; vaikimisi tähtaeg pole möödas. SDE oli valitsuses 2023–märts 2025, kuid algatust ei tuvastatud. 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust maamaksu osas, kuid see ei ole lubatud lisamaks.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-067",
+   "staatus": "TÄITMATA",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Fitch langetas 28.07.2023 Eesti pikaajalise riigireitingu AA- tasemelt A+ tasemele (põhjustena võla kasv ja nõrk majandus); S&P langetas reitingu 2024. a mai lõpus/juunis samuti AA- tasemelt A+ tasemele. Fitch jättis reitingu hiljem A+ tasemele; Moody's kinnitas 2024. a oma senise reitingu. Isamaa nõudis 2026. a eelarve muudatusettepanekutes puudujäägi hoidmist kuni 3% SKP-st (vt ISA-069).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609047047/fitch-langetas-eesti-riigireitingu-tasemele-a",
+    "https://www.err.ee/1609359236/analuutikud-riigireitingu-alandamisel-on-ka-muid-pohjusi-peale-soja",
+    "https://www.err.ee/1609580032/fitch-jattis-eesti-riigireitingu-a-tasemele",
+    "https://www.err.ee/1609276938/moody-s-kinnitas-eesti-reitingu-senisel-korgel-tasemel",
+    "https://api.riigikogu.ee/api/files/d3eea27e-b0c8-4f25-9aab-4c57765dc832/download"
+   ],
+   "pohjendus": "Lubadus oli hoida reiting vähemalt senisel tasemel; kaks kolmest suurest reitinguagentuurist langetasid reitingut perioodil ühe astme võrra, seega säilitamise eesmärk katkes (TÄITMATA; tagasitõusu ei ole). Otsused tegid reitinguagentuurid valitsuse eelarvepoliitika ja majandusolukorra põhjal; Isamaa oli opositsioonis ja tema ettepanekud olid väiksema puudujäägi suunas.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-100",
+   "toendusmaterjal": "Avatud allikates (ERR-i riigivõlakirjade uudised 2023–2026, sh 1 mld euro emissioon 6.05.2026) riikliku rohevõlakirja emiteerimist ei mainita; otsene kinnitus puudumise kohta (Rahandusministeeriumi emissioonide loetelu) jäi avamata.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610016994/valitsus-emiteeris-uhe-miljardi-euro-vaartuses-volakirju"
+   ],
+   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-009",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EMTA maksumäärade lehe järgi on sotsiaalmaks 2025–2027 33% ning seaduses on ainult miinimumkohustus (kuumäär 820 €, 886 € ja 946 €); ülempiiri (lage) ei ole.",
+   "allikate_urlid": [
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "pohjendus": "Sotsiaalmaksu lage ei ole kehtestatud; vaikimisi tähtaeg pole möödas. Keskerakonna vastavat eelnõu ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K05",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "EMTA 2025–2027 maksumäärade ja 2026. a maksumuudatuste ülevaadetes hoolduskindlustusmaksu ei ole (palgalt makstakse sotsiaalmaksu, töötuskindlustusmakset ja kogumispensioni makset). Astmelise tulumaksu kohta vt KESK-006 (ettepanekud tagasi lükatud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1608943427/vana-kuld-enamik-parteijuhte-hoidus-err-i-valimisdebatis-maksutousudest-raakimast",
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "pohjendus": "Hoolduskindlustusmaksu ei ole kehtestatud; vaikimisi tähtaeg pole möödas. Debatiettepaneku 'riigieelarve revisjon' osa on mõõdikuta ja jäeti hindamata.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-074",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "toendusmaterjal": "Eripensionid kaotati kaitseväelastele (ning prokuröridele, politsei- ja piirivalveametnikele), kes asuvad teenistusse alates 1.01.2020. 2026. a algatasid Riigikogu liikmed Meelis Kiil, Leo Kunnas, Alar Laneman, Peeter Tali, Vladimir Arhipov, Enn Eesmaa, Kristo Enn Vaga ja Raimond Kaljulaid eelnõu tegevteenistujate eripensioni taastamiseks; Kaitseministeerium tegi juulis 2026 valitsusele ettepaneku seda mitte toetada (ERR 25.07.2026). Eelnõu edasist menetlust ja EKRE fraktsiooni seisukohta ei kontrollitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610085886/kaitseministeerium-ei-toeta-tegevvaelaste-eripensioni-taastamist"
+   ],
+   "pohjendus": "Eripensioni kaotamist ei ole 2026. a juuli seisuga tühistatud ning valitsuse haldusala vastustab taastamist; vaikimisi tähtaeg pole möödas. Taastamiseelnõu algatajad ei olnud fraktsioonina EKRE, seega erakonna rolli ei saa tõendada.",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-047",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "ERR-i (1.08.2023) järgi lubas Reformierakonna, Eesti 200 ja SDE koalitsioonilepe metsade raadamise maksustada; Kliimaministeeriumi asekantsleri sõnul pidid maksu üksikasjad selguma 2023. a sügisel. Põllumaa raadamise maksustamist ei mainitud. Seaduse vastuvõtmist ega kehtivat raadamismaksu ei õnnestunud kontrollida.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609048871/valitsus-maksustab-metsade-mahavotmise-asula-voi-tee-ehitamiseks"
+   ],
+   "pohjendus": "Kontrollimata: lubadus jõudis 2023. a koalitsioonileppesse (Eesti 200 osalusel), kuid kas raadamise maks või tasu on kehtestatud, ei õnnestunud allikast kinnitada.",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-K01",
+   "pohjendus": "Ebamäärane lubadus: ütluse ajaline ja sisuline ulatus on vaieldav (Kallase sõnul puudutas see 2023. a eelarvet); kitsas tõlgenduses 2023. a maksud ei tõusnud, laias tõlgenduses on hilisemad maksutõusud sellega vastuolus. Algset stenogrammi ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-021",
+   "pohjendus": "Ebamäärane lubadus: lubadus ei nimeta, milliseid töötamise vorme ja millise tagatisega maksustada, mistõttu tulemust ei saa mõõta.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-010",
+   "pohjendus": "Ebamäärane lubadus: väärtuslubadus ilma mõõdikuta. Mõõdetavad peretoetused pigem vähenesid (lasterikka pere toetus 2024); Isamaa tegutses kärpe vastu.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-059",
+   "pohjendus": "Ebamäärane lubadus: „põhimõtete ajakohastamine“ ei ole mõõdetav. Seotud asjaolu: üksikvanema lapse toetus tõusis 1.09.2026 80 eurolt 100 eurole Reformierakonna ja Eesti 200 muudatusettepanekuga (RT I, 11.07.2026, 8).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-119",
+   "pohjendus": "Ebamäärane lubadus: „arusaadavaks“ ja „mõõdetavate eesmärkidega“ ei ole mõõdetavad; riigieelarve seadust muudeti perioodil mitu korda (nt 391, 511, 736 SE), kuid nende sisu ei hinnatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-K06",
+   "pohjendus": "Ebamäärane lubadus: seisukoht, mitte mõõdetav lubadus; EKRE hilisem tegevus (vastuseis maksutõusudele) on sellega kooskõlas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-069",
+   "pohjendus": "Ebamäärane lubadus: mõõdikuta eesmärk. Valitsussektori puudujääk on 2026. a eelarves 4,5% ja 2027. a eelarves 4% SKP-st ning võlakoormus kasvab, mis puhvreid pigem vähendab; Isamaa ettepanekud olid väiksema puudujäägi suunas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-015",
+   "pohjendus": "Ebamäärane lubadus: „stabiilne joon“ ei ole mõõdetav; laenuraha kasutamise kohta vt E200-K02.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-026",
+   "pohjendus": "Ebamäärane lubadus: „võimalikult madal“ ei ole arvuline siht. Valitsussektori võlg kasvas 19,1%-lt (2022) 24,0%-le SKP-st (2025, Eurostat) ja 2027. a eelarve järgi 28,3%-le.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-106",
+   "pohjendus": "Ebamäärane lubadus: „õiglane arvestus“ ei ole määratletud mõõdetava muudatusena.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-031",
+   "pohjendus": "Kontrollimata: süsteemset ülevaadet kõigi maksumuudatuste etteteatamisajast ei ole. Näiteks käibemaksu 22% (vastu võetud 19.06.2023, jõustus 1.01.2024) ja 24% (11.12.2024 → 1.07.2025) puhul oli vahe üle kuue kuu; mootorsõidukimaks võeti esmakordselt vastu 12.06.2024, lõplikult muudetud kujul 29.07.2024 ja see jõustus 1.01.2025 (lõplikust vastuvõtmisest u viis kuud).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-012",
+   "pohjendus": "Kontrollimata: dividendide tulumaksu jaotuse muutmise kohta allikaid ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-064",
+   "pohjendus": "Kontrollimata: väikeosaluse dividendide maksustamise muutmise kohta allikaid ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-019",
+   "pohjendus": "Kontrollimata: veebiotsing ei andnud lesepensioni kehtestamise ega vastava eelnõu kohta tulemusi; puudumist ei saa kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "EKRE-051",
+   "pohjendus": "Kontrollimata: lapse kasvatamise eest antava pensionilisa muutmise kohta tõendeid ei leitud (Sotsiaalministeeriumi 2025. a ülevaade nimetab vaid 2013. a ja hiljem sündinud laste vanematele II sambasse tehtavat 4% lisamakset); puudumist ei saa kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-092",
+   "pohjendus": "Kontrollimata: lapse kasvatamise eest antava pensionilisa (aastakoefitsiendid) muutmise kohta tõendeid ei leitud; puudumist ei saa kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-093",
+   "pohjendus": "Kontrollimata: pensionilisa õiguse laiendamise kohta tõendeid ei leitud; Sotsiaalministeeriumi 2025. a ülevaade kirjeldab endiselt vaid II sambasse tehtavat 4% lisamakset 2013. a ja hiljem sündinud laste vanematele.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-055",
+   "pohjendus": "Kontrollimata: programm ei nimeta sotsiaalharta võrdlustaset arvuna ja seda ei õnnestunud allikast kinnitada. Rahvapension on 1.04.2026 alates 414,10 € (2024: 372,05 €, 2025: 393,26 €).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-013",
+   "pohjendus": "Kontrollimata: tööandjapensioni seaduse eelnõu ega vastuvõtmist ei õnnestunud kahe otsinguga leida; puudumist ei saa kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-071",
+   "pohjendus": "Kontrollimata: tööandjapension oli 2023. a koalitsioonileppes, kuid seaduse eelnõu ega vastuvõtmist ei õnnestunud leida; puudumist ei saa kinnitada.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-007",
+   "pohjendus": "Kontrollimata: abielu riigilõivu muutmise kohta tõendeid ei leitud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-003",
+   "pohjendus": "Kontrollimata: paarisuhte- ja vanemahariduse rahastuse kohta allikaid ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-014",
+   "pohjendus": "Kontrollimata: kaasava eelarve rakendamise kohta riigieelarves allikaid ei avatud.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-127",
+   "pohjendus": "Kontrollimata: riigieelarve seadust muudeti perioodil mitu korda (391 SE ja 511 SE 2024, 736 SE 2025), kuid nende sisu ja seost Riigikontrolli soovitustega ei kontrollitud; Isamaa ettepanekud olid lubadusega kooskõlas.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K02",
+   "pohjendus": "Kontrollimata: 2026. a eelarves on tulud 18,6, kulud 19,5 ja investeeringud 1,3 mld eurot ning 2027. a eelarves vastavalt 19,4, 20,2 ja 1,2 mld eurot, seega ületab laenuvajadus eelarves näidatud investeeringuid; kaitsehangete liigitust (investeering või jooksev kulu) ei saa kontrollitud allikate põhjal üheselt hinnata.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-K04",
+   "pohjendus": "Kontrollimata: laenu kasutamist püsikuludeks ei saa kontrollitud allikate põhjal üheselt hinnata (vt E200-K02: laenuvajadus ületab eelarves näidatud investeeringuid, kuid kaitsekulude liigitus on lahtine).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-120",
+   "pohjendus": "Kontrollimata: laenu kasutamist püsikuludeks ei saa kontrollitud allikate põhjal üheselt hinnata (vt E200-K02). SDE oli koalitsioonis 2024. ja 2025. a puudujäägiga eelarvete vastuvõtmisel.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-025",
+   "toendusmaterjal": "Reformierakonna juhitud valitsused tõstsid käibemaksu 20%-lt 22%-le (2024) ja 24%-le (1.07.2025, muudeti 8.05.2025 tähtajatuks), tulumaksu 20%-lt 22%-le (2025) ning kehtestasid mootorsõidukimaksu (364 SE, vastu võetud 12.06.2024, 57 poolt, 28 vastu). Kütuse-, alkoholi- ja tubakaaktsiisid tõusevad. Maksukoormus on 2026. a 35,5% ja 2027. a 35,2% SKP-st. Nimelised hääletused (Riigikogu API): 147 SE käibemaks 22% (19.06.2023) – Reformierakond 36, Eesti 200 14, SDE 9 poolt; 148 SE tulumaks 22% jt (20.06.2023, koondeelnõu) – REF 35, E200 14, SDE 9 poolt; 364 SE mootorsõidukimaks (29.07.2024) – REF 30, E200 10, SDE 7 poolt; 512 SE julgeolekumaks ja käibemaks 24% (11.12.2024) – REF 29, E200 11, SDE 6 poolt; 645 SE käibemaksu 24% püsivaks ja tulumaksu 24% (18.06.2025) – REF 32, E200 12 poolt, SDE vastu. 147 ja 148 SE olid seotud usaldusküsimusega. Isamaa, Keskerakond ja EKRE hääletasid kõigi nende vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks",
+    "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608942899/kallas-pohjendas-maksuteemade-valtimist-valimiskampaania-ajal-pohiseadusega",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76?lang=et",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-K03",
+   "toendusmaterjal": "2023–2025 tõstsid Reformierakonna juhitud valitsused käibemaksu 20%-lt 24%-le, tulumaksu 20%-lt 22%-le ja kehtestasid mootorsõidukimaksu (364 SE, 12.06.2024, 57:28); Ligi oli rahandusminister alates 2024. a juulist. Nimelised hääletused (Riigikogu API): 147 SE käibemaks 22% (19.06.2023) – Reformierakond 36, Eesti 200 14, SDE 9 poolt; 148 SE tulumaks 22% jt (20.06.2023, koondeelnõu) – REF 35, E200 14, SDE 9 poolt; 364 SE mootorsõidukimaks (29.07.2024) – REF 30, E200 10, SDE 7 poolt; 512 SE julgeolekumaks ja käibemaks 24% (11.12.2024) – REF 29, E200 11, SDE 6 poolt; 645 SE käibemaksu 24% püsivaks ja tulumaksu 24% (18.06.2025) – REF 32, E200 12 poolt, SDE vastu. 147 ja 148 SE olid seotud usaldusküsimusega. Isamaa, Keskerakond ja EKRE hääletasid kõigi nende vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608790261/reformierakond-laheb-valimistele-ettepanekuga-kaotada-maksukuur",
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks",
+    "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76?lang=et",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-036",
+   "toendusmaterjal": "Eesti 200 allkirjastas 2023. a aprillis koalitsioonileppe, mis nägi ette käibemaksu ja tulumaksu tõusu. Riigikogu võttis 19.06.2023 vastu käibemaksuseaduse muudatuse (147 SE; 59 poolt, 35 vastu; 20% → 22% alates 2024, eesmärgina eelarve tasakaalustamine) ja 20.06.2023 tulumaksu tõusu 22%-ni alates 2025 (58 poolt, 33 vastu), mõlemad valitsuse usaldusküsimusena. Mootorsõidukimaks (364 SE) võeti vastu 12.06.2024 (57 poolt, 28 vastu). Julgeolekumaksu seadus (512 SE) 2024. a detsembris (53 poolt, 27 vastu). 2025. a mais otsustas Reformierakonna ja Eesti 200 valitsus muuta 24% käibemaksu püsivaks. Tulumaksu tõus 24%-ni ja ettevõtete kasumimaks jäeti hiljem ära. Nimelised hääletused (Riigikogu API): 147 SE käibemaks 22% (19.06.2023) – Reformierakond 36, Eesti 200 14, SDE 9 poolt; 148 SE tulumaks 22% jt (20.06.2023, koondeelnõu) – REF 35, E200 14, SDE 9 poolt; 364 SE mootorsõidukimaks (29.07.2024) – REF 30, E200 10, SDE 7 poolt; 512 SE julgeolekumaks ja käibemaks 24% (11.12.2024) – REF 29, E200 11, SDE 6 poolt; 645 SE käibemaksu 24% püsivaks ja tulumaksu 24% (18.06.2025) – REF 32, E200 12 poolt, SDE vastu. 147 ja 148 SE olid seotud usaldusküsimusega. Isamaa, Keskerakond ja EKRE hääletasid kõigi nende vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608941402/koalitsioonilepe-kaibe-ja-tulumaks-tousevad-kaks-protsenti",
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://news.err.ee/1609687289/government-makes-vat-rise-permanent",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76?lang=et",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et"
+   ],
+   "pohjendus": "Erakond kuulus maksutõusud algatanud koalitsiooni ja hääletas nimeliste hääletuste järgi kõigi peamiste maksutõusude poolt; käibemaksu tõusu põhjendati otse eelarve tasakaaluga, mis on vastuolus lubadusega mitte tõsta makse üksnes tulude suurendamiseks. Esimesed hääletused olid seotud usaldusküsimusega. Hinnang on kooskõlas Reformierakonna samasisuliste lubadustega (REF-025, REF-K03).",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-050",
+   "toendusmaterjal": "2026. a riigieelarve võeti vastu 10.12.2025 (51 poolt, 37 vastu) 4,5% SKP suuruse puudujäägiga ja võlakoormusega 25,9% SKP; 2027. a eelarve 9.12.2026 (50 poolt, 48 vastu) 4% puudujäägiga ja võlakoormusega 28,3% SKP. 2026. a maksumuudatused vähendasid maksutulu prognoosi järgi 780 mln euro võrra. Eelarved võttis vastu Reformierakonna ja Eesti 200 koalitsioon; kaitsekulud tõusid üle 5% SKP. Riigieelarvete lõpphääletused (Riigikogu API): 2024. a eelarve 306 SE (8.12.2023) – Reformierakond 36, Eesti 200 14, SDE 7 poolt; 2025. a eelarve 513 SE (11.12.2024) – REF 31, E200 12, SDE 6 poolt; 2026. a eelarve 737 SE (10.12.2025; puudujääk 4,5% SKP) – REF 36, E200 13 poolt, SDE vastu; 2027. a eelarve 1037 SE (9.12.2026; puudujääk 4% SKP) – REF 36, E200 12 poolt, SDE vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1609885057/uuest-aastast-joustuvad-maksumuudatused-vahendavad-riigi-maksutulu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et",
+    "https://api.riigikogu.ee/api/votings/42a31e76-2dd5-4b85-8253-49fdcf3999c3?lang=et",
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6?lang=et",
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16?lang=et"
+   ],
+   "pohjendus": "Erakond hääletas kõigi nelja perioodi eelarve poolt; valitsussektor oli kogu perioodi puudujäägis ning 2026.–2027. a eelarvete puudujääk (4,5% ja 4% SKP) kasvas majanduskasvu taastumise ajal, mis on vastuolus lubadusega hoida eelarve üle majandustsükli tasakaalus. Põhjendusena on toodud kaitsekulude järsk kasv (EL-i eelarvereeglite kaitsekulude erand). Erinevus REF-024-st (TÄITMATA): Reformierakonna lubadus oli programmis seotud tugevama majanduskasvu tingimusega, mis ei täitunud, ja erakond lükkas sihi ise edasi (ametlik loobumine); Eesti 200 lubadus oli tingimusteta.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-024",
+   "toendusmaterjal": "Statistikaameti andmetel oli valitsussektori puudujääk 2023. a 2,7%, 2024. a 1,7% ja 2025. a 1,2% SKP-st. 2027. a eelarve (vastu võetud 9.12.2026) on 4% SKP-st puudujäägis. Reformierakonna juhatuse 2026. a juuni plaan näeb puudujäägi vähendamist 2,5%-ni alles pärast 2029. a. Riigieelarvete lõpphääletused (Riigikogu API): 2024. a eelarve 306 SE (8.12.2023) – Reformierakond 36, Eesti 200 14, SDE 7 poolt; 2025. a eelarve 513 SE (11.12.2024) – REF 31, E200 12, SDE 6 poolt; 2026. a eelarve 737 SE (10.12.2025; puudujääk 4,5% SKP) – REF 36, E200 13 poolt, SDE vastu; 2027. a eelarve 1037 SE (9.12.2026; puudujääk 4% SKP) – REF 36, E200 12 poolt, SDE vastu.",
+   "allikate_urlid": [
+    "https://stat.ee/en/news/government-budgetary-position-improved-last-year-government-debt-increased",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1610057389/reformierakond-tahab-hakata-eelarvedefitsiiti-vahendama",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07?lang=et",
+    "https://api.riigikogu.ee/api/votings/42a31e76-2dd5-4b85-8253-49fdcf3999c3?lang=et",
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6?lang=et",
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16?lang=et"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "SDE-029",
+   "pohjendus": "Lubati soodustust laiendada/taastada, kuid SDE häältega kaotati see täielikult. Opositsiooniperioodil taastamise eelnõu esitamise kohta tõendeid ei leitud. 148 SE oli koondeelnõu ja seotud usaldusküsimusega, kuid mahaarvamise kaotamine sisaldus ka SDE allkirjastatud koalitsioonileppes, seega on vastuolu dokumenteeritud erakonna enda otsusega.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-061",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "pohjendus": "Ettevõtete maksukoormust ei ole vähendatud – jaotatud kasumi tulumaks tõusis 2025 20/80-lt 22/78-le ja 14% soodusmäär kaotati – ehk tulemus liikus vastupidises suunas. Lubadusel ei ole tähtaega ja Isamaa ei ole sellest loobunud ega selle vastu tegutsenud (hääletas tõusude vastu), seega vaikimisi tähtajani (märts 2027) TÄHTAEG POLE SAABUNUD.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-063",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "pohjendus": "14/86 soodusmäär kaotati koalitsiooni otsusega (148 SE, Isamaa vastu) alates 2025 täielikult, seega lubatud vabatahtlikkust ei ole; dividendide maksustamine muutus ühetaoliseks (22/78). Lubadusel ei ole tähtaega ja Isamaa ei ole sellest loobunud, seega vaikimisi tähtajani TÄHTAEG POLE SAABUNUD; lubaduse täitmine eeldaks soodusmäära taaskehtestamist.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-032",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Valitsuse eelnõu 437 SE (maamaksuseaduse muutmine, algatatud 13.05.2024) laiendas omavalitsuste otsustusõigust maamaksu kehtestamisel; Riigikogu võttis selle vastu 19.06.2024 (56 poolt, 20 vastu; Reformierakond 33, Eesti 200 12, SDE 5 poolt), RT 30.06.2024. EMTA järgi määrab omavalitsus 2026. a maamaksu kasvu piirmäära vahemikus 10–100% ja koduomaniku soodustuse vahemikus 0–1000 €.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/votings/17dd1bc7-1b7a-48c4-92e6-af961db10825?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/6f5b83e6-e182-461a-a16b-ca6a58b2da7b?lang=et",
+    "https://emta.ee/eraklient/maksud-ja-tasumine/muud-maksud/maamaks"
+   ],
+   "pohjendus": "Omavalitsuste otsustusõigust maamaksu määrade ja soodustuste üle laiendati Reformierakonna juhitud valitsuse eelnõuga, mille erakond hääletas vastu võtma.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "ISA-008",
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Valitsus kiitis 24.04.2023 heaks perehüvitiste eelnõu, mis nägi ette elatisabi tõusu 100-lt 200 eurole kuus alates 1.01.2024 (koos lasterikka pere toetuse kärpega). Riigikogu võttis eelnõu vastu 14.06.2023 usaldusküsimusega seotult. Isamaa, Keskerakond ja EKRE takistasid sama eelnõu lasterikaste perede toetuse kärpe tõttu. Nimelisel lõpphääletusel (17 SE, 14.06.2023) hääletas Isamaa fraktsioon (8) vastu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608957331/valitsus-sai-valmis-perehuvitisi-muutva-seaduse-eelnou",
+    "https://news.err.ee/1609007345/riigikogu-passes-amendments-reducing-benefits-for-large-families",
+    "https://www.err.ee/1608971188/galerii-isamaa-toi-riigikogu-ette-meeleavaldusele-lapsed-ja-karud",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   ],
+   "pohjendus": "Elatisabi on perehüvitiste seaduse § 50 järgi kuni 200 € kuus alates 2024, seega tulemus saavutati. Isamaa hääletas seda sisaldava eelnõu vastu, kuid dokumenteeritud põhjusena sama eelnõu lasterikka pere toetuse kärpe tõttu; seepärast järjepidevus OSALISELT KOOSKÕLAS ja roll VASTANE.",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-039",
+   "algvaartus": 40000,
+   "tegelik_vaartus": 40000,
+   "taitmise_protsent": 0.0,
+   "mootuhik": "eurot (aastakäive)",
+   "toendusmaterjal": "EMTA järgi on käibemaksukohustuslaseks registreerimise piirmäär alates 1.01.2025 endiselt 40 000 eurot kalendriaastas; 2025. a muudeti vaid arvestuse aluseid (piirmäära hulka loetakse ka kinnisasja-, kindlustus- ja finantsteenuste käive). 2026. a vastu võetud käibemaksuseaduse muudatused (992 SE) piirmäära ei muutnud.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.emta.ee/ariklient/maksud-ja-tasumine/kaibemaks/kaibemaksukohustuslasena-registreerimine/piirmaara-arvestus-alates-01012025",
+    "https://api.riigikogu.ee/api/volumes/drafts/28153b5d-a825-496a-b318-4450d66bb2f5?lang=et"
+   ],
+   "pohjendus": "Piirmäär on 40 000 €, mitte 100 000 €; vaikimisi tähtaeg ei ole möödas. Eesti 200 algatust selles küsimuses ei tuvastatud.",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Maksuküüru kaotamine ja ühtne 700-eurone maksuvaba tulu",
+   "fakt": "148 SE (20.06.2023, usaldusküsimus; REF 35, E200 14, SDE 9 poolt) asendas maksuküüru ühtse 700-eurose maksuvaba tuluga alates 2025; 2024. a koalitsioonikokkuleppega lükati jõustumine 1.01.2026-le, mil see ka rakendus.",
+   "allikad": [
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://emta.ee/uudised/maksumuudatused-2026"
+   ],
+   "kirjed": [
+    "REF-K02",
+    "REF-027",
+    "REF-028",
+    "SDE-017",
+    "E200-037",
+    "E200-K01",
+    "KESK-007"
+   ]
+  },
+  {
+   "teema": "Keskmise pensioni tulumaksuvabastus",
+   "fakt": "148 SE sidus pensioniealise maksuvaba tulu keskmise pensioniga; 416 SE (vastu võetud 4.06.2024, 47:22; REF, E200, SDE poolt, KESK, ISA, EKRE vastu) fikseeris selle alates 2025 776 eurole. Keskmine vanaduspension on 860 € (1.04.2026).",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/9df25af5-dfc9-4744-a68f-207a0903685a?lang=et",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-passed-three-acts-and-two-resolutions/",
+    "https://www.err.ee/1609274577/valitsus-loobub-lubadusest-hoida-keskmine-vanaduspension-tulumaksuvaba"
+   ],
+   "kirjed": [
+    "REF-053",
+    "KESK-018"
+   ]
+  },
+  {
+   "teema": "Käibemaksu soodusmäärad (toit, ravimid, raamatud, ajakirjandus, teenused)",
+   "fakt": "Standardmäär tõusis 20%→22% (147 SE, 1.01.2024) ja 24% (512 SE, 1.07.2025; püsivaks 645 SE). Majutus 9%→13% ja ajakirjandus 5%→9% alates 2025 (147 SE). 2026: ravimid, raamatud, ajakirjandus 9%, majutus 13%; toidule, toitlustusele, jalgratastele ja parandusteenustele soodusmäära ei ole. Opositsiooni langetamiseelnõud on tagasi lükatud.",
+   "allikad": [
+    "https://www.err.ee/1609011950/riigikogu-vottis-vastu-kaibemaksumaara-tostva-seaduse",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et"
+   ],
+   "kirjed": [
+    "EKRE-105",
+    "KESK-001",
+    "KESK-K04",
+    "EKRE-106",
+    "KESK-002",
+    "KESK-003",
+    "SDE-061",
+    "KESK-004",
+    "SDE-051",
+    "SDE-015",
+    "E200-042",
+    "KESK-005"
+   ]
+  },
+  {
+   "teema": "Peretoetuste indekseerimine ja lapsetoetuste tase",
+   "fakt": "17 SE (14.06.2023, usaldusküsimus; REF 35, E200 13, SDE 8 poolt; ISA, KESK, EKRE vastu) tühistas lasterikka pere toetuse indekseerimise ja vähendas toetust alates 2024 (650→450, 850→650 €). Lapsetoetus on 80 € (1.–2. laps) ja 100 € (3.+), muutumatu alates 2023; üksikvanema lapse toetus 80 € → 100 € alates 1.09.2026. Ühtegi perehüvitist ei indekseerita.",
+   "allikad": [
+    "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+   ],
+   "kirjed": [
+    "SDE-023",
+    "E200-080",
+    "KESK-025",
+    "KESK-K03",
+    "E200-078",
+    "ISA-004",
+    "KESK-023",
+    "SDE-022",
+    "ISA-K02",
+    "KESK-024",
+    "E200-079",
+    "SDE-024",
+    "REF-059",
+    "REF-058"
+   ]
+  },
+  {
+   "teema": "Pankade maksustamine",
+   "fakt": "148 SE tõstis krediidiasutuste avansilise tulumaksu 14%→18% (EMTA: 18% 2025 ja 2026). Keskerakonna solidaarsusmaksu otsuse-eelnõud 367, 487, 535 OE lükati tagasi.",
+   "allikad": [
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "kirjed": [
+    "KESK-008",
+    "KESK-K08"
+   ]
+  },
+  {
+   "teema": "Keskmise vanaduspensioni tase",
+   "fakt": "Keskmine vanaduspension kasvas indekseerimisega u 615 eurolt (enne 1.04.2023) 860 eurole (1.04.2026); 2027. a eelarve näeb ette 5,1% tõusu ehk u 904 € alates 1.04.2027. Erakorralisi baasosa tõuse pärast valimisi ei tehtud; Keskerakonna eelnõu 5 SE lükati tagasi.",
+   "allikad": [
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://api.riigikogu.ee/api/volumes/drafts/78fd23f5-45a2-4aa2-bb94-790dc21ed934?lang=et"
+   ],
+   "kirjed": [
+    "REF-054",
+    "KESK-017",
+    "KESK-K02",
+    "EKRE-095",
+    "SDE-066",
+    "SDE-K05",
+    "SDE-067",
+    "EKRE-097",
+    "REF-056",
+    "KESK-020"
+   ]
+  },
+  {
+   "teema": "II samba (kogumispensioni) muudatused",
+   "fakt": "Maksemäära valik 2/4/6% seadustati 14.12.2022 (711 SE), rakendus 2025. 935 SE (vastu võetud 30.09.2026, 56:0) lühendas taasliitumise ootamisaega 10 aastalt 5 aastale ja lubas osalist väljavõtmist (alates 2028).",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/4573abab-b17f-4b49-baf9-c3a2d3b68400?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/7ca41d4f-deac-4e3f-b9ee-869dc4eb760f?lang=et",
+    "https://api.riigikogu.ee/api/votings/dd8dc995-d509-4e74-99dd-466fce16074a?lang=et",
+    "https://www.err.ee/1610040202/teise-samba-muudatus-toob-riigile-nelja-aastaga-160-miljonit-eurot-lisakulu"
+   ],
+   "kirjed": [
+    "KESK-021",
+    "KESK-022",
+    "REF-041",
+    "ISA-106"
+   ]
+  },
+  {
+   "teema": "Vanemahüvitis ja tööle naasva vanema hüvitised",
+   "fakt": "294 SE (23.11.2023, 54:30) – tööle naasva vanema haigus- ja hooldushüvitis varasema tulu või vanemahüvitise alusel alates 1.07.2024. Vanemahüvitise ülempiir langes 2026. a 3-kordselt keskmiselt palgalt 2-kordsele; vanavanemate õigust ega kuuekuulist jagamatut osa ei ole.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts/e1ecaab5-94b8-4e12-a9d9-f96b129bc901?lang=et",
+    "https://api.riigikogu.ee/api/votings/15d5b5fc-18f6-402d-8d11-859e8259869d?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1609442435/valitsus-langetab-vanemapalga-ulempiiri-ja-haigushuvitised-saavad-lae"
+   ],
+   "kirjed": [
+    "SDE-026",
+    "ISA-006",
+    "EKRE-054",
+    "KESK-028",
+    "E200-081"
+   ]
+  },
+  {
+   "teema": "Lasteaia kohatasu",
+   "fakt": "Riigi tasandil kohatasu kaotatud ega vähendatud ei ole (omavalitsus määrab, ülempiir 20% alampalgast). SDE eelnõu 675 SE tasuta lasteaiakoha kohta lükati 1.12.2025 tagasi (39:25; REF ja E200 poolt; SDE, EKRE, KESK vastu). Tallinn kaotas kohatasu 1.09.2026.",
+   "allikad": [
+    "https://www.err.ee/1609873761/reformierakond-haaletas-vastu-lasteaia-kohatasude-kaotamisele-ule-eesti",
+    "https://api.riigikogu.ee/api/votings/e9ee9927-7e9e-4e90-b59a-9920a66faa80?lang=et",
+    "https://www.err.ee/1610053030/septembrist-on-tallinna-munitsipaallasteaiad-ja-hoiud-pealinlastele-tasuta"
+   ],
+   "kirjed": [
+    "KESK-026",
+    "EKRE-052",
+    "REF-050"
+   ]
+  },
+  {
+   "teema": "Tervise- ja spordikulude erisoodustus",
+   "fakt": "Maksuvaba piir 400 € aastas töötaja kohta on muutumatu alates 2018; 2025. a laienes kulude ring (hambaravi, füsioteraapia, vaimne tervis). Tõstmist 800 või 1200 eurole ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609909120/kindlustusseltside-liit-soovib-tootajate-tervisekulude-huvitise-kasvu",
+    "https://www.err.ee/1609551454/tootajate-terviseteenuste-eest-tasumine-muutub-tooandja-jaoks-paindlikumaks",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   ],
+   "kirjed": [
+    "KESK-010",
+    "SDE-006",
+    "E200-040",
+    "EKRE-024"
+   ]
+  },
+  {
+   "teema": "Kohalikud maksud (turismimaks, ummikumaks)",
+   "fakt": "Omavalitsustel ei ole 2026. a seisuga õigust kehtestada turismimaksu; teema ei ole valitsuse töölaual (ERR 13.07.2026).",
+   "allikad": [
+    "https://www.err.ee/1610076559/tallinn-turismimaksu-ei-poolda-parnu-naeb-selles-aga-head-voimalust"
+   ],
+   "kirjed": [
+    "KESK-011",
+    "SDE-020"
+   ]
+  },
+  {
+   "teema": "Riigi krediidireiting",
+   "fakt": "Fitch (07.2023) ja S&P (2024) langetasid Eesti reitingu AA- → A+; Moody's kinnitas 2024 senise taseme.",
+   "allikad": [
+    "https://www.err.ee/1609047047/fitch-langetas-eesti-riigireitingu-tasemele-a",
+    "https://www.err.ee/1609359236/analuutikud-riigireitingu-alandamisel-on-ka-muid-pohjusi-peale-soja",
+    "https://www.err.ee/1609580032/fitch-jattis-eesti-riigireitingu-a-tasemele",
+    "https://www.err.ee/1609276938/moody-s-kinnitas-eesti-reitingu-senisel-korgel-tasemel"
+   ],
+   "kirjed": [
+    "ISA-067"
+   ]
+  },
+  {
+   "teema": "Maksutõusud ja maksukoormus",
+   "fakt": "Käibemaks 20%→22% (2024) →24% (1.07.2025, püsiv), tulumaks 20%→22% (2025), mootorsõidukimaks 2025, aktsiisitõusud; 24% tulumaks ja julgeolekumaks tulult/kasumilt tühistati enne jõustumist. Maksukoormus 34,2% (2023) → 36,6% SKP-st (2025, Eurostat). Nimelistel hääletustel olid REF ja E200 kõigi, SDE kuni valitsusest lahkumiseni (03.2025) kõigi poolt; ISA, KESK, EKRE vastu.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f?lang=et",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76?lang=et",
+    "https://api.riigikogu.ee/api/votings/970ab5f6-6af5-4b19-824e-518e57c7cb9d?lang=et",
+    "https://api.riigikogu.ee/api/votings/f418fa89-17fb-4fd3-8107-6b10975a22cc?lang=et",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&geo=EE&sector=S13_S212&na_item=D2_D5_D91_D61_M_D995&unit=PC_GDP&sinceTimePeriod=2021"
+   ],
+   "kirjed": [
+    "REF-025",
+    "REF-K03",
+    "REF-K01",
+    "E200-036",
+    "ISA-060",
+    "KESK-K01",
+    "EKRE-K01",
+    "ISA-061",
+    "REF-030",
+    "E200-038",
+    "SDE-016",
+    "SDE-K02",
+    "KESK-006",
+    "SDE-019"
+   ]
+  },
+  {
+   "teema": "Eelarve tasakaal ja riigivõlg",
+   "fakt": "Valitsussektori puudujääk 2,7% (2023), 1,6% (2024), 2,0% (2025) SKP-st; 2026. a eelarve 4,5% ja 2027. a eelarve 4% puudujäägiga. Võlg 19,1% (2022) → 24,0% (2025) → 28,3% (2027 eelarve). Eelarved võeti vastu REF ja E200 (2024–2025 ka SDE) häältega.",
+   "allikad": [
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=B9&na_item=GD&unit=PC_GDP&unit=MIO_EUR&sinceTimePeriod=2021",
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6?lang=et",
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16?lang=et"
+   ],
+   "kirjed": [
+    "REF-024",
+    "E200-050",
+    "REF-026",
+    "E200-K02",
+    "REF-K04",
+    "KESK-015",
+    "SDE-120",
+    "ISA-069",
+    "EKRE-K06"
+   ]
+  },
+  {
+   "teema": "Dividendide ja ettevõtte tulumaks",
+   "fakt": "148 SE kaotas 2025. a regulaarselt jaotatava kasumi 14/86 soodusmäära; jaotatud kasumi määr 22/78 (2025–2027). 24/76 määr ja kasumi julgeolekumaks tühistati enne jõustumist.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   ],
+   "kirjed": [
+    "SDE-018",
+    "ISA-063",
+    "ISA-061",
+    "E200-044",
+    "ISA-064",
+    "KESK-012"
+   ]
+  }
+ ],
+ "markused": "Veebiotsinguid kasutati 17 (limiit 25); ülejäänud kontroll tehti WebFetchiga Riigikogu API-st (nimelised hääletused 416, 935, 294, 675 SE jt), EMTA lehtedelt ja viiteandmetest. VASTUPIDISELT TEGUTSETUD on kõigil 11 juhul toetatud erakonna enda nimelise hääletusega (haaletused.json + API) või allkirjastatud koalitsioonileppega; opositsioonierakonnale seda ei antud. Ühtlustused: (1) maksuküüru kaotamine – REF, E200 ja SDE hääletasid kõik 148 SE poolt, seetõttu järjepidevus KOOSKÕLAS kõigil kolmel (E200-037, E200-K01, SDE-017 muudetud); (2) standardmäära tõus kauba/teenuse kohta, millele lubati soodusmäära – E200-042 viidi samale tasemele SDE-015-ga (VASTUPIDISELT); (3) peretoetuste indekseerimise tühistamine 17 SE-ga – E200-080 viidi samale tasemele SDE-023-ga; (4) pensioni 1000/1200 € lubaduste algväärtus ühtlustati 615,35 €-le (valimispäeval kehtinud, arvutuslik). Põhjendatud erinevused: REF-024 (TÄITMATA) vs E200-050 (VASTUPIDISELT) – REF-i lubadus oli seotud majanduskasvu tingimusega ja erakond lükkas sihi ise edasi, E200 lubadus oli tingimusteta; REF-053 (VASTUPIDISELT, valitsuse otsus + 416 SE) vs KESK-018 (TÄITMATA, KESK hääletas vastu). 'Säilitamise' tüüpi lubaduste (maksud ei tõuse, keskmine pension maksuvaba, krediidireiting, perekonna mõiste) puhul, kus tulemus perioodil pöördumatult katkes, on opositsioonierakondadel jäetud TÄITMATA, mitte TÄHTAEG POLE SAABUNUD; vaidlusalune tõlgendus. REF-054 muudeti TÄITMATA → TÄHTAEG POLE SAABUNUD, sest sõnaselge tähtaeg 1.01.2027 ei ole saabunud (kuigi vastu võetud 2027. a eelarve järgi sihti ei saavutata). ISA-006: Isamaa hääletas 294 SE (tööle naasva vanema hüvitis) vastu; põhjust allikad ei selgita (2023. a sügise opositsioonivastuseis). Lüngad: tööandjapension, lesepension, vanemapensioni/pensionilisa muudatused, abielu riigilõiv, kaasav eelarve, raadamismaksu kehtestamine, 2024. a rohevõlakiri – allikat ei leitud. 935 SE jõustumiskuupäeva Riigi Teatajast ei kontrollitud. 1022 SE (perehüvitised, 9.12.2026) sisu kontrolliti vaid Riigikogu pressiteate kaudu. Riigikogu API fraktsioonide arvud võivad ±1 eksida (vt haaletused.json märkus); 675 SE hääletusel annab ERR Reformierakonna tagasilükkamise poolthäälteks 23, API loendus 27."
+}

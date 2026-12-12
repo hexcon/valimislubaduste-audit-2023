@@ -1,0 +1,601 @@
+{
+ "koostatud": "2026-12-12",
+ "selgitus": "Netopalga ja netopensioni arvutamiseks vajalikud parameetrid aastate kaupa. Iga parameetri juures on allika URL. Netopalga arvutus: bruto − töötuskindlustusmakse (1,6%) − II samba makse − tulumaks × (bruto − töötuskindlustusmakse − II samba makse − maksuvaba tulu). Pensionilt töötuskindlustus- ja kogumispensionimakset ei võeta; tulumaks arvestatakse pensioniea maksuvaba tulu ületavalt osalt.",
+ "aastad": [
+  {
+   "aasta": 2023,
+   "tulumaksumaar_protsent": {
+    "vaartus": 20,
+    "allikas_url": "https://www.emta.ee/media/2586/download"
+   },
+   "maksuvaba_tulu": {
+    "vaartus": {
+     "tyyp": "tulust sõltuv",
+     "maksimum_kuus": 654,
+     "maksimum_aastas": 7848,
+     "vahenemise_algus_kuus": 1200,
+     "vahenemise_algus_aastas": 14400,
+     "null_alates_kuus": 2100,
+     "null_alates_aastas": 25200,
+     "valem_aastas": "7848 − 7848 ÷ 10800 × (aastatulu − 14400)"
+    },
+    "allikas_url": "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "markus": "Künnised kinnitatud ERRi 13.09.2024 kirjelduse ja EMTA 2025. a valemi kaudu (sama süsteem 2023–2025)."
+   },
+   "pensioniea_maksuvaba_tulu": {
+    "vaartus": {
+     "kuus": 704,
+     "aastas": 8448
+    },
+    "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+   },
+   "tootuskindlustusmakse_tootaja_protsent": {
+    "vaartus": 1.6,
+    "allikas_url": "https://www.emta.ee/maksumaarad",
+    "markus": "Otseallikas kinnitab 2024–2027; 2023 kohta määr muutumatu, otse kontrollimata."
+   },
+   "tootuskindlustusmakse_tooandja_protsent": {
+    "vaartus": 0.8,
+    "allikas_url": "https://www.emta.ee/maksumaarad",
+    "markus": "Vt eelmist märkust."
+   },
+   "sotsiaalmaks_protsent": {
+    "vaartus": 33,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "markus": "2023 kohta otse kontrollimata; määr muutumatu."
+   },
+   "kogumispension_II_sammas_protsent": {
+    "vaartus": {
+     "vaikimisi": 2,
+     "valikud": [
+      2
+     ]
+    },
+    "allikas_url": "https://www.emta.ee/maksumaarad"
+   },
+   "julgeolekumaks_fyysilise_isiku_tulult": {
+    "vaartus": {
+     "maar_protsent": 0,
+     "joustus": false
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/102012025002/blob-html",
+    "markus": "Seadust veel ei olnud."
+   },
+   "lapsetoetus_kuus": {
+    "vaartus": {
+     "esimene_laps": 80,
+     "teine_laps": 80,
+     "kolmas_ja_jargmine": 100
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "lasterikka_pere_toetus_kuus": {
+    "vaartus": {
+     "3_kuni_6_last": 650,
+     "7_ja_enam": 850
+    },
+    "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+   },
+   "yksikvanema_lapse_toetus_kuus": {
+    "vaartus": 80,
+    "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+   },
+   "taiendav_maksuvaba_tulu_laste_eest_aastas": {
+    "vaartus": {
+     "teine_laps": 1848,
+     "kolmas_ja_iga_jargmine": 3048
+    },
+    "allikas_url": "https://www.emta.ee/media/2586/download"
+   },
+   "keskmine_vanaduspension_kuus": {
+    "vaartus": {
+     "kuni_31_03": 615.35,
+     "alates_01_04": 700,
+     "liik": "tegelik"
+    },
+    "allikas_url": "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "markus": "44-aastase staaži näide; I kvartali väärtus arvutuslik (700,02 − 84,67)."
+   },
+   "kaibemaksu_standardmaar": {
+    "vaartus": [
+     {
+      "alates": "2023-01-01",
+      "kuni": "2023-12-31",
+      "maar_protsent": 20
+     }
+    ],
+    "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+   },
+   "mootorsoidukimaks": {
+    "vaartus": "puudus",
+    "allikas_url": "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks"
+   }
+  },
+  {
+   "aasta": 2024,
+   "tulumaksumaar_protsent": {
+    "vaartus": 20,
+    "allikas_url": "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+   },
+   "maksuvaba_tulu": {
+    "vaartus": {
+     "tyyp": "tulust sõltuv",
+     "maksimum_kuus": 654,
+     "maksimum_aastas": 7848,
+     "vahenemise_algus_kuus": 1200,
+     "vahenemise_algus_aastas": 14400,
+     "null_alates_kuus": 2100,
+     "null_alates_aastas": 25200,
+     "valem_aastas": "7848 − 7848 ÷ 10800 × (aastatulu − 14400)"
+    },
+    "allikas_url": "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026"
+   },
+   "pensioniea_maksuvaba_tulu": {
+    "vaartus": {
+     "kuus": 776,
+     "aastas": 9312
+    },
+    "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+   },
+   "tootuskindlustusmakse_tootaja_protsent": {
+    "vaartus": 1.6,
+    "allikas_url": "https://www.emta.ee/maksumaarad"
+   },
+   "tootuskindlustusmakse_tooandja_protsent": {
+    "vaartus": 0.8,
+    "allikas_url": "https://www.emta.ee/maksumaarad"
+   },
+   "sotsiaalmaks_protsent": {
+    "vaartus": 33,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad",
+    "markus": "2024 kohta otse kontrollimata; määr muutumatu."
+   },
+   "kogumispension_II_sammas_protsent": {
+    "vaartus": {
+     "vaikimisi": 2,
+     "valikud": [
+      2
+     ]
+    },
+    "allikas_url": "https://www.emta.ee/maksumaarad",
+    "markus": "2024 sai esitada avalduse 4% või 6% kohta, rakendus 01.01.2025."
+   },
+   "julgeolekumaks_fyysilise_isiku_tulult": {
+    "vaartus": {
+     "maar_protsent": 0,
+     "joustus": false
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/102012025002/blob-html"
+   },
+   "lapsetoetus_kuus": {
+    "vaartus": {
+     "esimene_laps": 80,
+     "teine_laps": 80,
+     "kolmas_ja_jargmine": 100
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "lasterikka_pere_toetus_kuus": {
+    "vaartus": {
+     "3_kuni_6_last": 450,
+     "7_ja_enam": 650
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "yksikvanema_lapse_toetus_kuus": {
+    "vaartus": 80,
+    "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+   },
+   "taiendav_maksuvaba_tulu_laste_eest_aastas": {
+    "vaartus": {
+     "teine_laps": 0,
+     "kolmas_ja_iga_jargmine": 0
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html",
+    "markus": "TuMS § 23^1 kehtetu alates 01.01.2024."
+   },
+   "keskmine_vanaduspension_kuus": {
+    "vaartus": {
+     "kuni_31_03": 700,
+     "alates_01_04": 774,
+     "liik": "tegelik"
+    },
+    "allikas_url": "https://www.err.ee/1609258017/keskmine-pension-touseb-774-euroni"
+   },
+   "kaibemaksu_standardmaar": {
+    "vaartus": [
+     {
+      "alates": "2024-01-01",
+      "kuni": "2024-12-31",
+      "maar_protsent": 22
+     }
+    ],
+    "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+   },
+   "mootorsoidukimaks": {
+    "vaartus": "puudus (seadus vastu võetud 29.07.2024, jõustus 01.01.2025)",
+    "allikas_url": "https://www.err.ee/1609409815/riigikogu-vottis-uuesti-vastu-automaksu-seaduse"
+   }
+  },
+  {
+   "aasta": 2025,
+   "tulumaksumaar_protsent": {
+    "vaartus": 22,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "maksuvaba_tulu": {
+    "vaartus": {
+     "tyyp": "tulust sõltuv",
+     "maksimum_kuus": 654,
+     "maksimum_aastas": 7848,
+     "vahenemise_algus_kuus": 1200,
+     "vahenemise_algus_aastas": 14400,
+     "null_alates_kuus": 2100,
+     "null_alates_aastas": 25200,
+     "valem_aastas": "7848 − 7848 ÷ 10800 × (aastatulu − 14400)"
+    },
+    "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-arvestamine"
+   },
+   "pensioniea_maksuvaba_tulu": {
+    "vaartus": {
+     "kuus": 776,
+     "aastas": 9312
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+   },
+   "tootuskindlustusmakse_tootaja_protsent": {
+    "vaartus": 1.6,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "tootuskindlustusmakse_tooandja_protsent": {
+    "vaartus": 0.8,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "sotsiaalmaks_protsent": {
+    "vaartus": 33,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "kogumispension_II_sammas_protsent": {
+    "vaartus": {
+     "vaikimisi": 2,
+     "valikud": [
+      2,
+      4,
+      6
+     ]
+    },
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "julgeolekumaks_fyysilise_isiku_tulult": {
+    "vaartus": {
+     "maar_protsent": 0,
+     "joustus": false
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/102012025002/blob-html",
+    "markus": "Seadus võeti vastu 11.12.2024, tulu maksustamine pidi algama 2026."
+   },
+   "lapsetoetus_kuus": {
+    "vaartus": {
+     "esimene_laps": 80,
+     "teine_laps": 80,
+     "kolmas_ja_jargmine": 100
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "lasterikka_pere_toetus_kuus": {
+    "vaartus": {
+     "3_kuni_6_last": 450,
+     "7_ja_enam": 650
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "yksikvanema_lapse_toetus_kuus": {
+    "vaartus": 80,
+    "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf",
+    "markus": "Otse summat 2025 kohta ei loetud; muutus 100 €-ni alles 01.09.2026."
+   },
+   "taiendav_maksuvaba_tulu_laste_eest_aastas": {
+    "vaartus": {
+     "teine_laps": 0,
+     "kolmas_ja_iga_jargmine": 0
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+   },
+   "keskmine_vanaduspension_kuus": {
+    "vaartus": {
+     "kuni_31_03": 774,
+     "alates_01_04": 817,
+     "liik": "tegelik"
+    },
+    "allikas_url": "https://www.err.ee/1609638307/keskmine-vanaduspension-touseb-817-euroni"
+   },
+   "kaibemaksu_standardmaar": {
+    "vaartus": [
+     {
+      "alates": "2025-01-01",
+      "kuni": "2025-06-30",
+      "maar_protsent": 22
+     },
+     {
+      "alates": "2025-07-01",
+      "kuni": null,
+      "maar_protsent": 24
+     }
+    ],
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026129/blob-html"
+   },
+   "mootorsoidukimaks": {
+    "vaartus": "Aastamaks M1: 50 € baasosa + CO2 osa (WLTP 118–150 g/km 3 €/g; 151–200 g/km 3,5 €/g; 201+ g/km 4 €/g) + massiosa 0,40 €/kg üle 2000 kg (ülempiir 400 €; pistikhübriid alates 2200 kg); täiselektriline 50 € + 0,40 €/kg üle 2400 kg (ülempiir 440 €); N1: 50 € + CO2 osa alates 205 g/km (elektriline 30 €); vanusekoefitsient baasosa ületavale osale: 5 a 0,92 … 15 a 0,10, alates 20 a 0; mootorrattad 30–90 €. Registreerimistasu: 150 € baasosa + 5 €/g CO2 + massiosa + vanusekoefitsient. Lastega pere soodustus kuni 100 € lapse kohta aastas (tagasiulatuvalt 01.01.2025). Tasumine 15.06 ja 15.12.",
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/114112025028/blob-html"
+   }
+  },
+  {
+   "aasta": 2026,
+   "tulumaksumaar_protsent": {
+    "vaartus": 22,
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html",
+    "markus": "Kavandatud 24% (RT I, 08.07.2025, 1) tühistati enne jõustumist (RT I, 18.12.2025, 3)."
+   },
+   "maksuvaba_tulu": {
+    "vaartus": {
+     "tyyp": "ühetaoline",
+     "kuus": 700,
+     "aastas": 8400
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+   },
+   "pensioniea_maksuvaba_tulu": {
+    "vaartus": {
+     "kuus": 776,
+     "aastas": 9312
+    },
+    "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-vanaduspensionieas"
+   },
+   "tootuskindlustusmakse_tootaja_protsent": {
+    "vaartus": 1.6,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "tootuskindlustusmakse_tooandja_protsent": {
+    "vaartus": 0.8,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "sotsiaalmaks_protsent": {
+    "vaartus": 33,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "kogumispension_II_sammas_protsent": {
+    "vaartus": {
+     "vaikimisi": 2,
+     "valikud": [
+      2,
+      4,
+      6
+     ]
+    },
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "julgeolekumaks_fyysilise_isiku_tulult": {
+    "vaartus": {
+     "maar_protsent": 0,
+     "joustus": false,
+     "kavandatud_maar_protsent": 2
+    },
+    "allikas_url": "https://emta.ee/uudised/maksumuudatused-2026",
+    "markus": "2% maks tulult pidi kehtima 2026–2028; seadus tunnistati kehtetuks 18.06.2025 (RT I, 08.07.2025, 1) enne rakendumist."
+   },
+   "lapsetoetus_kuus": {
+    "vaartus": {
+     "esimene_laps": 80,
+     "teine_laps": 80,
+     "kolmas_ja_jargmine": 100
+    },
+    "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+   },
+   "lasterikka_pere_toetus_kuus": {
+    "vaartus": {
+     "3_kuni_6_last": 450,
+     "7_ja_enam": 650
+    },
+    "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+   },
+   "yksikvanema_lapse_toetus_kuus": {
+    "vaartus": {
+     "kuni_31_08": 80,
+     "alates_01_09": 100
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "taiendav_maksuvaba_tulu_laste_eest_aastas": {
+    "vaartus": {
+     "teine_laps": 0,
+     "kolmas_ja_iga_jargmine": 0
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+   },
+   "keskmine_vanaduspension_kuus": {
+    "vaartus": {
+     "kuni_31_03": 817,
+     "alates_01_04": 860,
+     "liik": "tegelik"
+    },
+    "allikas_url": "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole"
+   },
+   "kaibemaksu_standardmaar": {
+    "vaartus": [
+     {
+      "alates": "2025-07-01",
+      "kuni": null,
+      "maar_protsent": 24
+     }
+    ],
+    "allikas_url": "https://emta.ee/uudised/maksumuudatused-2026"
+   },
+   "mootorsoidukimaks": {
+    "vaartus": "Aastamaks M1: 50 € baasosa + CO2 osa (WLTP 118–150 g/km 3 €/g; 151–200 g/km 3,5 €/g; 201+ g/km 4 €/g) + massiosa 0,40 €/kg üle 2000 kg (ülempiir 400 €; pistikhübriid alates 2200 kg); täiselektriline 50 € + 0,40 €/kg üle 2400 kg (ülempiir 440 €); N1: 50 € + CO2 osa alates 205 g/km (elektriline 30 €); vanusekoefitsient baasosa ületavale osale: 5 a 0,92 … 15 a 0,10, alates 20 a 0; mootorrattad 30–90 €. Registreerimistasu: 150 € baasosa + 5 €/g CO2 + massiosa + vanusekoefitsient. Alates 01.01.2026 üle seitsme istekohaga M1 sõidukid N1 määraga; lastega pere soodustus kuni 100 € lapse kohta.",
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/114112025028/blob-html"
+   }
+  },
+  {
+   "aasta": 2027,
+   "staatus": "seaduse järgi seisuga 12.12.2026; 2027. a riigieelarve menetlus ja võimalikud muudatused kontrollimata",
+   "tulumaksumaar_protsent": {
+    "vaartus": 22,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "maksuvaba_tulu": {
+    "vaartus": {
+     "tyyp": "ühetaoline",
+     "kuus": 700,
+     "aastas": 8400
+    },
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "pensioniea_maksuvaba_tulu": {
+    "vaartus": {
+     "kuus": 776,
+     "aastas": 9312
+    },
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "tootuskindlustusmakse_tootaja_protsent": {
+    "vaartus": 1.6,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "tootuskindlustusmakse_tooandja_protsent": {
+    "vaartus": 0.8,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "sotsiaalmaks_protsent": {
+    "vaartus": 33,
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "kogumispension_II_sammas_protsent": {
+    "vaartus": {
+     "vaikimisi": 2,
+     "valikud": [
+      2,
+      4,
+      6
+     ]
+    },
+    "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+   },
+   "julgeolekumaks_fyysilise_isiku_tulult": {
+    "vaartus": {
+     "maar_protsent": 0,
+     "joustus": false
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/108072025001/blob-html"
+   },
+   "lapsetoetus_kuus": {
+    "vaartus": {
+     "esimene_laps": 80,
+     "teine_laps": 80,
+     "kolmas_ja_jargmine": 100
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "markus": "Kehtiva seaduse summa; 2027 muudatust ei leitud."
+   },
+   "lasterikka_pere_toetus_kuus": {
+    "vaartus": {
+     "3_kuni_6_last": 450,
+     "7_ja_enam": 650
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "markus": "Kehtiva seaduse summa; 2027 muudatust ei leitud."
+   },
+   "yksikvanema_lapse_toetus_kuus": {
+    "vaartus": 100,
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+   },
+   "taiendav_maksuvaba_tulu_laste_eest_aastas": {
+    "vaartus": {
+     "teine_laps": 0,
+     "kolmas_ja_iga_jargmine": 0
+    },
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+   },
+   "keskmine_vanaduspension_kuus": {
+    "vaartus": {
+     "alates_01_04": 904,
+     "liik": "prognoos"
+    },
+    "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga",
+    "markus": "Riigieelarve eelnõu hinnang (tõus 5,1%); mitte tegelik väärtus."
+   },
+   "kaibemaksu_standardmaar": {
+    "vaartus": [
+     {
+      "alates": "2025-07-01",
+      "kuni": null,
+      "maar_protsent": 24
+     }
+    ],
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026129/blob-html"
+   },
+   "mootorsoidukimaks": {
+    "vaartus": "Aastamaks M1: 50 € baasosa + CO2 osa (WLTP 118–150 g/km 3 €/g; 151–200 g/km 3,5 €/g; 201+ g/km 4 €/g) + massiosa 0,40 €/kg üle 2000 kg (ülempiir 400 €; pistikhübriid alates 2200 kg); täiselektriline 50 € + 0,40 €/kg üle 2400 kg (ülempiir 440 €); N1: 50 € + CO2 osa alates 205 g/km (elektriline 30 €); vanusekoefitsient baasosa ületavale osale: 5 a 0,92 … 15 a 0,10, alates 20 a 0; mootorrattad 30–90 €. Registreerimistasu: 150 € baasosa + 5 €/g CO2 + massiosa + vanusekoefitsient. Alates 01.01.2027 on maksuobjektiks ka peatatud registrikandega sõidukid (MSMS § 3 p 2).",
+    "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/114112025028/blob-html"
+   }
+  }
+ ],
+ "enne_joustumist_tyhistatud_voi_muudetud_kavad": [
+  {
+   "muudatus": "Julgeolekumaks 2% füüsilise isiku tulult (2026–2028)",
+   "vastu_voetud": "2024-12-11 (RT I, 02.01.2025, 2)",
+   "kavandatud_joustumine": "2026-01-01",
+   "tyhistatud": "2025-06-18 (RT I, 08.07.2025, 1)",
+   "joustus": false,
+   "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/108072025001/blob-html"
+  },
+  {
+   "muudatus": "Julgeolekumaks 2% äriühingute kasumilt (2026–2028)",
+   "vastu_voetud": "2024-12-11 (RT I, 02.01.2025, 2)",
+   "kavandatud_joustumine": "2026-01-01",
+   "tyhistatud": "2025-06-18 (RT I, 08.07.2025, 1)",
+   "joustus": false,
+   "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/108072025001/blob-html"
+  },
+  {
+   "muudatus": "Tulumaksumäär 24% (ja 24/76 jaotatud kasumilt)",
+   "vastu_voetud": "2025-06-18 (RT I, 08.07.2025, 1)",
+   "kavandatud_joustumine": "2026-01-01",
+   "tyhistatud": "2025-12-03 (RT I, 18.12.2025, 3)",
+   "joustus": false,
+   "allikas_url": "https://www.riigiteataja.ee/api/v1/akt/118122025003/blob-html"
+  },
+  {
+   "muudatus": "Käibemaksu 24% määra ajutisus (tagasi 22% 01.01.2029)",
+   "vastu_voetud": "2024-12-11 (RT I, 02.01.2025, 2)",
+   "kavandatud_joustumine": "2029-01-01",
+   "tyhistatud": "2025-06-18 julgeolekumaksu seaduse kehtetuks tunnistamisega; 24% jäi tähtajatuks",
+   "joustus": false,
+   "allikas_url": "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks"
+  },
+  {
+   "muudatus": "Ühetaoline maksuvaba tulu 700 € alates 2025",
+   "vastu_voetud": "2023-06-20 (RT I, 30.06.2023, 107)",
+   "kavandatud_joustumine": "2025-01-01",
+   "tyhistatud": "ei tühistatud, lükati edasi 2026-01-01 (RT I, 20.12.2024, 2)",
+   "joustus": true,
+   "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+  },
+  {
+   "muudatus": "Lasterikka pere toetuse indekseerimine pensioniindeksiga",
+   "vastu_voetud": "2022-12 (RT I, 11.01.2023, 2)",
+   "kavandatud_joustumine": "2024-05-01",
+   "tyhistatud": "2023-06-14 (RT I, 06.07.2023, 3)",
+   "joustus": false,
+   "allikas_url": "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse"
+  },
+  {
+   "muudatus": "Kütuse-, gaasi- ja elektriaktsiisi tõus 01.05.2026 (bensiin 621, diisel 459 €/1000 l, elekter 3,07 €/MWh)",
+   "vastu_voetud": "varasemate ATKEAS muudatustega (sh RT I, 02.01.2025, 1)",
+   "kavandatud_joustumine": "2026-05-01",
+   "tyhistatud": "2026-04 (Riigikogu; RT-viide kontrollimata)",
+   "joustus": false,
+   "allikas_url": "https://kpmg.com/ee/et/insights/2026/04/infokuller.html"
+  }
+ ],
+ "markused": "2023. a töötuskindlustusmakse ja sotsiaalmaksu määr on võetud EMTA lehtedelt, mis kinnitavad määra otse aastate 2024–2027 kohta. Keskmine vanaduspension on indekseerimisteadete (44-aastase staaži) väärtus, mitte Statistikaameti aastakeskmine. 2027. a väärtused kajastavad 12.12.2026 kehtivat õigust; veebiotsingu limiidi tõttu ei saanud kontrollida, kas detsembris 2026 võeti vastu täiendavaid muudatusi."
+}

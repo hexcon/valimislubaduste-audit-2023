@@ -1,0 +1,684 @@
+{
+ "cluster": "V_REF_E200",
+ "patches": [
+  {
+   "id": "REF-015",
+   "jarjepidevus": "KOOSKÕLAS",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Riigikogu võttis 20.05.2026 vastu planeerimisseaduse muudatused (51:7:1): kohaliku omavalitsuse eriplaneering kaotatakse ja nt tuulepargid planeeritakse detailplaneeringuga (ERR-i andmetel keskmiselt ~2,2 aastat eriplaneeringu ~4 aasta asemel); menetlustähtaegade järelevalve Maa- ja Ruumiametile; jõustumine 2026. a II poolel. Asukohavalikust ehitusloani kuluva aja statistikat ei leitud. Riigikogu lõpphääletused (API): 308 SE lõpphääletus 28.05.2024: 55 poolt, 18 vastu, 28 erapooletut; Reformierakonna fraktsioon 31 poolt, 4 puudus, 2 ei hääletanud (seisukoht: poolt); 359 SE lõpphääletus 25.09.2024: 53 poolt, 22 vastu, 26 erapooletut; Reformierakonna fraktsioon 32 poolt, 3 puudus, 2 ei hääletanud (seisukoht: poolt); 541 SE lõpphääletus 18.06.2025: 46 poolt, 12 vastu, 43 erapooletut; Reformierakonna fraktsioon 31 poolt, 3 ei hääletanud, 3 puudus (seisukoht: poolt); 906 SE lõpphääletus 25.11.2026: 58 poolt, 8 vastu, 34 erapooletut; Reformierakonna fraktsioon 34 poolt, 2 puudus (seisukoht: poolt). Kiirendamise seadused: 308 SE (meretuulepargi ühendluba, Kliimaministeerium), 359 SE (ülekaaluka avaliku huviga taastuvenergia projektide kiirendatud menetlus, Kliimaministeerium), 541 SE (riigi eriplaneeringu muudatused), 906 SE (strateegiliste investeeringute ekspressrada, välja kuulutatud 7.12.2026). Reformierakonna fraktsioon hääletas kõigi poolt.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse",
+    "https://www.err.ee/1608799270/riik-plaanib-lihtsustada-taastuvenergia-planeeringute-menetlust",
+    "https://api.riigikogu.ee/api/volumes/drafts/dfe31e5d-f2b7-40a9-b5ad-0cf9aea5d078",
+    "https://api.riigikogu.ee/api/volumes/drafts/b67f3e5e-0f29-46b9-84a0-5e7b4e0cbd1d",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f8d5e3f-bf9a-4615-86a1-b86f1779aba0",
+    "https://api.riigikogu.ee/api/votings/f993a690-f0f9-4e24-9fc3-3faa6cbd0803",
+    "https://api.riigikogu.ee/api/votings/edecf1a3-84cd-44bb-90c0-93f2c5d082e5",
+    "https://api.riigikogu.ee/api/votings/a5e69a83-657e-49f5-9be9-1303573ea810",
+    "https://api.riigikogu.ee/api/votings/62e6f71a-262b-47ff-8753-f129104566b7"
+   ],
+   "pohjendus": "Seadusemuudatused on vastu võetud ja jõustumas, kuid kahe aasta piiri tegelik saavutamine (asukohavalikust ehitusloani) ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud taastuvenergia ja suurprojektide menetluse kiirendamise seaduste hääletused; hinnang muutmata, usaldusväärsus tõstetud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-016",
+   "staatus": "TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "usaldusvaarsus": "kõrge",
+   "toendusmaterjal": "2023. a juunis teatas Kliimaministeerium lubade andmise lihtsustamisest; ühendloa jõustumist ei õnnestunud kontrollida. Riigikogu lõpphääletused (API): 308 SE lõpphääletus 28.05.2024: 55 poolt, 18 vastu, 28 erapooletut; Reformierakonna fraktsioon 31 poolt, 4 puudus, 2 ei hääletanud (seisukoht: poolt). Ehitusseadustiku jt seaduste muutmise seadus (308 SE, algatas Vabariigi Valitsus, ettevalmistaja Kliimaministeerium – minister Reformierakonnast) lõi uue loa liigina meretuulepargi hoonestusloa, mis koondab senise hoonestusloa, veeloa ja ehitusloa üheks; luba antakse 90 päeva jooksul. Seadus avaldati Riigi Teatajas 11.06.2024 ja jõustus põhiosas üldises korras (osa sätteid 1.08.2024).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029855/riigikogu-vottis-vastu-planeerimisseaduse",
+    "https://www.err.ee/1608998518/kliimaministeerium-lihtsustab-meretuuleparkidele-lubade-valjastamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/dfe31e5d-f2b7-40a9-b5ad-0cf9aea5d078",
+    "https://api.riigikogu.ee/api/files/404a9831-d7e9-47e8-8019-ce662048a663/download",
+    "https://api.riigikogu.ee/api/votings/f993a690-f0f9-4e24-9fc3-3faa6cbd0803"
+   ],
+   "pohjendus": "Meretuuleparkidele kehtestati 2024. a seadusega üks koondluba (meretuulepargi hoonestusluba), mis asendab kolme eraldi loamenetlust; eelnõu valmistas ette Reformierakonna ministri juhitud Kliimaministeerium ja fraktsioon hääletas poolt. [Hääletusandmed 12.12.2026: KONTROLLIMATU → TÄIDETUD; järjepidevus KOOSKÕLAS, roll PEAMINE ALGATAJA (308 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-022",
+   "toendusmaterjal": "Riigikogu võttis 12.06.2024 vastu otsuse 'Tuumaenergia Eestis kasutuselevõtu toetamine' (41 poolt, 25 vastu, 2 erapooletut); eelnõu esitas 55 Riigikogu liiget. Riigikogu lõpphääletused (API): 431 OE lõpphääletus 12.06.2024: 41 poolt, 25 vastu, 33 erapooletut; Reformierakonna fraktsioon 28 poolt, 8 ei hääletanud, 1 puudus (seisukoht: poolt). Reformierakonna fraktsioon hääletas Riigikogu otsuse poolt (28 poolt, 8 ei hääletanud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609369496/riigikogu-otsustas-et-toetab-tuumaenergia-eestis-kasutuselevotmist",
+    "https://api.riigikogu.ee/api/votings/309fb771-5283-4943-a0da-08956412f7ae"
+   ],
+   "pohjendus": "Põhimõtteline otsus on tehtud. [Hääletusandmed 12.12.2026: lisatud otsuse 431 OE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-027",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Maksu- ja Tolliameti teatel ei kehti maksuküür alates 1.01.2026. 2023. a seadusega oli jõustumine kavandatud 2025. aastaks; 2024. a sügisel lükati see aasta võrra edasi. Riigikogu lõpphääletused (API): 148 SE lõpphääletus 20.06.2023: 58 poolt, 33 vastu, 10 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega; 509 SE lõpphääletus 04.12.2024: 55 poolt, 12 vastu, 34 erapooletut; Reformierakonna fraktsioon 28 poolt, 7 puudus, 2 ei hääletanud (seisukoht: poolt). 148 SE kaotas kahaneva maksuvaba tulu ja kehtestas ühtse 8400 eurot aastas (700 eurot kuus) jõustumisega 2025; 509 SE (2024) lükkas osa neist muudatustest jõustuma 1.01.2026. Reformierakond hääletas mõlema poolt.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://api.riigikogu.ee/api/volumes/drafts/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/files/2b7a6958-50ec-41ff-9db7-a858899dcaf3/download",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Tulemus on saavutatud, aasta võrra hiljem kui koalitsioon algselt seadustas. [Hääletusandmed 12.12.2026: lisatud maksuküüru kaotamise (148 SE) ja edasilükkamise (509 SE) hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-028",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Alates 1.01.2026 on maksuvaba tulu sissetulekust sõltumata 700 eurot kuus (8400 eurot aastas). Riigikogu lõpphääletused (API): 148 SE lõpphääletus 20.06.2023: 58 poolt, 33 vastu, 10 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega; 509 SE lõpphääletus 04.12.2024: 55 poolt, 12 vastu, 34 erapooletut; Reformierakonna fraktsioon 28 poolt, 7 puudus, 2 ei hääletanud (seisukoht: poolt). 148 SE kaotas kahaneva maksuvaba tulu ja kehtestas ühtse 8400 eurot aastas (700 eurot kuus) jõustumisega 2025; 509 SE (2024) lükkas osa neist muudatustest jõustuma 1.01.2026. Reformierakond hääletas mõlema poolt.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/volumes/drafts/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/files/2b7a6958-50ec-41ff-9db7-a858899dcaf3/download",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Sihtväärtus on saavutatud. [Hääletusandmed 12.12.2026: lisatud maksuküüru kaotamise (148 SE) ja edasilükkamise (509 SE) hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-K02",
+   "jarjepidevus": "KOOSKÕLAS",
+   "toendusmaterjal": "Maksuküür kadus ja ühtne 700-eurone maksuvaba tulu kehtib alates 1.01.2026 (algselt seadustatud 2025. aastaks, lükati aasta võrra edasi). Riigikogu lõpphääletused (API): 148 SE lõpphääletus 20.06.2023: 58 poolt, 33 vastu, 10 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega; 509 SE lõpphääletus 04.12.2024: 55 poolt, 12 vastu, 34 erapooletut; Reformierakonna fraktsioon 28 poolt, 7 puudus, 2 ei hääletanud (seisukoht: poolt). 148 SE kaotas kahaneva maksuvaba tulu ja kehtestas ühtse 8400 eurot aastas (700 eurot kuus) jõustumisega 2025; 509 SE (2024) lükkas osa neist muudatustest jõustuma 1.01.2026. Reformierakond hääletas mõlema poolt.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608790261/reformierakond-laheb-valimistele-ettepanekuga-kaotada-maksukuur",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://api.riigikogu.ee/api/volumes/drafts/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/files/2b7a6958-50ec-41ff-9db7-a858899dcaf3/download",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Lubatud muudatus jõustus perioodi sees. [Hääletusandmed 12.12.2026: lisatud maksuküüru kaotamise (148 SE) ja edasilükkamise (509 SE) hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-029",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
+   "jarjepidevus": "VASTUOLUS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "2026. a maksumuudatuste ülevaates ühisdeklaratsiooni ei ole ning vastavat eelnõu ei leitud. Riigikogu lõpphääletused (API): 148 SE lõpphääletus 20.06.2023: 58 poolt, 33 vastu, 10 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. Rahandusministeeriumi (minister Reformierakonnast) koostatud tulumaksuseaduse muudatus 148 SE tunnistas kehtetuks tulumaksuseaduse § 23 lõiked 2–5 (maksuvaba tulu erisused). Isamaa fraktsioon esitas selle peale Riigikogu otsuse eelnõu 38 OE „loobuda plaanist kaotada täiendav maksuvaba tulu abikaasa eest“ (hääletus 28.09.2023; Reformierakonna fraktsioon ei osalenud, eelnõu ei saanud koosseisu häälteenamust). ERR-i (19.02.2024) järgi kuulus abikaasaga seotud tulumaksutagastus lõppevate tulumaksusoodustuste hulka. Eelnõu põhjenduses viidati koalitsioonileppele. Ühisdeklaratsiooni taastavat eelnõu ei ole lõpphääletustel.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://api.riigikogu.ee/api/files/12b7a95d-be26-497a-9620-876b36807fb0/download",
+    "https://www.err.ee/1609258089/tanavu-loppevad-mitmed-olulised-tulumaksusoodustused",
+    "https://api.riigikogu.ee/api/votings/b11b0fd0-0c10-4512-b865-a1cdf718dbcc",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e"
+   ],
+   "pohjendus": "Ühist tuludeklaratsiooni ei taastatud. Vastupidi: Reformierakonna rahandusministri koostatud ja fraktsiooni toetatud 148 SE kaotas abikaasaga seotud täiendava maksuvaba tulu, mis oli lähim kehtinud abikaasade ühise maksustamise element. See on lubatud suunaga otseses vastuolus; muudatus tulenes koalitsioonileppe maksusoodustuste kaotamise kokkuleppest. [Hääletusandmed 12.12.2026: TÄHTAEG POLE SAABUNUD → VASTUPIDISELT TEGUTSETUD; TÕENDAMATA → VASTUOLUS; roll PEAMINE ALGATAJA (148 SE kaotas abikaasaga seotud maksusoodustuse)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-035",
+   "toendusmaterjal": "Riigikogu võttis 2024. a vastu e-hääletamise regulatsiooni muutva seaduse. 2025. a kohalikel valimistel nutiseadmega hääletada ei saanud. Vabariigi Valimiskomisjon otsustas 29.10.2026 lubada mobiilihääletuse 2027. a Riigikogu valimistel, kuid Riigikohus tühistas selle otsuse (uudis 27.11.2026). Riigikogu lõpphääletused (API): 344 SE lõpphääletus 07.05.2024: 57 poolt, 27 vastu, 17 erapooletut; Reformierakonna fraktsioon 32 poolt, 5 puudus (seisukoht: poolt). 344 SE (algatas valitsus, ettevalmistaja Rahandusministeerium) muutis e-hääletamise regulatsiooni ja lõi aluse Smart-ID kasutamiseks; nutiseadmes hääletamise rakendamine jäi valimiskomisjoni otsustada.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609334940/riigikogu-kiitis-heaks-e-haaletamise-regulatsiooni-muutva-seaduse",
+    "https://www.err.ee/1609720656/sugisestel-valimistel-nutitelefoniga-haaletada-ei-saa",
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://api.riigikogu.ee/api/volumes/drafts/aeb27fa7-e2b3-47a7-b096-54da0ea85730",
+    "https://api.riigikogu.ee/api/votings/7273a220-02f6-4252-a619-4b18fd0f9887"
+   ],
+   "pohjendus": "Õiguslik alus loodi, kuid ühelgi perioodi valimisel ega 2027. a märtsi valimistel nutiseadmest hääletada ei saa. [Hääletusandmed 12.12.2026: lisatud 344 SE hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-040",
+   "toendusmaterjal": "2025. a kevadel algatas valitsus bürokraatia vähendamise: 12.04.2025 kiitis valitsus heaks 26 nõude ja regulatsiooni kaotamise; justiits- ja digiministeerium (minister Liisa Pakosta, Eesti 200) valmistas ette reegli „üks sisse, üks välja“, mida rakendati mais–detsembris 2025 34 eelnõu puhul. Majanduskasvu nõukoda kogus 3.12.2026 seisuga 746 ettepanekut, millest 420 saadeti valitsusele ja 255 on ellu viidud (31 Riigikogu menetluses); hinnanguline aastane mõju ligi pool miljardit eurot. Ministeeriumid vaatasid üle 4009 määrust, millest 752 leiti olevat kehtetuks tunnistatavad või lihtsustatavad (juunis 2026 nimetati 304 aegunud või ebavajalikku). Majandusminister Erkki Keldo (Reformierakond) märkis 2025. a märtsis, et valitsuses ei jälgitud seni loodavate ja kaotatavate regulatsioonide arvu. Riigikogu lõpphääletused (API): 761 SE lõpphääletus 25.02.2026: 49 poolt, 8 vastu, 43 erapooletut; Reformierakonna fraktsioon 32 poolt, 5 puudus (seisukoht: poolt); 853 SE lõpphääletus 17.11.2026: 63 poolt, 2 vastu, 36 erapooletut; Reformierakonna fraktsioon 29 poolt, 7 puudus (seisukoht: poolt). 761 SE (atmosfääriõhu kaitse seaduse jt muutmine, bürokraatia vähendamine) ja 853 SE (alkoholiseaduse jt muutmine, bürokraatia vähendamine; 8 seadust) vähendasid aruandlus- ja loakohustusi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609694643/valitsus-arutab-metsandust-puudutavaid-burokraatia-vahendamise-ideid",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://www.err.ee/1609625669/regulatsioone-vahendav-eelnou-sai-valmis",
+    "https://api.riigikogu.ee/api/votings/ffebe8e0-b3c4-4f70-8946-ec3c30e62076",
+    "https://api.riigikogu.ee/api/votings/1d93a83c-d38d-4fb9-a2d7-89a25ebeaf9d"
+   ],
+   "pohjendus": "Bürokraatia vähendamise projekt jätkub ja konkreetseid nõudeid on kaotatud, kuid ettevõtete halduskoormuse kogumuutust ei ole mõõdetud ning 2024. a lisandus piiranguid rohkem kui kaotati. Tegevust juhib Reformierakonna peaministriga valitsus. [Hääletusandmed 12.12.2026: lisatud bürokraatia vähendamise eelnõude hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-042",
+   "toendusmaterjal": "Üleminek algas 2024/25 õppeaastal lasteaedades ning 1. ja 4. klassis vastavalt enne valimisi vastu võetud seadusele; ERR-i ülevaated kinnitavad esimese õppeaasta läbimist, kuid ka raskusi (nt keelenõuetele mittevastavad abiõpetajad). Riigikogu lõpphääletused (API): 419 SE lõpphääletus 11.12.2024: 54 poolt, 25 vastu, 21 erapooletut; Reformierakonna fraktsioon 30 poolt, 4 puudus, 3 ei hääletanud (seisukoht: poolt). Alushariduse seadus (419 SE) sätestab, et lasteaias ja lastehoius korraldatakse alusharidus eesti keeles; avaldatud Riigi Teatajas 9.01.2025.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609676975/ak-nadal-tegi-ulevaate-esimesest-aastast-eestikeelsele-oppele-uleminekul",
+    "https://www.err.ee/1610069416/paarisadat-lasteaia-abiopetajat-ahvardab-kehva-keeleoskuse-tottu-tookaotus",
+    "https://api.riigikogu.ee/api/volumes/drafts/2ecdddc7-37dc-465d-b2b8-f948532db20b",
+    "https://api.riigikogu.ee/api/votings/21738576-b9bf-4227-92ef-b4e5213a22b6"
+   ],
+   "pohjendus": "Üleminek käivitus lubatud ajal; kvaliteediprobleemid püsivad. [Hääletusandmed 12.12.2026: lisatud alushariduse seaduse (419 SE) hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-045",
+   "toendusmaterjal": "Riigikogu võttis 17.12.2025 vastu seaduse (49 poolt, 23 vastu, 1 erapooletu), mis loob neli karjääriastet; palgakoefitsiendid 2026–2028: vanemõpetaja 1,1 ja meisterõpetaja 1,3. Jõustus 1.01.2026. Riigikogu lõpphääletused (API): 653 SE lõpphääletus 17.12.2025: 49 poolt, 23 vastu, 28 erapooletut; Reformierakonna fraktsioon 31 poolt, 4 puudus, 2 ei hääletanud (seisukoht: poolt). Karjäärimudeli seadus on 653 SE (Haridus- ja Teadusministeerium).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://www.err.ee/1609893895/karis-kiitis-heaks-opetajate-karjaarimudeli-ja-jaatmete-kogumise-seaduse",
+    "https://api.riigikogu.ee/api/volumes/drafts/c5d74aaa-ed28-47b2-8773-51910f607b67",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca"
+   ],
+   "pohjendus": "Mudel on seadustatud; suurim astmevahe (30%) ületab lubatud 25%, vanemõpetaja aste jääb sellest alla. [Hääletusandmed 12.12.2026: lisatud 653 SE hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-058",
+   "toendusmaterjal": "Riigikogu võttis 14.06.2023 usaldushääletusega seotult vastu seaduse (56 poolt, 37 vastu): 3–6 lapsega pere toetus langes 650 eurolt 450 eurole ja 7+ lapsega pere toetus 850 eurolt 650 eurole alates 1.01.2024. Riigikogu lõpphääletused (API): 17 SE lõpphääletus 14.06.2023: 56 poolt, 37 vastu, 8 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse",
+    "https://www.err.ee/1608951076/sotsiaalminister-alustas-lasterikaste-perede-toetuse-karpimisega",
+    "https://api.riigikogu.ee/api/volumes/drafts/19b5c317-2cd1-47d2-a40b-633f2c3f8c13",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749"
+   ],
+   "pohjendus": "Programmis kirjeldatud muudatus viidi ellu. Märkus: 2022. a detsembris hääletas erakond toetuste tõusu poolt. [Hääletusandmed 12.12.2026: lisatud 17 SE nimeline hääletus ja usaldusküsimuse märge; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-059",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "2026. a arutati üksikvanema toetuse tõstmist 20 euro võrra (Reformierakonna fraktsiooni juhi avaldus); vastuvõtmist ei kontrollitud. Riigikogu lõpphääletused (API): 17 SE lõpphääletus 14.06.2023: 56 poolt, 37 vastu, 8 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. 17 SE (Sotsiaalministeerium, sotsiaalkaitseminister Reformierakonnast) tõstis alates 1.01.2024 riigi makstavat elatisabi 100 eurolt 200 eurole kuus; seletuskirja järgi on eesmärk ühe vanemaga perede vaesuse vähendamine. Eelnõu sisaldas ka lasterikka pere toetuse vähendamist (koondeelnõu).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610040037/pillak-uksikvanema-toetuse-20-eurone-tous-aitab-suurimas-vaesusriskis-olijaid",
+    "https://api.riigikogu.ee/api/volumes/drafts/19b5c317-2cd1-47d2-a40b-633f2c3f8c13",
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749"
+   ],
+   "pohjendus": "Ebamäärane lubadus: „põhimõtete ajakohastamine“ ei ole mõõdetav. Seotud asjaolu: üksikvanema lapse toetus tõusis 1.09.2026 80 eurolt 100 eurole Reformierakonna ja Eesti 200 muudatusettepanekuga (RT I, 11.07.2026, 8). [Hääletusandmed 12.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA (17 SE kahekordistas elatisabi); staatus muutmata (ebamäärane)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-060",
+   "toendusmaterjal": "Riigikogu võttis 20.06.2023 vastu perekonnaseaduse muudatused ja kooseluseaduse rakendusaktid (55 poolt, 34 vastu); jõustus 1.01.2024. Riigikogu lõpphääletused (API): 207 SE lõpphääletus 20.06.2023: 55 poolt, 34 vastu, 12 erapooletut; Reformierakonna fraktsioon 32 poolt, 4 puudus, 1 ei hääletanud (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012283/ajalooline-otsus-eesti-seadustas-samasooliste-abielu",
+    "https://api.riigikogu.ee/api/volumes/drafts/5fcbb8fd-b3d9-47a4-b5c1-ed9959bf0c9c",
+    "https://api.riigikogu.ee/api/votings/a33ce0a5-1e5e-4e4a-b407-98d816013427"
+   ],
+   "pohjendus": "Rakendusaktid on vastu võetud ja jõustunud; lisaks seadustati abieluvõrdsus. [Hääletusandmed 12.12.2026: lisatud 207 SE hääletus ja usaldusküsimuse märge; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-062",
+   "toendusmaterjal": "2023. a aprillis ametisse astunud valitsuses loodi kliimaministri ametikoht (Reformierakond) ja riigihalduse küsimused läksid regionaalministrile; Riigikogu seadustas ministeeriumide ümberkorralduse 2023. a juunis ja loodi Kliimaministeerium. Riigikogu lõpphääletused (API): 216 SE lõpphääletus 20.06.2023: 57 poolt, 23 vastu, 21 erapooletut; Reformierakonna fraktsioon 34 poolt, 3 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. 216 SE korraldas Keskkonnaministeeriumi ümber Kliimaministeeriumiks alates 1.07.2023.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012499/riigikogu-seadustas-valitsuse-soovitud-ministeeriumide-muudatused",
+    "https://www.err.ee/1608953854/peaminister-kinnitas-ministrite-vastutusvaldkonnad",
+    "https://www.err.ee/1608941537/regionaalminister-votab-ule-riigihaldus-ja-pollumajanduskusimused",
+    "https://api.riigikogu.ee/api/volumes/drafts/71725a83-5d9b-4c52-a649-f3bd4f9f8bc7",
+    "https://api.riigikogu.ee/api/votings/b66b9d95-718f-47e9-927c-e936d0ba574b"
+   ],
+   "pohjendus": "Ametikoht ja ministeerium loodi. [Hääletusandmed 12.12.2026: lisatud 216 SE hääletus (Kliimaministeeriumi loomine) ja usaldusküsimuse märge; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-066",
+   "usaldusvaarsus": "kõrge",
+   "toendusmaterjal": "Ameti loomist koordineeriti regionaalministri haldusalas alates 2023. a; riigi 2025–2028 maa ja ruumiloome programm käsitleb ametit 2025. aastast tegutsevana. Riigikogu lõpphääletused (API): 457 SE lõpphääletus 19.11.2024: 59 poolt, 12 vastu, 29 erapooletut; Reformierakonna fraktsioon 33 poolt, 4 puudus (seisukoht: poolt). Vabariigi Valitsuse seaduse jt muutmise seadus 457 SE (Maa-ameti ümberkorraldamine Maa- ja Ruumiametiks; ettevalmistaja Regionaal- ja Põllumajandusministeerium) võeti vastu 19.11.2024 ja avaldati Riigi Teatajas 4.12.2024.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609140059/hartman-koordineerib-ministeeriumis-ruumiameti-loomist",
+    "https://www.fin.ee/sites/default/files/documents/2024-10/Maa%20ja%20ruumiloome%20programm%202025-2028.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/101a535f-dbc6-4af1-b0a1-0a128fff044c",
+    "https://api.riigikogu.ee/api/votings/80739155-6c52-4b1e-a3d7-5d6e09f0f7e3"
+   ],
+   "pohjendus": "Maa- ja Ruumiamet loodi 2024. a vastu võetud seadusega (457 SE); Reformierakond oli valitsuserakond ja fraktsioon hääletas poolt. [Hääletusandmed 12.12.2026: lisatud 457 SE (Maa- ja Ruumiameti loomine) hääletus; usaldusväärsus madal → kõrge]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-067",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "President kuulutas 2025. a detsembris välja jäätmete kogumist muutva seaduse (ERR-i pealkirja põhjal; sisu ei avatud). Riigikogu lõpphääletused (API): 657 SE lõpphääletus 09.12.2025: 53 poolt, 27 vastu, 21 erapooletut; Reformierakonna fraktsioon 34 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt). Jäätmeseaduse jt muutmise seadus 657 SE (Kliimaministeerium; avaldatud RT 7.01.2026) suurendab jäätmete liigiti kogumist, tõhustab taaskasutusorganisatsioonide tegevust ja muudab jäätmeveo konkurentsitingimusi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609893895/karis-kiitis-heaks-opetajate-karjaarimudeli-ja-jaatmete-kogumise-seaduse",
+    "https://api.riigikogu.ee/api/volumes/drafts/8aa1855d-8b2d-4e90-9fbc-d1e6be048aae",
+    "https://api.riigikogu.ee/api/votings/38c63720-89d4-4a3e-8f2b-9e7ca752b251"
+   ],
+   "pohjendus": "Seadus on vastu võetud; rakendumise tulemus ei ole veel hinnatav. [Hääletusandmed 12.12.2026: lisatud 657 SE hääletus; usaldusväärsus madal → keskmine]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-068",
+   "toendusmaterjal": "Valitsus kiitis 2.07.2026 heaks kinnisasja omandamise kitsendamise seaduse muudatused; Riigikogu võttis need vastu 9.12.2026 (71 poolt, 1 vastu). Keeld hõlmab Venemaa ja Valgevene kodanikke, kellel pole pikaajalist elamisluba, ning nende riikide juriidilisi isikuid; jõustub 1.01.2027 pärast presidendi väljakuulutamist. Rentimist ei piirata. Riigikogu lõpphääletused (API): 990 SE lõpphääletus 09.12.2026: 71 poolt, 1 vastu, 29 erapooletut; Reformierakonna fraktsioon 35 poolt, 1 ei hääletanud (seisukoht: poolt). Seadus saadeti presidendile 10.12.2026; väljakuulutamist 12.12.2026 seisuga ei olnud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+    "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734"
+   ],
+   "pohjendus": "Üldine kinnisvara ostukeeld on vastu võetud, kuid pole veel jõus; rentimise piirang ja pikaajalise elamisloaga isikud jäid välja. [Hääletusandmed 12.12.2026: lisatud 990 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-072",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Regionaal- ja põllumajandusministeeriumi 2026. a märtsi materjal käsitleb KOKS-i muudatuste rakendamist, mis viitab muudatuste vastuvõtmisele 2025. a; seaduse teksti ei avatud. Riigikogu lõpphääletused (API): 688 SE lõpphääletus 21.01.2026: 59 poolt, 0 vastu, 41 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 ei hääletanud (seisukoht: poolt). Kohaliku omavalitsuse korralduse seaduse ja sellega seonduvate seaduste muutmise seadus 688 SE (Regionaal- ja Põllumajandusministeerium) võeti vastu 21.01.2026 ja avaldati Riigi Teatajas 10.02.2026; tegu on ulatusliku muudatusega, mitte uue terviktekstiga.",
+   "allikate_urlid": [
+    "https://www.agri.ee/sites/default/files/documents/2026-03/170302026_KOKS_muudatuste_rakendamine_VLS_koost%C3%B6%C3%B6p%C3%A4evad.pdf",
+    "https://www.err.ee/1609863750/maido-ruusmann-omavalitsused-saavad-rohkem-voimalusi-investeerida",
+    "https://api.riigikogu.ee/api/volumes/drafts/3011a1fa-2760-4ae2-90ef-57f68128bff8",
+    "https://api.riigikogu.ee/api/votings/655126a8-e8fe-4dbf-a122-43789ab9475c"
+   ],
+   "pohjendus": "Ulatuslik muudatus näib olevat vastu võetud; tegu on muutmise, mitte täiesti uue seadusega. [Hääletusandmed 12.12.2026: lisatud 688 SE hääletus; usaldusväärsus madal → keskmine, staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-074",
+   "toendusmaterjal": "Riigikogu muutis 26.03.2025 põhiseadust (eelnõu 536 SE, algatas 61 saadikut; 93 poolt, 7 vastu). Alates 2025. a oktoobri valimistest ei saa kolmandate riikide kodanikud hääletada; kodakondsuseta isikud hääletasid viimast korda 2025. Riigikohus pidas piirangut põhiseaduspäraseks. Riigikogu lõpphääletused (API): 536 SE lõpphääletus 26.03.2025: 93 poolt, 7 vastu, 1 erapooletut; Reformierakonna fraktsioon 37 poolt (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609644758/riigikogu-muutis-pohiseadust-vene-ja-valgevene-kodanike-valimisoigus-kaob",
+    "https://www.err.ee/1609825965/riigikohus-valimisoiguse-piiramine-polnud-pohiseadusega-vastuolus",
+    "https://api.riigikogu.ee/api/volumes/drafts/08e7338e-6684-4af8-bf2d-faa95a01c954",
+    "https://api.riigikogu.ee/api/votings/9da6f9ae-74b7-4888-991e-ae0fad4c08c5"
+   ],
+   "pohjendus": "Tulemus on saavutatud põhiseaduse muutmisega. [Hääletusandmed 12.12.2026: lisatud 536 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-076",
+   "toendusmaterjal": "President kuulutas 2026. a mais välja erakonnaseaduse ja krediidiasutuste seaduse muudatused, mis laiendavad ERJK uurimisvolitusi, täpsustavad keelatud annetuse mõistet ja keelavad annetused kolmandate riikide kodanikelt. Riigikogu lõpphääletused (API): 585 SE lõpphääletus 06.05.2026: 50 poolt, 22 vastu, 29 erapooletut; Reformierakonna fraktsioon 31 poolt, 5 puudus, 1 ei hääletanud (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029399/president-kuulutas-valja-erjk-volitusi-laiendava-seaduse",
+    "https://www.err.ee/1610015977/uue-seadusega-kolmandate-riikide-kodanikud-enam-poliitannetusi-teha-ei-saa",
+    "https://api.riigikogu.ee/api/volumes/drafts/bfb79854-be0c-4491-9f3f-ab5efb60b4ac",
+    "https://api.riigikogu.ee/api/votings/a4bb22bb-9db9-4565-9278-2f6a829e01a0"
+   ],
+   "pohjendus": "Seadus on vastu võetud ja välja kuulutatud. [Hääletusandmed 12.12.2026: lisatud 585 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "REF-077",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida. Menetlusaja eesmärki (umbes 100 päeva) seaduse kokkuvõte ega ERR ei nimeta. Riigikogu lõpphääletused (API): 854 SE lõpphääletus 17.06.2026: 56 poolt, 8 vastu, 37 erapooletut; Reformierakonna fraktsioon 37 poolt (seisukoht: poolt); 560 SE lõpphääletus 17.06.2026: 74 poolt, 1 vastu, 26 erapooletut; Reformierakonna fraktsioon 37 poolt (seisukoht: poolt). 560 SE (kriminaalmenetluse optimeerimine) võeti vastu samal päeval.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/62fde454-6c94-4c0b-a555-e6e663ebba09",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41",
+    "https://api.riigikogu.ee/api/votings/03cd44bf-0dfe-4aa5-98f2-a1462b5eed72"
+   ],
+   "pohjendus": "Kohtumenetluse kiirendamise seadus on vastu võetud ja käivitub 2027. a, kuid kohtute koondamisest (maakohtute ühendamine) loobus valitsus 2026. a jaanuaris ning ~100-päevase menetlusaja saavutamist ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud 854 SE ja 560 SE nimelised hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-003",
+   "toendusmaterjal": "Riigikogu võttis 17.12.2025 vastu põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muudatused (49 poolt, 23 vastu, 1 erapooletu): neli karjääriastet palgakoefitsientidega 1,0/1,0/1,1/1,3 aastateks 2026–2028. Jõustus 1.01.2026 (kutsekoolide osa 1.06.2026); valitsus kinnitas 8.01.2026 astmepalgad alates 1.03.2026. Eelnõu numbrit kontrollitud allikas ei esitatud. Riigikogu lõpphääletused (API): 653 SE lõpphääletus 17.12.2025: 49 poolt, 23 vastu, 28 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt). Eelnõu number on 653 SE (Haridus- ja Teadusministeerium, minister Eesti 200-st).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/c5d74aaa-ed28-47b2-8773-51910f607b67",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca"
+   ],
+   "pohjendus": "Seadus on vastu võetud ja jõustunud ning astmepalgad kehtestatud; eelnõu tuli Eesti 200 juhitud ministeeriumist. [Hääletusandmed 12.12.2026: lisatud 653 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-010",
+   "toendusmaterjal": "17.12.2025 vastu võetud seadusega kehtestati koolijuhtidele iga-aastane arenguvestlus ja atesteerimine viiendal tööaastal. Eraldi värbamiskomisjoni loomist allikas ei kinnita. Riigikogu lõpphääletused (API): 653 SE lõpphääletus 17.12.2025: 49 poolt, 23 vastu, 28 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt). Eelnõu number on 653 SE (Haridus- ja Teadusministeerium, minister Eesti 200-st).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609888138/riigikogu-vottis-vastu-opetajate-karjaarimudeli-seaduse",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/c5d74aaa-ed28-47b2-8773-51910f607b67",
+    "https://api.riigikogu.ee/api/votings/8fded026-5f0c-4a97-b820-76eaacbadbca"
+   ],
+   "pohjendus": "Juhtide hindamine on seadustatud, värbamiskomisjoni osa mitte. [Hääletusandmed 12.12.2026: lisatud 653 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-004",
+   "toendusmaterjal": "Riigikogu võttis 2024. a detsembris vastu haridusseaduse muudatused (eelnõu 447 SE; 52 poolt, 21 vastu, 3 erapooletut): koolikohustus asendati õppimiskohustusega kuni 18-aastaseks saamiseni või kutse-/keskhariduse omandamiseni. Jõustus 2025. a septembris ja kohaldub 2026. aastal põhikooli lõpetajatele. Riigikogu lõpphääletused (API): 447 SE lõpphääletus 04.12.2024: 52 poolt, 21 vastu, 25 erapooletut; Eesti 200 fraktsioon 11 poolt, 1 puudus, 1 ei hääletanud (seisukoht: poolt). 447 SE valmistas ette Haridus- ja Teadusministeerium (minister Eesti 200-st).",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-approved-replacement-of-compulsory-school-attendance-with-an-obligation-to-study/",
+    "https://www.err.ee/1609541566/endised-haridusministrid-kritiseerivad-kohustusliku-kooliea-tostmist",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/7e7ace11-900b-40fd-84fc-17d15c3267dd",
+    "https://api.riigikogu.ee/api/votings/6561545b-34cf-43fe-86c6-432ddb5aad66"
+   ],
+   "pohjendus": "Seadus on vastu võetud ja jõustunud; endised haridusministrid on kritiseerinud rahastuse nappust, kuid lubatud otsus on tehtud. [Hääletusandmed 12.12.2026: lisatud 447 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-006",
+   "toendusmaterjal": "Üleminek algas 1.09.2024 lasteaedades ning 1. ja 4. klassis 12.12.2022 vastu võetud seaduse (722 SE) alusel. Esimese õppeaasta lõpuks (juuni 2025) õppis ligi 15 000 esimese klassi õpilast ainult eesti keeles; ministri sõnul kulges üleminek lasteaedades ja 1. klassis suuremate probleemideta, raskem oli 4. klassides. 2024. a detsembris vastu võetud alushariduse seadus (419 SE) sätestab lasteaias eestikeelse õppe. Riigikogu lõpphääletused (API): 419 SE lõpphääletus 11.12.2024: 54 poolt, 25 vastu, 21 erapooletut; Eesti 200 fraktsioon 10 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt). 419 SE valmistas ette Haridus- ja Teadusministeerium (minister Eesti 200-st); avaldatud Riigi Teatajas 9.01.2025.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608817708/riigikogu-kiitis-heaks-eestikeelsele-oppele-ulemineku",
+    "https://www.err.ee/1609717596/eestikeelsele-oppele-uleminekust-taitus-esimene-oppeaasta",
+    "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks",
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/2ecdddc7-37dc-465d-b2b8-f948532db20b",
+    "https://api.riigikogu.ee/api/votings/21738576-b9bf-4227-92ef-b4e5213a22b6"
+   ],
+   "pohjendus": "Üleminek käivitus lubatud ajal; seda kinnitavad nii seadus kui ka ERR-i ülevaated esimesest õppeaastast. [Hääletusandmed 12.12.2026: lisatud 419 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-007",
+   "toendusmaterjal": "Alushariduse seadus (419 SE) võeti Riigikogus vastu 2024. a detsembris (54 poolt, 25 vastu, 1 erapooletu) ja näeb ette eestikeelse õppe riikliku õppekava alusel. Riigikogu lõpphääletused (API): 419 SE lõpphääletus 11.12.2024: 54 poolt, 25 vastu, 21 erapooletut; Eesti 200 fraktsioon 10 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt). 419 SE valmistas ette Haridus- ja Teadusministeerium (minister Eesti 200-st); avaldatud Riigi Teatajas 9.01.2025.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/2ecdddc7-37dc-465d-b2b8-f948532db20b",
+    "https://api.riigikogu.ee/api/votings/21738576-b9bf-4227-92ef-b4e5213a22b6"
+   ],
+   "pohjendus": "Õiguslik alus on olemas; täieliku ülemineku saavutamist 2027. aastaks ei saa veel hinnata. [Hääletusandmed 12.12.2026: lisatud 419 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-008",
+   "toendusmaterjal": "2024. a detsembris vastu võetud alushariduse seadus (419 SE) toob lastehoiu haridussüsteemi ja annab vanematele õiguse lastehoiu kulult tulumaksu tagasi taotleda. Riigikogu lõpphääletused (API): 419 SE lõpphääletus 11.12.2024: 54 poolt, 25 vastu, 21 erapooletut; Eesti 200 fraktsioon 10 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt). 419 SE valmistas ette Haridus- ja Teadusministeerium (minister Eesti 200-st); avaldatud Riigi Teatajas 9.01.2025.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/2ecdddc7-37dc-465d-b2b8-f948532db20b",
+    "https://api.riigikogu.ee/api/votings/21738576-b9bf-4227-92ef-b4e5213a22b6"
+   ],
+   "pohjendus": "Riigikogu istungiülevaade kinnitab tulumaksutagastuse õiguse; jõustumise täpset kuupäeva allikas ei anna. [Hääletusandmed 12.12.2026: lisatud 419 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-009",
+   "toendusmaterjal": "Alushariduse seadus (419 SE, vastu võetud 2024. a detsembris) kohustab omavalitsust tagama vanema soovil koha (1,5–3-aastasele lastehoius, 3–7-aastasele lasteaias) kahe kuu jooksul ning pakkuma lähedal asuvat kohta, kui eelistatu on täis; õpe on eestikeelne. Riigikogu lõpphääletused (API): 419 SE lõpphääletus 11.12.2024: 54 poolt, 25 vastu, 21 erapooletut; Eesti 200 fraktsioon 10 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt). 419 SE valmistas ette Haridus- ja Teadusministeerium (minister Eesti 200-st); avaldatud Riigi Teatajas 9.01.2025.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/2ecdddc7-37dc-465d-b2b8-f948532db20b",
+    "https://api.riigikogu.ee/api/votings/21738576-b9bf-4227-92ef-b4e5213a22b6"
+   ],
+   "pohjendus": "Kohustus on seaduses, kuid kohtade tegelikku kättesaadavust auditis ei mõõdetud. [Hääletusandmed 12.12.2026: lisatud 419 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-031",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Päästeameti plaani järgi (ERR 29.04.2024) rajatakse esimeses etapis 125 sireeni 22 asulasse (riik eraldas 2022. a 4,5 mln eurot); 10.12.2025 testil käivitusid kõik 22 asukoha sireenid ning Päästeamet nimetas süsteemi sisuliselt toimivaks. Võrgu tihendamise vajadust hinnati mõõtmistega kuues linnas; kogu riigi või kõigi linnade katmist allikad ei kinnita. Kriisivaru loomist ei kontrollitud. 662 SE algatati 2.06.2025, kui siseminister oli Igor Taro (Eesti 200); eelnõu kohta arvamuse andis Siseministeerium.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609327290/ohusireenide-paigaldus-on-hoo-sisse-saanud",
+    "https://www.err.ee/1609881787/paasteamet-meil-on-nuud-sisuliselt-toimiv-ohuteavitussusteem",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Varjendinõue kehtib (1.07.2026) ja sireenivõrk toimib 22 asulas; kriisivaru osa ei ole tõendatud. Eesti 200 kuulus valitsusse ja tema kohalolnud saadikud (9) hääletasid seaduse poolt. [Hääletusandmed 12.12.2026: roll TOETAJA → PEAMINE ALGATAJA (662 SE valmistas ette Eesti 200 ministri juhitud Siseministeerium)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-033",
+   "staatus": "ELLUVIIMISEL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "662 SE (vastu võetud 24.09.2025) kohustab avaliku sektori asutusi ja elutähtsa teenuse osutajaid tagama töötajate elanikkonnakaitse koolituse. Riigikogu lõpphääletused (API): 662 SE lõpphääletus 24.09.2025: 66 poolt, 0 vastu, 35 erapooletut; Eesti 200 fraktsioon 9 poolt, 3 puudus, 1 ei hääletanud (seisukoht: poolt). 662 SE algatati 2.06.2025 Eesti 200 ministri juhitud Siseministeeriumi eelnõuna ja avaldati Riigi Teatajas 2.10.2025; seadus lisas varjumise ja ohuteavituse (EE-ALARM) nõuded ning töötajate elanikkonnakaitse koolituse kohustuse. Kogu elanikkonnale suunatud õppe kättesaadavust ei mõõdetud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "pohjendus": "Seadusega (662 SE) on loodud elanikkonnakaitse koolituse kohustus avaliku sektori ja elutähtsa teenuse osutajate töötajatele, mis on samm lubatud tulemuse suunas; kõigile kättesaadava õppe saavutamist ei ole tõendatud. Eelnõu tuli Eesti 200 ministri juhitud Siseministeeriumist ja fraktsioon hääletas poolt. [Hääletusandmed 12.12.2026: KONTROLLIMATU → ELLUVIIMISEL; TÕENDAMATA → KOOSKÕLAS; roll PEAMINE ALGATAJA (662 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-037",
+   "toendusmaterjal": "2023. a juunis vastu võetud seadus nägi ette ühetaolise 700-eurose maksuvaba tulu alates 2025; 2024. a sügisel lükati see eelarveolukorra tõttu aasta võrra edasi. Alates 1.01.2026 kehtib kõigile 700 eurot kuus maksuvaba tulu, mis sissetuleku kasvades ei vähene (MTA). Tulumaksumäär on samal ajal 22% (2023: 20%). 148 SE lõpphääletusel 20.06.2023 hääletasid kõik 14 Eesti 200 fraktsiooni liiget poolt (usaldusküsimus). Edasilükkamine 2026. aastasse lepiti 2024. a kokku kõigi kolme koalitsioonierakonna (Reformierakond, Eesti 200, SDE) vahel. Riigikogu lõpphääletused (API): 509 SE lõpphääletus 04.12.2024: 55 poolt, 12 vastu, 34 erapooletut; Eesti 200 fraktsioon 12 poolt, 1 puudus (seisukoht: poolt). 509 SE (2024) lükkas osa 2023. a tulumaksumuudatustest jõustuma 1.01.2026; Eesti 200 hääletas poolt.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609885057/uuest-aastast-joustuvad-maksumuudatused-vahendavad-riigi-maksutulu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Maksuküür kadus 1.01.2026, enne vaikimisi tähtaega. Eesti 200 hääletas otsustava seaduse (148 SE) poolt. Ühtlustatud hinnang: sama fakti puhul on Reformierakonna (REF-027) ja SDE (SDE-017) järjepidevus samuti KOOSKÕLAS; aastane edasilükkamine oli kõigi kolme ühine otsus ega ole lubadusega vastuolus, tulumaksumäära tõus on eraldi lubaduse (E200-036) küsimus. [Hääletusandmed 12.12.2026: lisatud edasilükkamise seaduse 509 SE hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-K01",
+   "toendusmaterjal": "Alates 1.01.2026 kehtib ühetaoline 700-eurone maksuvaba tulu; kaotamine lükati 2024. a sügisel aasta võrra edasi ning tulumaksumäär tõusis 20%-lt 22%-le. 148 SE (20.06.2023) poolt hääletasid kõik 14 Eesti 200 saadikut. Riigikogu lõpphääletused (API): 509 SE lõpphääletus 04.12.2024: 55 poolt, 12 vastu, 34 erapooletut; Eesti 200 fraktsioon 12 poolt, 1 puudus (seisukoht: poolt). 509 SE (2024) lükkas osa 2023. a tulumaksumuudatustest jõustuma 1.01.2026; Eesti 200 hääletas poolt.",
+   "allikate_urlid": [
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026",
+    "https://www.err.ee/1609012118/riigikogu-toetas-maksusoodustuste-kaotamist-ja-tulumaksu-tostmist",
+    "https://api.riigikogu.ee/api/votings/897b2d34-2e14-446b-9d6d-998bdff65f3e?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Ühetaoline tulumaksusüsteem (ühtne määr ja tulust sõltumatu 700-eurone maksuvaba tulu) kehtib 1.01.2026. Erakond hääletas selle poolt; edasilükkamine oli koalitsiooni ühine otsus. Hinnang ühtlustatud REF-027 ja SDE-017-ga. [Hääletusandmed 12.12.2026: lisatud edasilükkamise seaduse 509 SE hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-047",
+   "staatus": "OSALISELT TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "KAASALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "ERR-i (1.08.2023) järgi lubas Reformierakonna, Eesti 200 ja SDE koalitsioonilepe metsade raadamise maksustada; Kliimaministeeriumi asekantsleri sõnul pidid maksu üksikasjad selguma 2023. a sügisel. Põllumaa raadamise maksustamist ei mainitud. Seaduse vastuvõtmist ega kehtivat raadamismaksu ei õnnestunud kontrollida. Riigikogu lõpphääletused (API): 300 SE lõpphääletus 06.12.2023: 57 poolt, 32 vastu, 12 erapooletut; Eesti 200 fraktsioon 14 poolt (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. Keskkonnatasude seaduse ja metsaseaduse muutmise seadus 300 SE (Kliimaministeerium) lisas uue tasuliigina raadamisõiguse tasu, mida makstakse õiguse eest teha metsamaal raadamist; seadus jõustus 1.07.2024. Põllumaa kohta eraldi tasu seadus ei sisalda.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609048871/valitsus-maksustab-metsade-mahavotmise-asula-voi-tee-ehitamiseks",
+    "https://api.riigikogu.ee/api/volumes/drafts/a68ef1b0-c983-4c95-a84d-4d9c3115ea03",
+    "https://api.riigikogu.ee/api/files/e0cc3f14-1b3c-40d1-9dbb-7092a1720e59/download",
+    "https://api.riigikogu.ee/api/votings/15b88536-0e29-4921-92ad-b382892a78d2"
+   ],
+   "pohjendus": "Metsamaa raadamine on alates 1.07.2024 tasustatud (raadamisõiguse tasu); põllumaa osas eraldi maksu ei kehtestatud, seetõttu osaliselt täidetud. Eesti 200 oli valitsuserakond ja fraktsioon hääletas usaldusküsimusega seotud eelnõu poolt. [Hääletusandmed 12.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD (metsamaa raadamisõiguse tasu kehtib 1.07.2024); usaldusväärsus madal → keskmine]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-057",
+   "staatus": "OSALISELT TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 475 SE lõpphääletus 03.12.2024: 74 poolt, 0 vastu, 26 erapooletut; Eesti 200 fraktsioon 8 poolt, 4 puudus, 1 ei hääletanud (seisukoht: poolt). Märgukirjale ja selgitustaotlusele vastamise seaduse muudatus 475 SE (algatatud 9.09.2024; ettevalmistaja Justiitsministeerium, minister Liisa Pakosta, Eesti 200) lühendas märgukirjadele ja selgitustaotlustele vastamise üldtähtaega 30 päevalt 15 päevale; keeruliste küsimuste korral võib tähtaega pikendada kuni kahe kuuni. Avaldatud Riigi Teatajas 18.12.2024. Vaikimise lugemist positiivseks vastuseks seadus ei sätesta.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610044858/valitsus-rakendas-burokraatiapidurit-kolmandikus-koigist-eelnoudest",
+    "https://www.err.ee/1610214337/majanduskasvu-noukoda-burokraatia-vahendamise-moju-ulatub-poole-miljardini",
+    "https://www.err.ee/1609662020/burokraatia-vahendamiseks-kaob-26-nouet-ja-regulatsiooni",
+    "https://api.riigikogu.ee/api/volumes/drafts/89cca252-a4fb-4cb2-8f7c-fa07758cdda5",
+    "https://api.riigikogu.ee/api/votings/d9fa692f-3897-4002-b040-34a0862cd008"
+   ],
+   "pohjendus": "Pöördumistele vastamise üldtähtaeg lühenes seadusega kaks korda (30 → 15 päeva), mis vastab lubaduse esimesele osale; vaikimist nõusolekuna ei kehtestatud. Eelnõu tuli Eesti 200 ministri juhitud ministeeriumist ja fraktsioon hääletas poolt. [Hääletusandmed 12.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; TÕENDAMATA → KOOSKÕLAS; roll PEAMINE ALGATAJA (475 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-061",
+   "toendusmaterjal": "Riigikogu kiitis 7.05.2024 heaks seaduse (344 SE), mis lubab hääletada ka nutiseadmes; rakendamise otsustab valimiskomisjon. 2025. a kohalikel valimistel seda ei kasutatud. Vabariigi Valimiskomisjon otsustas lubada nutiseadmes hääletamise 2027. a Riigikogu valimistel, kuid Riigikohus tühistas otsuse 27.11.2026 (rakenduste levitamine Google Play ja Apple App Store kaudu ei võimalda piisavat järelevalvet); 2027. a valimistel saab e-hääletada vaid arvutis. Riigikogu lõpphääletused (API): 344 SE lõpphääletus 07.05.2024: 57 poolt, 27 vastu, 17 erapooletut; Eesti 200 fraktsioon 13 poolt, 1 ei hääletanud (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609334940/riigikogu-kiitis-heaks-e-haaletamise-regulatsiooni-muutva-seaduse",
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://www.err.ee/1609720656/sugisestel-valimistel-nutitelefoniga-haaletada-ei-saa",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/aeb27fa7-e2b3-47a7-b096-54da0ea85730",
+    "https://api.riigikogu.ee/api/votings/7273a220-02f6-4252-a619-4b18fd0f9887"
+   ],
+   "pohjendus": "Õiguslik alus on olemas, kuid tulemust (nutiseadmega hääletamine) ei ole ühelgi valimisel saavutatud ning Riigikohtu otsuse järel ei saavutata seda ka 2027. a märtsi valimistel; seepärast ei saa staatus olla osaliselt täidetud. [Hääletusandmed 12.12.2026: lisatud 344 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-062",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Avaliku sektori e-arve kohustus kehtis juba enne valimisi (2019). Riigikogu võttis 2024. a septembri lõpus vastu raamatupidamise seaduse muudatuse, mille järgi alates 1.07.2025 võib e-arvete vastuvõtjana registreeritud ostja nõuda müüjalt e-arvet; üldist ettevõtetevahelist e-arve kohustust ei kehtestatud ning 2027. aastaks kaalutud laiemat kohustust ei ole kinnitatud. Riigikogu lõpphääletused (API): 428 SE lõpphääletus 18.09.2024: 62 poolt, 12 vastu, 27 erapooletut; Eesti 200 fraktsioon 11 poolt, 1 ei hääletanud, 1 puudus (seisukoht: poolt). Raamatupidamise seaduse muudatus 428 SE (Rahandusministeerium) võeti vastu 18.09.2024.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.pwc.com/ee/et/press/uudised/Riiksoodustabe-arvetelevikut.html",
+    "https://edicomgroup.com/blog/estonia-law-accounting-electronic-invoicing",
+    "https://api.riigikogu.ee/api/volumes/drafts/474f591f-8fcf-44ad-8e0d-d2bf68854d65",
+    "https://api.riigikogu.ee/api/votings/16bf1c19-26f6-4857-9430-6c950a323c8c"
+   ],
+   "pohjendus": "E-arve kasutus laienes oluliselt (ostja õigus nõuda e-arvet alates 1.07.2025), kuid täielikku kasutuselevõttu ei ole. Eesti 200 oli seaduse vastuvõtmise ajal valitsuses, kuid erakonna hääletust ega konkreetset rolli ei kontrollitud. [Hääletusandmed 12.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA (428 SE); staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-063",
+   "toendusmaterjal": "Euroopa Parlamendi valimise seaduse muudatus 414 SE võeti vastu 14.10.2026 (59 poolt, 28 vastu; poolt Reformierakond, Eesti 200 ja SDE): EP valimistel saavad hääletada 16-aastased alates 2029. a valimistest. Riigikogu valimistel on valimisiga endiselt 18 (põhiseaduse muutmist ei toimunud); 2027. a Riigikogu valimised toimuvad kehtiva korra alusel. Riigikogu lõpphääletused (API): 414 SE lõpphääletus 14.10.2026: 59 poolt, 28 vastu, 14 erapooletut; Eesti 200 fraktsioon 12 poolt (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610166196/riigikogu-toetas-valimisea-langetamist-euroopa-parlamendi-valimistel",
+    "https://api.riigikogu.ee/api/volumes/drafts/b9fab890-fa21-4a69-9039-171a0015bc84?lang=et",
+    "https://www.err.ee/1610208787/riigikohus-tuhistas-otsuse-korraldada-mobiiliga-haaletamine",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/ebc3ed59-eb7b-4d6b-83f0-5c944eb0b2a1"
+   ],
+   "pohjendus": "Valimisõigus alates 16. eluaastast laienes kohalikelt valimistelt ka EP valimistele, kuid mitte Riigikogu valimistele; Eesti 200 hääletas laiendamise poolt. [Hääletusandmed 12.12.2026: lisatud 414 SE hääletuse API viide; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-070",
+   "toendusmaterjal": "Riigikogu muutis 17.06.2026 rahvusringhäälingu seadust (60 poolt, 25 vastu): ERR-i nõukogusse lisandus kolm eksperdikohta, et eksperte oleks rohkem kui fraktsioonide esindajaid ja tagatud sooline tasakaal. Eelnõu kaitsesid Reformierakonna, SDE ja Eesti 200 (M. Reinsaas) saadikud; EKRE, Isamaa ja Keskerakond olid vastu, opositsioon nägi selles valitsuse mõju kasvu. Fraktsioonide esindajaid nõukogust ei eemaldatud. Hiljem valis Riigikogu kultuurikomisjon ringhäälingunõukogusse uued liikmed (ERR, 2026). Riigikogu lõpphääletused (API): 819 SE lõpphääletus 17.06.2026: 60 poolt, 25 vastu, 16 erapooletut; Eesti 200 fraktsioon 12 poolt, 1 puudus (seisukoht: poolt). Eelnõu algatas SDE fraktsioon soolise tasakaalu eesmärgil; ekspertliikmete lisamine tehti menetluses.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610057596/riigikogu-suurendas-rahvusringhaalingu-noukogu-liikmete-arvu",
+    "https://www.err.ee/1610029438/ekspertide-arvu-suurendamine-err-i-noukogus-ei-meeldi-opositsioonile",
+    "https://www.err.ee/1610143900/kultuurikomisjon-valis-ringhaalingunoukogu-liikmeteks-kalmuse-tamme-ja-kopli",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/39f1ce10-cf93-48dc-aa17-80fc3ba2d63a",
+    "https://api.riigikogu.ee/api/votings/6ef9f8b4-fd00-48d5-b331-4da85da40e0e"
+   ],
+   "pohjendus": "Nõukogu koosseisus on ekspertide osakaal suurenenud ja nad on enamuses, kuid poliitikud jäid nõukogusse ning ekspertide valik jääb Riigikogu kultuurikomisjonile, seega on depolitiseerimine osaline. [Hääletusandmed 12.12.2026: lisatud 819 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-072",
+   "toendusmaterjal": "Valitsus (justiitsminister K. Laanet; koalitsioonis Reformierakond, Eesti 200, SDE) kiitis vilepuhujate kaitse eelnõu heaks 2023. a augustis. Riigikogu andmeil kehtib „Tööalasest Euroopa Liidu õiguse rikkumisest teavitaja kaitse seadus“, mida täiendati 2025. a eelnõuga 584 SE (algatatud 25.02.2025, avaldatud RT-s 19.05.2025). Seadus kaitseb ELi õiguse rikkumistest teavitajaid; algse seaduse täpset vastuvõtmise kuupäeva ega Eesti 200 hääli ei kontrollitud. Riigikogu lõpphääletused (API): 257 SE lõpphääletus 15.05.2024: 52 poolt, 24 vastu, 24 erapooletut; Eesti 200 fraktsioon 9 poolt, 3 puudus, 2 ei hääletanud (seisukoht: poolt); 584 SE lõpphääletus 05.05.2025: 60 poolt, 19 vastu, 21 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609075610/valitsus-laks-vilepuhuja-kaitse-eelnouga-uuele-katsele",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/cd8d14cd-35e1-4fd6-81f1-f23ce9e35a57",
+    "https://api.riigikogu.ee/api/volumes/drafts/bbcbaa80-6659-473a-ace5-488e5802ca73",
+    "https://api.riigikogu.ee/api/votings/7a78c2d6-5c64-43f3-9134-89d1db19820c",
+    "https://api.riigikogu.ee/api/votings/ef758094-37d6-4f73-8789-1a5a583f14d0"
+   ],
+   "pohjendus": "Töökohal rikkumistest teavitajate kaitseks võeti valitsusperioodil vastu eraldi seadus (pärast valimisi heaks kiidetud valitsuse eelnõu); Eesti 200 oli seda algatanud valitsuses. Kaitse ulatus piirdub ELi õiguse rikkumistega. [Hääletusandmed 12.12.2026: lisatud 257 SE ja 584 SE nimelised hääletused; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-073",
+   "toendusmaterjal": "Riigikogu võttis perekonnaseaduse muudatused vastu 20.06.2023 (55 poolt, 34 vastu) valitsuse usaldusküsimusena; poolt hääletasid Reformierakond, Eesti 200 ja SDE. Seadus jõustus 1.01.2024. Riigikogu lõpphääletused (API): 207 SE lõpphääletus 20.06.2023: 55 poolt, 34 vastu, 12 erapooletut; Eesti 200 fraktsioon 14 poolt (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609012283/ajalooline-otsus-eesti-seadustas-samasooliste-abielu",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/5fcbb8fd-b3d9-47a4-b5c1-ed9959bf0c9c",
+    "https://api.riigikogu.ee/api/votings/a33ce0a5-1e5e-4e4a-b407-98d816013427"
+   ],
+   "pohjendus": "Seadus on vastu võetud ja jõustunud erakonna häälte toel. [Hääletusandmed 12.12.2026: lisatud 207 SE nimeline hääletus ja usaldusküsimuse märge; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-074",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Riigikogu võttis 10.06.2026 vastu karistusseadustiku muudatused (69 poolt, 8 vastu), mis muudavad karistatavaks igasuguse nõusolekuta seksuaalse tegevuse; jõustub 1.01.2027. Eelnõu valmis justiits- ja digiministri (Liisa Pakosta, Eesti 200) haldusalas; algatajat ERR-i uudis otse ei nimeta. Riigikogu lõpphääletused (API): 727 SE lõpphääletus 10.06.2026: 69 poolt, 8 vastu, 24 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt). 727 SE algatati 22.09.2025; eelnõu kohta andis arvamuse Justiits- ja Digiministeerium (minister Liisa Pakosta, Eesti 200). Avaldatud Riigi Teatajas 3.07.2026.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610051419/riigikogu-kiitis-heaks-nousolekuseaduse",
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/80b8df88-d87d-4116-98ae-2f2d4f806d28",
+    "https://api.riigikogu.ee/api/votings/7ee5aa19-09e9-4e12-b88e-9aa6bc44e0f6"
+   ],
+   "pohjendus": "Seadus on vastu võetud, kuid auditi kuupäeval veel jõustumata; jõustumine on määratud enne vaikimisi tähtaega. [Hääletusandmed 12.12.2026: roll KAASALGATAJA → PEAMINE ALGATAJA (727 SE Justiits- ja Digiministeeriumist); staatus muutmata (jõustub 1.01.2027)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-087",
+   "toendusmaterjal": "Sotsiaalministeeriumi vaimse tervise tegevuskava 2023–2026 koostati 2022. a juunist detsembrini; kava järgi sõltub edu jätkusuutlikust rahastusest, mis seotakse iga-aastase eelarveprotsessiga (püsirahastust kavas ei fikseerita). Valitsuse (Reformierakond, Eesti 200, SDE) algatatud sotsiaalhoolekande seaduse ja käibemaksuseaduse muudatus (500 SE, vastu võetud 20.11.2024, RT 11.12.2024) lisas omavalitsuste vaimse tervise teenuste raha igal aastal toetusfondi senise taotlusvooru asemel. ERR 7.08.2026: laste vaimse tervise abi on endiselt killustunud ja rahastus lahenduste elluviimiseks leidmata. Riigikogu lõpphääletused (API): 500 SE lõpphääletus 20.11.2024: 63 poolt, 4 vastu, 31 erapooletut; Eesti 200 fraktsioon 10 poolt, 2 ei hääletanud, 1 puudus (seisukoht: poolt).",
+   "allikate_urlid": [
+    "https://www.sm.ee/sites/default/files/documents/2023-03/Vaimse%20tervise%20tegevuskava%202023-2026_l%C3%BChiversioon.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/fcd8ed32-2ac8-4436-b414-40741ab13b42?lang=et",
+    "https://www.err.ee/1610104114/ministeerium-otsib-lahendusi-laste-vaimse-tervise-abi-parandamiseks",
+    "https://www.err.ee/1608889175/analuus-tervishoiulubadused-ehk-kes-palju-lubab-see-midagi-ikka-jouab",
+    "https://api.riigikogu.ee/api/votings/422f02c1-76b8-489e-9f6b-9a8b556e1e47"
+   ],
+   "pohjendus": "Tegevuskava on olemas (koostatud enne valimisi) ja omavalitsuste vaimse tervise teenuste rahastus muudeti 2024. a seadusega püsivaks, kuid kava enda püsirahastust ei ole tagatud. [Hääletusandmed 12.12.2026: lisatud 500 SE nimeline hääletus; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-093",
+   "toendusmaterjal": "Koalitsiooniprogramm 2025–2027 näeb ette tuumajaama eriplaneeringu ja regulaatori loomise 1.01.2027. Tuumaenergia ja -ohutuse seadus 856 SE võeti vastu 17.06.2026 (Eesti 200 fraktsioonist 9 poolt, 1 puudus, 3 ei hääletanud). Investeerimisotsust ega riigiabi otsust ei ole. Riigikogu lõpphääletused (API): 431 OE lõpphääletus 12.06.2024: 41 poolt, 25 vastu, 33 erapooletut; Eesti 200 fraktsioon 5 vastu, 5 poolt, 2 puudus, 1 ei hääletanud (seisukoht: jagunenud). Riigikogu otsuse „Tuumaenergia Eestis kasutuselevõtu toetamine“ hääletusel jagunes Eesti 200 fraktsioon (5 poolt, 5 vastu); sellest ei järeldata toetust ega vastuseisu.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist",
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/309fb771-5283-4943-a0da-08956412f7ae"
+   ],
+   "pohjendus": "Õigusraamistik on vastu võetud, investeerimisotsust ei ole. ERR-i (18.06.2026) hinnangul vajaks jaam tõenäoliselt riigi tuge, mistõttu tingimuse (tasuvus turuhindadel, eraraha) täitmine on lahtine. [Hääletusandmed 12.12.2026: lisatud 431 OE hääletus (fraktsioon jagunes); hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-094",
+   "toendusmaterjal": "Koalitsiooniprogramm 2025–2027 lubab planeerimise ja lubade andmise kiirendamist ning detailplaneeringust loobumist seal, kus see väärtust ei lisa; kuuekuulist tähtaega ei ole tõendatult kehtestatud. Riigikogu lõpphääletused (API): 308 SE lõpphääletus 28.05.2024: 55 poolt, 18 vastu, 28 erapooletut; Eesti 200 fraktsioon 12 poolt, 2 puudus (seisukoht: poolt); 359 SE lõpphääletus 25.09.2024: 53 poolt, 22 vastu, 26 erapooletut; Eesti 200 fraktsioon 9 poolt, 2 puudus, 2 ei hääletanud (seisukoht: poolt); 541 SE lõpphääletus 18.06.2025: 46 poolt, 12 vastu, 43 erapooletut; Eesti 200 fraktsioon 12 poolt, 1 ei hääletanud (seisukoht: poolt); 906 SE lõpphääletus 25.11.2026: 58 poolt, 8 vastu, 34 erapooletut; Eesti 200 fraktsioon 12 poolt (seisukoht: poolt). Eesti 200 hääletas kõigi taastuvenergia ja suurprojektide menetluse kiirendamise seaduste poolt (308, 359, 541 ja 906 SE); 906 SE (strateegiliste investeeringute ekspressrada) valmistas ette Majandus- ja Kommunikatsiooniministeerium. Üldist kuuekuulist planeerimistähtaega need seadused ei sätesta (308 SE: meretuulepargi hoonestusluba 90 päevaga).",
+   "allikate_urlid": [
+    "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
+    "https://www.err.ee/1608850090/eesti-200-avalikustas-valimisprogrammi",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f8d5e3f-bf9a-4615-86a1-b86f1779aba0",
+    "https://api.riigikogu.ee/api/votings/f993a690-f0f9-4e24-9fc3-3faa6cbd0803",
+    "https://api.riigikogu.ee/api/votings/edecf1a3-84cd-44bb-90c0-93f2c5d082e5",
+    "https://api.riigikogu.ee/api/votings/a5e69a83-657e-49f5-9be9-1303573ea810",
+    "https://api.riigikogu.ee/api/votings/62e6f71a-262b-47ff-8753-f129104566b7"
+   ],
+   "pohjendus": "Kiirendamine on tööplaanis, lubatud menetlusaega ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud kiirendamise seaduste hääletused; hinnang muutmata (kuuekuulist tähtaega ei kehtestatud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-096",
+   "toendusmaterjal": "17.04.2023 ametisse astunud valitsuses oli kliimaministri ametikoht (Kristen Michal, Reformierakond); 25.03.2025 nimetati ametikoht ümber energeetika- ja keskkonnaministriks. Riigikogu lõpphääletused (API): 216 SE lõpphääletus 20.06.2023: 57 poolt, 23 vastu, 21 erapooletut; Eesti 200 fraktsioon 14 poolt (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. 216 SE korraldas Keskkonnaministeeriumi ümber Kliimaministeeriumiks alates 1.07.2023.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
+    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/71725a83-5d9b-4c52-a649-f3bd4f9f8bc7",
+    "https://api.riigikogu.ee/api/votings/b66b9d95-718f-47e9-927c-e936d0ba574b"
+   ],
+   "pohjendus": "Ametikoht loodi 2023. a koalitsiooniga, milles Eesti 200 osales. [Hääletusandmed 12.12.2026: lisatud 216 SE nimeline hääletus ja usaldusküsimuse märge; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-122",
+   "staatus": "TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "usaldusvaarsus": "kõrge",
+   "algvaartus": 1040,
+   "sihtvaartus": 2080,
+   "tegelik_vaartus": 2340,
+   "mootuhik": "eurot aastas",
+   "taitmise_protsent": 125.0,
+   "toendusmaterjal": "Kultuuriministeeriumi spordiseaduse muutmise eelnõu seletuskirja (Riigikogu failina kättesaadav) järgi tõstetaks vabatahtliku spordikohtuniku kuludokumendita hüvitise piiri 20 eurolt 45 eurole päevas ja aastas 1040 eurolt 2340 eurole, kavandatud jõustumisega 1.01.2025. MTA 2025. ja 2026. a maksumuudatuste ülevaated spordikohtunike hüvitist ei nimeta. Eelnõu vastuvõtmist ei õnnestunud kinnitada. Riigikogu lõpphääletused (API): 518 SE lõpphääletus 18.06.2025: 70 poolt, 0 vastu, 30 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt). Spordiseaduse muutmise seadus 518 SE (Kultuuriministeerium) võeti vastu 18.06.2025 ja avaldati Riigi Teatajas 10.07.2025: vabatahtliku spordikohtuniku hüvitise piirmäär tõusis 20 eurolt 45 eurole päevas ja 1040 eurolt 2340 eurole aastas (§ 1 p 9–10, jõustusid üldises korras).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/71ab4b09-eb1c-472b-8b02-5fa8f496d504/download",
+    "https://adr-docs.karlerss.com/ZP7dJ5FEF8akFOu7e4iStaGGNwqkSdA9/1706_SpS_ja_TuMS_SK.pdf",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f0e2bae-ac11-4ac7-8557-3c584d7858c4",
+    "https://api.riigikogu.ee/api/files/00ae584f-dabe-49b2-8e6b-e48be69f583d/download",
+    "https://api.riigikogu.ee/api/votings/f5e4a15b-6d55-42c6-8bfc-e1d09b2b5c9f"
+   ],
+   "pohjendus": "Spordikohtuniku maksuvaba hüvitise aastane piir tõsteti seadusega 2340 eurole, mis ületab lubatud 2080 eurot; Eesti 200 oli valitsuserakond ja fraktsioon hääletas poolt. [Hääletusandmed 12.12.2026: KONTROLLIMATU → TÄIDETUD; TÕENDAMATA → KOOSKÕLAS, roll TOETAJA (518 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "E200-113",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 957 OE lõpphääletus 11.11.2026: 30 poolt, 47 vastu, 24 erapooletut; Eesti 200 fraktsioon 10 vastu, 2 ei hääletanud (seisukoht: vastu). SDE fraktsiooni Riigikogu otsuse eelnõu 957 OE tegi valitsusele ettepaneku töötada välja EL-i 2028–2034 vahendite regionaalselt tasakaalustatud jaotamise põhimõtted; eelnõu ei saanud koosseisu häälteenamust. Ettepanek ei sisaldanud konkreetset jaotusmäära, Eesti 200 fraktsiooni põhjendust auditis ei leitud; seetõttu ei järeldata sellest vastuolu lubadusega.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/68d307d4-25b1-41ec-9c5f-4b8dcb7077b5"
+   ],
+   "pohjendus": "Kontrollimata: EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida. [Hääletusandmed 12.12.2026: lisatud 957 OE hääletus (fraktsioon vastu); hinnang muutmata, sest ettepanek ei sätestanud lubatud 2/3 jaotust ja vastuhääletuse põhjust ei leitud]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Kolmas voor (Riigikogu lõpphääletused, rk_loppaaletused.json). Reformierakonna ja Eesti 200 fraktsioonid hääletasid peaaegu kõigi lõpphääletuseni jõudnud SE-eelnõude poolt (erand: 880 SE, kus Eesti 200 ei osalenud); seetõttu tuleb järjepidevus enamasti valitsuse eelnõude toetamisest. Uus vastuolu: REF-029 (148 SE kaotas abikaasaga seotud täiendava maksuvaba tulu, ühisdeklaratsiooni ei taastatud; 148 SE oli usaldusküsimusega seotud koondeelnõu, hinnang tugineb eelnõu § 23 muudatusele, Isamaa 38 OE pealkirjale ja ERR-ile; usaldusväärsus keskmine). Uued täitmised häälte ja seadusteksti põhjal: REF-016 (308 SE meretuulepargi hoonestusluba), E200-122 (518 SE, 2340 €/a), E200-047 osaliselt (300 SE raadamisõiguse tasu), E200-057 osaliselt (475 SE, vastamistähtaeg 30→15 päeva), E200-033 ELLUVIIMISEL (662 SE). Rollid täpsustatud eelnõu juures oleva ministeeriumi järgi: E200-031, E200-033 (Siseministeerium, I. Taro), E200-074 (JDM, L. Pakosta), E200-057 (JM, L. Pakosta), REF-016 (Kliimaministeerium). 849 SE: REF-049 ja E200-020 jäävad OSALISELT KOOSKÕLAS, mis on kooskõlas KESK-055 hinnanguga; SDE-043 lubadus (tasuta kõigil astmetel, sh doktoriõpe) on laiem, seega erinev hinnang on põhjendatud. E200-020 ja E200-021 on omavahel pingeline lubaduste paar (tasuta eestikeelne õpe vs õppetasu võimalus). Märkus andmete kohta: rk_loppaaletused.json väli vastu_voetud on opositsiooni OE-eelnõude puhul (koosseisu häälteenamus) mitmel juhul ekslikult true, kuigi poolthääli oli alla 51 (nt 10 OE, 38 OE, 46 OE); koalitsioon jättis sellistel hääletustel tavaliselt osalemata ('ei osalenud'), millest toetust ega vastuseisu ei järeldatud. Lüngad: eelarveseadustele (omnibus) toetuvaid kirjeid (REF-001, REF-024, REF-051, E200-026, E200-050, E200-068 jt) ei muudetud; tagasi lükatud eelnõusid (nt 232 SE, 928 SE, 675 SE) lõpphääletuste andmestikus ei ole; E200-113 juures 957 OE vastuhääletuse põhjust ei leitud (stenogrammi leht ei avanenud). Veebiotsinguid kasutati 2."
+}

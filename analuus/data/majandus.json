@@ -1,0 +1,1674 @@
+{
+ "koostatud": "2026-12-12",
+ "koostaja": "majandusandmete uurimisagent",
+ "naitajad": [
+  {
+   "naitaja": "Käibemaksu standardmäär",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2023 (kuni 31.12.2023)",
+     "vaartus": 20,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+    },
+    {
+     "periood": "2024-01-01 kuni 2025-06-30",
+     "vaartus": 22,
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "alates 2025-07-01",
+     "vaartus": 24,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026129/blob-html"
+    },
+    {
+     "periood": "2026 (kehtiv, detsember 2026)",
+     "vaartus": 24,
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/maksumuudatused-2026"
+    },
+    {
+     "periood": "2027 (seaduse järgi)",
+     "vaartus": 24,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026129/blob-html"
+    }
+   ],
+   "markused": "KMS § 15 lg 1 kehtiv redaktsioon: 24% alates 01.07.2025 (RT I, 02.01.2025, 2). Julgeolekumaksu seaduses oli tõus ajutine (kuni 2028 lõpuni, tagasi 22% 01.01.2029); valitsus otsustas mais 2025 muuta tõusu tähtajatuks ja julgeolekumaksu seadus tunnistati kehtetuks (RT I, 08.07.2025, 1). Vähendatud määrad: majutus 9%→13% ja ajakirjandus 5%→9% alates 01.01.2025; raamatud ja ravimid 9%. Allikad: https://www.riigiteataja.ee/public-api/api/v1/akt/130062026129/blob-html ; https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks ; https://emta.ee/uudised/2025-aasta-maksumuudatused"
+  },
+  {
+   "naitaja": "Füüsilise isiku tulumaksu määr",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": 20,
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/media/2586/download"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 20,
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 22,
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 22,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+    },
+    {
+     "periood": "2027 (seaduse järgi)",
+     "vaartus": 22,
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "20%→22% alates 01.01.2025. 18.06.2025 vastu võetud seadus (RT I, 08.07.2025, 1) nägi ette 24% alates 01.01.2026; see säte jäeti 03.12.2025 seadusega (RT I, 18.12.2025, 3) välja enne jõustumist, seega 24% määr ei rakendunud. TuMS § 4 lg 1 kehtiv redaktsioon: 22%. Allikad: https://www.riigiteataja.ee/public-api/api/v1/akt/108072025001/blob-html ; https://www.riigiteataja.ee/api/v1/akt/118122025003/blob-html"
+  },
+  {
+   "naitaja": "Maksuvaba tulu (üldine) – reeglid ja summad",
+   "uhik": "eurot kuus / aastas",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "kuni 654 kuus (7848 aastas); täies mahus kuni 1200 € kuutuluni (14 400 aastas), väheneb lineaarselt, 0 alates 2100 € kuus (25 200 aastas)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "sama mis 2023: kuni 654 kuus, tulust sõltuv (1200–2100 € kuus)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609453196/maksukuuru-kaotamine-lukkub-aastasse-2026"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "kuni 654 kuus / 7848 aastas; valem aastatulule 14 400–25 200: 7848 − 7848 ÷ 10 800 × (tulu − 14 400); üle 25 200 on 0",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-arvestamine"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "700 kuus / 8400 aastas, tulust sõltumatu (maksuküür kaotatud)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+    },
+    {
+     "periood": "2027 (seaduse järgi)",
+     "vaartus": "700 kuus / 8400 aastas",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "Ühetaoline 700 € otsustati 2023. a (RT I, 30.06.2023, 107) algselt alates 2025; jõustumine lükati aasta võrra edasi 2026. aastasse (RT I, 20.12.2024, 2). 2023.–2024. a künnised on kinnitatud ERRi kirjelduse (13.09.2024) ja EMTA 2025. a valemi kaudu; EMTA eraldi 2023. a lehte ei õnnestunud avada."
+  },
+  {
+   "naitaja": "Maksuvaba tulu vanaduspensionieas",
+   "uhik": "eurot kuus / aastas",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "704 kuus / 8448 aastas",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "776 kuus / 9312 aastas",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "776 kuus / 9312 aastas (fikseeritud summa, TuMS § 23^5)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "776 kuus / 9312 aastas",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/maksusoodustused/maksuvaba-tulu-vanaduspensionieas"
+    },
+    {
+     "periood": "2027 (seaduse järgi)",
+     "vaartus": "776 kuus / 9312 aastas",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "Kehtib alates aastast, mil isik jõuab vanaduspensioniikka; ei sõltu tulust. Alates 2025 ei ole summa enam seotud keskmise pensioniga. Keskmine vanaduspension (817 € 2025, 860 € 2026) ületab 776 €, mistõttu ületav osa maksustatakse 22%-ga."
+  },
+  {
+   "naitaja": "Täiendav maksuvaba tulu laste eest; abikaasa ja eluasemelaenu intresside mahaarvamine",
+   "uhik": "eurot aastas",
+   "vaartused": [
+    {
+     "periood": "2023 (tulud kuni 31.12.2023)",
+     "vaartus": "1848 teise lapse eest, 3048 kolmanda ja iga järgmise lapse eest; eluasemelaenu intressid kuni 300 €",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/media/2586/download"
+    },
+    {
+     "periood": "alates 2024-01-01",
+     "vaartus": "kaotatud (laste täiendav maksuvaba tulu, abikaasa täiendav maksuvaba tulu, eluasemelaenu intresside mahaarvamine)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    }
+   ],
+   "markused": "TuMS § 23^1, § 23^4 ja § 25 kehtetud alates 01.01.2024 (RT I, 30.06.2023, 107). Allikas: https://www.riigiteataja.ee/public-api/api/v1/akt/109072026066/blob-html"
+  },
+  {
+   "naitaja": "Mootorsõidukimaks (aastamaks ja registreerimistasu)",
+   "uhik": "reeglid",
+   "vaartused": [
+    {
+     "periood": "2023–2024",
+     "vaartus": "maksu ei olnud",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks"
+    },
+    {
+     "periood": "2024-06-12",
+     "vaartus": "Riigikogu võttis seaduse vastu (57 poolt, 28 vastu); president jättis 25.06.2024 välja kuulutamata",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks"
+    },
+    {
+     "periood": "2024-07-29",
+     "vaartus": "Riigikogu võttis muudetud seaduse uuesti vastu (54 poolt); RT I, 17.08.2024, 1",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609409815/riigikogu-vottis-uuesti-vastu-automaksu-seaduse"
+    },
+    {
+     "periood": "alates 2025-01-01",
+     "vaartus": "aastamaks M1: baasosa 50 € + CO2 osa (WLTP 118–150 g/km 3 €/g, 151–200 g/km 3,5 €/g, alates 201 g/km 4 €/g) + massiosa 0,40 €/kg üle 2000 kg (ülempiir 400 €); täiselektriline 50 € + 0,40 €/kg üle 2400 kg (ülempiir 440 €); vanusekoefitsient baasosa ületavale osale 5. aastast (0,92) kuni 15. aastani (0,10), alates 20 aastast 0; tasumine 15.06 ja 15.12",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/114112025028/blob-html"
+    },
+    {
+     "periood": "alates 2025-01-01 (registreerimistasu)",
+     "vaartus": "ühekordne tasu sõiduauto ja kaubiku esmasel registreerimisel ning Eesti registris oleva sõiduki esimesel omanikuvahetusel: baasosa 150 € + CO2 osa 5 €/g alates esimesest grammist + massiosa (umbes 200 € iga 100 kg kohta üle 2000 kg) + vanusekoefitsient; kogub Transpordiamet",
+     "liik": "tegelik",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Automaksu%20anal%C3%BC%C3%BCs.pdf"
+    },
+    {
+     "periood": "2025-11 (tagasiulatuvalt 2025-01-01)",
+     "vaartus": "lastega perede soodustus: kuni 100 € aastas iga kuni 18-aastase lapse kohta M1/N1 sõidukite maksust (seadused 12.11.2025, RT I, 14.11.2025, 19 ja 20)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/lastega-pered-saavad-mootorsoidukimaksu-vahenduse"
+    },
+    {
+     "periood": "alates 2026-01-01",
+     "vaartus": "üle seitsme istekohaga M1 sõidukid maksustatakse N1 määraga",
+     "liik": "tegelik",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    },
+    {
+     "periood": "2025 laekumine",
+     "vaartus": "151 mln € (aastamaks 87 mln €, registreerimistasu 64,2 mln €)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Automaksu%20anal%C3%BC%C3%BCs.pdf"
+    },
+    {
+     "periood": "2028 ja 2031",
+     "vaartus": "seaduses ette nähtud registreerimistasu määrade tõus",
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Automaksu%20anal%C3%BC%C3%BCs.pdf"
+    }
+   ],
+   "markused": "Registreerimistasu täpsed määrad on liiklusseaduse 12^3. peatükis; neid ei õnnestunud Riigi Teatajast otse avada, kirjeldus tugineb Rahandusministeeriumi 2026. a automaksu analüüsile. Seisuga 12.12.2026 maks kehtib; kaotamise seadust ei leitud (otsingulimiidi tõttu ei saanud detsembri 2026 uudiseid täiendavalt kontrollida)."
+  },
+  {
+   "naitaja": "Maamaks – reeglid",
+   "uhik": "reeglid",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "kehtis 2001. a hindamisel põhinev maa maksustamishind (2022. a korraline hindamine rakendus maksustamisel 2024)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "uued maksustamishinnad (maa väärtus keskmiselt 8,3 korda kõrgem); maksu aastane kasv piiratud 10% või 5 €-ga; määrasid alandati",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "üleriigiline kasvupiir 50% või 20 €; kodualuse maa vabastus kuni 0,15 ha (tiheasustus) / 2 ha (mujal)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/muud-maksud/maamaks"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "kasvupiiri (10–100%) ja kodualuse maa soodustuse (0–1000 €) määrab omavalitsus; määravahemikud: elamumaa ja õuemaa 0,1–1%, maatulundusmaa 0,1–0,5%, muu maa 0,1–2%",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/eraklient/maksud-ja-tasumine/muud-maksud/maamaks"
+    }
+   ],
+   "markused": "Maamaks laekub täielikult omavalitsusele. Tasumine: kuni 100 € 31. märtsiks; suurem summa kahes osas (31.03 ja 01.10)."
+  },
+  {
+   "naitaja": "Kütuseaktsiis – bensiin",
+   "uhik": "eurot 1000 liitri kohta",
+   "vaartused": [
+    {
+     "periood": "2023 – 2025-06-30",
+     "vaartus": 563,
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia"
+    },
+    {
+     "periood": "alates 2025-07-01",
+     "vaartus": 591,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/112072025002/blob-html"
+    },
+    {
+     "periood": "2026-05-01 (kavandatud 621, jäeti ära)",
+     "vaartus": 591,
+     "liik": "tegelik",
+     "allikas_url": "https://kpmg.com/ee/et/insights/2026/04/infokuller.html"
+    },
+    {
+     "periood": "2027-05-01 (seaduses kavandatud tõus)",
+     "vaartus": "tõus seaduse järgi; täpne määr kontrollimata",
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610179276/kutus-odavneb-veidi-kuid-kevadine-aktsiisitous-pole-valistatud"
+    }
+   ],
+   "markused": "EMTA tabel näitab 563 € seisuga 01.05.2025 ja 591 € alates 01.07.2025; 563 € kehtivus kogu 2023–2024 perioodil on järeldatud sellest, et 2024. a kütuseaktsiisi tõus puudutas diislit, gaasi ja elektrit (bensiini kohta eraldi kinnitust ei leitud – keskmine usaldusväärsus). 01.05.2026 tõus 621 €-ni oli seaduses, kuid Riigikogu jättis energiaaktsiiside tõusu 2026 ära (KPMG 28.04.2026; EMTA leht 12.12.2026 näitab endiselt 591). Tühistava seaduse RT-viidet ei õnnestunud avada."
+  },
+  {
+   "naitaja": "Kütuseaktsiis – diislikütus",
+   "uhik": "eurot 1000 liitri kohta",
+   "vaartused": [
+    {
+     "periood": "2023 – 2024-04-30",
+     "vaartus": 372,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608945761/kutuseaktsiis-hakkab-tuleva-aasta-maist-tousma"
+    },
+    {
+     "periood": "2024-05-01 – 2025-04-30",
+     "vaartus": "tõus ca 7% (täpne määr kontrollimata)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+    },
+    {
+     "periood": "alates 2025-05-01",
+     "vaartus": 428,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/112072025002/blob-html"
+    },
+    {
+     "periood": "2026-05-01 (kavandatud 459, jäeti ära)",
+     "vaartus": 428,
+     "liik": "tegelik",
+     "allikas_url": "https://kpmg.com/ee/et/insights/2026/04/infokuller.html"
+    },
+    {
+     "periood": "2027-05-01",
+     "vaartus": "kavandatud tõus (RM kevadprognoosi eeldus +7,3%)",
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    }
+   ],
+   "markused": "Kriisiaegne alandatud määr 372 € kehtis kuni 30.04.2024; seadus nägi ette järkjärgulise tõusu kuni 493 €-ni 2027. aastaks."
+  },
+  {
+   "naitaja": "Elektriaktsiis",
+   "uhik": "eurot MWh kohta",
+   "vaartused": [
+    {
+     "periood": "2023 – 2024-04-30",
+     "vaartus": "alandatud määr (täpne väärtus kontrollimata)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608945761/kutuseaktsiis-hakkab-tuleva-aasta-maist-tousma"
+    },
+    {
+     "periood": "2024-05-01",
+     "vaartus": "tõus 45%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+    },
+    {
+     "periood": "alates 2025-05-01",
+     "vaartus": 2.1,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/112072025002/blob-html"
+    },
+    {
+     "periood": "2026-05-01 (kavandatud 3,07, jäeti ära)",
+     "vaartus": 2.1,
+     "liik": "tegelik",
+     "allikas_url": "https://kpmg.com/ee/et/insights/2026/04/infokuller.html"
+    },
+    {
+     "periood": "2027-05-01",
+     "vaartus": "kavandatud tõus (RM eeldus +45%)",
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    }
+   ],
+   "markused": "Maagaasi aktsiis 56,42 €/1000 m³ alates 01.05.2025 (kavandatud 66,58 alates 01.05.2026 jäi ära)."
+  },
+  {
+   "naitaja": "Alkoholiaktsiis",
+   "uhik": "eurot (õlu ja muu alkohol: 1 mahuprotsendi etanooli kohta hektoliitris)",
+   "vaartused": [
+    {
+     "periood": "2024-01-01",
+     "vaartus": "tõus 5%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+    },
+    {
+     "periood": "2025-01-01",
+     "vaartus": "õlu 14,00; muu alkohol 20,74; vein üle 6% 162,97 €/hl",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/alkohol"
+    },
+    {
+     "periood": "2026-01-01",
+     "vaartus": "õlu 15,40; muu alkohol 22,81; vein üle 6% 179,27 €/hl (tõus 10%)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/alkohol"
+    },
+    {
+     "periood": "2027-01-01 (seaduse järgi)",
+     "vaartus": "õlu 16,17; muu alkohol 23,95; vein üle 6% 188,23 €/hl (tõus 5%)",
+     "liik": "prognoos",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/alkohol"
+    },
+    {
+     "periood": "2028-01-01",
+     "vaartus": "kavandatud tõus 5%",
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1609893037/uus-aasta-toob-kaasa-mitmed-aktsiisitousud"
+    }
+   ],
+   "markused": "2023. a absoluutmäärasid ei õnnestunud allikast kinnitada."
+  },
+  {
+   "naitaja": "Tubakaaktsiis (sigaretid)",
+   "uhik": "eurot 1000 sigareti kohta + % maksimaalsest jaehinnast",
+   "vaartused": [
+    {
+     "periood": "2024-01-01",
+     "vaartus": "tõus 5%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
+    },
+    {
+     "periood": "2025-01-01",
+     "vaartus": "106,00 + 30%; miinimum 177,70",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/tubakatooted"
+    },
+    {
+     "periood": "2025-07-01",
+     "vaartus": "111,50 + 30%; miinimum 186,70",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/112072025002/blob-html"
+    },
+    {
+     "periood": "2026-01-01",
+     "vaartus": "123,50 + 30%; miinimum 209,95",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/tubakatooted"
+    },
+    {
+     "periood": "2027-01-01 (seaduse järgi)",
+     "vaartus": "130,50 + 30%; miinimum 220,40",
+     "liik": "prognoos",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/tubakatooted"
+    }
+   ],
+   "markused": "2023. a absoluutmäärasid ei õnnestunud allikast kinnitada."
+  },
+  {
+   "naitaja": "Maksukoormus",
+   "uhik": "% SKP-st",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 33.2,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&geo=EE&sector=S13_S212&na_item=D2_D5_D91_D61_M_D995&unit=PC_GDP&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 34.2,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&geo=EE&sector=S13_S212&na_item=D2_D5_D91_D61_M_D995&unit=PC_GDP&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 36.1,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&geo=EE&sector=S13_S212&na_item=D2_D5_D91_D61_M_D995&unit=PC_GDP&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 36.6,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&geo=EE&sector=S13_S212&na_item=D2_D5_D91_D61_M_D995&unit=PC_GDP&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2026 (RM kevadprognoos 02.04.2026)",
+     "vaartus": 35.9,
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-04/Faktileht%20Rahandusministeeriumi%202026.%20aasta%20kevadise%20majandusprognoosi%20kohta.pdf"
+    },
+    {
+     "periood": "2026 (2027. a riigieelarve materjalid, september 2026)",
+     "vaartus": 35.5,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    },
+    {
+     "periood": "2027 (2027. a riigieelarve eelnõu)",
+     "vaartus": 35.2,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "Tegelikud väärtused: Eurostat gov_10a_taxag (maksud ja sotsiaalmaksed kokku, uuendatud 05.11.2026). Rahandusministeeriumi definitsioon erineb: kevadprognoosis 2024 35,2% ja 2025 37,0%; riigieelarve tutvustuses 2025 36,2%. Erinevused on metoodilised ja revisjonidest tingitud."
+  },
+  {
+   "naitaja": "Valitsemissektori eelarvepositsioon",
+   "uhik": "% SKP-st",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": -1.0,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=B9&na_item=GD&unit=PC_GDP&unit=MIO_EUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": -2.7,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=B9&na_item=GD&unit=PC_GDP&unit=MIO_EUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": -1.6,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=B9&na_item=GD&unit=PC_GDP&unit=MIO_EUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": -2.0,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=B9&na_item=GD&unit=PC_GDP&unit=MIO_EUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025 (esialgne, 25.03.2026)",
+     "vaartus": -1.2,
+     "liik": "tegelik",
+     "allikas_url": "https://stat.ee/en/news/government-budgetary-position-improved-last-year-government-debt-increased"
+    },
+    {
+     "periood": "2026 II kv lõpp (viimase 4 kvartali puudujääk)",
+     "vaartus": -1.6,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610145742/valitsemissektori-puudujaak-ulatus-teises-kvartalis-696-miljonini"
+    },
+    {
+     "periood": "2026 (RM suveprognoos, august 2026)",
+     "vaartus": -4.4,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610120827/rahandusministeerium-prognoosib-riigi-rahandusele-pingelist-seisu"
+    },
+    {
+     "periood": "2027 (riigieelarve eelnõu)",
+     "vaartus": -4.0,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "2025. a esialgne puudujääk oli 490,5 mln € (1,2%); Statistikaameti revisjoni järel 825 mln € ehk 2,0% SKP-st (Eelarvenõukogu 30.04.2026; Eurostat 21.10.2026). 2024 kohta on allikates 1,7% (Statistikaamet märts 2026), 1,6% (Eurostat oktoober 2026) ja 1,1% (Eelarvenõukogu tabel) – kasutatud on Eurostati viimast väärtust. Allikas: https://www.fin.ee/sites/default/files/documents/2026-05/Eelarven%C3%B5ukogu%20arvamus%202025%20riigirahandusest.pdf"
+  },
+  {
+   "naitaja": "Valitsemissektori võlg",
+   "uhik": "% SKP-st",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 19.1,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 20.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 23.5,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 24.0,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2026 II kv lõpp",
+     "vaartus": 26.1,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610145742/valitsemissektori-puudujaak-ulatus-teises-kvartalis-696-miljonini"
+    },
+    {
+     "periood": "2026 (RM suveprognoos)",
+     "vaartus": 25.9,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610120827/rahandusministeerium-prognoosib-riigi-rahandusele-pingelist-seisu"
+    },
+    {
+     "periood": "2027 (RM kevadprognoos)",
+     "vaartus": 30.6,
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    }
+   ],
+   "markused": "Statistikaameti 25.03.2026 teade: 2022 19,2; 2023 20,2; 2024 23,5; 2025 24,1."
+  },
+  {
+   "naitaja": "Valitsemissektori võlg",
+   "uhik": "mln eurot",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 6965.1,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 7736.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 9358.8,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 10046.5,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&geo=EE&sector=S13&na_item=GD&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2026 II kv lõpp",
+     "vaartus": 11300,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610145742/valitsemissektori-puudujaak-ulatus-teises-kvartalis-696-miljonini"
+    },
+    {
+     "periood": "2026 (RM kevadprognoos)",
+     "vaartus": 11789,
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    },
+    {
+     "periood": "2027 (RM kevadprognoos)",
+     "vaartus": 14207,
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    }
+   ],
+   "markused": "Maastrichti võlg, Eurostat gov_10dd_edpt1 (uuendatud 21.10.2026)."
+  },
+  {
+   "naitaja": "SKP reaalkasv",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 0.7,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": -2.9,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 0.1,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 1.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&geo=EE&na_item=B1GQ&unit=CLV_PCH_PRE&unit=CP_MEUR&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025 (Statistikaameti esmane hinnang 02.03.2026)",
+     "vaartus": 0.6,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609955237/eesti-2025-aasta-skp-kasv-oli-0-6-protsenti"
+    },
+    {
+     "periood": "2026 III kv (aastavõrdlus)",
+     "vaartus": 3.2,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610210803/eesti-majandus-kasvas-kolmandas-kvartalis-3-2-protsenti"
+    },
+    {
+     "periood": "2026 (RM suveprognoos)",
+     "vaartus": 2.5,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610120827/rahandusministeerium-prognoosib-riigi-rahandusele-pingelist-seisu"
+    },
+    {
+     "periood": "2027 (RM suveprognoos)",
+     "vaartus": 2.3,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610120827/rahandusministeerium-prognoosib-riigi-rahandusele-pingelist-seisu"
+    }
+   ],
+   "markused": "Aastaväärtused: Eurostat nama_10_gdp (uuendatud 09.12.2026), sisaldab revisjone; varasemates väljaannetes 2023 −2,7 ja 2024 −0,1 (RM). 2026 I kv 1,3% ja II kv 1,8% on teada ainult ERRi pealkirjadest (artikleid ei avatud). SKP jooksevhindades 2025: 41,6 mld € (esmane hinnang)."
+  },
+  {
+   "naitaja": "Tarbijahinnaindeksi aastamuutus",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 19.4,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/consumer-price-index-rose-48-last-year"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 9.2,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/consumer-price-index-rose-48-last-year"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 3.5,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/consumer-price-index-rose-48-last-year"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 4.8,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/consumer-price-index-rose-48-last-year"
+    },
+    {
+     "periood": "2026 november (võrreldes novembriga 2025)",
+     "vaartus": 4.6,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610217334/hinnad-tousid-novembris-mullusega-vorreldes-4-6-protsenti"
+    },
+    {
+     "periood": "2026 (RM kevadprognoos)",
+     "vaartus": 4.0,
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-04/Faktileht%20Rahandusministeeriumi%202026.%20aasta%20kevadise%20majandusprognoosi%20kohta.pdf"
+    }
+   ],
+   "markused": "Statistikaameti THI. 2026. a aastakeskmist veel ei ole."
+  },
+  {
+   "naitaja": "Kumulatiivne hinnatõus alates jaanuarist 2023 (HICP)",
+   "uhik": "% (indeks 2025=100)",
+   "vaartused": [
+    {
+     "periood": "2023-01 (indeks)",
+     "vaartus": 89.29,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2023-12 (indeks)",
+     "vaartus": 92.55,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2024-12 (indeks)",
+     "vaartus": 96.31,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2025-12 (indeks)",
+     "vaartus": 100.21,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2026-10 (indeks)",
+     "vaartus": 104.74,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2026-11 (indeks, Eurostati kiirhinnang)",
+     "vaartus": 104.96,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2023-01 → 2026-10 (arvutuslik muutus)",
+     "vaartus": 17.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2023-01 → 2026-11 (arvutuslik muutus, kiirhinnangu põhjal)",
+     "vaartus": 17.5,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2022-12 → 2026-11 (arvutuslik muutus)",
+     "vaartus": 18.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    }
+   ],
+   "markused": "Arvutatud Eurostati ühtlustatud tarbijahinnaindeksist (prc_hicp_minr), mitte Statistikaameti THI-st; THI kuuindekseid andmebaasist kätte ei saadud (API nõuab POST-päringut). Protsendid on agendi arvutus indeksite suhtest."
+  },
+  {
+   "naitaja": "Keskmine brutokuupalk",
+   "uhik": "eurot",
+   "vaartused": [
+    {
+     "periood": "2023 (arvutuslik: 2024. a 1981 € ja kasv 8,1%)",
+     "vaartus": 1833,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+    },
+    {
+     "periood": "2023 IV kv",
+     "vaartus": 1904,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 1981,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 2092,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-increased-56-last-year"
+    },
+    {
+     "periood": "2026 I kv",
+     "vaartus": 2135,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+    },
+    {
+     "periood": "2026 II kv",
+     "vaartus": 2243,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+    },
+    {
+     "periood": "2026 III kv",
+     "vaartus": 2196,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/find-statistics/statistics-theme/work-life/wages-and-salaries-and-labour-costs/average-monthly-gross-wages-and-salaries"
+    }
+   ],
+   "markused": "2022. a aastakeskmist ei õnnestunud allikast kinnitada (Statistikaameti järgi kasvas palk 2022 ja 2023 kummalgi aastal üle 11%). 2023. a väärtus on tuletatud, mitte allikast loetud."
+  },
+  {
+   "naitaja": "Mediaanbrutokuupalk",
+   "uhik": "eurot",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": 1501,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 1628,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 1724,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-increased-56-last-year"
+    },
+    {
+     "periood": "2026 III kv",
+     "vaartus": 1821,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610211793/keskmine-palk-oli-kolmandas-kvartalis-2196-eurot"
+    }
+   ],
+   "markused": "2022. a mediaan allikast kinnitamata."
+  },
+  {
+   "naitaja": "Reaalpalga muutus",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2024 (arvutuslik: brutopalk +8,1%, THI +3,5%)",
+     "vaartus": 4.4,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-and-salaries-rose-81-last-year"
+    },
+    {
+     "periood": "2025 (arvutuslik: brutopalk +5,6%, THI +4,8%)",
+     "vaartus": 0.8,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/average-wages-increased-56-last-year"
+    },
+    {
+     "periood": "2025 netopalga ostujõud (RM kevadprognoos)",
+     "vaartus": -2.7,
+     "liik": "tegelik",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    },
+    {
+     "periood": "2026 III kv",
+     "vaartus": "brutopalk +5,9%, netopalk ca +10%; hinnatõus kvartalis ca 2% – ostujõud kasvas",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610211793/keskmine-palk-oli-kolmandas-kvartalis-2196-eurot"
+    },
+    {
+     "periood": "2026 netopalga kasv (RM kevadprognoos)",
+     "vaartus": 14.7,
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-04/Faktileht%20Rahandusministeeriumi%202026.%20aasta%20kevadise%20majandusprognoosi%20kohta.pdf"
+    }
+   ],
+   "markused": "Statistikaamet reaalpalga aastamuutust avatud teadetes ei esitanud; arvutuslikud väärtused on agendi tuletatud (nominaalkasv jagatud THI kasvuga). 2022–2023 reaalpalk langes (palgakasv üle 11%, THI 19,4% ja 9,2%), täpset väärtust ei kinnitatud."
+  },
+  {
+   "naitaja": "Töötuse määr",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 5.6,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&geo=EE&sex=T&age=Y15-74&unit=PC_ACT&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 6.4,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&geo=EE&sex=T&age=Y15-74&unit=PC_ACT&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 7.6,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&geo=EE&sex=T&age=Y15-74&unit=PC_ACT&sinceTimePeriod=2021"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 7.5,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609942604/tootuse-maar-oli-mullu-7-5-protsenti-noorte-tootus-kasvas"
+    },
+    {
+     "periood": "2026 III kv",
+     "vaartus": 7.9,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610197099/statistikaamet-tooturg-ei-naita-majandusolukorra-paranemist"
+    },
+    {
+     "periood": "2026 (RM kevadprognoos)",
+     "vaartus": 6.7,
+     "liik": "prognoos",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    }
+   ],
+   "markused": "15–74-aastased. 2026 III kv: 58 700 töötut, tööhõive määr 67,7%."
+  },
+  {
+   "naitaja": "Keskmine vanaduspension (44-aastase staažiga, pärast indekseerimist 1. aprillil)",
+   "uhik": "eurot kuus",
+   "vaartused": [
+    {
+     "periood": "2023 I kv (enne indekseerimist; arvutuslik 700,02 − 84,67)",
+     "vaartus": 615.35,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni"
+    },
+    {
+     "periood": "alates 2023-04-01",
+     "vaartus": 700,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni"
+    },
+    {
+     "periood": "alates 2024-04-01",
+     "vaartus": 774,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609258017/keskmine-pension-touseb-774-euroni"
+    },
+    {
+     "periood": "alates 2025-04-01",
+     "vaartus": 817,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609638307/keskmine-vanaduspension-touseb-817-euroni"
+    },
+    {
+     "periood": "alates 2026-04-01",
+     "vaartus": 860,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole"
+    },
+    {
+     "periood": "2027 (riigieelarve eelnõu, keskmine brutopension)",
+     "vaartus": 904,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "Need on Sotsiaalministeeriumi/Sotsiaalkindlustusameti indekseerimisteadete väärtused, mitte Statistikaameti kalendriaasta keskmised (viimaseid ei õnnestunud avada). Rahvapension: 372,05 (2024), 393,26 (2025), 414,10 (2026)."
+  },
+  {
+   "naitaja": "Pensioniindeks ja pensioni ostujõud",
+   "uhik": "indeks / %",
+   "vaartused": [
+    {
+     "periood": "2023-04-01 indeks",
+     "vaartus": 1.139,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni"
+    },
+    {
+     "periood": "2024-04-01 indeks",
+     "vaartus": 1.106,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609258017/keskmine-pension-touseb-774-euroni"
+    },
+    {
+     "periood": "2025-04-01 (keskmise pensioni tõus)",
+     "vaartus": "5,7%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609638307/keskmine-vanaduspension-touseb-817-euroni"
+    },
+    {
+     "periood": "2026-04-01 (keskmise pensioni tõus)",
+     "vaartus": "5,3%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole"
+    },
+    {
+     "periood": "2027-04-01 (kavandatud tõus)",
+     "vaartus": "5,1%",
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    },
+    {
+     "periood": "nominaalne muutus 2023 I kv → 2026-04 (615,35 → 860; arvutuslik)",
+     "vaartus": 39.8,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole"
+    },
+    {
+     "periood": "reaalne muutus 2023-01 → 2026-10 (HICP +17,3%; arvutuslik)",
+     "vaartus": 19.1,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "reaalne muutus 2023-04 → 2026-10 (700 → 860; HICP 92,29 → 104,74; arvutuslik)",
+     "vaartus": 8.3,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=TOTAL&unit=I25&sinceTimePeriod=2022-12"
+    }
+   ],
+   "markused": "Indeks: 20% tarbijahindade kasv ja 80% sotsiaalmaksu pensionikindlustuse osa laekumise kasv. 2025. ja 2026. a indeksi täpset arvväärtust allikas ei esitanud. Baasosa: 317,9 (2023), 354,98 (2024), 377,2465 (2025); aastahinne 8,684 (2023), 9,152 (2024), 10,000 (2025). Ostujõu arvutused on agendi tuletatud ja põhinevad HICP-l."
+  },
+  {
+   "naitaja": "Lapsetoetus (esimene ja teine laps)",
+   "uhik": "eurot kuus lapse kohta",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 60,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "alates 2023-01-01",
+     "vaartus": 80,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 80,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 80,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 80,
+     "liik": "tegelik",
+     "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+    }
+   ],
+   "markused": "PHS § 17 lg 3; ei indekseerita."
+  },
+  {
+   "naitaja": "Lapsetoetus (kolmas ja iga järgmine laps)",
+   "uhik": "eurot kuus lapse kohta",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+    }
+   ],
+   "markused": "Muutumatu alates 2019."
+  },
+  {
+   "naitaja": "Lasterikka pere toetus (3–6 last)",
+   "uhik": "eurot kuus pere kohta",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 300,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "2023-01-01 – 2023-12-31",
+     "vaartus": 650,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "alates 2024-01-01",
+     "vaartus": 450,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 450,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 450,
+     "liik": "tegelik",
+     "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+    }
+   ],
+   "markused": "Tõus võeti vastu 07.12.2022 (76 poolt); president jättis seaduse välja kuulutamata ja Riigikogu võttis selle muudetud kujul uuesti vastu 28.12.2022 (RT I, 11.01.2023, 2; rakendus tagasiulatuvalt 01.01.2023); kärbe 14.06.2023 (56 poolt, 37 vastu, seotud usaldushääletusega). Detsembris 2022 seadustatud indekseerimine pensioniindeksiga alates 01.05.2024 tühistati enne rakendumist; samuti kaotati toetuse järkjärguline vähendamine laste täisealiseks saamisel."
+  },
+  {
+   "naitaja": "Lasterikka pere toetus (7 ja enam last)",
+   "uhik": "eurot kuus pere kohta",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 400,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "2023-01-01 – 2023-12-31",
+     "vaartus": 850,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "alates 2024-01-01",
+     "vaartus": 650,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 650,
+     "liik": "tegelik",
+     "allikas_url": "https://www.sm.ee/sites/default/files/documents/2025-12/Eesti%20perepoliitiliste%20meetmete%20s%C3%BCsteem_sotsiaalministeerium2025.pdf"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 650,
+     "liik": "tegelik",
+     "allikas_url": "https://sotsiaalkindlustusamet.ee/en/family-benefits-and-allowances/family-benefits-overview/child-and-family-benefits-rates"
+    }
+   ],
+   "markused": "Vt eelmise rea märkust."
+  },
+  {
+   "naitaja": "Üksikvanema lapse toetus",
+   "uhik": "eurot kuus",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 19.18,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "alates 2023-01-01",
+     "vaartus": 80,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608813031/riigikogu-vottis-vastu-perehuvitiste-tostmise-seaduse"
+    },
+    {
+     "periood": "alates 2026-09-01",
+     "vaartus": 100,
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html"
+    }
+   ],
+   "markused": "Tõus 100 €-ni: seadus 17.06.2026 (RT I, 11.07.2026, 8)."
+  },
+  {
+   "naitaja": "Õpetaja töötasu alammäär",
+   "uhik": "eurot kuus",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 1412,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 1749,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 1820,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609237716/opetajate-streik-lopeb"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 1820,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 1970,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot"
+    },
+    {
+     "periood": "2027 (riigieelarve eelnõu)",
+     "vaartus": 2030,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "2024. a 1820 € lepiti kokku streigi lõpetamisel 30.01.2024 (tagasiulatuvalt 01.01.2024). 2023. a kohta on ERRi artikli tekstis 1749 ja metaandmetes 1789 – kasutatud on põhiteksti väärtust."
+  },
+  {
+   "naitaja": "Õpetajate keskmine palk",
+   "uhik": "eurot kuus",
+   "vaartused": [
+    {
+     "periood": "2023 (kavandatud arvestuslik keskmine)",
+     "vaartus": 2048,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni"
+    },
+    {
+     "periood": "2025 (tegelik keskmine kevadiste andmete järgi; 117% Eesti keskmisest)",
+     "vaartus": 2322,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609785132/robert-lippin-sammud-opetajate-paremaks-tasustamiseks"
+    },
+    {
+     "periood": "2026 (arvestuslik keskmine)",
+     "vaartus": 2403,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot"
+    },
+    {
+     "periood": "2027 (arvestuslik keskmine, riigieelarve eelnõu)",
+     "vaartus": 2497,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "Tegelikke aastakeskmisi (HTM/Haridussilm) ei õnnestunud avada; 2025. a väärtus pärineb Linnade ja Valdade Liidu esindaja arvamusloost. Eesmärk 120% keskmisest palgast 2027. aastaks ei olnud 2025. a täidetud."
+  },
+  {
+   "naitaja": "Elektri börsihind (Nord Pool, Eesti hinnapiirkond, aastakeskmine)",
+   "uhik": "eurot MWh kohta",
+   "vaartused": [
+    {
+     "periood": "2022",
+     "vaartus": 192.82,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609564324/elektri-borsihind-jai-loppenud-aastal-mone-euro-vorra-tunamullusele-alla"
+    },
+    {
+     "periood": "2023",
+     "vaartus": 90.79,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609564324/elektri-borsihind-jai-loppenud-aastal-mone-euro-vorra-tunamullusele-alla"
+    },
+    {
+     "periood": "2024",
+     "vaartus": 87.27,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609564324/elektri-borsihind-jai-loppenud-aastal-mone-euro-vorra-tunamullusele-alla"
+    },
+    {
+     "periood": "2025",
+     "vaartus": 80.39,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609897921/elektri-borsihind-oli-eestis-tanavu-madalam-kui-mullu"
+    },
+    {
+     "periood": "2026 oktoober (kuu keskmine)",
+     "vaartus": 82,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610191780/toost-valjas-jaamad-ja-kesk-euroopa-kallis-elekter-viisid-elektri-hinna-noolena-ules"
+    },
+    {
+     "periood": "2026 (aasta keskmine jaanuar–november, ERRi hinnang 11.11.2026)",
+     "vaartus": 85,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610191780/toost-valjas-jaamad-ja-kesk-euroopa-kallis-elekter-viisid-elektri-hinna-noolena-ules"
+    }
+   ],
+   "markused": "2026 jaanuari–veebruari keskmine 154 €/MWh; novembri esimesed 11 päeva 199,2 €/MWh. 2026. a lõplikku aastakeskmist veel ei ole."
+  },
+  {
+   "naitaja": "Elektri lõpphind kodutarbijale (tarbimisvahemik 2500–4999 kWh, kõik maksud)",
+   "uhik": "eurot kWh kohta",
+   "vaartused": [
+    {
+     "periood": "2022 II poolaasta",
+     "vaartus": 0.265,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2023 I poolaasta",
+     "vaartus": 0.216,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2023 II poolaasta",
+     "vaartus": 0.2339,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2024 I poolaasta",
+     "vaartus": 0.23,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2024 II poolaasta",
+     "vaartus": 0.2214,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2025 I poolaasta",
+     "vaartus": 0.2298,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2025 II poolaasta",
+     "vaartus": 0.2303,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    },
+    {
+     "periood": "2026 I poolaasta",
+     "vaartus": 0.2118,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1"
+    }
+   ],
+   "markused": "Eurostat nrg_pc_204."
+  },
+  {
+   "naitaja": "Toidu ja mittealkohoolsete jookide hinnaindeks",
+   "uhik": "% / indeks 2025=100",
+   "vaartused": [
+    {
+     "periood": "2025 (THI aastamuutus)",
+     "vaartus": 6.9,
+     "liik": "tegelik",
+     "allikas_url": "https://www.stat.ee/en/news/consumer-price-index-rose-48-last-year"
+    },
+    {
+     "periood": "2026 november (THI aastamuutus)",
+     "vaartus": -0.1,
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1610217334/hinnad-tousid-novembris-mullusega-vorreldes-4-6-protsenti"
+    },
+    {
+     "periood": "2023-01 (HICP indeks)",
+     "vaartus": 88.03,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2023-12 (HICP indeks)",
+     "vaartus": 89.73,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2024-12 (HICP indeks)",
+     "vaartus": 94.6,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2025-12 (HICP indeks)",
+     "vaartus": 99.9,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2026-10 (HICP indeks)",
+     "vaartus": 101.01,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    },
+    {
+     "periood": "2023-01 → 2026-10 (arvutuslik muutus)",
+     "vaartus": 14.7,
+     "liik": "tegelik",
+     "allikas_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&geo=EE&coicop18=CP01&unit=I25&sinceTimePeriod=2022-12"
+    }
+   ],
+   "markused": "2023. ja 2024. a THI toidugrupi aastamuutust ei õnnestunud eraldi kinnitada."
+  },
+  {
+   "naitaja": "Kaitsekulud",
+   "uhik": "% SKP-st",
+   "vaartused": [
+    {
+     "periood": "2023 (COFOG riigikaitse)",
+     "vaartus": 3.1,
+     "liik": "tegelik",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf"
+    },
+    {
+     "periood": "2024 (COFOG riigikaitse)",
+     "vaartus": 3.7,
+     "liik": "tegelik",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf"
+    },
+    {
+     "periood": "2025 (COFOG riigikaitse)",
+     "vaartus": 4.2,
+     "liik": "tegelik",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf"
+    },
+    {
+     "periood": "2026",
+     "vaartus": 5.0,
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf"
+    },
+    {
+     "periood": "2027",
+     "vaartus": 5.4,
+     "liik": "prognoos",
+     "allikas_url": "https://www.fin.ee/sites/default/files/documents/2026-05/Eduaruanne.pdf"
+    }
+   ],
+   "markused": "Valitsemissektori kulud COFOG jaotuse järgi (Rahandusministeeriumi eduaruanne 30.04.2026), mis ei kattu NATO definitsiooniga. Kaitseministeeriumi leht (seis jaanuar 2024) nimetab 2023. a kaitse-eelarveks 3,21% SKP-st. NATO metoodika järgseid tegelikke osakaale 2024–2026 ei õnnestunud avada."
+  },
+  {
+   "naitaja": "Kaitsekulud",
+   "uhik": "mln eurot",
+   "vaartused": [
+    {
+     "periood": "2023 (kaitse-eelarve, ca)",
+     "vaartus": 1300,
+     "liik": "tegelik",
+     "allikas_url": "https://kaitseministeerium.ee/et/eesmargid-tegevused/kaitse-eelarve"
+    },
+    {
+     "periood": "2024 (COFOG riigikaitse)",
+     "vaartus": 1491.2,
+     "liik": "tegelik",
+     "allikas_url": "https://fin.ee/sites/default/files/documents/2026-04/Rahandusministeeriumi%202026.%20aasta%20kevadine%20majandusprognoos.pdf"
+    },
+    {
+     "periood": "2027 (riigieelarve eelnõu)",
+     "vaartus": 2200,
+     "liik": "prognoos",
+     "allikas_url": "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljoni-euroga"
+    }
+   ],
+   "markused": "2025. ja 2026. a eurosummasid ei õnnestunud allikast kinnitada."
+  },
+  {
+   "naitaja": "Ettevõtte tulumaksu määr (jaotatud kasumilt)",
+   "uhik": "määr",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "20/80 (regulaarselt jaotatud kasumile soodusmäär 14/86)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1608960034/tulumaksumuudatused-jatavad-riigieelarvesse-pusiva-augu"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "20/80",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "22/78 (soodusmäär kaotatud)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "22/78",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    },
+    {
+     "periood": "2027 (seaduse järgi)",
+     "vaartus": "22/78",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "18.06.2025 seadus nägi ette 24/76 alates 01.01.2026; jäeti 03.12.2025 seadusega enne jõustumist välja. Kasumi jooksvat maksustamist (2% julgeolekumaks kasumilt) ei rakendatud. 2023. a soodusmäära 14/86 kohta otseallikat ei avatud (keskmine usaldusväärsus)."
+  },
+  {
+   "naitaja": "Julgeolekumaks",
+   "uhik": "reeglid",
+   "vaartused": [
+    {
+     "periood": "2024-12-11 (vastu võetud, RT I, 02.01.2025, 2)",
+     "vaartus": "2% füüsilise isiku tulult esimesest eurost ja 2% äriühingute kasumilt aastatel 2026–2028; käibemaksu standardmäär 22%→24% alates 01.07.2025 kuni 2028 lõpuni",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/102012025002/blob-html"
+    },
+    {
+     "periood": "2025-05-08 (valitsuse otsus)",
+     "vaartus": "julgeolekumaksust loobutakse; käibemaksutõus muudetakse tähtajatuks; 2% tulult ja kasumilt jääb ära, selle asemel tulumaks 24% alates 2026",
+     "liik": "tegelik",
+     "allikas_url": "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks"
+    },
+    {
+     "periood": "2025-06-18 (RT I, 08.07.2025, 1)",
+     "vaartus": "julgeolekumaksu seadus tunnistati kehtetuks; TuMS-i kirjutati 24% määr alates 01.01.2026",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/public-api/api/v1/akt/108072025001/blob-html"
+    },
+    {
+     "periood": "2025-12-03 (RT I, 18.12.2025, 3)",
+     "vaartus": "24% tulumaksumäära sätted jäeti välja enne jõustumist; tulumaks jäi 22%",
+     "liik": "tegelik",
+     "allikas_url": "https://www.riigiteataja.ee/api/v1/akt/118122025003/blob-html"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "tulult ega kasumilt julgeolekumaksu ei võeta; rakendus ainult käibemaksu osa (24%), mis jäi püsivaks",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/maksumuudatused-2026"
+    }
+   ],
+   "markused": "Füüsilise isiku tulule ja kasumile kavandatud julgeolekumaks ei jõustunud kunagi."
+  },
+  {
+   "naitaja": "Töötuskindlustusmakse ja sotsiaalmaks",
+   "uhik": "%",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "töötaja 1,6; tööandja 0,8; sotsiaalmaks 33",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/maksumaarad"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "töötaja 1,6; tööandja 0,8; sotsiaalmaks 33",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/maksumaarad"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "töötaja 1,6; tööandja 0,8; sotsiaalmaks 33 (kuumäär 820 €)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "töötaja 1,6; tööandja 0,8; sotsiaalmaks 33 (kuumäär 886 €)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    },
+    {
+     "periood": "2027",
+     "vaartus": "töötaja 1,6; tööandja 0,8; sotsiaalmaks 33 (kuumäär 946 €)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "EMTA leht kinnitab määrad otse aastate 2024–2027 kohta; 2023. a töötuskindlustusmakse määra (1,6/0,8) ei õnnestunud otseallikast avada (määr on olnud muutumatu). Töötasu alammäär: 725 € (2023), 820 € (2024), 886 € (2025), 946 € alates 01.04.2026."
+  },
+  {
+   "naitaja": "Kohustuslik kogumispension (II sammas) – makse",
+   "uhik": "% brutopalgast",
+   "vaartused": [
+    {
+     "periood": "2023",
+     "vaartus": "2 (töötaja makse)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/maksumaarad"
+    },
+    {
+     "periood": "2024",
+     "vaartus": "2; alates 01.01.2024 sai esitada avalduse määra tõstmiseks 4% või 6%-ni (rakendus 2025)",
+     "liik": "tegelik",
+     "allikas_url": "https://www.emta.ee/uudised/mis-muutub-jargmine-aasta-maksuvaldkonnas"
+    },
+    {
+     "periood": "2025",
+     "vaartus": "2, 4 või 6 isiku valikul (vaikimisi 2)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/uudised/2025-aasta-maksumuudatused"
+    },
+    {
+     "periood": "2026",
+     "vaartus": "2, 4 või 6 (vaikimisi 2)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    },
+    {
+     "periood": "2027",
+     "vaartus": "2, 4 või 6 (vaikimisi 2)",
+     "liik": "tegelik",
+     "allikas_url": "https://emta.ee/ariklient/maksud-ja-tasumine/tulumaks-ja-sotsiaalmaks/maksumaarad"
+    }
+   ],
+   "markused": "Määra muutmise avaldus kord aastas 30. novembriks, kehtib järgmisest aastast. EMTA leht kinnitab otse 2024. a vaikimisi 2% määra; 2023. a kohta eraldi allikat ei avatud (määr muutumatu). Riigi 4% lisandumist sotsiaalmaksust eraldi allikast ei kontrollitud."
+  }
+ ],
+ "uldmarkused": "Kõik väärtused on kontrollitud 12.12.2026 avatud allikatest. 'tegelik' = avaldatud statistika või kehtiv/kehtinud õigusnorm; 'prognoos' = prognoos, eelarve-eelnõu või veel jõustumata kavandatud muudatus. Märkega 'arvutuslik' väärtused on agendi tuletatud. Veebiotsingu limiit sai töö käigus täis, mistõttu osa näitajaid (2022. a keskmine palk, Statistikaameti keskmise pensioni aastaread, NATO-metoodika kaitsekulud, 2023–2024 aktsiiside absoluutmäärad, 2026. a aktsiisitõusu tühistanud seaduse RT-viide) jäi otseallikast kinnitamata – need on märkustes eraldi välja toodud."
+}
