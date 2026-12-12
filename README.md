@@ -76,6 +76,6 @@ Skriptid, lähteandmed, metoodika juhendid ja töö seis on kaustas [`analuus/`]
 ## Piirangud
 
 - Protsendid ei ole erakondade vahel otse võrreldavad: programmide katvus on osaline ja erinev.
-- 141 programmilubadust on kontrollimatud (85 kontrollimata, 56 mõõtmiseks liiga ebamäärased). Kontrollimatu ei tähenda täitmata.
+- 133 programmilubadust on kontrollimatud (80 kontrollimata, 53 mõõtmiseks liiga ebamäärased). Kontrollimatu ei tähenda täitmata.
 - Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
   See ei ole ametlik hinnang ega valimissoovitus.

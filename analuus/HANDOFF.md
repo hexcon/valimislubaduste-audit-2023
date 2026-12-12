@@ -35,7 +35,7 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
 - `BRIEF4.md` järgi kontrollisid viis agenti tõendamata järjepidevuse ja kontrollimata tulemused: `patch/W_*.json` (166 parandust).
 - Toimetaja parandus `patch/X_toimetaja.json`: eemaldatud kolmanda osapoole koopiasaidi viide (EKRE-104).
 - Parandusfailide järjekord: A–E (2. voor), U (faktikontroll, varem Z), V (hääletused), W (4. voor), X (toimetaja).
-- Pärast 4. vooru: kontrollimata tulemusi 85, ebamääraseid 56, tõendamata järjepidevusega kirjeid 342 (enne 148 ja 413).
+- Pärast 4. vooru (kõik kirjed koos kampaanialubadustega): kontrollimata tulemusi 85, ebamääraseid 56, tõendamata järjepidevusega kirjeid 342 (enne 148 ja 413). Ainult programmilubadused: 80, 53 ja 328.
 
 ## Uuendamine tulevikus
 
@@ -63,5 +63,5 @@ kuid lubaduste nimekirja ei ole algteksti vastu uuesti läbi töötatud (allikas
 - Wayback Machine on blokeeritud: programmide hilisemat muutmist ei saa kontrollida.
 - Riigi Teataja ja api.riigikogu.ee on alates 12.12.2026 õhtust shellist kättesaadavad (domeenid lubatud). Hääletusandmed sisaldavad ainult lõpphääletusi.
 - KESK ja osaliselt E200, EKRE lubadused eraldati esimeses voorus Sõna ja Tegu registri kaudu.
-- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast nelja vooru on kontrollimata 85 ja ebamääraseid 56 programmilubadust; 342 kirje puhul ei leitud erakonna enda tegevust.
+- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast nelja vooru on kontrollimata 80 ja ebamääraseid 53 programmilubadust; 328 programmilubaduse puhul ei leitud erakonna enda tegevust.
 - Faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru.
