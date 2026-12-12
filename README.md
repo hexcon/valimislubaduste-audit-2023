@@ -1,19 +1,75 @@
 # Eesti erakondade 2023. aasta Riigikogu valimislubaduste audit
 
-Interaktiivne töölaud: https://hexcon.github.io/valimislubaduste-audit-2023/
+**Ava leht: https://hexcon.github.io/valimislubaduste-audit-2023/**
 
-Seis 12.12.2026. Analüüsiperiood 05.03.2023–12.12.2026. Audit hõlmab kuut Riigikokku pääsenud erakonda:
-Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
+Kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid? See leht näitab, mida lubati, mis sellest sai ja kust see info pärit on.
 
-- 715 kirjet: 677 ametliku programmi lubadust ja 38 kampaanialubadust.
-- Iga kirje juures on staatus, erakonna järjepidevus ja roll, põhjendus ning allikate lingid.
-- Erakondade järjepidevus põhineb võimaluse korral Riigikogu avaandmete API 598 lõpphääletusel (XV koosseis).
-- Töölaud: filtrid, otsing, erakondade võrdlus, detailvaade, CSV eksport ja jagatavad lingid. Olemas ka võrguühenduseta ühe faili versioon.
-- Lehel on samm-sammuline õpetus (nupp „Kuidas lehte kasutada?”) ja lihtsas keeles sõnastik.
+> Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
+> See ei ole ametlik hinnang ega valimissoovitus. Leht ei ütle, kelle poolt hääletada.
 
-## Rakendus
+Seis 12.12.2026. Vaadeldav periood: 5. märts 2023 kuni 12. detsember 2026.
 
-Töölaud on staatiline veebirakendus ilma serveripoolse osata. GitHub Pages serveerib seda otse repo juurkaustast.
+## Mis siin on
+
+- **715 lubadust** kuuelt Riigikokku pääsenud erakonnalt: Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
+  Neist 677 on erakondade ametlikest valimisprogrammidest ja 38 erakonnajuhtide valimiseelsetest sõnavõttudest (need on eraldi ega mõjuta protsente).
+- **Iga lubaduse juures on kirjas, mis sellest sai:** täidetud, osaliselt täidetud, töös, täitmata, tehti hoopis vastupidist või aega on veel. Hinnangu juures on põhjendus ja allikate lingid.
+- **Eraldi on hinnatud, kas erakond ise tegutses oma lubaduse järgi.** Opositsioonierakond ei saa lubadust üksi ellu viia, aga ta saab algatada eelnõu ja hääletada. Nii on opositsioon ja valitsus hinnatud õiglasemalt.
+
+## Kuidas see koostati
+
+1. Tehisintellekti uurimisagendid töötasid läbi erakondade 2023. aasta valimisprogrammid ja eraldasid neist konkreetsed lubadused.
+2. Iga lubaduse kohta otsiti allikaid: Riigi Teataja, Riigikogu, ministeeriumid, Statistikaamet ja ERR.
+3. Riigikogu avaandmetest laaditi alla kõik selle koosseisu hääletused (598) ja eelnõud (1123). Nii on näha, kuidas iga fraktsioon tegelikult hääletas ja milliseid eelnõusid algatas, ka neid, mis tagasi lükati.
+4. Sama teemaga lubadusi hinnati kõigi erakondade puhul samade reeglite järgi.
+5. Eraldi agent kontrollis juhuvalimi ja kõik vastuolujuhtumid uuesti üle.
+
+Kogu metoodika on kirjas täielikus raportis ja kaustas [`analuus/`](analuus/).
+
+## Kuidas lehte kasutada
+
+Lehe ülaosas on nupp **„Kuidas lehte kasutada?”**. See avab lühikese, umbes kaheminutilise õpetuse, mis näitab samm-sammult, mida iga osa tähendab. Esimesel külastusel pakutakse seda ka ise. Kui mõni sõna on segane, vajuta **„Sõnastik”**.
+
+Kõige lihtsam on alustada nii:
+
+1. Vali ülevalt erakond või teema, mis sind huvitab, näiteks pensionid või maksud.
+2. Keri alla lubaduste tabelini ja klõpsa mõnel real. Avaneb selgitus koos allikate linkidega.
+3. Kui tahad mõnda lubadust jagada, on detailvaates nupp **„Kopeeri link”**. Lingiga avaneb täpselt sama vaade, näiteks
+   [kõik Isamaa pensionilubadused](https://hexcon.github.io/valimislubaduste-audit-2023/#erakond=Isamaa&valdkond=Pensionid).
+
+Kes tahab süveneda, leiab lehe lõpust ja allolevast tabelist täieliku raporti, Exceli tabeli ja Riigikogu andmed.
+
+## Mida silmas pidada
+
+- **Erakondi ei saa protsentide järgi lihtsalt pingeritta panna.** Valitsuses olnud erakonnal oli võimalus oma lubadusi täita, opositsioonil mitte. Ka see, kui suure osa iga erakonna programmist jõudsime läbi vaadata, on erinev.
+- **Kõiki lubadusi ei õnnestunud kontrollida.** 133 programmilubadust on kontrollimatud: 80 puhul ei leitud piisavalt infot ja 53 on liiga üldised, et neid mõõta. „Kontrollimatu” ei tähenda „täitmata”.
+- **Paljude lubaduste aeg pole veel täis.** Kui lubadusel tähtaega polnud, loetakse tähtajaks Riigikogu koosseisu volituste lõppu märtsis 2027.
+- **Tehisintellekt võib eksida.** Kõik allikad on lingitud, et saaksid ise üle kontrollida.
+
+## Leidsid vea?
+
+Kui leiad vea või tead allikat, mis hinnangut muudab, ava siin repositooriumis [uus teema (issue)](https://github.com/hexcon/valimislubaduste-audit-2023/issues). Lisa lubaduse tunnus (näiteks `REF-031`), mis on valesti ja allika link.
+
+## Failid
+
+| Fail | Mis see on |
+|---|---|
+| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kõige parem lugemiseks: kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~135 lk). |
+| [Exceli tabel](failid/Erakondade_valimislubaduste_audit.xlsx) | Kõik lubadused filtrite ja valemitega, koondtulemused, hääletused, eelnõud ja majandusnäitajad. |
+| [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | Selle koosseisu 598 lõpphääletust fraktsioonide kaupa (allikas: Riigikogu avaandmed). |
+| [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | Selle koosseisu 1123 eelnõu: kes algatas, mis sai ja lühikokkuvõte (allikas: Riigikogu avaandmed). |
+| [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 715 lubadust tabelina. Avaneb Excelis. |
+| [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Programmeerijatele ja andmeanalüütikutele: lubadused, koondtulemused, metoodika ja leibkondade arvutus. |
+| [Võrguühenduseta versioon](failid/valimislubadused_offline.html) | Sama leht ühe failina. Töötab ka ilma internetita: lae alla ja ava brauseris. |
+| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 lubadust). Koostatud enne Riigikogu hääletuste ja eelnõude vooru. |
+
+---
+
+## Tehniline osa
+
+### Rakendus
+
+Leht on staatiline veebirakendus ilma serveripoolse osata. GitHub Pages serveerib seda otse repo juurkaustast.
 
 ```
 index.html               lehe märgendus (skripte ja stiile sees ei ole)
@@ -32,9 +88,8 @@ tools/build-offline.mjs  koostab võrguühenduseta ühe faili versiooni
 tests/e2e.py             otsast lõpuni testid päris brauseris
 ```
 
-Jagatavad lingid: filtrid ja avatud lubadus salvestuvad aadressi `#`-osasse, näiteks
-[`#erakond=Isamaa&valdkond=Pensionid`](https://hexcon.github.io/valimislubaduste-audit-2023/#erakond=Isamaa&valdkond=Pensionid)
-või [`#id=KESK-055`](https://hexcon.github.io/valimislubaduste-audit-2023/#id=KESK-055).
+Filtrid ja avatud lubadus salvestuvad aadressi `#`-osasse, näiteks `#erakond=Isamaa&valdkond=Pensionid` või
+[`#id=KESK-055`](https://hexcon.github.io/valimislubaduste-audit-2023/#id=KESK-055).
 
 ### Kohalik käivitamine
 
@@ -56,26 +111,6 @@ pip install playwright && python3 -m playwright install chromium
 npm test                                                    # tests/e2e.py, 17 kontrolli
 ```
 
-## Failid
+### Analüüsi kordamine
 
-| Fail | Mis see on |
-|---|---|
-| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~135 lk). |
-| [Exceli tabel](failid/Erakondade_valimislubaduste_audit.xlsx) | Kõik lubadused filtrite ja valemitega, koondtulemused, hääletused, majandusnäitajad. |
-| [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | XV koosseisu 598 lõpphääletust fraktsioonide kaupa (allikas: api.riigikogu.ee). |
-| [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | XV koosseisu 1123 eelnõu: algatajad, algatajate fraktsioonid, seis ja kokkuvõte (allikas: api.riigikogu.ee). |
-| [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 715 kirjet tabelina (semikoolon eraldajaks, UTF-8). |
-| [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Lubadused, koondtulemused, tundlikkusanalüüs, metoodika ja leibkondade arvutus. |
-| [Võrguühenduseta versioon](failid/valimislubadused_offline.html) | Sama töölaud ühe HTML-failina, töötab ka ilma internetita. |
-| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 kirjet). Koostatud enne hääletusandmete ja eelnõude vooru. |
-
-## Analüüsi kordamine
-
-Skriptid, lähteandmed, metoodika juhendid ja töö seis on kaustas [`analuus/`](analuus/). Sealne README selgitab, kuidas kõik tulemused uuesti koostada.
-
-## Piirangud
-
-- Protsendid ei ole erakondade vahel otse võrreldavad: programmide katvus on osaline ja erinev.
-- 133 programmilubadust on kontrollimatud (80 kontrollimata, 53 mõõtmiseks liiga ebamäärased). Kontrollimatu ei tähenda täitmata.
-- Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
-  See ei ole ametlik hinnang ega valimissoovitus.
+Skriptid, lähteandmed, uurimisagentide juhendid ja töö seis on kaustas [`analuus/`](analuus/). Sealne README selgitab, kuidas kõik tulemused uuesti koostada.
