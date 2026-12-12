@@ -164,16 +164,19 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Töölepingu seaduse kehtiva redaktsiooni (1.10–31.12.2026) avatud osas lisapuhkepäeva reeglit nädalavahetusele langeva riigipüha korral ei leitud. Riigikogus on menetletud mitut pühade ja tähtpäevade seaduse muutmise eelnõu (402 ja 453 SE tagasi lükatud; 636, 637 ja 669 SE esimene lugemine lõpetatud); nende algatajaid ei kontrollitud.",
+   "toendusmaterjal": "Töölepingu seaduse kehtiva redaktsiooni (1.10–31.12.2026) avatud osas lisapuhkepäeva reeglit nädalavahetusele langeva riigipüha korral ei leitud. Riigikogus on menetletud mitut pühade ja tähtpäevade seaduse muutmise eelnõu (402 ja 453 SE tagasi lükatud; 636, 637 ja 669 SE esimene lugemine lõpetatud); nende algatajaid ei kontrollitud. SDE fraktsioon algatas opositsiooniperioodil 21.04.2025 koos SDE-sse kuuluvate fraktsioonitute saadikutega (Kiik, Aab, Hanimägi, Izmailova, Karuse) pühade ja tähtpäevade seaduse muutmise eelnõu 636 SE, mis annaks nädalavahetusele langeva rahvus- või riigipüha eest lisapuhkepäeva järgmisel tööpäeval (v.a ülestõusmis- ja nelipühade 1. püha). Eelnõu esimene lugemine on lõpetatud, seis 12.12.2026: menetluses (II lugemine). Pühade ja tähtpäevade seaduse kehtiv terviktekst on 2022. a redaktsioonis, muudatust ei ole jõustunud.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts?title=pühade&lang=et",
-    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html"
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/103072026035/blob-html",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7b6e266b-c31a-4f2b-a695-2f25da80f6b8",
+    "https://api.riigikogu.ee/api/volumes/drafts/7b6e266b-c31a-4f2b-a695-2f25da80f6b8",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/120122022005/blob-html"
    ],
-   "pohjendus": "Seadust ei ole muudetud; vaikimisi tähtaeg ei ole möödas. SDE rolli ei tuvastatud.",
-   "usaldusvaarsus": "keskmine",
+   "pohjendus": "Seadust ei ole muudetud; vaikimisi tähtaeg (märts 2027) ei ole möödas. SDE fraktsioon algatas opositsioonis olles lubadust täitva eelnõu 636 SE, mis on Riigikogu menetluses; see on lubadusega kooskõlas, kuigi tulemust pole. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 636 SE, opositsiooniperiood)]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -425,16 +428,17 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
-   "vastuolu_liik": null,
-   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud (ERR 12.02.2024); 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks.",
+   "erakonna_roll": "PASSIIVNE OSALEJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud (ERR 12.02.2024); 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks. Valitsusperioodil ütles SDE taristuminister Svet 24.09.2024, et raudtee on plaanis viia Rohukülani ja selleks on tehtud tasuvusuuring, projekt ja osaline raadamine, kuid rahaline kate puudub; 2023. a koalitsioonileppesse (SDE allkirjastas) Läänemaa raudteed ei kirjutatud ja otsus jäeti ühistranspordireformi järele (ERR 24.09.2024).",
    "allikate_urlid": [
     "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
     "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
-    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea"
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://www.err.ee/1609469779/svet-haapsalu-raudtee-peab-tulema-aga-raha-selleks-veel-pole"
    ],
-   "pohjendus": "Raudteeühendust Rohukülani ei ole taastatud ega ehitust rahastatud; tähtaega pole (vaikimisi märts 2027). SDE eraldi tegevust valitsuses olles ei tuvastatud.",
+   "pohjendus": "Raudteeühendust Rohukülani ei ole taastatud ega ehitust rahastatud; tähtaega pole (vaikimisi märts 2027). SDE minister toetas valitsusperioodil sõnades raudtee viimist Rohukülani, kuid erakond ei saavutanud rahastust ega toonud valitsusse otsust ning koalitsioonilepe, millega SDE ühines, seda ei sisaldanud; järjepidevus on seetõttu osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PASSIIVNE OSALEJA (SDE taristuministri seisukoht valitsusperioodil, rahastusotsust ei tehtud)]",
    "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
@@ -461,11 +465,13 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "11.12.2024 võttis Riigikogu vastu ühistranspordiseaduse muudatuse (499 SE, 75 poolt, 1 vastu); sisu ja mõju liinivõrgule ei kontrollitud.",
+   "toendusmaterjal": "11.12.2024 võttis Riigikogu vastu ühistranspordiseaduse muudatuse (499 SE, 75 poolt, 1 vastu); sisu ja mõju liinivõrgule ei kontrollitud. Ühistranspordiseaduse muudatus 499 SE (vastu võetud 11.12.2024) korrastas sõidusoodustuste hüvitamist kommertsvedajatele, mitte liinivõrku. SDE regionaal- ja põllumajandusminister Hartman tutvustas 2025. a jaanuaris ühistranspordikeskuste liitmise kava; liinide tihendamise või üleriigilise nõudetranspordi otsust artikkel ei maini (ERR 31.01.2025).",
    "allikate_urlid": [
-    "https://api.riigikogu.ee/api/votings?startDate=2024-12-11&endDate=2024-12-11&lang=et"
+    "https://api.riigikogu.ee/api/votings?startDate=2024-12-11&endDate=2024-12-11&lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2ea3f117-0673-468e-a7e3-f3028f9e69ed",
+    "https://www.err.ee/1609592708/uhistranspordikeskuste-juhid-ja-minister-vaidlesid-reformi-ule"
    ],
-   "pohjendus": "Kontrollimata: maakonnaliinide tihendamist ja üleriigilist nõudetransporti ei õnnestunud allikatest kontrollida; ministeerium avaldas 2026. a jaanuaris ühistranspordireformi kontseptsiooni, mille sisu ei avatud.",
+   "pohjendus": "Kontrollimata: maakonnaliinide tihendamist ja üleriigilist nõudetransporti ei õnnestunud allikatest kontrollida; ühistranspordireform oli SDE regionaalministri ajal (kuni märts 2025) arutelufaasis ja ministeerium avaldas 2026. a jaanuaris reformi kontseptsiooni, mille sisu ei avatud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -670,14 +676,16 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "PASSIIVNE OSALEJA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i 13.07.2026 artikli järgi ei ole riik andnud omavalitsustele õigust turismimaksu kehtestada; Majandus- ja Kommunikatsiooniministeeriumi turismi valdkonnajuhi sõnul ei ole teema ministeeriumi töölaual ning omavalitsused ei saa makse kehtestada seadust muutmata. Kohalike maksude seaduse muudatust selle kohta ei leitud. Ka ummikumaksu õigust ei ole antud (kehtiva korra kohta vt sama allikas).",
+   "toendusmaterjal": "ERR-i 13.07.2026 artikli järgi ei ole riik andnud omavalitsustele õigust turismimaksu kehtestada; Majandus- ja Kommunikatsiooniministeeriumi turismi valdkonnajuhi sõnul ei ole teema ministeeriumi töölaual ning omavalitsused ei saa makse kehtestada seadust muutmata. Kohalike maksude seaduse muudatust selle kohta ei leitud. Ka ummikumaksu õigust ei ole antud (kehtiva korra kohta vt sama allikas). SDE fraktsiooni liikmed (M. Kallas, R. Sikkut, H. Kütt, R. Rand, L. Läänemets) ja SDE-sse kuuluvad fraktsioonitud saadikud algatasid opositsiooniperioodil 29.10.2026 kohalike maksude seaduse muutmise eelnõu 1077 SE, mis annaks volikogudele õiguse kehtestada sotsiaalse taristu arendustasu (seis: menetluses). Ummiku- või turismimaksu eelnõu SDE ei algatanud.",
    "allikate_urlid": [
-    "https://www.err.ee/1610076559/tallinn-turismimaksu-ei-poolda-parnu-naeb-selles-aga-head-voimalust"
+    "https://www.err.ee/1610076559/tallinn-turismimaksu-ei-poolda-parnu-naeb-selles-aga-head-voimalust",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/fbbb73aa-e2b2-465c-9014-c65c9361fae4",
+    "https://api.riigikogu.ee/api/volumes/drafts/fbbb73aa-e2b2-465c-9014-c65c9361fae4"
    ],
-   "pohjendus": "Omavalitsustele ei ole antud õigust kehtestada turismi- ega ummikumaksu; vaikimisi tähtaeg pole möödas. SDE oli valitsuses 2023–märts 2025, kuid algatust ei tuvastatud. 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust maamaksu osas, kuid see ei ole lubatud lisamaks.",
+   "pohjendus": "Omavalitsustele ei ole antud õigust kehtestada turismi- ega ummikumaksu; vaikimisi tähtaeg pole möödas. Valitsusperioodil (2023–märts 2025) SDE sellekohast algatust ei tuvastatud. Opositsioonis olles algatasid SDE saadikud eelnõu, mis annaks omavalitsustele õiguse kehtestada uus kohalik tasu (sotsiaalse taristu arendustasu); see on lubaduse põhimõttega kooskõlas, kuid ei ole lubaduses näitena toodud ummiku- või turismimaks, seega on järjepidevus osaline. 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust maamaksu osas, kuid see ei ole lubatud lisamaks. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PASSIIVNE OSALEJA → PEAMINE ALGATAJA (eelnõu 1077 SE, opositsiooniperiood)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -701,12 +709,14 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Ebamäärane lubadus: lubadus ei nimeta, milliseid töötamise vorme ja millise tagatisega maksustada, mistõttu tulemust ei saa mõõta.",
+   "toendusmaterjal": "SDE fraktsioon algatas opositsiooniperioodil 17.06.2026 Riigikogu otsuse eelnõu 966 OE, millega tehti valitsusele ettepanek tagada ebaregulaarse sissetulekuga loovisikutele ravikindlustus rulluva sotsiaalmaksu põhimõttel (tagasi lükatud).",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/08d063f4-b085-4d18-89cc-806fa80eb6c9"
+   ],
+   "pohjendus": "Ebamäärane lubadus: lubadus ei nimeta, milliseid töötamise vorme ja millise tagatisega maksustada, mistõttu tulemust ei saa mõõta. SDE fraktsiooni ettepanek laiendada loovisikutele ravikindlustust (966 OE, opositsiooniperiood) on lubaduse suunaga osaliselt kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (otsuse eelnõu 966 OE, opositsiooniperiood); staatus jääb ebamääraseks]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -992,16 +1002,18 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: üürihinna tõusu piirmäärade kehtestamise kohta ei leitud ühtegi eelnõu ega otsust, kuid puudumist kinnitavat allikat ei avatud.",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "XV Riigikogu eelnõude nimekirjas ei ole üürihinna tõusu piiravat eelnõu. Valitsuse üüriõiguse eelnõu 1062 SE (algatatud 19.10.2026, menetluses) lihtsustab võlgnike väljatõstmist ega sea üürihinnale piiri. SDE fraktsioon üürihinna piirmäärade eelnõu ei algatanud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ab65dc8f-a0bb-43ac-966c-782c311c08e0"
+   ],
+   "pohjendus": "Üürihinna kasvule piirmäärasid ei ole kehtestatud ega selleks eelnõu esitatud; menetluses olev valitsuse üüriõiguse eelnõu käsitleb teisi küsimusi. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. SDE tegevust ei leitud ei valitsus- ega opositsiooniperioodist. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (üürihinna piirmäärade eelnõu puudub)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1054,18 +1066,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Suurematest keskustest eemale kodu rajavatele peredele uut laenutagatiste süsteemi ei leitud.",
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Suurematest keskustest eemale kodu rajavatele peredele uut laenutagatiste süsteemi ei leitud. ERR-i 29.08.2023 andmeil pakub EISA olemasoleva sihtkapitali toel maapiirkondade eluasemelaenu käendust noortele peredele, noortele spetsialistidele, paljulapselistele peredele jt, kui kodu asub väljaspool EISA nimekirja asulaid (välja arvatud nt Harjumaa ja Tartumaa linnad ja alevikud, Tallinna naabervallad, Pärnu, Viljandi, Rakvere); käendus kuni 80% laenu põhiosast, kuni 80 000 eurot; EISA kavandas suurendada selleks kapitali 800 000 euro võrra. Sellist käendust kavandas valitsus juba 2019. aastal (ERR 12.08.2019); käivitamise kuupäeva ei kinnitatud. Lisaks andis MES maapiirkonda kodu rajavatele peredele kaaslaenu; MES sai 2023. a detsembris regionaalministeeriumilt (SDE minister) suunise jätkata 2024. aastal kuni 8 mln euro ulatuses oma vahenditest (ERR 5.12.2023).",
    "allikate_urlid": [
     "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
-    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu",
+    "https://www.err.ee/1609079237/eisa-tahab-rohkem-raha-eluasemelaenude-kaendamiseks-maapiirkondades",
+    "https://www.err.ee/969993/riik-voib-pangalaenust-ilmajaanutele-hakata-kaendust-pakkuma",
+    "https://www.err.ee/1609185169/riik-rahastab-tuleval-aastal-maale-elukoha-ostuks-kaaslaene-8-miljoni-ulatuses"
    ],
-   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud süsteemi ei ole loodud. SDE oli valitsuses kuni märtsini 2025; erakonna konkreetset tegevust selle meetme heaks ei leitud.",
+   "pohjendus": "Lubatud laenutagatiste süsteem (riigi sihtasutuse eluasemelaenu käendus väljaspool suuremaid keskusi kodu soetavatele peredele) toimis hiljemalt 2023. a augustis ja seda laiendati; käendust kavandati juba 2019. aastal, kuid selle käivitamise kuupäeva ei õnnestunud kinnitada, mistõttu ei antud hinnangut ENNE VALIMISI TÄIDETUD. Uusi perede koduostu meetmeid (pensionisammas tagatisena) ei ole vastu võetud. SDE juhitud regionaalministeerium suunas valitsusperioodil MES-i jätkama maale kodu rajajate kaaslaene, mis toetab sama eesmärki, kuid käendussüsteemi loomist ega laiendamist SDE algatusena ei tuvastatud. [4. voor 12.12.2026: staatus TÄHTAEG POLE SAABUNUD → TÄIDETUD (maapiirkondade eluasemelaenu käendus toimib); järjepidevus → OSALISELT KOOSKÕLAS, roll → TOETAJA (regionaalministeeriumi suunis MES-ile valitsusperioodil)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -1782,11 +1797,11 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR News (27.02.2025): Tallinna muuseumipühapäeval (iga kuu esimene pühapäev) on tasuta sissepääs 11 Tallinna muuseumi. Riigimuuseumide kohta andmeid ei leitud.",
+   "toendusmaterjal": "ERR News (27.02.2025): Tallinna muuseumipühapäeval (iga kuu esimene pühapäev) on tasuta sissepääs 11 Tallinna muuseumi. Riigimuuseumide kohta andmeid ei leitud. 4. vooru otsing ei leidnud riigimuuseumide tasuta pühapäeva otsust; XV Riigikogu eelnõude hulgas muuseumide tasuta sissepääsu eelnõu ei ole.",
    "allikate_urlid": [
     "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday"
    ],
-   "pohjendus": "Kontrollimata: riigimuuseumide tasuta pühapäeva kehtestamist ei leitud; Tallinna linnamuuseumide sarnane kord on linna, mitte riigi otsus. Puudumist ei õnnestunud ametlikust allikast kinnitada.",
+   "pohjendus": "Kontrollimata: riigimuuseumide tasuta pühapäeva kehtestamist ei leitud; Tallinna linnamuuseumide sarnane kord on linna, mitte riigi otsus. Puudumist ei õnnestunud ametlikust allikast kinnitada (otsitud ka 12.12.2026). [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1974,14 +1989,17 @@
    "taitmise_protsent": 0.0,
    "hilinemine": null,
    "erakonna_roll": "PASSIIVNE OSALEJA",
-   "jarjepidevus": "TÕENDAMATA",
-   "vastuolu_liik": null,
-   "toendusmaterjal": "Tervisekassa andmeil esimese kolme haiguspäeva eest hüvitist ei maksta; tööandja maksab 4.–8. päeva ja Tervisekassa alates 9. päevast.",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Tervisekassa andmeil esimese kolme haiguspäeva eest hüvitist ei maksta; tööandja maksab 4.–8. päeva ja Tervisekassa alates 9. päevast. Valitsusperioodil: valitsuse otsusel taastus 1.07.2023 koroonaeelne kord ja haigushüvitist makstakse taas alates 4. päevast (varem ajutiselt 2. päevast). SDE terviseminister Sikkut ütles, et heldema korra jätkamist arutati koalitsioonikõnelustel, kuid kokkuleppele ei jõutud (ERR 1.05.2023). Hilisem ravikindlustuse muudatus 717 SE (2025) käsitles kohandatud tööle naasmist, mitte hüvitise algust.",
    "allikate_urlid": [
-    "https://www.tervisekassa.ee/inimesele/huvitised/haigushuvitis"
+    "https://www.tervisekassa.ee/inimesele/huvitised/haigushuvitis",
+    "https://www.err.ee/1608964534/haigushuvitiste-maksmisel-taastub-juulist-koroonaeelne-kord",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/152f31c2-7c78-4ec1-96c7-739e156cf54d"
    ],
-   "pohjendus": "Kehtiv kord ei vasta lubadusele ja muudatust ei ole tehtud; vaikimisi tähtaeg pole möödas. SDE juhtis terviseministeeriumi 2023–2025, kuid sellekohase algatuse kohta tõendeid ei leitud.",
-   "usaldusvaarsus": "keskmine"
+   "pohjendus": "Kehtiv kord ei vasta lubadusele ja muudatust ei ole tehtud; vaikimisi tähtaeg pole möödas. Tulemus liikus lubadusele vastupidises suunas: alates 1.07.2023 makstakse hüvitist taas 4. päevast. SDE (terviseminister 2023–2025) püüdis koalitsioonikõnelustel heldemat korda säilitada, kuid nõustus kokkuleppega ilma selleta ega algatanud hiljem muudatust; tegu on koalitsioonikompromissiga, mitte erakonna enda vastupidise otsusega. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS (koalitsioonikompromiss, valitsusperiood); staatus muutmata, lisatud liikumise suund]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "SDE-061",
@@ -2332,18 +2350,19 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "KAASALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2023. a koalitsioonilepe lubas tööandjapensioni loomist; seaduse vastuvõtmist ei õnnestunud kontrollida.",
+   "toendusmaterjal": "2023. a koalitsioonilepe lubas tööandjapensioni loomist; seaduse vastuvõtmist ei õnnestunud kontrollida. XV Riigikogu kõigi 1123 eelnõu nimekirjas (seis 12.12.2026) ei ole tööandjapensioni loovat eelnõu; pensionieelnõud käsitlevad kogumispensione (nt 434, 464, 935, 1075 SE), pensionide maksustamist ja pensionäritoetust.",
    "allikate_urlid": [
-    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
    ],
-   "pohjendus": "Kontrollimata: tööandjapension oli 2023. a koalitsioonileppes, kuid seaduse eelnõu ega vastuvõtmist ei õnnestunud leida; puudumist ei saa kinnitada.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tööandjapensioni ei ole kehtestatud ega selle eelnõu Riigikokku esitatud (XV koosseisu eelnõude täielik nimekiri). Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. SDE viis eesmärgi valitsusperioodil 2023. a koalitsioonileppesse, kuid eelnõuni see ei jõudnud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (XV Riigikogu eelnõude hulgas tööandjapensioni eelnõu pole)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2597,9 +2616,11 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: kuni 30 kW tootjate tasuta võrguga liitumist ei õnnestunud allikatest kontrollida.",
+   "toendusmaterjal": "Elektrituruseaduse kehtiv redaktsioon (1.10–31.12.2026) näeb ette liitumistasu (§ 71–72) ega sätesta kuni 30 kW tootjatele tasuta liitumist; alates 14.02.2026 ei kohaldata kuni 15 kW tootmisseadmetele kasutamata tootmisvõimsuse tasu ning võrgueeskiri näeb ette lihtsustatud tingimused alla 15 kW tootjatele. Võrguettevõtjate hinnakirju ei kontrollitud. SDE eelnõu selle kohta XV Riigikogu eelnõude hulgas ei ole.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026016/blob-html"
+   ],
+   "pohjendus": "Kontrollimata: seaduses kuni 30 kW tootjate tasuta liitumise õigust ei ole (kontrollitud elektrituruseaduse kehtiv tekst), kuid võrguettevõtjate tegelikku hinnastamist väikeste tootjate liitumisel ei kontrollitud, mistõttu tulemust ei saa lõplikult hinnata. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud seadusetekst]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2654,12 +2675,17 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: elektrihinna- või küttetoetuse maksmist 2023–2026 ei õnnestunud allikatest kontrollida.",
+   "toendusmaterjal": "Opositsiooniperioodil algatas SDE fraktsioon: 818 SE (soojusenergia käibemaks 24%-lt 9%-le, tagasi lükatud), 968 SE (kaugkütte, maagaasi, küttepuidu, puitbriketi, -graanulite ja hakkpuidu käibemaks 9%-le; menetluses), 1030 OE (ettepanek vabastada lõpptarbijad 1.12.2026–28.02.2027 võrgutasust ja leevendada elektrihindu, tagasi lükatud 2026. a sügisel) ning 1120 OE (kaugkütte hinnatõusu hüvitise diferentseerimine; menetluses). 1120 OE kokkuvõtte järgi hüvitab valitsus detsembrist märtsini kodutarbijatele 80% kaugkütte hinna 110 €/MWh ületavast osast. Kodutarbijatele makstud elektrihinnatoetust 2023–2026 ei leitud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/4dedb9b9-31ee-4437-8faa-f2c8cf34cc22",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bb6c4906-5076-4585-9a22-091f71169db1",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/83f1f49d-e9af-4937-a4a3-70720f0b0e27",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/58903f79-2df4-46a6-be13-c8fa593255a5"
+   ],
+   "pohjendus": "Kontrollimata: kõrge elektrihinna korral makstava toetuse (sh puiduga kütjatele) maksmist 2023–2026 ei õnnestunud ametlikust allikast kinnitada; kontrollitud SDE eelnõude kokkuvõtete järgi hüvitab valitsus 2026/2027. a talvel osa kaugkütte hinnast, kuid elektri- ja puiduküttetoetust ei leitud. SDE algatas opositsioonis olles mitu eelnõu kütte- ja elektrikulude leevendamiseks, sh küttepuidu käibemaksu langetamiseks, mis on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõud 818 SE, 968 SE, 1030 OE, 1120 OE, opositsiooniperiood); staatus jääb kontrollimata]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2721,12 +2747,12 @@
    "erakonna_roll": "KAASALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE juhatuse liikme Ossinovski sõnul seadis 2023. a koalitsioonilepe eesmärgiks lõpetada puidu põletamine tööstuslikus elektritootmises ning Narva katla puidupõletuse toetus pidi ise lõppema. Enefit Power analüüsis 2025. a Auvere tolmpõletusplokkide üleviimist puidugraanulitele; ministeerium pidas seda mõistlikuks, kui see langetab hinda.",
+   "toendusmaterjal": "SDE juhatuse liikme Ossinovski sõnul seadis 2023. a koalitsioonilepe eesmärgiks lõpetada puidu põletamine tööstuslikus elektritootmises ning Narva katla puidupõletuse toetus pidi ise lõppema. Enefit Power analüüsis 2025. a Auvere tolmpõletusplokkide üleviimist puidugraanulitele; ministeerium pidas seda mõistlikuks, kui see langetab hinda. ERR 13.04.2023 järgi ei kavatsenud uus valitsus maksta Narva Balti jaama 11. ploki puidupõletuse toetust, kuid regulatsioonis ei olnud kokku lepitud; Auvere jaamas asendas hakkepuit 2023. a I kvartalis üle 40% primaarenergiast. ERR 24.03.2025 artikkel ei kinnita puidupõletuse lõppemist.",
    "allikate_urlid": [
     "https://www.err.ee/1608947185/uus-valitsus-keelab-hakkepuidu-poletamise-auvere-elektrijaamas",
     "https://www.err.ee/1609641869/enefit-power-uurib-kas-polevkivijaama-voiks-kutta-puiduga"
    ],
-   "pohjendus": "Kontrollimata: puidupõletuse tegelikku lõppemist Narva jaamades ei õnnestunud allikatest kinnitada. SDE viis eesmärgi 2023. a koalitsioonileppesse, mis on lubadusega kooskõlas.",
+   "pohjendus": "Kontrollimata: puidupõletuse tegelikku lõppemist Narva jaamades ei õnnestunud allikatest kinnitada (4. voorus kontrollitud ERR 13.04.2023 ja 24.03.2025 ei kinnita ega välista). SDE viis eesmärgi 2023. a koalitsioonileppesse, mis on lubadusega kooskõlas. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2750,17 +2776,20 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": 11.8,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Raiemaht oli 2022. a 11,4 mln m³ (2021: 10,9 mln) ja statistilise metsainventuuri hinnangul 2024. a ligi 11 mln m³; viimase kümne aasta jooksul on raiutud rohkem, kui juurde kasvas. Kliimaministeerium teatas augustis 2025, et uus arengukava (2035) pikaajalist raiemahtu ei määra (2023. a eelnõu soovitas 9–11 mln m³).",
+   "toendusmaterjal": "Raiemaht oli 2022. a 11,4 mln m³ (2021: 10,9 mln) ja statistilise metsainventuuri hinnangul 2024. a ligi 11 mln m³; viimase kümne aasta jooksul on raiutud rohkem, kui juurde kasvas. Kliimaministeerium teatas augustis 2025, et uus arengukava (2035) pikaajalist raiemahtu ei määra (2023. a eelnõu soovitas 9–11 mln m³). SDE fraktsioon algatas opositsiooniperioodil 16.04.2026 metsaseaduse muutmise eelnõu 890 SE, mis tõstaks lageraie lubatud raievanuseid (nt mänd 100–160, kuusk 70–120 aastat) eesmärgiga lõpetada juurdekasvu ületav raie (seis: menetluses), ning 17.06.2026 Riigikogu otsuse eelnõu 967 OE metsandusreformi kava koostamiseks, mis viitab muu hulgas üleraiele (tagasi lükatud). Eelnõud ei sätesta 8 mln m³ sihti.",
    "allikate_urlid": [
     "https://www.err.ee/1609757784/eesti-metsa-tagavara-on-hakanud-stabiliseeruma",
     "https://www.err.ee/1610184481/erkki-keldo-hektar-on-otsus-tihumeeter-on-tulemus",
     "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
-    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f1040629-9ff3-4cf5-ba55-cdc4ab59da72",
+    "https://api.riigikogu.ee/api/volumes/drafts/f1040629-9ff3-4cf5-ba55-cdc4ab59da72",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a4aa1458-e7ad-4b0d-a482-600431eed2d9"
    ],
-   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Raiemaht on püsinud umbes 11 mln m³ juures (siht 8 mln), langus 2022. a tasemest on väike; riik pikaajalist raiemahu sihti ei sea. 2025. ja 2026. a raiemahtu ei kontrollitud.",
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Raiemaht on püsinud umbes 11 mln m³ juures (siht 8 mln), langus 2022. a tasemest on väike; riik pikaajalist raiemahu sihti ei sea. 2025. ja 2026. a raiemahtu ei kontrollitud. SDE fraktsioon algatas opositsioonis olles raiemahtu vähendava metsaseaduse eelnõu, mis on lubaduse suunaga kooskõlas, kuigi täpset mahusihti see ei sea. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 890 SE ja otsuse eelnõu 967 OE, opositsiooniperiood)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -2781,20 +2810,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "KAASALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2023. a koalitsioonileppe järgi on lageraie looduskaitsealadel üldjuhul piiratud; seadusemuudatuse vastuvõtmist ei õnnestunud kontrollida.",
+   "toendusmaterjal": "2023. a koalitsioonileppe järgi on lageraie looduskaitsealadel üldjuhul piiratud; seadusemuudatuse vastuvõtmist ei õnnestunud kontrollida. Looduskaitseseaduse kehtiva redaktsiooni (alates 1.09.2026) § 31 lg 2 p 5 keelab piiranguvööndis uuendusraie vaid siis, kui kaitse-eeskiri ei sätesta teisiti (säte ei ole perioodil muutunud), ja § 91 lg 13 lubab enne 2009. aastat kehtestatud kaitse-eeskirjade korral piiranguvööndis lageraiet kuni 2 ha. Majanduslikel kaalutlustel tehtava lageraie üldist keeldu kaitsealadel ei ole kehtestatud.",
    "allikate_urlid": [
     "https://www.err.ee/1609841517/metsaseaduse-muudatus-toob-majandatava-metsa-mahu-piiri-ja-trahvimaarade-tousu",
     "https://www.err.ee/1609422679/kliimaministeerium-plaanib-kaitsealade-laiendamist-ja-neis-lageraiekeelde",
-    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe"
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026047/blob-html"
    ],
-   "pohjendus": "Kontrollimata: kaitsealadel lageraie keelustamist ei tuvastatud: 2024. a kavandas ministeerium kaitsealade laiendamist ja lageraiekeelde, kuid 2025. a oktoobri metsaseaduse muudatuste paketi kirjelduses seda ei ole; vastuvõetud keeldu ei leitud.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kaitsealadel lageraie üldist keeldu ei ole kehtestatud: kehtiv looduskaitseseadus jätab piiranguvööndi raietingimused kaitse-eeskirjade otsustada ja lubab vanade eeskirjade korral kuni 2 ha lageraielanke; 2024. a kavandatud lageraiekeeldu vastu ei võetud. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (looduskaitseseaduses üldist keeldu ei lisatud)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2943,9 +2973,11 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: hajaasustusprogrammi rahastuse muutust ei õnnestunud allikatest kontrollida.",
+   "toendusmaterjal": "Riigi Tugiteenuste Keskuse meetmelehel (uuendatud 3.02.2026) on 2026. a taotlusvoor (2.02–2.04.2026), toetus kuni 6500 eurot majapidamisele ja kuni 67% kuludest, kuid programmi aastaeelarvet ei ole.",
+   "allikate_urlid": [
+    "https://rtk.ee/meede-hajaasustuse-programm"
+   ],
+   "pohjendus": "Kontrollimata: hajaasustusprogramm jätkub (2026. a voor), kuid riigipoolse rahastuse mahtu aastate kaupa ei õnnestunud allikast leida, seega suurenemist ei saa hinnata; SDE juhtis programmi eest vastutavat regionaalministeeriumi 2023–märts 2025, kuid erakonna otsuseid rahastuse kohta ei leitud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikas]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3057,21 +3089,23 @@
    "peatykk": "lk 18 / ptk 7.2",
    "lubaduse_kuupaev": "2023-01-14",
    "algvaartus": null,
-   "sihtvaartus": null,
-   "mootuhik": null,
+   "sihtvaartus": 5000,
+   "mootuhik": "ha",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": null,
+   "tegelik_vaartus": 5000,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: jahiseaduse jahipiirkonna miinimumsuuruse muutumist ei õnnestunud kontrollida (Riigi Teataja tekst ei avanenud).",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "Jahiseaduse kehtiva redaktsiooni (19.07.2026–31.12.2026) § 5 järgi on jahipiirkond ala, mille jahimaa pindala ühes ringpiiris on vähemalt 5000 hektarit; § 12 ja § 23 lg 7 viitavad samale piirile. Seda piiri ei ole perioodil muudetud.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026022/blob-html"
+   ],
+   "pohjendus": "Lubadus oli säilitada jahipiirkonna väikseim lubatud suurus 5000 hektaril; kehtiv jahiseadus sätestab endiselt 5000 ha miinimumi, seega tulemus on saavutatud. SDE tegevust selle säilitamisel ei tuvastatud (piiri muutmise eelnõusid ei esitatud). [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄIDETUD (jahipiirkonna miinimum 5000 ha kehtib)]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -3091,18 +3125,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE 2026. a dokument „Iga laps loeb“ pakub koolitoidu riikliku toetuse tõstmist 50 sendi võrra õpilase kohta päevas (ligikaudu 8 mln €); programmi vastuvõtmise kohta tõendeid ei leitud.",
+   "toendusmaterjal": "SDE 2026. a dokument „Iga laps loeb“ pakub koolitoidu riikliku toetuse tõstmist 50 sendi võrra õpilase kohta päevas (ligikaudu 8 mln €); programmi vastuvõtmise kohta tõendeid ei leitud. Valitsusperioodil kehtestas SDE ministri juhitud regionaal- ja põllumajandusministeerium riigi toetusega koolikavas (koolipuuvili ja -piim) nõude pakkuda ainult kuni 300 km kaugusel koolist või lasteaiast kasvatatud või valmistatud puu- ja köögivilju ning piimatooteid; nõue pidi jõustuma 1.08.2024, kuid lükati aasta võrra edasi (ERR 8.07.2024). Määruse § 15 lg 2 järgi jõustus nõue 1.08.2025; hilisem ministri määruse muudatus (kantsleri allkirjaga seletuskiri, SDE enam valitsuses ei olnud) lubab objektiivsel põhjusel nõudest kõrvale kalduda alates 1.08.2025. Opositsiooniperioodil algatas SDE eelnõu 969 SE koolilõuna toetuse alammääraga 2 eurot päevas (menetluses).",
    "allikate_urlid": [
-    "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf"
+    "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+    "https://www.err.ee/1609391209/opilastele-kodumaise-koogivilja-pakkumise-noue-lukkus-edasi",
+    "https://www.pria.ee/sites/default/files/2025-09/seletuskiri_300-km-noue_0.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a45dabc0-b6b1-4fd5-b208-e914368a2eaf"
    ],
-   "pohjendus": "Kontrollimata: koolitoidu programmi koostamist ei õnnestunud allikatest kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Koolikava (koolipuuvilja ja -piima toetuskava) tingimustesse lisati SDE juhitud ministeeriumi ajal kohaliku päritolu (300 km) nõue, mis kehtib alates 1.08.2025 ja suunab haridusasutustesse kohalikku toitu; see hõlmab vaid koolikava tooteid, mitte kogu koolitoitu, ning 2025. a lisati erandid, seega on tulemus osaline. Järjepidevus on kooskõlas: nõude kehtestas SDE ministri juhitud ministeerium valitsusperioodil. [4. voor 12.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (koolikava 300 km päritolunõue alates 1.08.2025); roll → PEAMINE ALGATAJA (SDE juhitud regionaal- ja põllumajandusministeerium valitsusperioodil)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3164,16 +3201,17 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
-   "vastuolu_liik": null,
-   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029).",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029). Valitsusperioodil taotles SDE siseministri juhitud siseministeerium 2023. a eelarve- ja eelarvestrateegia protsessis varjumise korraldamiseks 198 mln eurot nelja aasta peale; varjumisele ei eraldatud midagi, elanikkonnakaitse valdkond sai nelja aasta peale kokku 112 mln eurot, siseministeerium sellest 35 mln eurot (ERR 20.10.2023). Taotletud summa (u 50 mln eurot aastas) jäi samuti alla 0,5% SKP-st; SDE kiitis koalitsioonipartnerina eelarve heaks.",
    "allikate_urlid": [
     "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
     "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
-    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve"
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://www.err.ee/1609140068/vajaminevast-198-miljonist-eurost-ei-saanud-varjumine-sentigi"
    ],
-   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. Täpset elanikkonnakaitse kogukulu % SKP-st ei õnnestunud ametlikust allikast leida. SDE oli 2025. a märtsini valitsuses (siseminister), kuid erakonna eelarveettepanekuid selles küsimuses ei kontrollitud.",
+   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. SDE juhitud siseministeerium taotles valitsusperioodil elanikkonnakaitsele (varjumisele) lisaraha, kuid taotlus oli lubatust väiksem ja erakond nõustus koalitsioonis eelarvega, mis varjumisele raha ei andnud; seetõttu on järjepidevus osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (SDE juhitud siseministeeriumi rahastustaotlus valitsusperioodil)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -3197,17 +3235,18 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "662 SE (vastu võetud 24.09.2025) kohustab avaliku sektori asutusi ja elutähtsa teenuse osutajaid tagama töötajate elanikkonnakaitse koolituse. Koolitatute arvu ei leitud.",
+   "toendusmaterjal": "662 SE (vastu võetud 24.09.2025) kohustab avaliku sektori asutusi ja elutähtsa teenuse osutajaid tagama töötajate elanikkonnakaitse koolituse. Koolitatute arvu ei leitud. SDE fraktsioon algatas opositsiooniperioodil 21.04.2025 eelnõu 635 SE, mis oleks muutnud elanikkonnakaitse koolituse kohustuslikuks avaliku sektori ja elutähtsa teenuse osutaja töötajatele (tagasi võetud; sama sisuga valitsuse eelnõu 662 SE võeti vastu). See hõlmab vaid osa elanikkonnast. Koolituse läbinute arvu ei leitud ka 4. vooru otsingus.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
     "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
     "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
-    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/854df69b-4a04-4ac2-bd27-5431ebcf44f8"
    ],
-   "pohjendus": "Kontrollimata: elanikkonnakaitse koolituse läbinute arvu ei õnnestunud ametlikust allikast leida. 2025. a hädaolukorra seaduse muudatus (662 SE) kohustab riigi- ja KOV-asutusi oma töötajaid koolitama, kuid see ei mõõda poole elanikkonna koolitamist.",
+   "pohjendus": "Kontrollimata: elanikkonnakaitse koolituse läbinute arvu ei õnnestunud ametlikust allikast leida. 2025. a hädaolukorra seaduse muudatus (662 SE) kohustab riigi- ja KOV-asutusi oma töötajaid koolitama, kuid see ei mõõda poole elanikkonna koolitamist. SDE fraktsiooni eelnõu 635 SE (opositsiooniperiood) liikus lubaduse suunas, kuid piirdus avaliku sektori ja elutähtsa teenuse osutajate töötajatega, seega on järjepidevus osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 635 SE, opositsiooniperiood); staatus jääb kontrollimata]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3231,19 +3270,21 @@
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Keldrite kohandamise riiklikku toetust Päästeameti varjumise leht ei maini. Fraktsiooni seisukoht 662 SE lõpphääletusel (24.09.2025, SDE opositsiooniperioodil (alates 11.03.2025)) oli 'ei osalenud' (3 poolt, 2 ei hääletanud, 4 puudus). Kriisiolukorra ja riigikaitse seaduse (668 SE, 2.06.2026) lõpphääletusel SDE fraktsioon samuti ei osalenud (4 poolt, 2 ei hääletanud, 3 puudus).",
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Keldrite kohandamise riiklikku toetust Päästeameti varjumise leht ei maini. Fraktsiooni seisukoht 662 SE lõpphääletusel (24.09.2025, SDE opositsiooniperioodil (alates 11.03.2025)) oli 'ei osalenud' (3 poolt, 2 ei hääletanud, 4 puudus). Kriisiolukorra ja riigikaitse seaduse (668 SE, 2.06.2026) lõpphääletusel SDE fraktsioon samuti ei osalenud (4 poolt, 2 ei hääletanud, 3 puudus). Valitsusperioodil (SDE siseminister Läänemets) taotles siseministeerium 2023. a eelarveprotsessis varjumise korraldamiseks 198 mln eurot nelja aasta peale, kuid varjumisele lisaraha ei eraldatud; korterelamute keldrite varjumiskohaks kohandamise pilootprojektiks oli 1,2 mln eurot (55 taotlust u 2,3 mln euro ulatuses) (ERR 20.10.2023). Opositsiooniperioodil algatas SDE fraktsioon 21.04.2025 hädaolukorra seaduse ja teiste seaduste muutmise eelnõu 635 SE (järkjärguline varjumisvõimalus, viivitamatu ohuteade, kohustuslik elanikkonnakaitse koolitus avaliku sektori ja elutähtsa teenuse osutaja töötajatele); eelnõu võeti tagasi ja valitsus algatas 2.06.2025 sarnase eelnõu 662 SE.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
     "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
     "https://www.rescue.ee/et/juhend/varjumine",
     "https://www.err.ee/1609703319/korteriuhistud-peavad-oma-keldrid-varjumiseks-korda-tegema",
     "https://api.riigikogu.ee/api/volumes/drafts?title=hädaolukorra&lang=et",
-    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e"
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/854df69b-4a04-4ac2-bd27-5431ebcf44f8",
+    "https://www.err.ee/1609140068/vajaminevast-198-miljonist-eurost-ei-saanud-varjumine-sentigi"
    ],
-   "pohjendus": "Varjendikohustus kehtib alates 1.07.2026 ka uutele vähemalt 1200 m² elamutele; keldrite varjumiskohaks kohandamise toetust ei õnnestunud tõendada. Seadus võeti vastu ajal, mil SDE oli opositsioonis; fraktsiooni enamik ei hääletanud, seega SDE toetust hääletusega ei tõendata. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'ei osalenud' ei tõenda toetust; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → ROLLI EI SAA TÕENDADA; staatus muutmata]",
+   "pohjendus": "Varjendikohustus kehtib alates 1.07.2026 ka uutele vähemalt 1200 m² elamutele; keldrite varjumiskohaks kohandamist toetati 2023. a 1,2 mln euro suuruse pilootprojektiga, mis kattis vajadusest vaid osa, seega on tulemus osaline. Seadus (662 SE) võeti vastu ajal, mil SDE oli opositsioonis; fraktsiooni enamik ei hääletanud, seega SDE toetust hääletusega ei tõendata. SDE järjepidevus tuleneb tema juhitud siseministeeriumi rahastustaotlusest ja pilootprojektist valitsusperioodil ning fraktsiooni eelnõust 635 SE opositsiooniperioodil. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'ei osalenud' ei tõenda toetust; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → ROLLI EI SAA TÕENDADA; staatus muutmata] [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (siseministeeriumi tegevus valitsusperioodil ja eelnõu 635 SE opositsiooniperioodil); keldrite toetuse pilootprojekt lisatud, staatus muutmata]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -3335,17 +3376,19 @@
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot.",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Valitsusperioodil: valitsus otsustas 2024. a mais siseminister Läänemetsa (SDE) ajal rajada piiritara ja teed ka ümber Saatse saapa (ERR 21.05.2024); Läänemets tegi 2024. a septembris valitsusele ettepaneku katta piiritaristu väljaehitamise kulud 2025. aastal täies mahus (40 mln eurot) eesmärgiga ehitada idapiir valmis 2025. a lõpuks; kokkulepet tol hetkel ei olnud (ERR 13.09.2024).",
    "allikate_urlid": [
     "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
     "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
     "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
-    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu"
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu",
+    "https://www.err.ee/1609452614/idapiiri-valjaehitamiseks-oleks-2025-aastal-vaja-40-miljonit-eurot",
+    "https://www.err.ee/1609348461/eesti-rajab-piiritara-ja-teed-ka-umber-saatse-saapa"
    ],
-   "pohjendus": "Ehitus käib ja on rahastatud, kuid täies ulatuses välja ehitatud piiri ei ole: 2026. a augustis oli kaetud 80% maismaapiirist ning viimase lõigu rajamise otsus puudub; ametlik lõpptähtaeg on 2027. a lõpp. SDE rolli (siseminister kuni märtsini 2025) konkreetsetes otsustes ei õnnestunud allikatest tuvastada.",
+   "pohjendus": "Ehitus käib ja on rahastatud, kuid täies ulatuses välja ehitatud piiri ei ole: 2026. a augustis oli kaetud 80% maismaapiirist ning viimase lõigu rajamise otsus puudub; ametlik lõpptähtaeg on 2027. a lõpp. SDE siseminister juhtis valitsusperioodil (kuni 11.03.2025) piiriehitust ning taotles valitsuselt selle täielikku rahastamist, mis on lubadusega kooskõlas; projekt ise algas enne 2023. aastat. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (SDE siseminister valitsusperioodil)]",
    "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
@@ -3372,9 +3415,9 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
+   "toendusmaterjal": "4. vooru veebiotsing (12.12.2026) noorsoopolitseinike taastamise kohta andis vaid abipolitseinike ja piirkonnapolitseinike teemalisi artikleid; XV Riigikogu eelnõude hulgas noorsoopolitsei eelnõu ei ole.",
    "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: noorsoopolitseinike taastamise kohta allikat ei leitud.",
+   "pohjendus": "Kontrollimata: noorsoopolitseinike taastamise kohta allikat ei leitud (otsitud ka 12.12.2026); SDE juhtis siseministeeriumi 2023–märts 2025, kuid sellekohast otsust ei tuvastatud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud otsingu tulemus]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3528,9 +3571,9 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
+   "toendusmaterjal": "4. vooru veebiotsing (12.12.2026) andis vaid Ukraina enda e-residentsuse (uResidency) teateid; XV Riigikogu eelnõude hulgas Ukraina kodanike tasuta e-residentsuse eelnõu ei ole (e-residentsust puudutavad valitsuse eelnõud 572 SE ja 905 SE).",
    "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: Ukraina kodanike tasuta e-residentsuse programmi kohta allikat ei avatud.",
+   "pohjendus": "Kontrollimata: Ukraina kodanike tasuta e-residentsuse programmi kohta allikat ei leitud (otsitud ka 12.12.2026); riigilõivu soodustust ei kontrollitud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud otsingu tulemus]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3714,18 +3757,24 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
+   "toendusmaterjal": "Väärtpaberituru seaduse muudatusega (valitsuse eelnõu 588 SE, algatatud 10.03.2025, vastu võetud 21.05.2025) lisati § 135^6: aktsiaemitent peab saavutama, et alaesindatud soo osakaal on vähemalt 40% nõukogus või vähemalt 33% juhatuses ja nõukogus kokku (kehtivas tervikteksti redaktsioonis 21.07.2026). Lõpphääletusel oli SDE (opositsioonis) seisukoht 'ei osalenud' (2 poolt, 6 ei hääletanud). Valimisnimekirjade soolise tasakaalu nõuet ei ole kehtestatud ja XV Riigikogu eelnõude hulgas sellist eelnõu ei ole. SDE fraktsioon algatas opositsiooniperioodil soolise võrdõiguslikkuse seaduse muudatuse 807 SE (riigi ja KOV esinduskogudes mõlema soo esindatus kohustuslikuks; tagasi lükatud) ning ERR-i seaduse muudatuse 819 SE (sooline tasakaal Rahvusringhäälingu nõukogus; vastu võetud 17.06.2026, SDE 8 poolt).",
    "allikate_urlid": [
-    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/864a4f36-c09e-47c1-be33-e00c01cd45e5",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026030/blob-html",
+    "https://api.riigikogu.ee/api/votings/e49a09ab-bb11-4e5f-bb74-8b2d616f7641",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0f9739ae-1b88-4e43-b762-049c38cb3a09",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/39f1ce10-cf93-48dc-aa17-80fc3ba2d63a",
+    "https://api.riigikogu.ee/api/votings/6ef9f8b4-fd00-48d5-b331-4da85da40e0e"
    ],
-   "pohjendus": "Kontrollimata: juhtorganite soolise tasakaalu nõude ülevõtmist ega valimisnimekirjade nõuet ei õnnestunud kontrollida; soolise võrdõiguslikkuse seaduse muudatuse eelnõu 807 SE lükati 8.04.2026 tagasi (algataja ja sisu kontrollimata).",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Ettevõtete juhtorganite osas on tulemus osaliselt saavutatud: suurtele börsiettevõtetele kehtib alates 2025. aastast soolise tasakaalu eesmärk (40% nõukogus või 33% juhtorganites kokku), kuid muudele ettevõtetele mitte; valimisnimekirjade soolise tasakaalu nõuet ei ole. SDE ei olnud börsiettevõtete nõude algataja ega toetanud seda hääletusel (ei osalenud), kuid algatas opositsioonis olles soolise tasakaalu eelnõud avaliku sektori esinduskogude ja ERR-i nõukogu kohta; need on lubaduse suunaga kooskõlas, kuid ei puuduta otseselt ettevõtteid ega valimisnimekirju. [4. voor 12.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (börsiettevõtete juhtorganite soolise tasakaalu nõue kehtib, valimisnimekirjade nõuet pole); järjepidevus → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (SDE eelnõud 807 SE ja 819 SE opositsiooniperioodil)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3847,18 +3896,24 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE regionaalministri Hartmani algatatud tulumaksu jaotuse muudatus (heaks kiidetud 23.05.2024, kehtib alates 2025) jagab tulubaasi ümber, kuid on valitsuse sõnul eelarveneutraalne (kogu tulubaas ei suurene). 2026. a sügise eelnõu kohaselt liidetakse toetusfondi ~122 mln eurot alates 2027 tulubaasi; tasandusfondi lisaraha ei kavandata. Laenupiiri muutmist ei kontrollitud.",
+   "toendusmaterjal": "SDE regionaalministri Hartmani algatatud tulumaksu jaotuse muudatus (heaks kiidetud 23.05.2024, kehtib alates 2025) jagab tulubaasi ümber, kuid on valitsuse sõnul eelarveneutraalne (kogu tulubaas ei suurene). 2026. a sügise eelnõu kohaselt liidetakse toetusfondi ~122 mln eurot alates 2027 tulubaasi; tasandusfondi lisaraha ei kavandata. Laenupiiri muutmist ei kontrollitud. Valitsusperioodil: regionaalminister M. Kallase (SDE) tulumaksuseaduse eelnõu 215 SE (vastu võetud 19.06.2023, SDE 9 poolt) muutis 2024. a tulumaksu eraldamist (pensionidelt 2,5%, muult tulult 11,89%), suunates vahe tasandusfondi; valitsus vähendas tasandusfondi suunatavat summat 11,1-lt 8,3 mln eurole ja ERR-i järgi riigieelarvest tulubaasi suurendamiseks lisaraha ei antud (ERR 18.05.2023). Eelnõu 443 SE (vastu võetud 29.07.2024, SDE poolt) on seletuse järgi eelarveneutraalne ja KOV-ide tulubaas jääb kogusummas samaks. Kallas tegi 2023. a detsembris ettepaneku laiendada ümberjagamist (u 42 mln eurot) ja viia enamiku omavalitsuste laenupiir tagasi 60%-le ehk pigem karmistada; samal ajal otsustas valitsus vähendada KOV-ide eelarvepuudujääki 2027. aastaks 30 mln euro võrra (ERR 14.12.2023).",
    "allikate_urlid": [
     "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
     "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
     "https://www.err.ee/1609736394/mari-liis-viirsalu-mida-tahendab-riigikohtu-otsus-omavalitsuste-rahaasjadele",
     "https://www.err.ee/1608941402/koalitsioonilepe-kaibe-ja-tulumaks-tousevad-kaks-protsenti",
-    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist"
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e23e21d1-4452-4a44-9b15-e7bb4ea97c4f",
+    "https://api.riigikogu.ee/api/votings/68a4313a-4679-41e4-8360-fb572c984b15",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd53577-2524-43d7-a811-a17f550b12ad",
+    "https://api.riigikogu.ee/api/votings/04fa4bc5-afd3-4ab5-a143-9a4c1ee993f6",
+    "https://www.err.ee/1608981695/valitsus-muutis-omavalitsuste-tulude-umberjagamise-plaani",
+    "https://www.err.ee/1609194943/madis-kallas-annaks-omavalitsuste-vahel-kaivale-robin-hoodile-rammu-juurde"
    ],
-   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Tulubaasi on ümber jagatud, kuid kogumahu ega tasandusfondi suurendamist ei tuvastatud; laenupiiri osa jäi kontrollimata.",
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Tulubaasi on ümber jagatud, kuid kogumahu suurendamist ei tuvastatud. SDE regionaalministrid algatasid valitsusperioodil tulumaksu ümberjaotuse, mis suurendas tasandusfondi kaudu nõrgemate omavalitsuste tulu, kuid oli eelarveneutraalne; laenupiiri osas tegi SDE minister ettepaneku seda pigem karmistada. Järjepidevus on seetõttu osaline (tasandusfond jah, kogu tulubaas ja laenupiir ei). [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (SDE regionaalministrite eelnõud 215 SE ja 443 SE valitsusperioodil)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4045,17 +4100,20 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2026. a mais välja kuulutatud erakonnaseaduse muudatus (585 SE) laiendas ERJK volitusi ja keelas annetused kolmandate riikide kodanikelt, kuid ERR-i ja eelnõu kokkuvõtte järgi ei kehtestanud ühe annetaja aastast ülempiiri. Menetluses on eelnõu 752 SE „oligarhia mõjuvõimu vähendamiseks poliitikas“ (algatatud 5.11.2025, esimene lugemine lõpetatud 26.02.2026); selle algatajat ja sisu ei õnnestunud avada.",
+   "toendusmaterjal": "2026. a mais välja kuulutatud erakonnaseaduse muudatus (585 SE) laiendas ERJK volitusi ja keelas annetused kolmandate riikide kodanikelt, kuid ERR-i ja eelnõu kokkuvõtte järgi ei kehtestanud ühe annetaja aastast ülempiiri. Menetluses on eelnõu 752 SE „oligarhia mõjuvõimu vähendamiseks poliitikas“ (algatatud 5.11.2025, esimene lugemine lõpetatud 26.02.2026); selle algatajat ja sisu ei õnnestunud avada. SDE fraktsioon algatas opositsiooniperioodil 5.11.2025 (koos SDE-sse kuuluvate fraktsioonitute saadikutega) erakonnaseaduse muutmise eelnõu 752 SE „oligarhia mõjuvõimu vähendamiseks poliitikas“: füüsilise isiku annetuse ülempiir 100 000 eurot kalendriaastas, liikmemaksu ülempiiri ületavad summad loetakse annetuseks, valimiskampaania kulude ülempiir 1 000 000 eurot. Seis 12.12.2026: menetluses (II lugemine). Kehtiva erakonnaseaduse (redaktsioon alates 6.06.2026) järgi on piiratud ainult sularahaannetused (1200 eurot aastas); annetaja aastast ülempiiri ei ole.",
    "allikate_urlid": [
     "https://www.err.ee/1610029399/president-kuulutas-valja-erjk-volitusi-laiendava-seaduse",
     "https://api.riigikogu.ee/api/volumes/drafts/bfb79854-be0c-4491-9f3f-ab5efb60b4ac?lang=et",
-    "https://api.riigikogu.ee/api/volumes/drafts?title=erakonnaseadus&lang=et"
+    "https://api.riigikogu.ee/api/volumes/drafts?title=erakonnaseadus&lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/19f3ad5f-6e74-48f0-9e67-132feddfe893",
+    "https://api.riigikogu.ee/api/volumes/drafts/19f3ad5f-6e74-48f0-9e67-132feddfe893",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/127052026017/blob-html"
    ],
-   "pohjendus": "Annetuste ülempiiri ei ole kehtestatud; lubadusel puudub tähtaeg, seega vaikimisi 2027. a märts. SDE tegevust selles küsimuses ei õnnestunud tõendada.",
-   "usaldusvaarsus": "keskmine",
+   "pohjendus": "Annetuste ülempiiri ei ole kehtestatud; lubadusel puudub tähtaeg, seega vaikimisi 2027. a märts. SDE fraktsioon algatas opositsioonis olles annetuste ülempiiri eelnõu 752 SE, kuid selles on piir 100 000 eurot, mitte lubatud 50 000 eurot; seetõttu on järjepidevus osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 752 SE, opositsiooniperiood); staatus muutmata]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -4073,18 +4131,20 @@
    "sihtvaartus": 300,
    "mootuhik": "liiget",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": null,
+   "tegelik_vaartus": 500,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
-   "taitmise_protsent": null,
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "taitmise_protsent": 0.0,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: erakonna registreerimiseks nõutava liikmete arvu muutmist ei tuvastatud; 2026. a erakonnaseaduse muudatuse kokkuvõttes seda ei ole, kehtivat nõuet ei kontrollitud.",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "Erakonnaseaduse kehtiva redaktsiooni (alates 6.06.2026) § 6 lg 2 järgi registreeritakse erakond, kui tal on vähemalt 500 liiget (säte kehtib 1.04.2014 alates). XV Riigikogu eelnõude hulgas ei ole eelnõu, mis langetaks liikmete arvu nõuet; SDE fraktsiooni erakonnaseaduse eelnõud 752 SE ja 777 SE seda ei käsitle.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/127052026017/blob-html"
+   ],
+   "pohjendus": "Liikmete arvu nõuet ei ole langetatud: kehtiv erakonnaseadus nõuab endiselt 500 liiget. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. SDE algatust ei leitud ei valitsus- ega opositsiooniperioodist. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (erakonnaseadus nõuab endiselt 500 liiget)]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -4136,16 +4196,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: 2026. a erakonnaseaduse muudatus (585 SE) määratles aktiivse kampaaniaperioodi, kuid ERR-i kokkuvõttes kampaaniakulude ülempiiri ega välireklaami piirangut ei ole; kehtivat õigust ei kontrollitud.",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "Kehtivas erakonnaseaduses (redaktsioon alates 6.06.2026) on 585 SE-ga lisatud aktiivse valimiskampaania perioodi mõiste (§ 5^4), kuid kampaaniakulude ülempiiri ei ole. Riigikogu valimise seaduse poliitilise välireklaami keeld (§ 5^1) on kehtetu alates 13.01.2020 ja uut piirangut ei ole. SDE fraktsioon algatas opositsiooniperioodil 5.11.2025 eelnõu 752 SE, mis kehtestaks valimiskampaania kulude ülempiiri 1 000 000 eurot (menetluses, II lugemine); eelnõu kokkuvõttes välireklaami piirangut ei ole.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/127052026017/blob-html",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/124052024010/blob-html",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/19f3ad5f-6e74-48f0-9e67-132feddfe893",
+    "https://api.riigikogu.ee/api/volumes/drafts/19f3ad5f-6e74-48f0-9e67-132feddfe893"
+   ],
+   "pohjendus": "Kampaaniakulude ülempiiri ega tasulise välireklaami piirangut ei ole kehtestatud (Riigi Teataja kehtivad tekstid); vaikimisi tähtaeg (märts 2027) pole möödas. SDE fraktsioon algatas opositsioonis olles kampaaniakulude ülempiiri eelnõu, kuid välireklaami piirangut see ei sisalda, seega on järjepidevus osaline. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (kehtivas õiguses kulude ülempiiri ega välireklaami piirangut pole); järjepidevus → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 752 SE, opositsiooniperiood)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -4165,16 +4230,18 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": null,
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: sotsiaalse ettevõtluse õigusraamistiku loomist ei tuvastatud.",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "XV Riigikogu kõigi 1123 eelnõu nimekirjas (seis 12.12.2026) ei ole sotsiaalse ettevõtluse õigusraamistikku loovat eelnõu ning SDE fraktsioon sellist eelnõu ei algatanud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+   ],
+   "pohjendus": "Sotsiaalse ettevõtluse õigusraamistikku ei ole loodud ega selleks eelnõu Riigikokku esitatud. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. SDE algatust ei leitud ei valitsus- ega opositsiooniperioodist. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (sotsiaalse ettevõtluse eelnõu puudub)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {

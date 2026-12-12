@@ -68,14 +68,15 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni liikmete eelnõu 382 SE (algatatud 14.02.2024; tagasi võetud enne täiskogu menetlust 08.04.2024) nägi ette taastada avaliku teenistuse seaduses konkursikohustuse ministeeriumide asekantslerite ja Riigikantselei direktori ametikohtade täitmisel.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cfc99389-cd14-468e-bc9a-8c6fef0cbe41"
    ],
-   "pohjendus": "Ebamäärane lubadus: valikukriteeriumide selguse ja konkursi tegelikkuse hindamiseks puudub mõõdik. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "pohjendus": "Ebamäärane lubadus: valikukriteeriumide selguse ja konkursi tegelikkuse hindamiseks puudub mõõdik. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud. EKRE algatas tippametnike valiku korrastamiseks eelnõu (konkursikohustuse taastamine), mis on lubadusega kooskõlas; eelnõu võeti tagasi. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (382 SE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -204,16 +205,18 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu XV koosseisu seaduseelnõude loetelus (kontrollitud 12.12.2026) ei ole ühtegi vastu võetud eelnõu, mis seadustaks siduva rahvaalgatuse või kodanike algatatud rahvahääletuse; põhiseaduse muudatustest võeti vastu vaid kohalike valimiste hääleõigust puudutav 536 SE (2025). Riigikogu liikmete Jaak Valge ja Leo Kunnase eelnõu 757 SE, mis oleks nõudnud vähemalt 50 000 allkirjaga kollektiivse pöördumise korral olulise tähtsusega riikliku küsimuse arutelu, lükati tagasi 18.02.2026. Kehtiv kollektiivse pöördumise kord ei anna õigust algatada siduvat eelnõu.",
+   "toendusmaterjal": "Riigikogu XV koosseisu seaduseelnõude loetelus (kontrollitud 12.12.2026) ei ole ühtegi vastu võetud eelnõu, mis seadustaks siduva rahvaalgatuse või kodanike algatatud rahvahääletuse; põhiseaduse muudatustest võeti vastu vaid kohalike valimiste hääleõigust puudutav 536 SE (2025). Riigikogu liikmete Jaak Valge ja Leo Kunnase eelnõu 757 SE, mis oleks nõudnud vähemalt 50 000 allkirjaga kollektiivse pöördumise korral olulise tähtsusega riikliku küsimuse arutelu, lükati tagasi 18.02.2026. Kehtiv kollektiivse pöördumise kord ei anna õigust algatada siduvat eelnõu. EKRE eelnõud 77 SE (algatatud 08.05.2023, tagasi lükatud) ja 289 SE (fraktsiooni eelnõu, algatatud 25.09.2023, tagasi lükatud) nägid ette kohaliku omavalitsuse tasandil siduvad rahvahääletused, mida saavad algatada ka elanikud (77 SE: vähemalt 10% valijatest). Riigi tasandi siduva rahvaalgatuse eelnõu EKRE XV koosseisus ei algatanud (kontrollitud kõik 250 EKRE eelnõu).",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
     "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
-    "https://api.riigikogu.ee/api/volumes/drafts/1f95162c-690e-4c63-b1c4-fdcfd0274e69?lang=et"
+    "https://api.riigikogu.ee/api/volumes/drafts/1f95162c-690e-4c63-b1c4-fdcfd0274e69?lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e6a5a61b-77b0-4b16-86d2-437f890503f4",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8f8b15f7-7bcc-4f1f-b50a-84c37fc0c709"
    ],
-   "pohjendus": "Siduvat rahvaalgatust ega kodanike algatatud rahvahääletust ei ole seadustatud. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis. EKRE fraktsiooni enda eelnõu sel teemal XV koosseisus ei tuvastatud.",
+   "pohjendus": "Siduvat rahvaalgatust ega kodanike algatatud rahvahääletust ei ole seadustatud. Tähtaeg vaikimisi 2027. a märts; EKRE oli opositsioonis. EKRE fraktsiooni enda eelnõu sel teemal XV koosseisus ei tuvastatud. EKRE algatas siduva rahvaalgatuse ja rahvahääletuse eelnõud kohaliku omavalitsuse tasandil; tegevus on lubadusega kooskõlas, kuigi riigi tasandit eelnõud ei hõlmanud. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (77 SE, 289 SE); staatus ei muutunud]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -296,17 +299,18 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "XV koosseisu 1123 eelnõu seas ei ole ühtki, mis näeks ette vaktsineerimisnõude tõttu töö kaotanute õiguste taastamist või kahju hüvitamist; EKRE fraktsiooni ettepanek 557 OE (uurimiskomisjon mRNA-vaktsiinide ohtude hindamiseks, tagasi lükatud) hüvitamist ei käsitlenud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/67d4e40d-403a-48ce-b16f-610e5ee080ba"
    ],
-   "pohjendus": "Kontrollimata: vaktsineerimisnõude tõttu töö kaotanutele hüvitamise kohta otsust ei leitud; seda ei saa käsitleda tõendina, et otsust ei ole.",
+   "pohjendus": "Hüvitamisskeemi ei ole loodud: Riigikogus ei ole menetletud ühtki sellekohast eelnõu. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD; usaldusväärsus madal, sest valitsuse eelnõuväliseid otsuseid ei kontrollitud. EKRE enda tegevust hüvitamise küsimuses ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (eelnõude andmestik)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -327,19 +331,23 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu võttis 17.06.2026 vastu valitsuse algatatud nakkushaiguste ennetamise ja tõrje seaduse (51 poolt, 6 vastu); ERR-i järgi jääb vaktsineerimine vabatahtlikuks ja vanemad saavad lapse vaktsineerimisest keelduda. Kas seadus keelab kaudse sundvaktsineerimise (nt tööandja nõuded), ERR-i kokkuvõttest ei selgu.",
+   "toendusmaterjal": "Riigikogu võttis 17.06.2026 vastu valitsuse algatatud nakkushaiguste ennetamise ja tõrje seaduse (51 poolt, 6 vastu); ERR-i järgi jääb vaktsineerimine vabatahtlikuks ja vanemad saavad lapse vaktsineerimisest keelduda. Kas seadus keelab kaudse sundvaktsineerimise (nt tööandja nõuded), ERR-i kokkuvõttest ei selgu. EKRE fraktsiooni liikme V. Vooglaiu eelnõu 76 SE (karistusseadustiku täiendamine, algatatud 08.05.2023, tagasi lükatud) nägi ette uue süüteokoosseisu ravimite manustamise vabatahtlikkuse ja vaktsineerimisvabaduse tagamiseks. Riigikogu 17.06.2026 vastu võetud uus nakkushaiguste ennetamise ja tõrje seadus (889 SE; EKRE fraktsioon ei osalenud: 2 vastu, 5 ei hääletanud) annab valitsusele õiguse eriti ohtliku nakkushaiguse epideemia korral nõuda tegevustes osalemiseks terviseseisundit kinnitavat tõendit (immuniseerimine, läbipõdemine, negatiivne test või vastunäidustus) ning lubab piiratud teovõimega isikut immuniseerida, kui seaduslik esindaja ei ole kirjalikult keeldunud.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1610057671/riigikogu-vottis-vastu-nakkushaiguste-ennetamise-ja-torje-seaduse"
+    "https://www.err.ee/1610057671/riigikogu-vottis-vastu-nakkushaiguste-ennetamise-ja-torje-seaduse",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a6b81ae0-8034-4159-9b39-20f9497ed2c0",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0420b7e1-e485-40f1-b253-421d63d02c40",
+    "https://api.riigikogu.ee/api/files/70ae4f09-2d82-49df-a82c-7ccde08b11d6/download",
+    "https://api.riigikogu.ee/api/votings/c01d21e1-0449-443c-8fba-6e734b54a00d"
    ],
-   "pohjendus": "Kontrollimata: uus seadus hoiab vaktsineerimise vabatahtlikuna, kuid otsese ja kaudse sundvaktsineerimise keelu olemasolu ei õnnestunud allikast kinnitada.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Otsese ja kaudse sundvaktsineerimise keeldu ei kehtestatud: EKRE eelnõu 76 SE lükati tagasi ja 2026. a nakkushaiguste seadus säilitab võimaluse nõuda epideemia ajal terviseseisundi tõendit, mille üks alus on immuniseerimine. Lubadusel tähtaeg puudub, seega vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas lubadusega kooskõlas oleva eelnõu; 889 SE lõpphääletusel fraktsioon ei osalenud, sellest järeldust ei tehta. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (889 SE vastuvõetud tekst); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (76 SE)]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -362,17 +370,18 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu.",
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Kohtute seaduse muutmise seaduse eelnõu 979 SE (riigikaitsekohus; algatatud 18.06.2026, esimene lugemine lõpetatud, menetluses) algatajate seas on EKRE fraktsiooni liige Anti Poolamets koos Reformierakonna, Eesti 200, Isamaa, Keskerakonna ja fraktsioonitute saadikutega; eelnõu loob alused põhiseaduse § 148 erikohtuna tegutsevale riigikaitsekohtule.",
    "allikate_urlid": [
     "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
     "https://api.riigikogu.ee/api/volumes/drafts?title=riigikaitse%20seadus&lang=et",
     "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
-    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/34ca2ee5-265f-4610-a019-5fb9d4a79c99"
    ],
-   "pohjendus": "Riigikaitsekohut ei loodud 2.06.2026 vastu võetud kriisiolukorra ja riigikaitse seadusega; eraldi eelnõu 979 SE on läbinud esimese lugemise (11/2026), vastuvõtmine enne koosseisu volituste lõppu on ebakindel. Vaikimisi tähtaeg pole möödas. EKRE fraktsiooni rolli allikad ei kajasta.",
+   "pohjendus": "Riigikaitsekohut ei loodud 2.06.2026 vastu võetud kriisiolukorra ja riigikaitse seadusega; eraldi eelnõu 979 SE on läbinud esimese lugemise (11/2026), vastuvõtmine enne koosseisu volituste lõppu on ebakindel. Vaikimisi tähtaeg pole möödas. EKRE fraktsiooni rolli allikad ei kajasta. EKRE saadik on kaasalgataja eelnõule, mis looks sõjaaja (riigikaitse)kohtu õigusliku aluse; eelnõu on menetluses, seadust veel ei ole. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → KAASALGATAJA (979 SE); staatus ei muutunud]",
    "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
@@ -427,14 +436,15 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Karistusseadustiku muutmise seaduse eelnõu 29 SE (EKRE fraktsiooni liikmed K. Grünthal ja L. Kunnas, algatatud 08.05.2023, tagasi lükatud) nägi ette taastada ametialase lohakuse ja ametiseisundi kuritarvitamise süüteokoosseisud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6765dc8d-5321-4d39-946a-a77c92ec3e23"
    ],
-   "pohjendus": "Ebamäärane lubadus: ametnike vastutusele võtmise ulatust ja kriteeriume ei ole määratud. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud.",
+   "pohjendus": "Ebamäärane lubadus: ametnike vastutusele võtmise ulatust ja kriteeriume ei ole määratud. Kontrollitud allikates selle valdkonna konkreetseid otsuseid ei leitud. EKRE algatas ametnike isikliku vastutuse karmistamise eelnõu; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (29 SE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -463,9 +473,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Tõendusmaterjali ei leitud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a35f2ed4-f2b2-4b84-99cd-2b30077de89b"
    ],
-   "pohjendus": "Kontrollimata: rahapesujuhtumite uurimise uuesti algatamist ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Kontrollimata: rahapesujuhtumite uurimise uuesti algatamist ei õnnestunud allikast kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole rahapesujuhtumite uurimise uuesti algatamist käsitlevat eelnõu; vastu võetud 924 SE (MTA ja Rahapesu Andmebüroo andmesaamise õigused) ja menetluses 640 UA puudutavad rahapesu tõkestamist, mitte varasemate juhtumite uurimist. Prokuratuuri otsuseid ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -486,20 +497,24 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 873 SE (lastekaitseseaduse ja teiste seaduste muutmine, algatatud 08.04.2026, tagasi lükatud) nägi ette suurendada laste kaitset isikute eest, kellele on pedofiilse tegevuse tõttu kehtestatud lastega töötamise keeld. Valitsuse eelnõu 1071 SE (algatatud 26.10.2026, II lugemine) pikendab alaealiste vastu toime pandud seksuaalkuritegude aegumistähtaegu, kuid ei karmista karistusi. SDE ettepanek 891 OE karmistada lapsevastaste seksuaalkuritegude karistusi lükati 24.09.2026 tagasi (EKRE fraktsioon: 4 poolt, 4 puudus, 1 ei hääletanud – seisukohta ei omistata).",
    "allikate_urlid": [
     "https://www.err.ee/1610078080/lapsevastase-seksuaalkuriteo-aegumistarmin-voib-pikeneda-ohvri-50-eluaastani",
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes"
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/faace3d2-1629-4f1a-bc4c-8a3ae8a3b567",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/46f73f1d-72fa-4dd8-9358-58cfbab69430",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/09438947-2d8c-489b-bceb-c12f0934da03",
+    "https://api.riigikogu.ee/api/votings/a000de32-9960-4cc5-aa04-d697eab65d78"
    ],
-   "pohjendus": "Kontrollimata: eelisjärjekorras menetlemist ja karistuste karmistamist ei õnnestunud tõendada. Taust: justiits- ja digiministeerium kavandas 2026. a juulis lapsevastaste seksuaalkuritegude aegumistähtaja pikendamist kuni ohvri 50. eluaastani (eelnõu ettevalmistamisel).",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Karistuste karmistamist ega eelisjärjekorras menetlemise nõuet XV koosseisus vastu ei võetud: karistuste karmistamise ettepanek 891 OE lükati tagasi ja valitsuse eelnõu 1071 SE käsitleb aegumistähtaegu ning on menetluses. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas laste kaitset seksuaalkurjategijate eest tugevdava eelnõu, mis on lubaduse eesmärgiga kooskõlas, kuigi ei puuduta menetluse järjekorda. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (891 OE tagasi lükatud, 1071 SE menetluses); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (873 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -590,16 +605,17 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 320 SE (kriminaalmenetluse seadustiku muutmine, algatatud 09.10.2023, tagasi võetud 04.03.2024 enne täiskogu menetlust) nägi ette kindlad kohtueelse menetluse tähtajad.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
     "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
-    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE"
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&membershipNumber=15&size=500&draftTypeCode=SE",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1059c4ce-66df-4e2d-9604-f424e4ed3509"
    ],
-   "pohjendus": "Ebamäärane lubadus: tähtaegade lühendamise ja kokkuleppemenetluse osakaalu sihte ei ole määratud. 2026. a võeti vastu kohtumenetluse kiirendamise (854 SE) ja kriminaalmenetluse optimeerimise (560 SE) seadused, mille mõju kokkuleppemenetluste osakaalule ei kontrollitud.",
+   "pohjendus": "Ebamäärane lubadus: tähtaegade lühendamise ja kokkuleppemenetluse osakaalu sihte ei ole määratud. 2026. a võeti vastu kohtumenetluse kiirendamise (854 SE) ja kriminaalmenetluse optimeerimise (560 SE) seadused, mille mõju kokkuleppemenetluste osakaalule ei kontrollitud. EKRE algatas menetlustähtaegade kehtestamise eelnõu; tegevus on lubadusega kooskõlas (kokkuleppemenetluse osa kohta eelnõu ei leitud). [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (320 SE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -623,15 +639,16 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni liikmete eelnõu 552 SE (Riigikogu kodu- ja töökorra seaduse muutmine, algatatud 10.12.2024, tagasi lükatud) nägi ette selgemad kohustused ja sanktsioonid valitsuse liikmetele ja teistele isikutele Riigikogu komisjoni ilmumiseks ja dokumentide esitamiseks.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/199f6789-2c72-4d9d-8d2b-02fe06f2f341"
    ],
-   "pohjendus": "Ebamäärane lubadus: „sisulise järelevalve“ sisu ei ole määratletud; vastavat seadusemuudatust ei tuvastatud.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Ebamäärane lubadus: „sisulise järelevalve“ sisu ei ole määratletud; vastavat seadusemuudatust ei tuvastatud. EKRE algatas parlamentaarset järelevalvet tugevdava eelnõu; see puudutab järelevalvet üldiselt, mitte üksnes õigus- ja julgeolekuasutusi. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (552 SE); staatus ei muutunud]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -683,20 +700,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 13.03.2026: Töötukassa muutis eksperdiarvamuse juhendit nii, et püsiva ja pöördumatu tervisekahjustusega (nt intellektipuue, dementsus) puuduva töövõimega inimestel (~2100 inimest) pikendatakse töövõime otsust automaatselt kuni vanaduspensionieani ilma iga viie aasta järel uue hindamiseta. Muudatus puudutab töövõime hindamist, mitte puude raskusastme tuvastamist. Puuetega inimeste sotsiaaltoetuste seaduse 2025. a muudatus (561 SE) tõstis puudega lapse vanusepiiri 18-le.",
+   "toendusmaterjal": "ERR 13.03.2026: Töötukassa muutis eksperdiarvamuse juhendit nii, et püsiva ja pöördumatu tervisekahjustusega (nt intellektipuue, dementsus) puuduva töövõimega inimestel (~2100 inimest) pikendatakse töövõime otsust automaatselt kuni vanaduspensionieani ilma iga viie aasta järel uue hindamiseta. Muudatus puudutab töövõime hindamist, mitte puude raskusastme tuvastamist. Puuetega inimeste sotsiaaltoetuste seaduse 2025. a muudatus (561 SE) tõstis puudega lapse vanusepiiri 18-le. Puuetega inimeste sotsiaaltoetuste seaduse terviktekst (RT I, 12.06.2025, 3; kehtis 01.01.2026–21.05.2026) näeb ette puude raskusastme tuvastamise tähtajaliselt (tööealisele kuni viieks aastaks, vanaduspensioniealisele kuni viieks aastaks, lapsele kuni kolmeks aastaks); erandid (kuni vanaduspensionieani puuduva töövõime korral, 2016; muutumatu püsiva seisundiga lapsele kuni 16-aastaseks saamiseni ja vanaduspensioniealisele eluajaks, 2022) kehtisid juba enne valimisi. 2023–2025 muudatused (sh 561 SE) seda põhimõtet ei kaotanud.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1609966418/osa-pusiva-tervisemurega-inimestest-paaseb-toovoime-hindamise-kohustusest",
-    "https://api.riigikogu.ee/api/volumes/drafts/3807a6b2-d933-44d6-b38d-334d8d378d69?lang=et"
+    "https://api.riigikogu.ee/api/volumes/drafts/3807a6b2-d933-44d6-b38d-334d8d378d69?lang=et",
+    "https://www.riigiteataja.ee/api/v1/akt/112062025003/blob-html"
    ],
-   "pohjendus": "Kontrollimata: puude korduva tõendamise nõude kaotamist ei õnnestunud kinnitada; sarnane muudatus tehti 2026. a vaid osa püsiva tervisekahjustusega inimeste töövõime hindamises.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Puude korduva tõendamise nõue kehtib: seadus näeb ette tähtajalise tuvastamise. 2026. a muutus vaid osa püsiva tervisekahjustusega inimeste töövõime hindamine (Töötukassa juhend). Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE oli opositsioonis; erakonna enda tegevust ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (Riigi Teataja, PISTS terviktekst)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -826,7 +844,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida.",
+   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ämmaemandavalvet käsitlevat eelnõu; haiglate kaupa valvekorraldust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -920,7 +938,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: võõrutuskeskuste loomist ei õnnestunud kontrollida.",
+   "pohjendus": "Kontrollimata: võõrutuskeskuste loomist ei õnnestunud kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole võõrutuskeskuste loomist käsitlevat eelnõu; teenuse arengut valdkonna allikatest ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -949,9 +967,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Tõendusmaterjali ei leitud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d139c9c6-1caa-4470-90c1-0e2379072f9d"
    ],
-   "pohjendus": "Kontrollimata: valveaegade ja valveapteekide olemasolu omavalitsuste kaupa ei õnnestunud kontrollida.",
+   "pohjendus": "Kontrollimata: valveaegade ja valveapteekide olemasolu omavalitsuste kaupa ei õnnestunud kontrollida. Kontrollitud 12.12.2026: valitsuse eelnõu 1080 SE (algatatud 09.11.2026, menetluses) näeb ette apteegiautomaadid ravimite kättesaadavuse parandamiseks väiksemates asulates, kuid mitte valveapteeki igas omavalitsuses; omavalitsuste kaupa andmeid ei leitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik (1080 SE); staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -972,19 +991,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni liikme V. Vooglaiu eelnõu 459 SE (raseduse katkestamise ja steriliseerimise seaduse täiendamine, algatatud 14.06.2024, tagasi lükatud) nägi ette keelata omal soovil tehtavate raseduse katkestamiste riikliku rahastamise. Muud raseduse katkestamise rahastamist piiravat eelnõu XV koosseisus ei algatatud (kontrollitud kõik 1123 eelnõu).",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
-    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes"
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f9c36d17-b286-45f7-9022-8ae49f36571b"
    ],
-   "pohjendus": "Kontrollimata: abortide rahastamise muutmist ravikindlustusest ei õnnestunud allikast kinnitada ega ümber lükata.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Riiklikku rahastamist ei lõpetatud: ainus seda ette näinud eelnõu (EKRE 459 SE) lükati tagasi. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas lubadusega sama sisuga eelnõu. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (459 SE tagasi lükatud); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (459 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1145,7 +1165,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: riikliku õppekava muudatusi eesti kultuuriloo ja kirjanduse kursuste osas ei õnnestunud kontrollida.",
+   "pohjendus": "Kontrollimata: riikliku õppekava muudatusi eesti kultuuriloo ja kirjanduse kursuste osas ei õnnestunud kontrollida. Kontrollitud 12.12.2026: veebiotsing riikliku õppekava muudatuste kohta ei andnud allikat eesti kultuuriloo kursuse lisamise ega kirjanduse kursuse taastamise kohta. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1169,15 +1189,16 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Teadus- ja arendustegevuse korralduse seaduse muutmise eelnõu 192 SE (EKRE fraktsiooni liikmed, algatatud 13.05.2023, tagasi lükatud) nägi ette rahvusteaduste piisava ja stabiilse riigieelarvelise rahastuse.",
    "allikate_urlid": [
     "https://www.err.ee/1609452752/kultuuriraha-karpiv-purga-spordi-suursundmused-vajavad-pikaaegset-toetust",
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1e39ab5a-fab5-4cd6-aba5-51ffa9fc67b8"
    ],
-   "pohjendus": "Ebamäärane lubadus: „senisest rohkem“ toetuse jaoks pole määratud mõõdikut ega baastaset; kultuuriministeeriumi haldusala toetusi kärbiti 2025. aastal 4% ja külmutati kuni 2028, kirjandusele tehti erand.",
+   "pohjendus": "Ebamäärane lubadus: „senisest rohkem“ toetuse jaoks pole määratud mõõdikut ega baastaset; kultuuriministeeriumi haldusala toetusi kärbiti 2025. aastal 4% ja külmutati kuni 2028, kirjandusele tehti erand. EKRE algatas rahvusteaduste rahastamise eelnõu; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (192 SE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1237,15 +1258,17 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 839 SE (atmosfääriõhu kaitse seaduse muutmine, algatatud 09.03.2026, tagasi lükatud) nägi ette lõpetada ELi heitkogustega kauplemise süsteemi riikliku jõustamise. EKRE fraktsioon hääletas 18.05.2026 vastu ELi varjupaigareformi ülevõtvale välismaalasele rahvusvahelise kaitse andmise seadusele (831 SE; 53 poolt, 20 vastu; EKRE 9 vastu).",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/041bac29-c8ef-478f-b007-f9250a9ae8f8",
+    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5"
    ],
-   "pohjendus": "Ebamäärane lubadus: üldsõnaline tegevuslubadus ilma mõõdetava tulemuseta; hääletusandmeid ei kontrollitud.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Ebamäärane lubadus: üldsõnaline tegevuslubadus ilma mõõdetava tulemuseta; hääletusandmeid ei kontrollitud. EKRE algatas ELi õigusakti riikliku rakendamise lõpetamise eelnõu ja hääletas ELi reformi ülevõtva seaduse vastu; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (839 SE; 831 SE vastuhääl); staatus ei muutunud]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1304,19 +1327,21 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Ülikoolide täielikku üleviimist eestikeelsele õppele ei ole seadustatud. 17.06.2026 vastu võetud keeleseaduse muudatus (740 SE) jätab avalik-õiguslikele ülikoolidele sõnaselgelt võimaluse kasutada võõrkeelses õppes võõrkeelt; samal päeval vastu võetud kõrgharidusseaduse muudatus (849 SE) käsitleb õppekulude hüvitamist ja kvaliteedijärelevalvet, mitte õppekeele muutmist. EKRE fraktsioon kummagi eelnõu lõpphääletusel poolt ei hääletanud (ei osalenud hääletusel).",
+   "toendusmaterjal": "Ülikoolide täielikku üleviimist eestikeelsele õppele ei ole seadustatud. 17.06.2026 vastu võetud keeleseaduse muudatus (740 SE) jätab avalik-õiguslikele ülikoolidele sõnaselgelt võimaluse kasutada võõrkeelses õppes võõrkeelt; samal päeval vastu võetud kõrgharidusseaduse muudatus (849 SE) käsitleb õppekulude hüvitamist ja kvaliteedijärelevalvet, mitte õppekeele muutmist. EKRE fraktsioon kummagi eelnõu lõpphääletusel poolt ei hääletanud (ei osalenud hääletusel). EKRE fraktsiooni kõrgharidusseaduse muutmise eelnõud 9 SE (algatatud 18.04.2023) ja 291 SE (25.09.2023) nägid ette peatada ülikoolide ingliskeelestumise (võõrkeelse õppe osakaalu järkjärguline vähendamine magistri- ja doktoriõppes); mõlemad lükati tagasi.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
     "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
     "https://api.riigikogu.ee/api/volumes/drafts/e45468b4-3daa-4d91-8c7c-c063738b5a39?lang=et",
     "https://api.riigikogu.ee/api/votings/7c20ce65-109c-4b6f-ae8d-3584fbe7b3de?lang=et",
     "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2b9b77ef-8eca-4f9e-a986-9f26239a39d4",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/45d23a97-69b4-4fc3-9ddc-bac6916822a6"
    ],
-   "pohjendus": "Lubatud tulemust ei ole saavutatud: võõrkeelsed õppekavad on seaduse järgi endiselt lubatud ja rahastamissüsteemi Eesti-keskseks muutmist ei tuvastatud. Vaikimisi tähtaeg (märts 2027) pole möödas; EKRE enda eelnõusid selles küsimuses ei leitud.",
+   "pohjendus": "Lubatud tulemust ei ole saavutatud: võõrkeelsed õppekavad on seaduse järgi endiselt lubatud ja rahastamissüsteemi Eesti-keskseks muutmist ei tuvastatud. Vaikimisi tähtaeg (märts 2027) pole möödas; EKRE enda eelnõusid selles küsimuses ei leitud. EKRE algatas ülikoolide eestikeelse õppe eelnõud; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (9 SE, 291 SE); staatus ei muutunud]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -1337,19 +1362,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 329 SE (perehüvitiste seaduse muutmine, algatatud 11.10.2023, tagasi lükatud) nägi seletuskirja järgi ette lõpetada vanemahüvitise määramise ja maksmise ajutise viibimisalusega Eestis töötavatele isikutele. Valitsuse perehüvitiste seaduse muudatused 507 SE, 547 SE ning sotsiaalkomisjoni 838 SE ja 1022 SE toetuse saajate ringi kodakondsuse või elamisloa liigi järgi ei piiranud.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
-    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes"
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f1b6bbb5-f192-4003-a9c8-e242775f2fdf"
    ],
-   "pohjendus": "Kontrollimata: pere- ja sotsiaaltoetuste saajate ringi muutmist ei õnnestunud allikast kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Toetuste saajate ringi ei piiratud: EKRE eelnõu 329 SE lükati tagasi ning hilisemad perehüvitiste seaduse muudatused käsitlesid hüvitiste suurust ja arvutamist. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas lubaduse ühte osa (vanemahüvitis) elluviiva eelnõu. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (329 SE tagasi lükatud); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (329 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1503,18 +1529,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Valitsuse eelnõuga 295 SE (sotsiaalhoolekande seaduse ja teiste seaduste muutmine, usaldusküsimusega seotud, vastu võetud 22.11.2023) lõpetati välismaalt tagasipöörduja toetuse maksmine inimestele, kes asuvad Eestisse elama pärast 01.01.2024 (toetust sai siis 36 inimest). EKRE fraktsioon hääletas koondeelnõu vastu (13 vastu); koondeelnõu häält ei loeta selle punkti kohta seisukohaks. Tagasirändeagentuuri loomist ei leitud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7c097186-5f78-4dbe-aa06-22758a3f34ee",
+    "https://api.riigikogu.ee/api/votings/370d13a3-fc99-4290-9b2c-9e2f3389ab20"
    ],
-   "pohjendus": "Kontrollimata: tagasirändeagentuuri loomise kohta allikat ei leitud.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tagasirändeagentuuri ei ole loodud ja riiklik tagasipöörduja toetus kaotati 2024. aastast uutele saabujatele, st tulemus liikus lubadusele vastupidises suunas. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE oli opositsioonis; tema vastuhääl puudutas usaldusküsimusega seotud koondeelnõu, mistõttu järjepidevust selle põhjal ei hinnata. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (295 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1572,19 +1600,23 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsus tõstis 2025. a õppelaenu ülempiiri 6000 eurole ja valmistas ette laenureformi (käendaja nõude kaotamine, pikem tagasimakseaeg, madalam intressilagi); ERR-i kirjelduses reformist laste arvust sõltuvat laenu kustutamist ei ole. Kehtivat laste arvuga seotud kustutamist ei tuvastatud.",
+   "toendusmaterjal": "Valitsus tõstis 2025. a õppelaenu ülempiiri 6000 eurole ja valmistas ette laenureformi (käendaja nõude kaotamine, pikem tagasimakseaeg, madalam intressilagi); ERR-i kirjelduses reformist laste arvust sõltuvat laenu kustutamist ei ole. Kehtivat laste arvuga seotud kustutamist ei tuvastatud. EKRE fraktsiooni õppetoetuste ja õppelaenu seaduse muutmise eelnõud 16 SE (24.04.2023) ja 288 SE (25.09.2023) nägid ette, et riik kustutab poole õppelaenust ühe alaealise lapsega ja kogu laenu vähemalt kahe lapsega peres; mõlemad lükati tagasi. Sama meede oli EKRE fraktsiooni sündivuse ettepanekus 283 OE (EKRE poolt 13.03.2024; koosseisu häälteenamust ei saanud).",
    "allikate_urlid": [
     "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
     "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
     "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
-    "https://www.err.ee/1608897593/analuus-erakondade-perekonnapoliitika-lubadused"
+    "https://www.err.ee/1608897593/analuus-erakondade-perekonnapoliitika-lubadused",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/25dc052e-5ee4-40ab-987c-550649783d5f",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6e38537f-fc57-43f1-be13-4a369a065194",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/06a8b236-7092-4c52-9792-0f68bc9f82f1",
+    "https://api.riigikogu.ee/api/votings/0dc6e415-535c-4793-88a9-cbc25d2e2676"
    ],
-   "pohjendus": "Laste arvuga seotud õppelaenu kustutamist ei ole kehtestatud ega valitsuse laenureformi kavandatud. Vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis; erakonna eelnõusid selles küsimuses ei kontrollitud.",
+   "pohjendus": "Laste arvuga seotud õppelaenu kustutamist ei ole kehtestatud ega valitsuse laenureformi kavandatud. Vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis; erakonna eelnõusid selles küsimuses ei kontrollitud. EKRE algatas lubadusega sama sisuga eelnõud; tegevus on lubadusega kooskõlas, Riigikogu enamus lükkas need tagasi. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (16 SE, 288 SE, 283 OE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1608,18 +1640,20 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Laenu osalise kustutamise meedet laste sünni korral ei ole loodud ega arutatud. EKRE volikogu 14.03.2026 avalduses on noorte perede kodu soetamise lihtsustamine endiselt eesmärk.",
+   "toendusmaterjal": "ERR-i 17.09.2025 ülevaate järgi arutati perede koduostu toetamiseks kahte sotsiaalministeeriumi ettepanekut (teise samba vara laenutagatisena ja esimese lapse toetuse ühekordne väljamaks sissemakseks); uusi meetmeid vastu võetud ei olnud. 17.06.2026 seisuga ei olnud ühtegi neist seadusena vastu võetud: peaministri sõnul võib pensionisamba eelnõu jõuda Riigikokku 2026. a sügisel, sotsiaalministri tegevuskavas on muudatus 2028. aastal ning rahandusminister suhtub sellesse kriitiliselt. Laenu osalise kustutamise meedet laste sünni korral ei ole loodud ega arutatud. EKRE volikogu 14.03.2026 avalduses on noorte perede kodu soetamise lihtsustamine endiselt eesmärk. EKRE fraktsiooni Riigikogu otsuse eelnõu 283 OE (algatatud 20.09.2023) tegi valitsusele ettepaneku sündivuse meetmepaketiks; seletuskiri nimetab soodsa kodulaenu, millest iga uue lapse sünniga kustutatakse neljandik. Lõpphääletusel 13.03.2024 oli EKRE fraktsioon poolt (13 poolt), eelnõu ei saanud vajalikku koosseisu häälteenamust.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
     "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
     "https://www.err.ee/1609802913/erakonnad-on-perede-koduostu-toetamise-uksikasjus-eri-meelt",
-    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu"
+    "https://www.err.ee/1610057305/ministrid-raagivad-pensionisamba-laenutagatisena-kasutamisest-vastakat-juttu",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/06a8b236-7092-4c52-9792-0f68bc9f82f1",
+    "https://api.riigikogu.ee/api/votings/0dc6e415-535c-4793-88a9-cbc25d2e2676"
    ],
-   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud laenumeedet ei ole; kontrollitud allikates ei olnud selline meede ka arutelul. EKRE on opositsioonis.",
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027) ja lubatud laenumeedet ei ole; kontrollitud allikates ei olnud selline meede ka arutelul. EKRE on opositsioonis. EKRE algatas lubadusega sama meetmega ettepaneku; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (283 OE); staatus ei muutunud]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -1676,19 +1710,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni ettepaneku 283 OE (sündivuse suurendamine; EKRE poolt 13.03.2024, koosseisu häälteenamust ei saanud) seletuskiri nimetab pensioni selgemat sidumist laste arvuga. XV koosseisus ei algatanud valitsus ühtki riikliku pensionikindlustuse seaduse muutmise eelnõu; selle seaduse eelnõud olid Keskerakonna omad (pensionide erakorraline tõus, lesepension) ega puudutanud lastekasvatamise pensionilisa.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
-    "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga"
+    "https://www.postimees.ee/7688278/ekre-rahvastikuprogramm-pension-olgu-selgemalt-seotud-laste-arvuga",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/06a8b236-7092-4c52-9792-0f68bc9f82f1",
+    "https://api.riigikogu.ee/api/votings/0dc6e415-535c-4793-88a9-cbc25d2e2676"
    ],
-   "pohjendus": "Kontrollimata: lapse kasvatamise eest antava pensionilisa muutmise kohta tõendeid ei leitud (Sotsiaalministeeriumi 2025. a ülevaade nimetab vaid 2013. a ja hiljem sündinud laste vanematele II sambasse tehtavat 4% lisamakset); puudumist ei saa kinnitada.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Pensioni ja laste arvu seost ei muudetud: XV koosseisus ei menetletud ühtki seda käsitlevat eelnõu peale EKRE tagasi lükatud ettepaneku. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (eelnõude andmestik); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (283 OE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1821,14 +1857,15 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Hädaolukorra seaduse muutmise eelnõu 124 SE (EKRE fraktsiooni liikmed A. Aller ja M. Helme, algatatud 11.05.2023, tagasi lükatud) nägi ette lisada toiduvaru moodustamise elutähtsa teenuse alustesse.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/97df5f14-429e-488e-b329-daa0e307a5c6"
    ],
-   "pohjendus": "Ebamäärane lubadus: toidujulgeoleku ja isevarustatuse tase ning kriisivarude maht pole määratletud; mõõdetavat tulemust ei saa hinnata.",
+   "pohjendus": "Ebamäärane lubadus: toidujulgeoleku ja isevarustatuse tase ning kriisivarude maht pole määratletud; mõõdetavat tulemust ei saa hinnata. EKRE algatas toiduvaru loomise eelnõu; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (124 SE); staatus ei muutunud]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1922,15 +1959,17 @@
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni ettepaneku 322 OE (riigikaitse arenguvisioon 2045 ja erakorraline arengukava 2034; EKRE poolt 13.03.2024, koosseisu häälteenamust ei saanud) seletuskiri rõhutab detsentraliseeritud kaitset ja kaitseringkondade struktuuri.",
    "allikate_urlid": [
     "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f780b62-89ba-4931-9eec-0355a6a4a8cd",
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
    ],
-   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud.",
+   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab kaitseringkondade struktuuri; tegevus on lubadusega kooskõlas. 4. vooru veebiotsing ega eelnõude andmestik ei andnud allikat kaitseringkondade taastamise kohta, seetõttu jääb staatus kontrollimatuks. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1951,19 +1990,22 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni liikmete eelnõu 30 SE (08.05.2023) ja fraktsiooni eelnõu 330 SE (11.10.2023) nägid ette lisada Kaitseväe Luurekeskuse julgeolekuasutuste seaduse loetellu ja anda talle julgeolekuasutuse õigused; mõlemad lükati tagasi. Sama sisuga eelnõu 963 SE (algatatud 17.06.2026, menetluses, I lugemine) algatasid teiste fraktsioonide ja fraktsioonitud saadikud (sh EKRE-st lahkunud), EKRE fraktsiooni liikmeid algatajate seas ei ole.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/483b5e84-466c-407c-bc1b-322466653c34",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cc910647-8583-4a88-8d5d-bb7e44b5d717",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9964e40c-1007-4fb2-9ebe-7e54e4cb874a"
    ],
-   "pohjendus": "Kontrollimata: Kaitseväe ja Kaitseliidu luure- ja vastuluureõiguste muudatusi ei õnnestunud allikast kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kaitseväe Luurekeskus ei ole 12.12.2026 seisuga julgeolekuasutus: sellekohane eelnõu 963 SE on alles menetluses. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas kaks lubadusega sama sisuga eelnõu; 963 SE algatajaid (EKRE-st lahkunud fraktsioonitud saadikud) EKRE-le ei omistata. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (963 SE menetluses); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (30 SE, 330 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1983,20 +2025,23 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele taastada sõjaväestatud piirivalve eraldi ametina koos kriisi- ja sõjaaja ülesannete, reservüksuste ja varustusega: 274 OE (03.04.2024): EKRE fraktsioon poolt (14 poolt, 1 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida.",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele taastada sõjaväestatud piirivalve eraldi ametina koos kriisi- ja sõjaaja ülesannete, reservüksuste ja varustusega: 274 OE (03.04.2024): EKRE fraktsioon poolt (14 poolt, 1 ei hääletanud, 1 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida. EKRE fraktsioon algatas 14.10.2026 uuesti samasisulise ettepaneku 1058 OE (menetluses), mille seletuskirja järgi täidab piirivalve ülesandeid endiselt Politsei- ja Piirivalveamet. Valitsuse 07.12.2026 algatatud politsei ja piirivalve seaduse muutmise eelnõu 1116 SE arendab PPA kriisireservi ja vabatahtlike kaasamist, mitte eraldi piirivalveametit.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
-    "https://api.riigikogu.ee/api/votings/d3d7ba41-1b80-4da7-a432-0c9573d40aaa"
+    "https://api.riigikogu.ee/api/votings/d3d7ba41-1b80-4da7-a432-0c9573d40aaa",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/145cf60a-61aa-43f1-ad98-027c5e1b3be3",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ac4c145e-dac0-4613-9c46-9a958de0f7ce",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6ab23add-d6ad-4078-a8d1-a5accc248b78"
    ],
-   "pohjendus": "Kontrollimata: eraldi sõjaväestatud piirivalveameti taasloomise kohta otsust ei leitud; teemat ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 274 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Eraldi sõjaväestatud piirivalveametit ei ole taastatud: piirivalve on 12.12.2026 seisuga PPA koosseisus ja valitsuse 2026. a eelnõu arendab PPA kriisireservi. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE algatas lubadusega sama sisuga ettepaneku 2023. ja 2026. aastal; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 274 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (1058 OE, 1116 SE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2215,17 +2260,20 @@
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": 60.1,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsus tõstis 7.05.2023 sõjaaja ametikohtade ülempiiri 26 700-lt 43 700-le (sisaldab 4000 võitlejaga täiendreservi; maakaitse kahekordistus).",
+   "toendusmaterjal": "Valitsus tõstis 7.05.2023 sõjaaja ametikohtade ülempiiri 26 700-lt 43 700-le (sisaldab 4000 võitlejaga täiendreservi; maakaitse kahekordistus). EKRE fraktsiooni Riigikogu otsuse eelnõu 322 OE (algatatud 09.10.2023) tegi valitsusele ettepaneku koostada riigikaitse arenguvisioon 2045 ja erakorraline arengukava 2034; seletuskiri nimetab sõjaaja kaitseväe suurendamise kuni 55 000 inimeseni. Lõpphääletusel 13.03.2024 oli EKRE fraktsioon poolt, eelnõu ei saanud koosseisu häälteenamust.",
    "allikate_urlid": [
     "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f780b62-89ba-4931-9eec-0355a6a4a8cd",
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
    ],
-   "pohjendus": "Struktuuri suurendati oluliselt, kuid lubatud 55 000 ei ole saavutatud. Hilisemaid muudatusi pärast 2023. a maid ei kontrollitud.",
-   "usaldusvaarsus": "keskmine"
+   "pohjendus": "Struktuuri suurendati oluliselt, kuid lubatud 55 000 ei ole saavutatud. Hilisemaid muudatusi pärast 2023. a maid ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab lubatud eesmärki; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus ei muutunud]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "EKRE-068",
@@ -2247,16 +2295,19 @@
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": 10.0,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2023. a mai otsusega arvati sõjaaja koosseisu 4000 võitlejaga täiendreserv.",
+   "toendusmaterjal": "2023. a mai otsusega arvati sõjaaja koosseisu 4000 võitlejaga täiendreserv. EKRE fraktsiooni Riigikogu otsuse eelnõu 322 OE (algatatud 09.10.2023) tegi valitsusele ettepaneku koostada riigikaitse arenguvisioon 2045 ja erakorraline arengukava 2034; seletuskiri nimetab 40 000 inimese suuruse täiendusreservi. Lõpphääletusel 13.03.2024 oli EKRE fraktsioon poolt, eelnõu ei saanud koosseisu häälteenamust.",
    "allikate_urlid": [
     "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f780b62-89ba-4931-9eec-0355a6a4a8cd",
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
    ],
-   "pohjendus": "Täiendreserv on loodud, kuid suurusjärgus kümnendik lubatust. Lähtetase eeldatud nulliks; hilisemaid muudatusi ei kontrollitud.",
-   "usaldusvaarsus": "madal"
+   "pohjendus": "Täiendreserv on loodud, kuid suurusjärgus kümnendik lubatust. Lähtetase eeldatud nulliks; hilisemaid muudatusi ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab lubatud eesmärki; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus ei muutunud]",
+   "usaldusvaarsus": "madal",
+   "kontrollivoor": 2
   },
   {
    "id": "EKRE-069",
@@ -2395,7 +2446,7 @@
     "https://www.err.ee/1608507290/kaitsevae-kaplanaadi-asemel-jaab-tegevteenistusse-ainult-peakaplan",
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: tegevteenistuse kaplaniteenistus kaotati 2021/2022; selle taastamise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ühe otsinguga kinnitada.",
+   "pohjendus": "Kontrollimata: tegevteenistuse kaplaniteenistus kaotati 2021/2022; selle taastamise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ühe otsinguga kinnitada. Kontrollitud 12.12.2026: veebiotsing andis vaid 2021.–2022. a allikaid kaplaniteenistuse kaotamise kohta; taastamise kohta allikat ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2426,9 +2477,10 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
-    "https://api.riigikogu.ee/api/votings/2bd892ee-c6a3-4efe-8df3-0fc830bd5b39"
+    "https://api.riigikogu.ee/api/votings/2bd892ee-c6a3-4efe-8df3-0fc830bd5b39",
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
    ],
-   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
+   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] Kontrollitud 12.12.2026: veebiotsing ega Kaitseministeeriumi 2026. a ülevaade ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2524,7 +2576,7 @@
     "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal.",
+   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal. Kontrollitud 12.12.2026: ERR 23.04.2025 (kindralmajor V. Karus): tegevväelaste palk oli 2020. a ~30% üle Eesti keskmise, 2025. a kevadeks ligikaudu keskmise tasemel; Kaitseministeeriumi 06.02.2026 ülevaade märgib tasude tõusu ilma arvudeta. Palga ja elukalliduse võrdlust ei leitud. [4. voor 12.12.2026: lisatud kontrollitud allikad; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2545,20 +2597,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Kaitseministeeriumi ülevaade \"2026. aasta riigikaitses\" (06.02.2026) märgib, et tegevväelaste tasud suurenevad (summat ja jõustumise aega ei esitata), ajateenijate toetus suureneb kolmandiku võrra ja reservväelaste toetus on suurenenud 50%.",
    "allikate_urlid": [
     "https://www.err.ee/1609672652/karus-kaitsevagi-plaanib-tosta-ajateenijate-ja-tegevvaelaste-tasusid",
     "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kaitseministeerium on teatanud tegevväelaste tasude tõusust 2026. aastal, kuid tõusu suurust ega rakendumist ei õnnestunud mõõta; varem (kevad 2025) oli ohvitseride ja allohvitseride palk langenud ligikaudu Eesti keskmisele. Seetõttu ELLUVIIMISEL. EKRE oli opositsioonis. [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (KM 06.02.2026)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2654,7 +2706,7 @@
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
     "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf"
    ],
-   "pohjendus": "Kontrollimata: lubatud kujul koostööplatvormi ei leitud, olemasolevate sarnaste struktuuride loomisaeg ja sisu jäid kontrollimata.",
+   "pohjendus": "Kontrollimata: lubatud kujul koostööplatvormi ei leitud, olemasolevate sarnaste struktuuride loomisaeg ja sisu jäid kontrollimata. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole koostööplatvormi loomist käsitlevat eelnõu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2850,18 +2902,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek 322 OE tegi valitsusele ettepaneku koostada terviklik riigikaitse arenguvisioon ja uus riigikaitse arengukava (EKRE poolt 13.03.2024; koosseisu häälteenamust ei saanud). ERR 22.09.2026: uus riigikaitse arengukava aastani 2035 on laia riigikaitse tervikdokument (sõjalised ja mittesõjalised tegevused); sõjaline osa saadeti Riigikantseleisse 2026. a veebruaris, mittesõjalised osad olid suvel ministeeriumidega täpsustamisel; valitsus ei olnud arengukava 22.09.2026 seisuga kinnitanud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f780b62-89ba-4931-9eec-0355a6a4a8cd",
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5",
+    "https://www.err.ee/1610144467/valitsus-loodab-riigikaitse-arengukava-kinnitada-parast-res-i"
    ],
-   "pohjendus": "Kontrollimata: laiapõhjalise riigikaitse arenguvisiooni ja -kava koostamist ei õnnestunud allikast kontrollida; 2026. a kriisiolukorra ja riigikaitse seadus näeb ette valitsuse kriisiplaani (vt EKRE-092).",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Laiapõhjalise riigikaitse arengukava on koostamisel, kuid 22.09.2026 seisuga kinnitamata; hilisemat kinnitamist ei õnnestunud tuvastada. Seetõttu ELLUVIIMISEL. EKRE ettepanek 322 OE nõudis tervikliku riigikaitse arengukava koostamist; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (ERR 22.09.2026); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2881,21 +2936,23 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Valitsuse algatatud Kaitseliidu seaduse muutmise seadus (335 SE, vastu võetud 10.04.2024; EKRE fraktsioon ei osalenud: 7 poolt, 2 ei hääletanud, 7 puudus) muutis Kaitseliidu keskorganite toimimise paindlikumaks, andis relvade käitlemise lubamise pädevuse struktuuriüksuse juhile ja lihtsustas tegevliikmete tervisekontrolli.",
    "allikate_urlid": [
     "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
     "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/91f358e0-a4ab-4132-9696-454b0a9c5ff1",
+    "https://api.riigikogu.ee/api/votings/7db08a72-8eba-4dcc-ad00-763edfd101e6"
    ],
-   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kaitseliidu bürokraatia vähendamiseks on jõustunud seadusemuudatus (335 SE), kuid lubatud lisaametikohtade ja kaitseväega samaväärse varustuse kohta ametlikku allikat ei leitud. Seetõttu ELLUVIIMISEL. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a ja Kaitseliidus on ICDS-i järgi rekordilised 18 000 liiget. EKRE fraktsiooni seisukohta 335 SE kohta ei saa järeldada (ei osalenud). [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (335 SE jõustunud)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2915,19 +2972,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele koostada kuni 2045. aastani ulatuv riigikaitse arenguvisioon ja selle põhjal erakorraline riigikaitse arengukava: 322 OE (13.03.2024): EKRE fraktsioon poolt (12 poolt, 2 ei hääletanud, 2 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida.",
+   "toendusmaterjal": "EKRE fraktsiooni ettepanek valitsusele koostada kuni 2045. aastani ulatuv riigikaitse arenguvisioon ja selle põhjal erakorraline riigikaitse arengukava: 322 OE (13.03.2024): EKRE fraktsioon poolt (12 poolt, 2 ei hääletanud, 2 puudus); Riigikogu otsuse eelnõu vajas koosseisu häälteenamust (51) ega saanud seda. Hilisemat tulemust ei õnnestunud allikast kontrollida. ERR 22.09.2026: uus riigikaitse arengukava (periood aastani 2035, sh sõjaline osa) oli koostamisel ja valitsuses kinnitamata; artiklis ei mainita visiooni aastani 2045.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
-    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
+    "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5",
+    "https://www.err.ee/1610144467/valitsus-loodab-riigikaitse-arengukava-kinnitada-parast-res-i"
    ],
-   "pohjendus": "Kontrollimata: sõjalise riigikaitse arenguvisiooni 2045 ja erakorralise arengukava koostamist ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 322 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Uus riigikaitse arengukava on koostamisel, kuid 22.09.2026 seisuga kinnitamata ja selle periood ulatub 2035. aastani, mitte 2045. aastani; kiirkorras erakorralist arengukava ei koostatud. Seetõttu ELLUVIIMISEL (osaliselt sarnane tegevus käib). EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 322 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (ERR 22.09.2026)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2978,18 +3036,19 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Rahandusministeeriumi riigieelarve juhtimislaua Kaitseministeeriumi lehe (2025, 2026. a eelarve) järgi kuuluvad valitsemisalasse ministeeriumi kõrval Kaitsevägi, Riigi Kaitseinvesteeringute Keskus, Kaitseressursside Amet, Eesti Sõjamuuseum – kindral Laidoneri Muuseum ja Välisluureamet.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://fin.ee/sites/default/files/documents/2025-09/11.%20KAM.pdf"
    ],
-   "pohjendus": "Kontrollimata: Kaitseministeeriumi valitsemisala asutuste arvu muutust ei õnnestunud allikast kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Valitsemisala ei ole korrastatud kolmele asutusele: 2026. a eelarve andmetel tegutseb seal vähemalt viis asutust. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE oli opositsioonis; erakonna enda tegevust ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (fin.ee KAM 2026)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3088,7 +3147,7 @@
    "allikate_urlid": [
     "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
    ],
-   "pohjendus": "Kontrollimata: USA-lt taotletud ja saadud sõjalise abi mahtu ei õnnestunud allikast kontrollida; EKRE oli opositsioonis.",
+   "pohjendus": "Kontrollimata: USA-lt taotletud ja saadud sõjalise abi mahtu ei õnnestunud allikast kontrollida; EKRE oli opositsioonis. Kontrollitud 12.12.2026: Riigikogu eelnõude ja hääletuste andmestikus seda teemat ei käsitleta; USA sõjalise abi mahtu ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3346,19 +3405,21 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Valitsus toetas 10.04.2025 Eleringi Kiisa avariireservelektrijaama müügi ettevalmistamist ja enampakkumist hiljemalt 2028. a esimesel poolel, et jaam saaks turul tegutseda. ERR 02.11.2026: riik loobus müügist ja annab jaama erafirmale rendile; jaam on Eleringi omanduses ja osaleb sagedusreservi turul, mitte päev-ette turul; osalemist reserviturul vähendatakse etapiviisiliselt ja jaam valmistatakse ette eraturul opereerimiseks, rendileping kavas järgmise aasta lõpuks.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga"
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609659809/valitsus-toetas-kiisa-elektrijaama-muuki-2028-aastal",
+    "https://www.err.ee/1610183593/riik-loobus-kiisa-elektrijaama-muugiplaanist-ja-annab-selle-rendile"
    ],
-   "pohjendus": "Kontrollimata: Kiisa avariireservelektrijaama staatuse muutmist ei õnnestunud allikatest kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kiisa jaama turule toomiseks on valitsuse otsus ja Eleringi tegevuskava (algul müük, 2026. a lõpust rent), kuid 12.12.2026 seisuga ei ole jaam eraldi turul tegutsev tootja. Seetõttu ELLUVIIMISEL. EKRE oli opositsioonis; erakonna enda tegevust selles küsimuses ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (ERR 10.04.2025 ja 02.11.2026)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3450,18 +3511,19 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "ERR News 24.04.2025: Eesti Energia maksab 2025. aastal 34 mln eurot dividende. ERR News’i 07.05.2026 uudise koopia (estonianews.pages.dev): Eesti Energia maksab 2026. aastal riigile 35,3 mln eurot dividende ja on suurim dividendimaksja. Tootmiskulupõhist elektrimüüki ei leitud.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/votings/70db6597-9274-4edf-8897-2c0602eb1036?lang=et",
-    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga"
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://news.err.ee/1609674005/state-owned-companies-to-pay-close-to-134-million-in-dividends"
    ],
-   "pohjendus": "Kontrollimata: Eesti Energia dividendipoliitikat ei õnnestunud kontrollida. Teadaolevalt suurendas riik 2025. a Eesti Energia aktsiakapitali (2025. a lisaeelarve 651 SE), mis lubaduse täitmist ei näita; tootmiskulupõhist müüki ei leitud.",
+   "pohjendus": "Eesti Energia kasumi suunamine riigieelarvesse jätkus (dividendid 2025 ja 2026); tootmiskulupõhist hinnastamist ei kehtestatud. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD; tulemus on liikunud lubadusele vastupidises suunas. EKRE oli opositsioonis. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (dividendid 2025–2026)] [Toimetaja 12.12.2026: 2026. aasta dividendi summa pärines ERR News artikli koopiast kolmanda osapoole saidil; originaali ei õnnestunud avada, seega on see viide eemaldatud ja summa kinnitamata; usaldusväärsus madal.]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3596,18 +3658,19 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Riigikogu 30.09.2026 vastu võetud avaldus \"Ukraina võidu ja Euroopa julgeoleku tagamiseks\" (1015 AE) kinnitab Eesti toetust Ukrainale Venemaa jätkuvas agressioonisõjas, st sõda ei ole lõppenud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a7211f7d-8961-4676-810d-d6e018086c35"
    ],
-   "pohjendus": "Kontrollimata: lubadus on seotud sõja lõpuga, mille toimumist ei kontrollitud; tagasipöördumise toetusmeetmeid ei leitud.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Lubaduse eeldus (sõja lõpp) ei ole 12.12.2026 seisuga saabunud, seega TÄHTAEG POLE SAABUNUD. EKRE oli opositsioonis; erakonna enda tegevust selles küsimuses ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (sõda jätkub, 1015 AE)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3670,7 +3733,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kõigi saabujate julgeolekukontrolli kohta allikat ei avatud.",
+   "pohjendus": "Kontrollimata: kõigi saabujate julgeolekukontrolli kohta allikat ei avatud. Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3702,7 +3765,7 @@
     "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: Eesti siseriiklikke ajalisi nõudeid ajutise kaitse saajate viibimisele ja tööle asumisele ei õnnestunud kontrollida. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112).",
+   "pohjendus": "Kontrollimata: Eesti siseriiklikke ajalisi nõudeid ajutise kaitse saajate viibimisele ja tööle asumisele ei õnnestunud kontrollida. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3756,23 +3819,25 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Isamaa ettepanekud sulgeda Eesti ja Venemaa ajutine kontrolljoon: 562 OE (20.03.2025): EKRE fraktsioon poolt (6 poolt, 1 ei hääletanud, 4 puudus); 722 OE (11.11.2025): EKRE fraktsioon poolt (9 poolt, 1 ei hääletanud); 1012 OE (18.11.2026): EKRE fraktsioon poolt (7 poolt, 1 ei hääletanud, 1 puudus); kõik lükati tagasi.",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Isamaa ettepanekud sulgeda Eesti ja Venemaa ajutine kontrolljoon: 562 OE (20.03.2025): EKRE fraktsioon poolt (6 poolt, 1 ei hääletanud, 4 puudus); 722 OE (11.11.2025): EKRE fraktsioon poolt (9 poolt, 1 ei hääletanud); 1012 OE (18.11.2026): EKRE fraktsioon poolt (7 poolt, 1 ei hääletanud, 1 puudus); kõik lükati tagasi. Maksu- ja Tolliamet 30.11.2026: valitsuse otsusel suletakse alates 01.12.2026 Narva, Koidula ja Luhamaa maanteepiiripunktid sõitjate- ja kaubaliikluseks; raudtee kaubavedu Narva kaudu jätkub; otsus vaadatakse üle kuue kuu pärast. EKRE fraktsiooni ettepanek 1057 OE (14.10.2026, menetluses) kehtestada ajutine piirikontroll Läti ja Soome suunal.",
    "allikate_urlid": [
     "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
     "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
     "https://api.riigikogu.ee/api/votings/990f6e62-e315-47dd-9016-b91ed572c311",
     "https://api.riigikogu.ee/api/votings/4240d070-4853-439a-a9a7-5ce627d27c1e",
-    "https://api.riigikogu.ee/api/votings/a021e6b4-32ab-4fe8-8f22-c1b06687dcf7"
+    "https://api.riigikogu.ee/api/votings/a021e6b4-32ab-4fe8-8f22-c1b06687dcf7",
+    "https://www.emta.ee/uudised/eesti-venemaa-maanteepiiripunktid-alates-1-detsembrist-2026-suletud",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f7dfd375-bc55-4617-aa91-df3a816ae83a"
    ],
-   "pohjendus": "Kontrollimata: idapiiri sulgemise ja riigipiiril kontrolli kehtestamise kohta otsuseid ei õnnestunud allikast kontrollida; idapiiri füüsiline väljaehitamine jätkub (80% maismaapiirist kaetud 8/2026). EKRE fraktsioon hääletas kõigi kolme piiri sulgemise ettepaneku poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Isamaa piirisulgemise ettepanekute poolthääled; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA (staatus ei muutunud)]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Idapiiri maanteepiiripunktid on alates 01.12.2026 suletud, kuid raudtee kaubavedu jätkub, otsus on ajutine (ülevaatus kuue kuu pärast) ja sisepiiridel kontrolli kehtestatud ei ole. Seetõttu OSALISELT TÄIDETUD. Sulgemise otsustas valitsus; EKRE fraktsioon hääletas varasemate piiri sulgemise ettepanekute poolt ja algatas sisepiiri kontrolli ettepaneku, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Isamaa piirisulgemise ettepanekute poolthääled; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA (staatus ei muutunud)] [4. voor 12.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (EMTA 30.11.2026: maanteepiiripunktid suletud 01.12.2026)]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -3837,7 +3902,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid).",
+   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid). Kontrollitud 12.12.2026: veebiotsing andis vaid üksikuid kohtulahendeid elamislubade kehtetuks tunnistamise kohta; üldist poliitikamuutust ega sellekohast eelnõu ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3858,18 +3923,19 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "XV koosseisu Riigikogu valimise seaduse muutmise eelnõud (21 SE, 292 SE, 344 SE, 412 SE, 904 SE, 981 SE, 1068 SE) ei näe ette Välis-Eesti valimisringkonda; menetluses olev 981 SE käsitleb valimistulemuste kehtetuks tunnistamist välisriigi mõjutustegevuse korral.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/fa61abd4-adf9-4b2d-8503-32db1a7aae6e"
    ],
-   "pohjendus": "Kontrollimata: Välis-Eesti valimisringkonna loomist ei tuvastatud; menetluses oleva 981 SE sisu ei õnnestunud avada.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Välis-Eesti valimisringkonda ei ole loodud ega sellekohast eelnõu menetletud. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD. EKRE ei algatanud XV koosseisus sellekohast eelnõu. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (eelnõude andmestik, 981 SE sisu)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -4001,17 +4067,25 @@
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Eurostati andmetel (nrg_pc_204, kodutarbija 2500–4999 kWh, kõik maksud) oli Eesti elektri lõpphind 2025. a II poolaastal 0,2303 €/kWh, mis on EL-i 27 liikmesriigi seas 9. madalaim (odavamad: HU, MT, BG, HR, SK, LT, SI, FI). Kütusehindade võrdlust ei kontrollitud.",
+   "toendusmaterjal": "Eurostati andmetel (nrg_pc_204, kodutarbija 2500–4999 kWh, kõik maksud) oli Eesti elektri lõpphind 2025. a II poolaastal 0,2303 €/kWh, mis on EL-i 27 liikmesriigi seas 9. madalaim (odavamad: HU, MT, BG, HR, SK, LT, SI, FI). Kütusehindade võrdlust ei kontrollitud. EKRE fraktsiooni eelnõud 594 SE (12.03.2025), 844 SE (11.03.2026) ja 1017 SE (16.09.2026) nägid ette langetada bensiini, diisli, gaasi ja kütteõlide aktsiisi ELi miinimumini (kõik tagasi lükatud); 874 OE tegi ettepaneku tagada bensiin 95 ja diisel kuni 1,40 €/l (EKRE poolt 21.05.2026, tagasi lükatud). Elektri osas: 568 SE (tuuleenergia toetuste lõpetamine, tagasi lükatud) ja 619 OE (taotleda energiatootjate ajutist vabastamist CO2 kvootide ostust; EKRE poolt 14.05.2025, tagasi lükatud).",
    "allikate_urlid": [
     "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&time=2025-S2",
     "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=EE&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&unit=KWH&sinceTimePeriod=2022-S1",
     "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
-    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks"
+    "https://www.err.ee/1609734444/teisipaevast-kehtib-eestis-24-protsendine-kaibemaks",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/20852387-320b-4811-88fb-d55eae3b5fb6",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bd72062f-0dff-4de0-be0a-03c721db2f0f",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5870c066-7fea-40da-92fc-bbb19d10c9bb",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/87bfae04-499b-4ba3-b30d-339d20e8ffdc",
+    "https://api.riigikogu.ee/api/votings/45b88b4e-8a01-48fd-bff9-5c2e692f2163",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9165a1fb-5ced-4b9c-ae16-4608225c8f51",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/37d3e75e-b811-459b-a3cc-a36f7558d6c6",
+    "https://api.riigikogu.ee/api/votings/d71ed063-9cde-46cd-abba-ae21e1fa99d9"
    ],
-   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Elektri osas ei ole tulemus saavutatud: Eesti kodutarbija elektrihind on EL-is 9. madalaim, mitte madalaim. Kütusehinna osa jäi kontrollimata. EKRE on opositsioonis.",
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027). Elektri osas ei ole tulemus saavutatud: Eesti kodutarbija elektrihind on EL-is 9. madalaim, mitte madalaim. Kütusehinna osa jäi kontrollimata. EKRE on opositsioonis. EKRE algatas kütuse- ja elektrihinna alandamise eelnõusid; tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (594 SE, 844 SE, 1017 SE, 874 OE, 568 SE, 619 OE); staatus ei muutunud]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },

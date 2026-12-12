@@ -4,11 +4,11 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 
 | Kaust või fail | Sisu |
 |---|---|
-| `BRIEF.md`, `BRIEF2.md`, `BRIEF3.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused). |
+| `BRIEF.md` … `BRIEF4.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register). |
 | `HANDOFF.md` | Töö seis, tehtud sammud, lahtised küsimused ja piirangud. |
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
-| `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused. |
-| `patch/` | Teise vooru, faktikontrolli ja hääletusvooru parandused. Rakendatakse tähestiku järjekorras, viimasena faktikontroll (`Z_`). |
+| `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
+| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja. |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
 
@@ -34,8 +34,9 @@ python3 scripts/export_app_data.py # veebirakenduse andmed -> ../assets/data/
 Väljundid tekivad kausta `out/`. Veebirakendus asub repo juurkaustas ja loeb andmeid kaustast `assets/data/`.
 Võrguühenduseta versiooni koostamine ja testid on kirjeldatud repo juurkausta README-s.
 
-Riigikogu hääletuste uuendamiseks käivita `scripts/rk_fetch.py` ja `scripts/rk_build.py`. Need laadivad andmed
-avaandmete API-st (`api.riigikogu.ee`) ja kirjutavad `data/rk_loppaaletused.json`. Vahemälu (`rk/`) ei ole repos.
+Riigikogu andmete uuendamiseks käivita `scripts/rk_fetch.py`, `scripts/rk_build.py`, `scripts/rk_drafts.py` ja
+`scripts/rk_drafts_build.py`. Need laadivad andmed avaandmete API-st (`api.riigikogu.ee`) ja kirjutavad
+`data/rk_loppaaletused.json` ning `data/rk_eelnoud.json`. Vahemälu (`rk/`) ei ole repos.
 
 Teise kausta kasutamiseks sea keskkonnamuutuja `AUDIT_BASE`. Vaikimisi on selleks see kaust.
 

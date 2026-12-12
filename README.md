@@ -60,13 +60,14 @@ npm test                                                    # tests/e2e.py, 17 k
 
 | Fail | Mis see on |
 |---|---|
-| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~120 lk). |
+| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~135 lk). |
 | [Exceli tabel](failid/Erakondade_valimislubaduste_audit.xlsx) | Kõik lubadused filtrite ja valemitega, koondtulemused, hääletused, majandusnäitajad. |
 | [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | XV koosseisu 598 lõpphääletust fraktsioonide kaupa (allikas: api.riigikogu.ee). |
+| [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | XV koosseisu 1123 eelnõu: algatajad, algatajate fraktsioonid, seis ja kokkuvõte (allikas: api.riigikogu.ee). |
 | [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 715 kirjet tabelina (semikoolon eraldajaks, UTF-8). |
 | [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Lubadused, koondtulemused, tundlikkusanalüüs, metoodika ja leibkondade arvutus. |
 | [Võrguühenduseta versioon](failid/valimislubadused_offline.html) | Sama töölaud ühe HTML-failina, töötab ka ilma internetita. |
-| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 kirjet). Koostatud enne hääletusandmete vooru. |
+| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 kirjet). Koostatud enne hääletusandmete ja eelnõude vooru. |
 
 ## Analüüsi kordamine
 
@@ -75,6 +76,6 @@ Skriptid, lähteandmed, metoodika juhendid ja töö seis on kaustas [`analuus/`]
 ## Piirangud
 
 - Protsendid ei ole erakondade vahel otse võrreldavad: programmide katvus on osaline ja erinev.
-- 204 programmilubadust jäi kontrollimatuks. Kontrollimatu ei tähenda täitmata.
+- 141 programmilubadust on kontrollimatud (85 kontrollimata, 56 mõõtmiseks liiga ebamäärased). Kontrollimatu ei tähenda täitmata.
 - Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
   See ei ole ametlik hinnang ega valimissoovitus.

@@ -1,0 +1,566 @@
+{
+ "cluster": "W_KESK",
+ "patches": [
+  {
+   "id": "KESK-023",
+   "staatus": "TÄITMATA",
+   "tegelik_vaartus": 80,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskerakonna fraktsioon algatas perehüvitiste seaduse muutmise eelnõud, mis oleksid tõstnud esimese ja teise lapse toetuse 100 eurole kuus: 51 SE (algatatud 8.05.2023, tagasi võetud 14.09.2023), 91 SE (10.05.2023, tagasi võetud 14.09.2023) ja 141 SE (11.05.2023, esimesel lugemisel tagasi lükatud 20.09.2023; fraktsioonist 10 hääletas tagasilükkamise vastu). Lisaks algatas fraktsioon suurema määraga eelnõusid (nt 206 SE ja 388 SE – 150 eurot iga lapse kohta; mõlemad tagasi lükatud). SDE eelnõu 659 SE (iga lapse toetus 100 eurot) tagasilükkamisel 17.09.2025 hääletas Keskerakonna fraktsioonist 5 vastu (1 ei hääletanud, 1 puudus); sama sisuga eelnõu 876 SE tagasilükkamisel 22.09.2026 hääletas fraktsioonist 3 vastu ja 4 ei hääletanud. 876 SE kirjelduse järgi oli esimese ja teise lapse toetus 2026. a aprillis endiselt 80 eurot. Fraktsioon algatas 26.01.2026 ka sünnitoetuse tõstmise eelnõu 808 SE (tagasi lükatud).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/1ab00cd6-56c7-4fa5-952f-ddf930a8efc7?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/65411739-d8ee-4a96-b2ef-dcf31dd8fbc1?lang=et",
+    "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8493aebe-1997-48df-98de-8ef235c1f3da",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/765ffa1d-fe63-430b-b695-d58ca015025a",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/005101e2-fae3-45e1-a8ea-11543dbb49c7",
+    "https://api.riigikogu.ee/api/votings/ab425765-617a-4f9e-9454-9c2cc3164959",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cface207-eef4-4cbe-aca2-be200b451128",
+    "https://api.riigikogu.ee/api/votings/b3113bff-2165-42ae-a60f-91427fb70e23",
+    "https://api.riigikogu.ee/api/votings/5cbd8bb1-28b5-4ffa-8934-36e52e8222b5"
+   ],
+   "pohjendus": "Lubadus oli sõnastatud kohese tõusuna; toetus on jätkuvalt 80 eurot, seega täitmata. Keskerakonna fraktsioon algatas korduvalt eelnõusid toetuse tõstmiseks 100 eurole või enam ja hääletas teiste fraktsioonide samasisuliste eelnõude tagasilükkamise vastu, mistõttu tegevus on lubadusega kooskõlas. [4. voor 12.12.2026: eelnõud 51 SE, 91 SE, 141 SE (fraktsiooni algatatud) ja hääletus 659 SE tagasilükkamisel; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-024",
+   "staatus": "OSALISELT TÄIDETUD",
+   "tegelik_vaartus": 100,
+   "taitmise_protsent": 100.0,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Üksikvanema lapse toetus oli 1.01.2023–31.08.2026 80 € ja on alates 1.09.2026 100 € kuus (perehüvitiste seaduse muudatus, RT I, 11.07.2026, 8; Reformierakonna ja Eesti 200 muudatusettepanek 2026. a lisaeelarve menetluses). Eelnõu 876 SE (aprill 2026) nimetas lähtetasemena 80 €, mis oli tollal õige – allikate vastuolu puudub. Indekseerimist seaduses ei ole. SDE eelnõu 659 SE (algatatud 21.05.2025; iga lapse toetus 100 eurot ja üksikvanema lapse toetus 80 → 100 eurot) esimesel lugemisel 17.09.2025 toimunud tagasilükkamise hääletusel hääletas Keskerakonna fraktsioonist 5 vastu (1 ei hääletanud, 1 puudus); eelnõu lükati tagasi. Sama sisuga 876 SE tagasilükkamisel 22.09.2026 hääletas fraktsioonist 3 vastu, 4 ei hääletanud. Indekseerimise kohta Keskerakonna algatust ei leitud.",
+   "allikate_urlid": [
+    "https://www.sotsiaalkindlustusamet.ee/perehuvitised-ja-muud-toetused/peretoetused",
+    "https://api.riigikogu.ee/api/volumes/drafts/1ab00cd6-56c7-4fa5-952f-ddf930a8efc7?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026058/blob-html",
+    "https://www.err.ee/1610040037/pillak-tostame-uksikvanema-toetust-20-euro-vorra",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cface207-eef4-4cbe-aca2-be200b451128",
+    "https://api.riigikogu.ee/api/votings/b3113bff-2165-42ae-a60f-91427fb70e23",
+    "https://api.riigikogu.ee/api/votings/5cbd8bb1-28b5-4ffa-8934-36e52e8222b5"
+   ],
+   "pohjendus": "Summa siht (100 €) on 1.09.2026 saavutatud, indekseerimine mitte, seega osaliselt täidetud. Tõusu viis ellu valitsuskoalitsioon. Keskerakonna fraktsioon toetas hääletusel SDE eelnõu 659 SE, mis oleks tõstnud toetuse 100 eurole (hääletas tagasilükkamise vastu); indekseerimise kohta erakonna tegevust ei leitud. [4. voor 12.12.2026: hääletus 659 SE tagasilükkamisel (fraktsioon vastu); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll TOETAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-030",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 4,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Tervisekassa: esimesed kolm haiguspäeva on hüvitamata, tööandja maksab 4.–8. päeva eest ja Tervisekassa alates 9. päevast. Keskerakonna fraktsioon algatas töötervishoiu ja tööohutuse seaduse ning ravikindlustuse seaduse muutmise eelnõud 7 SE (13.04.2023) ja 205 SE (13.05.2023), mille järgi oleks töötaja omavastutus olnud ainult esimene haiguspäev (tööandja maksab 2.–5. päeva, tervisekassa alates 6. päevast); need lükati esimesel lugemisel tagasi 13.09.2023 ja 12.10.2023 (fraktsioon hääletas tagasilükkamise vastu, vastavalt 13 ja 11 häält). Eelnõu 504 SE (23.09.2024: omavastutus esimene päev, tööandja 2.–4. päev, tervisekassa alates 5. päevast, hüvitis 80% keskmisest töötasust) lükati tagasi 15.01.2025 (fraktsioonist 7 vastu tagasilükkamisele). Sama sisuga 174 SE ja 190 SE võeti tagasi.",
+   "allikate_urlid": [
+    "https://www.tervisekassa.ee/inimesele/huvitised/haigushuvitis",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8c48a4c7-8c27-468d-bf2b-1e7c13c6d145",
+    "https://api.riigikogu.ee/api/votings/a6820979-867d-47e2-a8fe-7ab200e67979",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8547c164-5765-4324-9d8c-937f10bff02c",
+    "https://api.riigikogu.ee/api/votings/23545b34-86e9-476c-88f0-c6a5c0e86057",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6f9f7b8b-2079-45e4-b15e-c6e0673e2a99",
+    "https://api.riigikogu.ee/api/votings/ded15cb1-5449-4cfa-9990-b8f79d25d41b"
+   ],
+   "pohjendus": "Kehtiv kord ei vasta lubadusele (hüvitamine algab 4. päevast); tähtaeg vaikimisi märts 2027. Keskerakonna fraktsioon algatas kolm eelnõu (7 SE, 205 SE, 504 SE) hüvitamise alustamiseks teisest haiguspäevast; kõik lükati tagasi. [4. voor 12.12.2026: fraktsiooni eelnõud 7 SE, 205 SE, 504 SE (tagasi lükatud); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-041",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsus otsustas 2024. a jaanuaris koos mootorsõidukimaksuga tõsta puudetoetusi (sotsiaalkaitseminister S. Riisalo, Reformierakond): sügava puudega lapse toetus 242 → 270 €, raske puudega lapse toetus 161 → 180 € kuus (+12%); tööealise sügava puudega inimese toetus kuni 100 € (varem 43–53 €) ja raske puudega kuni 49–50 € neile, kellel on suurem liikumisvajadus; kehtivad alates 1.06.2025. Sotsiaalkindlustusameti andmeil (6.04.2026) on pensioniealise puudetoetus 41 € (sügav), 27 € (raske) ja 13 € (keskmine) kuus. Puuetega inimeste sotsiaaltoetuste seaduse muudatusega (561 SE, RT 12.06.2025) tõsteti puudega lapse vanusepiir 16-lt 18-le. Valitsuse eelnõu 1090 SE (Euroopa puudekaart, esimene lugemine 9.12.2026) toetuste määrasid ei muuda. Keskerakonna fraktsioon algatas 17.04.2023 puuetega inimeste sotsiaaltoetuste seaduse muutmise eelnõu 8 SE, mis oleks kahekordistanud puudega lapse, puudega tööealise ja vanaduspensioniealise inimese toetuse, puudega vanema toetuse, õppetoetuse ja täienduskoolitustoetuse; eelnõu lükati esimesel lugemisel tagasi 14.09.2023 (fraktsioonist 11 hääletas tagasilükkamise vastu, 5 ei hääletanud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609225575/puudega-inimesed-saavad-automaksus-erisused-valitsus-tostab-ka-toetusi",
+    "https://www.err.ee/1609414291/toetuse-saajad-peavad-erivajadustega-inimeste-toetuste-kasvu-liiga-vaikeseks",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://api.riigikogu.ee/api/volumes/drafts/01dfeaec-e6cb-41a8-a6da-3c0066da1a19?lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/53dc39a2-e88a-4dbc-a874-f4567046ff14",
+    "https://api.riigikogu.ee/api/votings/52fe8fb7-b2ad-4e50-a689-d5b7770bc4e9"
+   ],
+   "pohjendus": "Puudetoetusi on tõstetud valikuliselt (lastel 12%, osal tööealistest kuni 130%), kuid määrasid ei ole üldiselt kahekordistatud; pensioniealiste toetus on endiselt 13–41 €. Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis; tema fraktsiooni kahekordistamise eelnõu 8 SE lükati 2023. a tagasi. [4. voor 12.12.2026: fraktsiooni eelnõu 8 SE (tagasi lükatud); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-019",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskerakonna fraktsioon algatas 20.04.2023 riikliku pensionikindlustuse seaduse muutmise eelnõu 15 SE: vanaduspensionieas isikule, kelle abikaasa (abielus vähemalt 10 aastat) on surnud, oleks määratud eluaegne lesepension surnud abikaasa riikliku pensioni ulatuses, kui see on isiku enda pensionist suurem. Eelnõu lükati esimesel lugemisel tagasi 13.09.2023 (fraktsioonist 12 hääletas tagasilükkamise vastu, 4 ei hääletanud). XV Riigikogu kõigi 1123 eelnõu loetelus (Riigikogu avaandmed, seisuga 12.12.2026) on 15 SE ainus lesepensioni käsitlev eelnõu; vastuvõetud seadustes lesepensioni ei kehtestatud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9a9031ce-e6ee-4f85-9819-ed8e85b1f548",
+    "https://api.riigikogu.ee/api/votings/c93eb5db-6b8b-47b8-9727-5906fa08ddff"
+   ],
+   "pohjendus": "Lesepensioni ei ole kehtestatud: ainus seda käsitlenud eelnõu (Keskerakonna 15 SE) lükati tagasi ja muid vastavaid eelnõusid XV Riigikogus ei algatatud. Vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakond algatas lubadust elluviiva eelnõu, seega on tegevus kooskõlas. [4. voor 12.12.2026: tulemus kontrollitud XV Riigikogu eelnõude loetelust, KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; fraktsiooni eelnõu 15 SE, järjepidevus → KOOSKÕLAS]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-049",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 1,
+   "taitmise_protsent": 0.0,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigi koolilõunatoetus on 1 euro õpilase kohta koolipäevas (175 eurot aastas) ja on püsinud muutumatuna alates 2018. aastast. Haridus- ja Teadusministeeriumi teatel (märts 2026) on prioriteet õpetajate palk ja toetuse tõusu lähiajal ei kavandata. Keskerakonna fraktsioon algatas korduvalt põhikooli- ja gümnaasiumiseaduse ning kutseõppeasutuse seaduse muutmise eelnõusid, mis seaksid riigi koolilõunatoetuse alammääraks 2 eurot õpilase kohta päevas (st kahekordistaksid selle): 22 SE (27.04.2023, tagasi lükatud 20.09.2023), 404 SE (2.04.2024, tagasi lükatud 19.09.2024) ja 620 SE (9.04.2025, tagasi lükatud 17.09.2025); fraktsioon hääletas kõigil kordadel tagasilükkamise vastu. Sama sisuga 35 SE, 52 SE, 100 SE, 139 SE, 173 SE, 191 SE ja 204 SE võeti tagasi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609979583/koolilouna-toetus-lahiajal-ei-touse",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/26bd1eef-2704-459c-885d-d15efe50eba6",
+    "https://api.riigikogu.ee/api/votings/4aa00a24-5352-408b-8317-869493412a01",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/edbccc41-6c47-482b-9082-098be36a6bd0",
+    "https://api.riigikogu.ee/api/votings/8f3e1c96-e95a-4c24-9126-89b057238ad8",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/34cc1185-ab59-4023-aed5-95be400cdcc4",
+    "https://api.riigikogu.ee/api/votings/e03cee31-0cb8-46de-bb84-e6c9ecc5fbb2"
+   ],
+   "pohjendus": "Riigi rahastus koolitoidule ei ole kasvanud (1 euro päevas alates 2018) ja tõusu ei kavandata. Vaikimisi tähtaeg pole möödas, kuid suunda tõusu poole ei ole. Lasteaedade ja kutsekoolide toitlustuse rahastust eraldi ei kontrollitud. Keskerakonna fraktsioon algatas kolm koolilõuna toetuse kahekordistamise eelnõu, mis kõik lükati tagasi. [4. voor 12.12.2026: fraktsiooni eelnõud 22 SE, 404 SE, 620 SE (tagasi lükatud); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-047",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 2403,
+   "taitmise_protsent": 37.3,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Õpetaja töötasu alammäär: 2023 – 1749 €, 2024 ja 2025 – 1820 €, 2026 – 1970 €, 2027. a eelarves 2030 €. Arvestuslik keskmine palk: 2023 – 2048 €, 2026 – 2403 €, 2027 – ca 2497 €; meisterõpetaja alammäär 2027 – 2639 €, Ida-Virumaal koefitsiendiga 1,5 üle 3000 €. Eesti keskmine brutokuupalk 2025 – 2092 €, 2026 III kv – 2196 €; alammäär on seega u 90% keskmisest. Keskerakond on kogu perioodi opositsioonis ja hääletas 2024.–2027. a riigieelarvete vastu. Keskerakonna fraktsioon algatas 17.01.2024 Riigikogu otsuse eelnõu 361 OE, millega tehti valitsusele ettepanek leida 2024. aastaks 10 mln eurot õpetajate palgatõusuks Haridustöötajate Liidu kompromissettepaneku järgi ja sõlmida kolmeaastane palgakokkulepe; eelnõu võeti 8.02.2024 tagasi enne täiskogus arutamist. 3000-eurost sihti eelnõu ei sisaldanud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608724396/opetajate-keskmine-palk-touseb-2048-euroni",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimumpalk-ei-touse-kuid-kasvab-palgafond",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c01b30bb-0ee3-4667-83fe-4d321425aa52"
+   ],
+   "pohjendus": "Õpetajate arvestuslik keskmine palk on kasvanud 2048 eurolt (2023) 2403 eurole (2026), mis on u 37% teest 3000 euroni; vastuvõetud 2027. a eelarve näeb ette ca 2497 eurot, seega sihttaset vaikimisi tähtajaks (märts 2027) ei saavutata. Lubadus on ajaliselt lahtine („lähiaastatel“), mistõttu lõpphinnangut veel ei anta. Keskerakond tegi opositsioonis ühe konkreetse ettepaneku õpetajate palga tõstmiseks (361 OE), kuid see ei olnud seotud 3000-eurose sihiga ja võeti tagasi; seetõttu on tegevus osaliselt kooskõlas. [4. voor 12.12.2026: fraktsiooni eelnõu 361 OE (tagasi võetud); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-003",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 9,
+   "taitmise_protsent": null,
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EMTA 2026. a ülevaate järgi on käibemaksu standardmäär 24%, majutuse määr 13% ning ajakirjanduse, raamatute, õppekirjanduse, ravimite ja meditsiiniseadmete määr 9%; 2026. a käibemaksumäärades muudatusi ei ole. EKRE fraktsiooni eelnõu 272 OE (ettepanek langetada toiduainete ja ravimite käibemaks 5%-le) lükati lõpphääletusel 13.03.2024 tagasi; Keskerakonna fraktsioonist hääletas poolt 5, 1 ei hääletanud. Keskerakonna enda eelnõu ravimite käibemaksu kohta XV Riigikogu eelnõude loetelust ei leitud.",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://emta.ee/uudised/maksumuudatused-2026",
+    "https://emta.ee/uudised/2025-aasta-maksumuudatused",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f88e0ea7-35c8-42db-bd57-8d1fd95e7d3f",
+    "https://api.riigikogu.ee/api/votings/4a480185-fc46-4516-9a51-b071056cf9a7"
+   ],
+   "pohjendus": "Muudatust ei tuvastatud; tähtaeg vaikimisi märts 2027. Keskerakonna fraktsioon hääletas EKRE eelnõu 272 OE poolt, mis oleks langetanud ravimite käibemaksu 5%-le; see on lubatud suunas, kuid mitte käibemaksuvabastus, seega osaliselt kooskõlas. [4. voor 12.12.2026: hääletus 272 OE (fraktsioon poolt); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll TOETAJA]",
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-085",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskerakonna fraktsioon algatas 14.06.2023 Riigikogu otsuse eelnõu 244 OE (ettepanek viia elektri üldteenuse kliendid universaalteenuselt automaatselt börsipaketile, kui börsihind on soodsam; tagasi lükatud 14.11.2023, fraktsioonist 13 poolt) ja 9.02.2026 eelnõu 815 OE (elektrihinna kriisi leevendamise pakett: elektri ja kütte käibemaksu ajutine langetamine, ajutine elektrihinna lagi kriisiperioodiks, sihitud otsetoetused haavatavatele rühmadele, meetmed VKE-dele; tagasi lükatud 23.04.2026, fraktsioonist 4 poolt, 3 puudus). Kõigile kehtivat elektri miinimumvajaduse hinnameedet kehtestatud ei ole.",
+   "allikate_urlid": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b9cfb60f-0804-48bb-be38-8d6c869f9111",
+    "https://api.riigikogu.ee/api/votings/2ea0f83e-b552-4c01-a963-66921ea2ad3d",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b0ba755b-40aa-487f-bc8e-baa0d806d618",
+    "https://api.riigikogu.ee/api/votings/7ab0f3ab-8ba0-4402-a36f-9b4ab96a88ed"
+   ],
+   "pohjendus": "Ebamäärane lubadus: 'miinimumvajadus' ja 'taskukohane hind' pole määratletud. Universaalteenuse lõpetamise eelnõu läbis 2023. a lõpus esimese lugemise ja Enefit teavitas 2024. a aprillis kliente teenuse eeldatavast lõppemisest 1.07.2024; lõplikku vastuvõtmist selles voorus ei kinnitatud. Eraldi kõigile kehtivat elektri miinimumvajaduse hinnameedet ei leitud. Keskerakond algatas kaks elektri taskukohasust käsitlevat otsuse eelnõu (244 OE, 815 OE), mis olid lubadusega samas suunas, kuid ei sisaldanud miinimumvajaduse mehhanismi; seega osaliselt kooskõlas. [4. voor 12.12.2026: fraktsiooni eelnõud 244 OE ja 815 OE; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA; staatus endiselt KONTROLLIMATU (ebamäärane)]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-K06",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "XV Riigikogus ei ole vastu võetud seadust, mis nulliks elektri võrgutasu või kehtestaks taastuvenergia hinnalae (Riigikogu eelnõude loetelu seisuga 12.12.2026). SDE fraktsiooni eelnõu 1030 OE (ettepanek vabastada lõpptarbijad võrgutasust 1.12.2026–28.02.2027) lükati 28.10.2026 tagasi; Keskerakonna fraktsiooni 7 liiget ei hääletanud. Keskerakonna enda eelnõu 815 OE (veebruar 2026, tagasi lükatud) pakkus ajutist üldist elektrihinna lage kriisiperioodiks, kuid mitte võrgutasude nullimist ega eraldi taastuvenergia hinnalage.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608943427/vana-kuld-enamik-parteijuhte-hoidus-err-i-valimisdebatis-maksutousudest-raakimast",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/83f1f49d-e9af-4937-a4a3-70720f0b0e27",
+    "https://api.riigikogu.ee/api/votings/39952b35-09ce-47b1-811c-cd62cfa3541a",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b0ba755b-40aa-487f-bc8e-baa0d806d618"
+   ],
+   "pohjendus": "Võrgutasusid ei ole nullitud ega taastuvenergia hinnalage kehtestatud; vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakond ei hääletanud SDE võrgutasu vabastuse eelnõu üle ja tema enda kriisipakett ei sisaldanud neid meetmeid, mistõttu järjepidevus jääb tõendamata. [4. voor 12.12.2026: tulemus kontrollitud eelnõude ja hääletuste andmetest, KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; järjepidevus jääb TÕENDAMATA (1030 OE: fraktsioon ei hääletanud)]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-053",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "KAASALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Haridus- ja Teadusministeeriumi andmetel on kõrghariduse rahastus 2027. aastal 330,6 mln eurot (kasv 2022–2027 kokku 125,6 mln). 2027. a eelarve seletuskirja järgi vastab 455 mln eurot 0,97%-le SKP-st, millest tuleneb SKP ca 47 mld eurot; kõrghariduse rahastus on seega ligikaudu 0,7% SKP-st (oma arvutus). Rektorite nõukogu hinnangul ei täidetud 2022. a rahastuskokkulepet ja 2027–2028 toetus külmutatakse. Riigikogu avalduse „Kõrghariduse toetuseks“ eelnõu 894 AE algatasid 22.04.2026 SDE fraktsiooni, Keskerakonna fraktsiooni (sh L. Laats) ja fraktsioonitud liikmed; avaldus kutsub jätkama eestikeelse kõrghariduse rahastuse suurendamist ja looma 1000 täiendavat tasuta õppekohta, kuid SKP-protsendilist sihti ei sea. Avaldus võeti vastu 14.10.2026 (Keskerakonna fraktsioonist 5 poolt, 2 ei hääletanud).",
+   "allikate_urlid": [
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://www.err.ee/1610150563/teadusrahastus-ei-pruugi-jargmistel-aastatel-uhe-protsendini-skp-st-kuundida",
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eb6fe433-5083-4ed0-92e0-0768c63ed9a4",
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
+   ],
+   "pohjendus": "2027. a eelarvekava järgi on riigi kõrghariduse rahastus ligikaudu 0,7% SKP-st, mitte 1,5%, ja lähiaastatel see külmutatakse. Vaikimisi tähtaeg pole möödas. Osakaal on arvutatud kahe allika põhjal ja on ligikaudne. Keskerakond oli opositsioonis. [Faktikontroll 12.12.2026: tegelik_vaartus 0,7 põhines 2027. a eelarvekaval ja eelarve SKP-eeldusel; väli tühjendati, staatus ei muutunud] Keskerakonna liikmed kaasalgatasid kõrghariduse rahastuse suurendamist toetava Riigikogu avalduse 894 AE, mis on lubadusega samas suunas, kuid ei sisalda 1,5% SKP sihti; seega osaliselt kooskõlas. [4. voor 12.12.2026: avaldus 894 AE (kaasalgataja); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll KAASALGATAJA]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-056",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse 2025. a õppelaenu reformi kirjelduses (käendaja nõude kaotamine, pikem tagasimakseaeg, madalam intressilagi, laenulagi 6000 eurot) ei ole avalikus sektoris töötamise ega lapse sünniga seotud laenu kustutamist. Sellist meedet kehtimas ei tuvastatud. EKRE fraktsiooni eelnõud 16 SE ja 288 SE (õppetoetuste ja õppelaenu seaduse muudatus) oleksid muu hulgas kustutanud pool õppelaenust ühe alaealise lapse ja kogu laenu vähemalt kahe lapse korral, kuid ka piiranud õppelaenu saajate ringi Eesti ja Eestis õppivate EL-i kodanikega ning tõstnud laenumahtu. Esimesel lugemisel hääletas Keskerakonna fraktsioon tagasilükkamise poolt: 16 SE puhul 20.09.2023 (10 poolt, 3 ei hääletanud, 2 puudus) ja 288 SE puhul 7.02.2024 (6 poolt). Esimese lugemise stenogrammis (20.09.2023) Keskerakonna saadikud sõna ei võtnud, seega põhjendust ei leitud. Keskerakonna enda õppelaenu kustutamise eelnõu XV Riigikogu eelnõude loetelust ei leitud. Valitsuse õppelaenureformi 767 SE (ilma laenu kustutamiseta) poolt hääletas fraktsioonist 5.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609696353/oppelaenu-votmisel-kaob-kaendaja-noue",
+    "https://www.err.ee/1609725684/valitsus-tostis-oppelaenu-lae-6000-eurole",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/25dc052e-5ee4-40ab-987c-550649783d5f",
+    "https://api.riigikogu.ee/api/votings/d89d0d40-0b1e-4a6b-92cf-a9bfa67b0f00",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6e38537f-fc57-43f1-be13-4a369a065194",
+    "https://api.riigikogu.ee/api/votings/63ebaff4-3e6b-443a-a830-2f7fe8ebaf4e",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2023-09-20&endDate=2023-09-20&membership=15&type=IS"
+   ],
+   "pohjendus": "Õppelaenu hüvitamist avalikus sektoris töötamise või lapse sünni korral ei ole kehtestatud. Vaikimisi tähtaeg pole möödas. Keskerakond oli opositsioonis ja ei algatanud selles küsimuses eelnõu. Fraktsioon hääletas kahe EKRE eelnõu tagasilükkamise poolt, mis oleksid lapse sünni korral õppelaenu osaliselt või täielikult kustutanud; eelnõud sisaldasid ka muid sätteid (laenusaajate ringi piiramine kodakondsuse alusel), mis võisid olla vastuhääle põhjus, kuid põhjendust ei leitud. Seetõttu on hääletus hinnatud lubadusega vastuolus olevaks. [4. voor 12.12.2026: hääletused 16 SE ja 288 SE tagasilükkamisel (fraktsioon poolt); järjepidevus TÕENDAMATA → VASTUOLUS, roll VASTANE; uus vastuolu]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-066",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini. Reformierakonna ja Eesti 200 fraktsiooni eelnõu 1059 SE (algatatud 14.10.2026, 12.12.2026 seisuga esimesel lugemisel) lubaks sünnijärgsel Eesti kodanikul omada lisaks EL-i/EMP riigi, USA, Austraalia, Kanada, Šveitsi või Uus-Meremaa kodakondsust; seletuskirja järgi ei või kehtiva kodakondsuse seaduse § 1 lg 2 kohaselt Eesti kodanik olla samal ajal muu riigi kodanik (erisustega §-s 3). Keskerakonna sellekohast eelnõu XV Riigikogu eelnõude loetelust ei leitud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5bd5de89-fe5f-49f9-b268-2fb6ec6faa49"
+   ],
+   "pohjendus": "Mitmikkodakondsust EL-i ja EFTA riikidega ei ole seadusega lubatud; vastav eelnõu 1059 SE on alles esimesel lugemisel. Vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakonna tegevust selles küsimuses ei tuvastatud. [4. voor 12.12.2026: tulemus kontrollitud eelnõu 1059 SE ja selle seletuskirja põhjal, KONTROLLIMATU → TÄHTAEG POLE SAABUNUD]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-082",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i (31.05.2025) järgi lubab koalitsioonileping hoida põlevkivijaamu töökorras, kuni lisandub uus juhitav võimsus; Elering hindab, et Narva jaamu tuleb reservis hoida kuni 2035. a. ENMAK 2035 näeb vanimate põlevkiviplokkide järkjärgulist sulgemist pärast uute gaasijaamade rajamist. 2025. a kattis põlevkivielekter umbes 14% tarbimisest (2024: 17%). Keskerakonna fraktsioon algatas 18.02.2025 Riigikogu otsuse eelnõu 581 OE rahvahääletuse korraldamiseks küsimuses, kas Eestis tuleb loobuda põlevkivi kasutamisest energeetikas 2040. aastaks; seletuskirjas põhjendati, et elektrivarustuskindlust ei saa jätta välisühenduste lootusele ja kiirustatud loobumine on ebamõistlik. Eelnõu lükati esimesel lugemisel tagasi 13.05.2025 (fraktsioonist 6 tagasilükkamise vastu, 1 ei hääletanud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://www.err.ee/1609901311/ligi-pool-mullu-eestis-tarbitud-elektrist-tuli-soomest",
+    "https://www.err.ee/1608828700/keskerakond-lubab-noudepohist-tasuta-uhistransporti-ja-2-2-maanteid",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/fd56844b-a59c-48d9-8ce2-9e2b40dc6676",
+    "https://api.riigikogu.ee/api/votings/8d0ae29b-6c8d-4d1c-a7a5-b762770a07a8"
+   ],
+   "pohjendus": "Põlevkivielektri võimekust säilitatakse reservina kuni uute juhitavate võimsuste valmimiseni; tulemus on elluviimisel. Otsused tegi valitsus, Keskerakond oli opositsioonis. Keskerakond algatas põlevkivist loobumise üle rahvahääletuse eelnõu 581 OE, mille seletuskiri toetas põlevkivienergeetikast mitte kiirustades loobumist varustuskindluse huvides; see on lubadusega samas suunas, kuid ei vii seda otseselt ellu, seega osaliselt kooskõlas. [4. voor 12.12.2026: fraktsiooni eelnõu 581 OE; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-048",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 15979,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 1.12.2026 artikli järgi on alustava õpetaja lähtetoetus 2026. aastal 15 979 eurot; tugispetsialistidele (nt eripedagoog) on lähtetoetus esmakordselt ette nähtud, kuid seadusesätte tõttu võivad osa neist sellest ilma jääda; ministeerium analüüsib toetuse tingimusi ja suurust. 25 000-eurost lähtetoetust ei ole kehtestatud. Keskerakonna vastavat eelnõu XV Riigikogu eelnõude loetelust ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610209165/kooli-toole-lainud-eripedagoog-voib-seadusesatte-tottu-lahtetoetuseta-jaada"
+   ],
+   "pohjendus": "Lähtetoetus on 15 979 eurot, mitte lubatud 25 000 eurot; tugispetsialistidele on toetus küll loodud, kuid väiksemas summas. Vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakonna tegevust selles küsimuses ei tuvastatud. [4. voor 12.12.2026: tulemus kontrollitud (ERR 1.12.2026: 15 979 €), KONTROLLIMATU → TÄHTAEG POLE SAABUNUD]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-012",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Dividendide tulumaksu osaline suunamine saaja elukohajärgsele omavalitsusele eeldaks tulumaksuseaduse muutmist. XV Riigikogu kõigi 1123 eelnõu loetelus (Riigikogu avaandmed, seisuga 12.12.2026) ei ole sellist eelnõud; omavalitsuste tulumaksuosa muutsid vastuvõetud valitsuse eelnõud 215 SE (2023) ja 443 SE (2024), mis jagasid füüsilise isiku tulumaksu laekumist ümber pensionide ja muu tulu vahel, kuid dividende ei puudutanud (Keskerakonna fraktsioon hääletas mõlema vastu). Keskerakonna vastavat eelnõu ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e23e21d1-4452-4a44-9b15-e7bb4ea97c4f",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd53577-2524-43d7-a811-a17f550b12ad"
+   ],
+   "pohjendus": "Dividendide tulumaksu suunamist omavalitsustele ei ole seadustatud: XV Riigikogus sellist eelnõud ei algatatud ega vastu võetud. Vaikimisi tähtaeg (märts 2027) pole möödas. Hinnang tugineb eelnõude loetelu kokkuvõtetele. [4. voor 12.12.2026: tulemus kontrollitud XV Riigikogu eelnõude loetelust, KONTROLLIMATU → TÄHTAEG POLE SAABUNUD]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-090",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "XV Riigikogu kõigi 1123 eelnõu loetelus (Riigikogu avaandmed, seisuga 12.12.2026) ei ole väärtusliku põllumaa kaitse seaduse eelnõud ega muud põllumaa kaitset käsitlevat eelnõud; seega ei ole sellist seadust vastu võetud. Keskerakonna vastavat eelnõu ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Väärtusliku põllumaa kaitse seadust ei ole vastu võetud ega Riigikogus algatatud. Vaikimisi tähtaeg (märts 2027) pole möödas. Hinnang tugineb eelnõude loetelu pealkirjadele ja kokkuvõtetele. [4. voor 12.12.2026: tulemus kontrollitud XV Riigikogu eelnõude loetelust, KONTROLLIMATU → TÄHTAEG POLE SAABUNUD]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-013",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "XV Riigikogu kõigi 1123 eelnõu loetelus (seisuga 12.12.2026) ei ole tööandjapensioni seadustamise eelnõud; ministeeriumi tasandi väljatöötamiskavatsusi ei kontrollitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Kontrollimata: tööandjapensioni seaduse eelnõu ega vastuvõtmist ei õnnestunud kahe otsinguga leida; puudumist ei saa kinnitada. Lisakontroll: Riigikogus vastavat eelnõud ei ole, kuid valitsuse tasandil algatamist ei õnnestunud välistada. [4. voor 12.12.2026: kontrollitud eelnõude loetelu, eelnõud ei leitud; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-016",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Lubaduse olemasolu kinnitab ERR-i analüüs (2023); elluviimise kohta tõendeid ei kogutud. Veebiotsing (12.12.2026) leidis üksnes varasemaid erakondade lubadusi kodanikupalga katsetamiseks Tallinnas ning Soome katse kirjeldusi; Eestis 2023–2026 käivitatud pilootprojekti kohta allikat ei leitud. XV Riigikogu eelnõude loetelus vastavat eelnõud ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608893720/analuus-erakondade-helded-sotsiaalkaitse-lubadused-eeldavad-maksumuudatusi",
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Kontrollimata: kodanikupalga piloodi kohta 2023–2026 allikaid ei leitud; seda ei saa käsitleda tõendina, et pilooti ei ole. Lisakontroll: pilootprojekti kohta allikat ei leitud ka 4. voorus, puudumist kinnitavat ametlikku allikat samuti mitte. [4. voor 12.12.2026: lisaotsing ja eelnõude loetelu; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-036",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 13.10.2024 artikli järgi jääks uue haiglavõrgu arengukava kavandi kohaselt Eestisse 17 haiglat ja osa maakonnahaiglaid peab tegevust vähendama (nt ööpäevane kirurgiavalve, sünnitusabi); ühegi maakonna haiglata jätmist artikkel ei nimeta ning teenuste jaotus oli otsustamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609489576/osa-maakonnahaiglaid-peab-uue-arengukava-jargi-tood-koomale-tombama"
+   ],
+   "pohjendus": "Kontrollimata: haiglavõrgu haiglate paiknemist maakonniti 2026. a ei õnnestunud kontrollida. Lisakontroll: arengukava kavandi kirjeldus ei nimeta maakonda, kust haigla kaoks, kuid kinnitatud arengukava ja haiglate maakondlikku jaotust 2026. a ei õnnestunud esmaallikast kontrollida. [4. voor 12.12.2026: lisaallikas ERR 13.10.2024; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-040",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse 2018. a määruse muudatuse (RT I, 30.01.2018, 14) järgi jaotatakse matusetoetuse raha omavalitsustele toetusfondi kaudu ja omavalitsus võib seda kasutada matusekulude toetamiseks; fikseeritud riiklikku summat määrus ei sätesta (ERR 30.11.2016: valitsus taastas 250-eurose riikliku matusetoetuse alates 2018). XV Riigikogu eelnõude loetelus matusetoetust käsitlevat eelnõud ei ole; toetusfondi matusetoetuse mahtu 2023–2026 ei kontrollitud.",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/130012018014/blob-html",
+    "https://www.err.ee/578341/valitsus-taastab-250-euro-suuruse-riikliku-matusetoetuse-koigile",
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Kontrollimata: riikliku matusetoetuse 2023–2026 suurust ega muutmist ei õnnestunud allikast kinnitada. Lisakontroll: matusetoetust rahastatakse omavalitsuste kaudu ilma seaduses fikseeritud summata ja seda käsitlevat eelnõud XV Riigikogus ei olnud, kuid toetuse tegelikku suurust 2023–2026 ei õnnestunud kinnitada. [4. voor 12.12.2026: lisaallikad RT I, 30.01.2018, 14 ja ERR 2016, eelnõude loetelu; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-042",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 19.11.2026 artikkel Sotsiaalkindlustusameti järelevalvest kirjeldab kvalifitseeritud lastekaitsetöötajate puudust omavalitsustes, kuid ei anna töötajate arvu 1000 lapse kohta; artikli järgi on seaduses kvalifikatsiooninõue, mitte arvuline norm. Lastekaitseseaduse muudatuste 427 SE ja 901 SE kokkuvõtted arvulist normi ei maini.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610199328/paljude-omavalitsuste-lastekaitsetoos-valitsevad-susteemsed-puudused"
+   ],
+   "pohjendus": "Kontrollimata: lastekaitsetöötajate arvu 1000 lapse kohta omavalitsuste lõikes ei õnnestunud allikast kontrollida. Lisakontroll: arvulist normi 1 töötaja 1000 lapse kohta seadusesse ei lisatud (eelnõude kokkuvõtete ja ERR-i järgi), kuid tegelikku töötajate arvu omavalitsuste lõikes ei õnnestunud kontrollida. [4. voor 12.12.2026: lisaallikas ERR 19.11.2026 ja eelnõude kokkuvõtted; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-051",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "XV Riigikogu eelnõude loetelus ei ole koolilõpetajate B-kategooria juhiloa riikliku toetamise eelnõud. Keskerakonna fraktsiooni eelnõu 1066 SE (algatatud 20.10.2026, menetluses) langetaks B-kategooria juhtimisõiguse saamise vanuse 18-lt 17-le, kuid riigi rahalist toetust ei näe ette.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Kontrollimata: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-058",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2021. a kärbiti kaitseväe orkestri eelarvet ja koosseisu (ERR 25.10.2021: orkester jääb väiksemaks, kuid saab omatulu teenida). Orkestri hilisemat staatust allikatest ei leitud. ERR-i 2021. a artiklite järgi otsustati kaitseväe orkester kokkuhoiu tõttu koondada ja viia väiksemana Eesti Sõjamuuseumi alla; 2023–2026 orkestri taastamise otsust veebiotsingus ei leitud ja XV Riigikogu eelnõude loetelus teemat ei ole.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608286611/kaitsevae-orkester-jaab-vaiksemaks-aga-saab-edaspidi-omatulu-teenida",
+    "https://www.err.ee/1608258018/kaitsevae-orkester-viiakse-sojamuuseumi-alla-ppa-oma-tulevik-on-lahtine"
+   ],
+   "pohjendus": "Kontrollimata: orkestrit 2021. a vähendati, kuid selle taastamise kohta 2023–2026 allikat ei leitud. Lisakontroll: taastamise kohta allikat ei leitud; orkestri praegust staatust ei õnnestunud esmaallikast kinnitada (ingliskeelse Vikipeedia lehte ei saanud avada). [4. voor 12.12.2026: lisaotsing; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-078",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i 10.10.2025 artikli järgi jääb tasuta ühistransport Tallinnas pärast 2025. a valimisi tõenäoliselt alles (Keskerakond, SDE ja Eesti 200 toetasid); mitteresidentidele laiendamisest artikkel ei räägi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609825815/tasuta-uhistransport-jaab-tallinnas-ilmselt-alles-ka-parast-valimisi"
+   ],
+   "pohjendus": "Kontrollimata: Tallinna tasuta ühistranspordi laiendamist kõigile (sh mitteresidentidele) ei õnnestunud allikatest kontrollida. Lisakontroll: allikad ei näita tasuta sõidu laiendamist kõigile kasutajatele; linna otsuseid ei õnnestunud kontrollida. [4. voor 12.12.2026: lisaallikas ERR 10.10.2025; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-089",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ENMAK 2035 lühikokkuvõte (Kliimaministeerium, 2026) seab sihiks suurendada taastuvgaasi osakaal 2035. aastaks kolmandikuni gaasitarbimisest, kuid TWh-põhist biogaasi tootmisvõimekuse eesmärki ei sea.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://kliimaministeerium.ee/sites/default/files/documents/2026-01/ENMAK%202035%20l%C3%BChikokkuv%C3%B5te.pdf"
+   ],
+   "pohjendus": "Kontrollimata: biogaasi tootmisvõimekuse eesmärgi seadmist ei õnnestunud allikatest kontrollida; ENMAK 2035 seab taastuvgaasi sihiks kolmandiku gaasitarbimisest 2035. aastaks, kuid see ei ole 1 TWh siht. Lisakontroll: ENMAK 2035 seab osakaalu-, mitte mahueesmärgi; kas see vastab 1 TWh-le, ei saa allikate põhjal kinnitada. [4. voor 12.12.2026: lisaallikas ENMAK 2035 lühikokkuvõte; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-094",
+   "staatus": "KONTROLLIMATU",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "jarjepidevus": "TÕENDAMATA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR News (27.02.2025): Tallinna muuseumipühapäeval (iga kuu esimene pühapäev) on tasuta sissepääs 11 Tallinna muuseumi, piletid tuleb ette broneerida. Riigimuuseumide kohta andmeid ei leitud. Veebiotsing (12.12.2026) ei leidnud riigimuuseumide üleriigilise kord kuus tasuta pühapäeva otsust; XV Riigikogu eelnõude loetelus teemat ei ole.",
+   "allikate_urlid": [
+    "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday",
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "pohjendus": "Kontrollimata: Tallinna linnamuuseumid (11 muuseumi) pakuvad tasuta sissepääsu iga kuu esimesel pühapäeval, kuid see on linna, mitte riigi algatus; riigimuuseumide üleriigilist tasuta pühapäeva ei õnnestunud ei kinnitada ega ümber lükata. Lisakontroll: riigimuuseumide tasuta pühapäeva kohta allikat ei leitud ka 4. voorus. [4. voor 12.12.2026: lisaotsing; jääb KONTROLLIMATU]",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  },
+  {
+   "id": "KESK-084",
+   "staatus": "ELLUVIIMISEL",
+   "tegelik_vaartus": null,
+   "taitmise_protsent": null,
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsus kiitis kliimakindla majanduse seaduse eelnõu (928 SE) heaks 21.05.2026, esimene lugemine lõpetati 9.06.2026; 12.12.2026 seisuga on eelnõu teisel lugemisel ja vastu võtmata. Eelnõusse lisati sõltumatu mehhanism eesmärkide täitmise seireks. Esimesel lugemisel 9.06.2026 tegid EKRE, Keskerakonna ja Isamaa fraktsioon identse ettepaneku eelnõu 928 SE tagasi lükata; Keskerakonna fraktsioonist hääletas tagasilükkamise poolt 4, 3 ei hääletanud (ettepanek ei leidnud toetust). Fraktsiooni nimel sõna võtnud P. Ernits põhjendas vastuseisu eelnõu kõrge koostamiskulu ja vähese sisuga (stenogramm 9.06.2026).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610029888/valitsus-kiitis-heaks-kliimakindla-majanduse-seaduse",
+    "https://www.riigikogu.ee/pressiteated/menetlusse-voeti-kliimakindla-majanduse-seaduse-eelnou/",
+    "https://api.riigikogu.ee/api/volumes/drafts?lang=et&title=kliimakindla&membershipNumber=15",
+    "https://www.err.ee/1610197159/tiit-maran-kliimaseaduse-kolav-nimi-ei-asenda-sisu-puudumist",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://api.riigikogu.ee/api/votings/acd71dfc-6ec0-4e9a-b58d-1e921a22e48e",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-06-09&endDate=2026-06-09&membership=15&type=IS"
+   ],
+   "pohjendus": "Kliimaseadus on koostatud ja Riigikogu menetluses, kuid vastu võtmata. Keskerakonna fraktsioon tegi ettepaneku valitsuse kliimaseaduse eelnõu esimesel lugemisel tagasi lükata, põhjendades seda eelnõu kulukuse ja sisutühjusega, mitte kliimaseaduse vajaduse eitamisega; seetõttu on tegevus hinnatud osaliselt kooskõlas olevaks. [4. voor 12.12.2026: fraktsiooni tagasilükkamisettepanek ja hääletus 928 SE esimesel lugemisel; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll VASTANE]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Keskerakonna fraktsiooni enda eelnõud",
+   "fakt": "Keskerakonna fraktsioon (opositsioonis) algatas 2023–2025 korduvalt eelnõusid lapsetoetuse, haigushüvitise, puudetoetuste, lesepensioni ja koolilõuna toetuse tõstmiseks; kõik lükati tagasi või võeti tagasi. Esimese lugemise tagasilükkamise hääletused (Riigikogu API) näitavad fraktsiooni vastuseisu tagasilükkamisele.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+   ],
+   "kirjed": [
+    "KESK-019",
+    "KESK-023",
+    "KESK-030",
+    "KESK-041",
+    "KESK-049"
+   ]
+  },
+  {
+   "teema": "Seadust eeldavate lubaduste tulemus eelnõude loetelu põhjal",
+   "fakt": "XV Riigikogu 1123 eelnõu hulgas ei ole vastu võetud eelnõud, mis kehtestaks lesepensioni, suunaks dividendide tulumaksu omavalitsustele või kaitseks väärtuslikku põllumaad; mitmikkodakondsuse eelnõu 1059 SE on esimesel lugemisel.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5bd5de89-fe5f-49f9-b268-2fb6ec6faa49"
+   ],
+   "kirjed": [
+    "KESK-012",
+    "KESK-019",
+    "KESK-066",
+    "KESK-090"
+   ]
+  }
+ ],
+ "markused": "4. voor, Keskerakond. Allikad: data/rk_eelnoud.json (fraktsiooni ajal algatamise hetkel), Riigikogu API eelnõude ja hääletuste andmed (sh esimese lugemise tagasilükkamise hääletused, mida lõpphääletuste failis ei ole), stenogrammid. Fraktsioonist lahkunud liikmete (Fraktsioonitud) eelnõusid Keskerakonnale ei omistatud; 894 AE puhul arvestati ainult algatamise ajal Keskerakonna fraktsiooni kuulunud liikmeid. Seadust eeldavate lubaduste (012, 019, 090) tulemus hinnati eelnõude loetelu pealkirjade ja kokkuvõtete põhjal; kokkuvõtted on lühikesed, seega usaldusväärsus keskmine. Uued vastuolud: KESK-056 (fraktsioon hääletas EKRE õppelaenu kustutamise eelnõude 16 SE ja 288 SE tagasilükkamise poolt; eelnõud sisaldasid ka muid sätteid, põhjendust ei leitud). KESK-084: fraktsioon tegi ettepaneku kliimaseaduse eelnõu 928 SE tagasi lükata (põhjendusega hinnatud OSALISELT KOOSKÕLAS). NB! patch/Z_faktikontroll.json rakendub tähestikujärjekorras pärast W_KESK.json-i ja kirjutab KESK-053 pohjenduse üle (4. vooru märge kaob, järjepidevus ja roll jäävad). WebSearch kasutati 9 korda; en.wikipedia.org leht jäi avamata (luba puudus)."
+}

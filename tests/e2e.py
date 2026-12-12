@@ -43,7 +43,7 @@ async def main():
         await pg.wait_for_selector("#app:not([hidden])")
         check("andmed laaditud ja rakendus nähtav", await pg.is_visible("#secTable"))
         check("vaikimisi ainult programmilubadused", await pg.inner_text("#count") == f"({n_prog} / {len(rows)})", await pg.inner_text("#count"))
-        check("allalaadimiste nimekiri", await pg.locator("#dlList li").count() == 7)
+        check("allalaadimiste nimekiri", await pg.locator("#dlList li").count() == 8)
 
         await pg.select_option("#fParty", "Isamaa")
         await pg.select_option("#fDom", "Pensionid")

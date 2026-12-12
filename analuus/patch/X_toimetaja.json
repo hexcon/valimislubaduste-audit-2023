@@ -1,0 +1,20 @@
+{
+ "cluster": "X_toimetaja",
+ "patches": [
+  {
+   "id": "EKRE-104",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "ERR News 24.04.2025: Eesti Energia maksab 2025. aastal 34 mln eurot dividende. ERR News’i 07.05.2026 uudise koopia (estonianews.pages.dev): Eesti Energia maksab 2026. aastal riigile 35,3 mln eurot dividende ja on suurim dividendimaksja. Tootmiskulupõhist elektrimüüki ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/70db6597-9274-4edf-8897-2c0602eb1036?lang=et",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://news.err.ee/1609674005/state-owned-companies-to-pay-close-to-134-million-in-dividends"
+   ],
+   "pohjendus": "Eesti Energia kasumi suunamine riigieelarvesse jätkus (dividendid 2025 ja 2026); tootmiskulupõhist hinnastamist ei kehtestatud. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD; tulemus on liikunud lubadusele vastupidises suunas. EKRE oli opositsioonis. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (dividendid 2025–2026)] [Toimetaja 12.12.2026: 2026. aasta dividendi summa pärines ERR News artikli koopiast kolmanda osapoole saidil; originaali ei õnnestunud avada, seega on see viide eemaldatud ja summa kinnitamata; usaldusväärsus madal.]",
+   "viimase_kontrolli_kuupaev": "2026-12-12"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Toimetaja parandused pärast 4. vooru: kolmanda osapoole koopiasaidi viide eemaldatud."
+}

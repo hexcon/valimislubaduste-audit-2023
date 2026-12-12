@@ -17,7 +17,7 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
 
 ## Valmis
 
-- Teine voor: 6 klastrit, `patch/A_…E_*.json`, kokku 549 parandust. Faktikontroll: `patch/Z_faktikontroll.json` (19 parandust), aruanne `qa/faktikontroll.md`.
+- Teine voor: 6 klastrit, `patch/A_…E_*.json`, kokku 549 parandust. Faktikontroll: `patch/U_faktikontroll.json` (19 parandust; algne nimi Z_faktikontroll.json), aruanne `qa/faktikontroll.md`.
 - Väljundid `out/`: XLSX (17 lehte), PDF (120 lk), HTML, JSON, CSV, Riigikogu_loppaaletused.csv, Faktikontrolli_aruanne.md. Kõik on ka repos kaustas `failid/`.
 
 ## Kolmas voor: Riigikogu hääletused (12.12.2026 õhtu)
@@ -28,10 +28,19 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
 - `BRIEF3.md` järgi kõrvutasid kolm agenti lubadused hääletustega: `patch/V_*.json` (149 parandust).
 - Avalik leht: https://hexcon.github.io/valimislubaduste-audit-2023/ (repo hexcon/valimislubaduste-audit-2023).
 
+## Neljas voor: eelnõude register (12.12.2026 õhtu)
+
+- `scripts/rk_drafts.py` laeb XV koosseisu kõik 1123 eelnõu (ka tagasi lükatud), `scripts/rk_drafts_build.py` koostab
+  `data/rk_eelnoud.json` ja `out/Riigikogu_eelnoud.csv` (algatajad, algatajate fraktsioonid, seis, kokkuvõte).
+- `BRIEF4.md` järgi kontrollisid viis agenti tõendamata järjepidevuse ja kontrollimata tulemused: `patch/W_*.json` (166 parandust).
+- Toimetaja parandus `patch/X_toimetaja.json`: eemaldatud kolmanda osapoole koopiasaidi viide (EKRE-104).
+- Parandusfailide järjekord: A–E (2. voor), U (faktikontroll, varem Z), V (hääletused), W (4. voor), X (toimetaja).
+- Pärast 4. vooru: kontrollimata tulemusi 85, ebamääraseid 56, tõendamata järjepidevusega kirjeid 342 (enne 148 ja 413).
+
 ## Uuendamine tulevikus
 
 1. Lisa parandused uue failina `patch/` kausta (sama vorming, vt BRIEF2.md).
-2. Käivita järjekorras: rk_fetch.py ja rk_build.py (kui vaja uusi hääletusi), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, export_app_data.py; repo juurkaustas `npm run build:offline` ja `npm test`.
+2. Käivita järjekorras: rk_fetch.py, rk_build.py, rk_drafts.py ja rk_drafts_build.py (kui vaja uusi Riigikogu andmeid), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, export_app_data.py; repo juurkaustas `npm run build:offline` ja `npm test`.
 3. Veebirakendus (repo juurkaust: index.html, assets/) loeb andmeid kaustast assets/data/. Tee push; GitHub Pages avaldab muudatuse.
 4. Kontrolli: narratiiv.py prindib tundmatud ID-d; top20.py prindib hinnanguta vastuolud (lisa neile punktid SC sõnastikku).
 
@@ -54,5 +63,5 @@ kuid lubaduste nimekirja ei ole algteksti vastu uuesti läbi töötatud (allikas
 - Wayback Machine on blokeeritud: programmide hilisemat muutmist ei saa kontrollida.
 - Riigi Teataja ja api.riigikogu.ee on alates 12.12.2026 õhtust shellist kättesaadavad (domeenid lubatud). Hääletusandmed sisaldavad ainult lõpphääletusi.
 - KESK ja osaliselt E200, EKRE lubadused eraldati esimeses voorus Sõna ja Tegu registri kaudu.
-- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast kolme vooru on kontrollimata umbes 150 ja ebamääraseid 54 programmilubadust.
+- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast nelja vooru on kontrollimata 85 ja ebamääraseid 56 programmilubadust; 342 kirje puhul ei leitud erakonna enda tegevust.
 - Faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru.

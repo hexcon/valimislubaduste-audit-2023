@@ -617,16 +617,19 @@
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Elektrituruseadusesse lisati nõue, et tootmisliitumise taotleja maksab võrguettevõtjale tagatise; Riigikohus (2.12.2024) pidas tagatisnõuet põhiseaduspäraseks, kuid tunnistas kehtetuks 60-päevase tähtaja juba taotluse esitanud arendajatele. Võrgu mittekasutamise tasu kehtestamist ei leitud.",
+   "toendusmaterjal": "Elektrituruseadusesse lisati nõue, et tootmisliitumise taotleja maksab võrguettevõtjale tagatise; Riigikohus (2.12.2024) pidas tagatisnõuet põhiseaduspäraseks, kuid tunnistas kehtetuks 60-päevase tähtaja juba taotluse esitanud arendajatele. Võrgu mittekasutamise tasu kehtestamist ei leitud. Eelnõu 556 SE „Elektrituruseaduse muutmise seadus“ (Vabariigi Valitsus, koostaja Kliimaministeerium, kliimaminister Yoko Alender, Reformierakond; algatatud 16.12.2024, vastu võetud 14.05.2025) kehtestas tasu liitumislepingujärgse tootmisvõimsuse mittekasutamise eest (38 000 eurot MVA kohta aastas, kui võimsust ei kasutata vähemalt 95% ulatuses) ja andis võrguettevõtjale õiguse realiseerumata liitumisvõimsus üles öelda; seletuskirja järgi kaotati tagatise nõue alates 2026. aastast. Reformierakonna fraktsioon hääletas poolt (32 poolt). Kehtiv elektrituruseadus (RT, akt 130062026016) sisaldab mittekasutamise tasu.",
    "allikate_urlid": [
     "https://www.err.ee/1609539127/riigikohus-tunnistas-elektrituruseaduse-osaliselt-pohiseaduse-vastaseks",
-    "https://www.err.ee/1608967279/elering-kehtestas-liitunutele-tagatise-maksmist-leevendava-erandi"
+    "https://www.err.ee/1608967279/elering-kehtestas-liitunutele-tagatise-maksmist-leevendava-erandi",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7c0f41ff-beed-458e-af1d-ef6793e03bbd",
+    "https://api.riigikogu.ee/api/votings/3068cb48-ce29-447d-bbbb-ccb3cc616ac1",
+    "https://www.riigiteataja.ee/akt/130062026016"
    ],
-   "pohjendus": "Tagatisraha nõue on seadusena kehtestatud (osaliselt kohtu poolt korrigeeritud), mittekasutamise tasu kohta tõendeid ei leitud; seega lubadus on osaliselt täidetud. Algataja jäi allikast tuvastamata.",
-   "usaldusvaarsus": "keskmine",
+   "pohjendus": "Mõlemad lubatud mehhanismid on kasutusele võetud, kuid tagatis asendati: tootmisliitumise tagatise nõue kehtis seaduses kuni 2025. aasta lõpuni ning eelnõuga 556 SE tunnistati see alates 1.01.2026 kehtetuks ja asendati tagastamatu fikseeritud liitumistasu komponendiga. Mittekasutatava tootmissuunalise võrguühenduse võimsuse eest tuleb kehtiva elektrituruseaduse § 87¹ järgi maksta tasu. Kuna tagatisraha kujul lubadus enam ei kehti, jääb hinnang osaliseks. [4. voor 12.12.2026: Reformierakonna ministri juhitud Kliimaministeeriumi eelnõu 556 SE kehtestas võrguühenduse mittekasutamise tasu; jarjepidevus TÕENDAMATA -> KOOSKÕLAS, roll -> PEAMINE ALGATAJA; staatus jääb OSALISELT TÄIDETUD]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -1022,19 +1025,23 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "VASTUPIDISELT TEGUTSETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
-   "jarjepidevus": "TÕENDAMATA",
-   "vastuolu_liik": null,
-   "toendusmaterjal": "Kontrollitud näidetes (mootorsõidukimaks vastu võetud juunis 2024, jõustus 2025; julgeolekumaksu tühistamine mais–juunis 2025, mõju 2026) jäi vahe vähemalt kuue kuu ringi, kuid kõiki maksumuudatusi ei kontrollitud.",
+   "jarjepidevus": "VASTUOLUS",
+   "vastuolu_liik": "väliste asjaolude muutumine",
+   "toendusmaterjal": "Eelnõu 509 SE (Vabariigi Valitsus, koostaja Rahandusministeerium, rahandusminister Jürgen Ligi, Reformierakond) vastuvõetud teksti § 3 järgi jõustus tulumaksuseaduse muudatus 1.01.2025; Reformierakonna fraktsioon hääletas 04.12.2024 poolt (28 poolt). Vastuvõetud tekstide jõustumissätted: 364 UA mootorsõidukimaks (lõplik vastuvõtmine 29.07.2024, jõustus 1.01.2025), 512 SE julgeolekumaks (vastu võetud 11.12.2024, käibemaksu osa 1.07.2025, ülejäänu 1.01.2026), 510 SE aktsiisid (11.12.2024, esimesed tõusud 1.07.2025), 860 SE sotsiaalmaks (20.05.2026, jõustub 1.01.2027).",
    "allikate_urlid": [
     "https://www.err.ee/1609369226/riigikogu-kiitis-automaksu-eelnou-heaks",
-    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks"
+    "https://www.err.ee/1609687259/valitsus-muutis-kaibemaksutousu-tahtajatuks",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/34d9788f-38ac-4530-b10b-ad2447b3ecac",
+    "https://api.riigikogu.ee/api/votings/3924f4dc-6616-4756-9374-505f6a921b76"
    ],
-   "pohjendus": "Kontrollimata: süsteemset ülevaadet kõigi maksumuudatuste etteteatamisajast ei ole. Näiteks käibemaksu 22% (vastu võetud 19.06.2023, jõustus 1.01.2024) ja 24% (11.12.2024 → 1.07.2025) puhul oli vahe üle kuue kuu; mootorsõidukimaks võeti esmakordselt vastu 12.06.2024, lõplikult muudetud kujul 29.07.2024 ja see jõustus 1.01.2025 (lõplikust vastuvõtmisest u viis kuud).",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kuuekuulist etteteatamist ei ole järgitud kõigi maksumuudatuste puhul. Reformierakonna juhitud Rahandusministeeriumi eelnõu 509 SE (algatatud 26.09.2024, vastu võetud 04.12.2024) lükkas 1.01.2025 jõustuma pidanud ühtse maksuvaba tulu ühe aasta võrra edasi ja see muudatus jõustus 1.01.2025, ehk alla kuu pärast vastuvõtmist; seletuskiri tunnistab õiguspärase ootuse ja vacatio legis’e riivet ning põhjendab seda eelarvepuudujäägi hoidmisega alla 3% SKP-st. Mootorsõidukimaksu seadus võeti lõplikult vastu 29.07.2024 ja jõustus 1.01.2025 (u viis kuud). Suuremate maksutõusude (käibemaks 22% ja 24%, julgeolekumaks, aktsiisigraafik 510 SE, sotsiaalmaksu muudatus 860 SE) puhul oli vahe üle kuue kuu. [4. voor 12.12.2026: eelnõude vastuvõtmise ja jõustumise kuupäevad kontrollitud; Reformierakonna ministri eelnõu 509 SE muutis 1.01.2025 jõustuma pidanud tulumaksureeglid alla kuu enne jõustumist; staatus KONTROLLIMATU -> VASTUPIDISELT TEGUTSETUD, jarjepidevus -> VASTUOLUS]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -1832,7 +1839,7 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Rahvapensioni määra ja sotsiaalharta võrdlustaset ei õnnestunud kontrollida.",
    "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: programm ei nimeta sotsiaalharta võrdlustaset arvuna ja seda ei õnnestunud allikast kinnitada. Rahvapension on 1.04.2026 alates 414,10 € (2024: 372,05 €, 2025: 393,26 €).",
+   "pohjendus": "Kontrollimata: programm ei nimeta sotsiaalharta võrdlustaset arvuna ja seda ei õnnestunud allikast kinnitada. Rahvapension on 1.04.2026 alates 414,10 € (2024: 372,05 €, 2025: 393,26 €). [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (rahvapensioni erakorralist tõstmist sotsiaalharta tasemele ei leitud, ainult Keskerakonna tagasilükatud pensionieelnõud) ja tehtud üks veebiotsing; sotsiaalharta võrdlustaset ei leitud allikast, millele saaks tugineda]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2020,17 +2027,20 @@
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Sotsiaalministeerium koostas 2025. a elulõpu tahteavalduse eelnõu; ERR-i järgi jõuab see seadusesse plaani kohaselt paari aasta jooksul. Vastuvõtmist ei kontrollitud.",
+   "toendusmaterjal": "Sotsiaalministeerium koostas 2025. a elulõpu tahteavalduse eelnõu; ERR-i järgi jõuab see seadusesse plaani kohaselt paari aasta jooksul. Vastuvõtmist ei kontrollitud. Eelnõu 604 SE (Vabariigi Valitsus, Sotsiaalministeerium; algatatud 24.03.2025, vastu võetud 18.06.2025) lisab tervishoiuteenuste korraldamise seadusesse patsiendi elulõpu tahteavalduse (§ 59⁵ jj); vastuvõetud teksti § 4 järgi jõustub § 1 2027. aasta 1. jaanuaril. Reformierakonna fraktsioon hääletas poolt (32 poolt).",
    "allikate_urlid": [
     "https://www.err.ee/1609593560/elulopu-tahteavaldus-saab-seadusesse-plaani-jargi-paari-aasta-parast",
     "https://www.err.ee/1609734654/katri-aaslav-tepandi-elulopu-tahteavaldus-uus-seadus-vana-vajadus",
-    "https://www.err.ee/1609385912/patsienditestamenti-saab-tulevikus-teha-tervisesusteemis"
+    "https://www.err.ee/1609385912/patsienditestamenti-saab-tulevikus-teha-tervisesusteemis",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1b263415-8c5b-47bc-b7f8-2699c47b186f",
+    "https://api.riigikogu.ee/api/votings/5e5f708e-8f19-44e3-b6fe-324f3b623a6d"
    ],
-   "pohjendus": "Eelnõu on ettevalmistamisel või menetluses; lõpptulemus tõendamata.",
-   "usaldusvaarsus": "madal"
+   "pohjendus": "Patsienditestament (elulõpu tahteavaldus) on seadusega vastu võetud, kuid pole veel jõus: tervishoiuteenuste korraldamise seaduse muudatus (eelnõu 604 SE) võeti vastu 18.06.2025 ja elulõpu tahteavalduse sätted (§ 1) jõustuvad 1.01.2027. Seega on tulemus elluviimisel. Eelnõu valmis Sotsiaalministeeriumis SDE terviseministri ajal ja algatati 24.03.2025 valitsuse ümberkorraldamise ajal, mistõttu Reformierakonna rolli hinnatakse hääletuse järgi. [4. voor 12.12.2026: seadus 604 SE vastu võetud 18.06.2025, elulõpu tahteavalduse sätted jõustuvad 1.01.2027; Reformierakonna fraktsioon hääletas poolt; jarjepidevus TÕENDAMATA -> KOOSKÕLAS, roll -> TOETAJA]",
+   "usaldusvaarsus": "kõrge",
+   "kontrollivoor": 2
   },
   {
    "id": "REF-062",
@@ -2282,17 +2292,19 @@
    "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2022. a otsuse järgi kehtis põllumajanduse eriotstarbelisele diislikütusele EL-i miinimummäär 21 €/1000 l kuni 30.04.2024, seejärel pidi määr tõusma 107 euroni. Maksu- ja Tolliameti järgi on eriotstarbelise diislikütuse aktsiisimäär alates 1.05.2025 ja 1.07.2025 endiselt 21 €/1000 l. Rahandusministri kohta on 2023–2026 hoidnud Reformierakond.",
+   "toendusmaterjal": "2022. a otsuse järgi kehtis põllumajanduse eriotstarbelisele diislikütusele EL-i miinimummäär 21 €/1000 l kuni 30.04.2024, seejärel pidi määr tõusma 107 euroni. Maksu- ja Tolliameti järgi on eriotstarbelise diislikütuse aktsiisimäär alates 1.05.2025 ja 1.07.2025 endiselt 21 €/1000 l. Rahandusministri kohta on 2023–2026 hoidnud Reformierakond. Eelnõu 145 SE (Vabariigi Valitsus, koostaja Rahandusministeerium, minister Mart Võrklaev, Reformierakond; algatatud 11.05.2023, vastu võetud 19.06.2023, usaldusküsimusega seotud) seletuskirja järgi jäeti ära eriotstarbelise diislikütuse kavandatud aktsiisitõusud ja määraks jäi 21 €/1000 l alates 1.05.2024; Reformierakonna fraktsioon hääletas poolt (34 poolt).",
    "allikate_urlid": [
     "https://www.err.ee/1608698239/rahandusminister-teeb-ettepaneku-jatta-kevadine-aktsiisitous-ara",
     "https://www.emta.ee/ariklient/maksud-ja-tasumine/aktsiisid/kutus-ja-elektrienergia",
-    "https://www.err.ee/1610014414/ligi-diislikutuse-aktsiisilangetust-ei-tule"
+    "https://www.err.ee/1610014414/ligi-diislikutuse-aktsiisilangetust-ei-tule",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8e58c015-e547-499c-b579-87c45a8bb9c1",
+    "https://api.riigikogu.ee/api/votings/c2798a84-5a58-4abb-a203-42ecb5ae8682"
    ],
-   "pohjendus": "Määr on hoitud EL-i miinimumtasemel kuni auditi kuupäevani; 2027. a I kvartali määra ei kontrollitud. Tõusu ärajätmise õigusakti ja Reformierakonna osa selles ei tuvastatud.",
-   "usaldusvaarsus": "keskmine",
+   "pohjendus": "Määr on hoitud EL-i miinimumtasemel kuni auditi kuupäevani; 2027. a I kvartali määra ei kontrollitud. Kavandatud tõusu jättis ära Reformierakonna juhitud Rahandusministeeriumi koostatud valitsuse eelnõu 145 SE. [4. voor 12.12.2026: eelnõu 145 SE (Rahandusministeerium, Reformierakonna minister) tõendab erakonna algatust; jarjepidevus TÕENDAMATA -> KOOSKÕLAS, roll -> PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -2312,16 +2324,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Vastavat seadusmuudatust ei kontrollitud.",
-   "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: toiduga varustamise elutähtsaks teenuseks määramist ei õnnestunud allikatest kontrollida.",
-   "usaldusvaarsus": "madal",
+   "toendusmaterjal": "Eelnõu 426 SE „Hädaolukorra seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus“ (Vabariigi Valitsus, koostaja Riigikantselei, peaminister Kaja Kallas, Reformierakond; algatatud 06.05.2024, vastu võetud 25.09.2024) lisas elutähtsate teenuste hulka muu hulgas toiduga varustamise; vastuvõetud seaduse § 19 järgi jõustus see 18.10.2024. Reformierakonna fraktsioon hääletas poolt (34 poolt). Kehtiv kriisiolukorra ja riigikaitse seadus (RT, akt 130062026001) loetleb toiduga varustamise elutähtsa teenusena.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/57e67d9e-ba15-412e-8b25-cda84efca58a",
+    "https://api.riigikogu.ee/api/votings/61419b52-aaae-4045-a4f2-859e02e3bb1c",
+    "https://www.riigiteataja.ee/akt/130062026001"
+   ],
+   "pohjendus": "Toiduga varustamine on seadusega määratud elutähtsaks teenuseks: hädaolukorra seaduse muudatus (eelnõu 426 SE) jõustus 18.10.2024 ja kehtivas kriisiolukorra ja riigikaitse seaduses on toiduga varustamine elutähtsate teenuste loetelus. Eelnõu koostas Riigikantselei Reformierakonna peaministri ajal. [4. voor 12.12.2026: eelnõu 426 SE (Riigikantselei, peaminister Kaja Kallas) ja jõustunud seadus; staatus KONTROLLIMATU -> TÄIDETUD, jarjepidevus -> KOOSKÕLAS, roll -> PEAMINE ALGATAJA]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {
@@ -2672,14 +2688,17 @@
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
-   "jarjepidevus": "TÕENDAMATA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Pärast valimisi lepiti kokku käibe- ja tulumaksu tõus ning automaks. Kallas selgitas 10.04.2023, et 2022. a ütlus käis toonase valitsuse ja 2023. a riigieelarve kohta. Algset stenogrammi ei avatud.",
+   "toendusmaterjal": "Pärast valimisi lepiti kokku käibe- ja tulumaksu tõus ning automaks. Kallas selgitas 10.04.2023, et 2022. a ütlus käis toonase valitsuse ja 2023. a riigieelarve kohta. Algset stenogrammi ei avatud. 2023. aasta maksumäärasid ei tõstetud. Pärast valimisi algatas Reformierakonna ministri juhitud Rahandusministeerium eelnõud 147 SE (käibemaks 22% alates 1.01.2024; vastu võetud 19.06.2023, usaldusküsimusega seotud) ja 148 SE (tulumaksumäära tõus ja maksusoodustuste kaotamine; vastu võetud 19.06.2023, usaldusküsimusega seotud) ning hiljem 512 SE (julgeolekumaks); Reformierakonna fraktsioon hääletas kõigi poolt.",
    "allikate_urlid": [
     "https://www.err.ee/1608942899/kallas-pohjendas-maksuteemade-valtimist-valimiskampaania-ajal-pohiseadusega",
-    "https://www.err.ee/1608943043/reformierakonna-endised-tipud-kritiseerisid-kallase-pohjendust-maksudebati-valtimisest"
+    "https://www.err.ee/1608943043/reformierakonna-endised-tipud-kritiseerisid-kallase-pohjendust-maksudebati-valtimisest",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/fa4c510e-bdc4-4248-8fe1-1f6bb21ad1c6",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7a857bd6-b8da-467a-8b6c-c693e3d3fcdd",
+    "https://api.riigikogu.ee/api/votings/4741917b-d03c-4b4d-a54b-088a01b7b00f"
    ],
-   "pohjendus": "Ebamäärane lubadus: ütluse ajaline ja sisuline ulatus on vaieldav (Kallase sõnul puudutas see 2023. a eelarvet); kitsas tõlgenduses 2023. a maksud ei tõusnud, laias tõlgenduses on hilisemad maksutõusud sellega vastuolus. Algset stenogrammi ei avatud.",
+   "pohjendus": "Ebamäärane lubadus: ütluse ajaline ja sisuline ulatus on vaieldav (Kallase sõnul puudutas see 2023. a eelarvet); kitsas tõlgenduses 2023. a maksud ei tõusnud, laias tõlgenduses on hilisemad maksutõusud sellega vastuolus. Algset stenogrammi ei avatud. [4. voor 12.12.2026: Reformierakonna juhitud Rahandusministeeriumi maksutõusueelnõud 147 SE ja 148 SE (algatatud 11.05.2023, jõustumine alates 2024); 2023. a kohta käiva kitsa tõlgenduse järgi kooskõlas, laiema järgi mitte; jarjepidevus TÕENDAMATA -> OSALISELT KOOSKÕLAS]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -2786,7 +2805,7 @@
     "https://www.err.ee/1608943427/vana-kuld-enamik-parteijuhte-hoidus-err-i-valimisdebatis-maksutousudest-raakimast",
     "https://stat.ee/en/news/government-budgetary-position-improved-last-year-government-debt-increased"
    ],
-   "pohjendus": "Kontrollimata: laenu kasutamist püsikuludeks ei saa kontrollitud allikate põhjal üheselt hinnata (vt E200-K02: laenuvajadus ületab eelarves näidatud investeeringuid, kuid kaitsekulude liigitus on lahtine).",
+   "pohjendus": "Kontrollimata: laenu kasutamist püsikuludeks ei saa kontrollitud allikate põhjal üheselt hinnata (vt E200-K02: laenuvajadus ületab eelarves näidatud investeeringuid, kuid kaitsekulude liigitus on lahtine). [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud; laenu kasutamist püsikuludeks ei saa eelnõude andmetest hinnata, eelarvete laenuvajaduse ja investeeringute võrdlus vt E200-K02]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   }

@@ -266,6 +266,24 @@ if rk:
         ws.conditional_formatting.add(f"{c}2:{c}{n}", FormulaRule(formula=[f'LEFT({c}2,5)="vastu"'], fill=PatternFill("solid", bgColor="F8CBAD", fgColor="F8CBAD")))
     put(ws, n + 2, 3, "Allikas: Riigikogu avaandmete API (api.riigikogu.ee), XV koosseisu lõpphääletused. Sulgudes poolt/vastu/erapooletu. Fraktsiooni seisukoht = üle poole fraktsiooni liikmetest; 'ei osalenud' = üle poole ei hääletanud või puudus. Kas eelnõu võeti vastu, vaata eelnõu lehelt.", wrap=False)
 
+
+# ---------- Riigikogu eelnõud (API) ----------
+ee = jl(os.path.join(DATA, "rk_eelnoud.json"), {}).get("eelnoud", [])
+if ee:
+    ws = wb.create_sheet("RK eelnõud")
+    header(ws, 1, ["Eelnõu", "Pealkiri", "Algatatud", "Seis", "Algatajate fraktsioonid", "Algatajad", "Kokkuvõte", "Riigikogu leht"],
+           [10, 55, 11, 16, 22, 30, 60, 18])
+    for r_, h in enumerate(ee, 2):
+        vals = [h["eelnou_nr"], h["pealkiri"], h["algatatud"], h["seis"], ", ".join(h["algatajate_fraktsioonid"]),
+                "; ".join(h["algatajad"])[:500], h["kokkuvote"][:600]]
+        for i, v in enumerate(vals, 1): put(ws, r_, i, v, wrap=(i in (2, 7)))
+        put(ws, r_, 8, h["url"], link=h["url"], wrap=False)
+    n = len(ee) + 1
+    ws.freeze_panes = "C2"; ws.auto_filter.ref = f"A1:H{n}"
+    ws.conditional_formatting.add(f"D2:D{n}", CellIsRule(operator="equal", formula=['"vastu võetud"'], fill=PatternFill("solid", bgColor="C6EFCE", fgColor="C6EFCE")))
+    ws.conditional_formatting.add(f"D2:D{n}", CellIsRule(operator="equal", formula=['"tagasi lükatud"'], fill=PatternFill("solid", bgColor="F8CBAD", fgColor="F8CBAD")))
+    put(ws, n + 2, 2, "Allikas: Riigikogu avaandmete API (api.riigikogu.ee), XV koosseisu kõik eelnõud. Üksikliikmete algatatud eelnõude fraktsioon on liikme fraktsioon algatamise ajal.", wrap=False)
+
 # ---------- Vastupidised otsused ----------
 ws = wb.create_sheet("Vastupidised otsused")
 VC = ["ID", "Erakond", "Tüüp", "Valdkond", "Lubadus (kokkuvõte)", "Staatus", "Järjepidevus", "Vastuolu liik",
@@ -461,7 +479,7 @@ for s, c in zip(ch2.series, cols):
     s.graphicalProperties.solidFill = c
 ws.add_chart(ch2, "A43")
 
-order = ["Dashboard", "Koondtulemused", ALL] + [SHEETNAME[p] for p in PARTIES] + ["Hääletused", "RK lõpphääletused", "Vastupidised otsused",
+order = ["Dashboard", "Koondtulemused", ALL] + [SHEETNAME[p] for p in PARTIES] + ["Hääletused", "RK lõpphääletused", "RK eelnõud", "Vastupidised otsused",
          "Koalitsioonid", "Majandusnäitajad", "Leibkondade mõju", "Metoodika", "Allikad"]
 wb._sheets = [wb[n] for n in order]
 out = os.path.join(OUT, "Erakondade_valimislubaduste_audit.xlsx")
