@@ -53,9 +53,11 @@ button.primary:hover{filter:brightness(1.08)}
 #welcome .row{display:flex;gap:8px;margin-top:10px}
 #gloss dl{grid-template-columns:200px 1fr}#gloss dd{font-size:14.5px}
 @media (max-width:640px){#tourCard{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto}#gloss dl{grid-template-columns:1fr}}
+.disclaimer{flex-basis:100%;order:10;font-size:13px;color:var(--text);background:color-mix(in srgb,var(--s2) 18%,var(--surface));border:1px solid color-mix(in srgb,var(--s2) 55%,var(--line));border-radius:6px;padding:6px 10px;margin-top:2px}
 </style></head><body>
 <header><h1>Eesti erakondade 2023. aasta valimislubaduste audit</h1>
 <span class="sub">Seis 12.12.2026 · periood 05.03.2023–12.12.2026</span>
+<div class="disclaimer" role="note">Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga. See ei ole ametlik hinnang ega valimissoovitus.</div>
 <span style="flex:1"></span><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></header>
 <main>
 <div class="warn" id="warn"><b>Loe enne tõlgendamist.</b> Erakondade protsendid ei ole otse võrreldavad: programmide katvus on osaline ja erinev,
