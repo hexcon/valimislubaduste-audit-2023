@@ -54,11 +54,13 @@ button.primary:hover{filter:brightness(1.08)}
 #gloss dl{grid-template-columns:200px 1fr}#gloss dd{font-size:14.5px}
 @media (max-width:640px){#tourCard{left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto}#gloss dl{grid-template-columns:1fr}}
 .disclaimer{flex-basis:100%;order:10;font-size:13px;color:var(--text);background:color-mix(in srgb,var(--s2) 18%,var(--surface));border:1px solid color-mix(in srgb,var(--s2) 55%,var(--line));border-radius:6px;padding:6px 10px;margin-top:2px}
+.btnlink{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 9px;text-decoration:none}.btnlink:hover{border-color:var(--accent)}
+ul.dl{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px}ul.dl li{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px}ul.dl a{font-size:15px}
 </style></head><body>
 <header><h1>Eesti erakondade 2023. aasta valimislubaduste audit</h1>
 <span class="sub">Seis 12.12.2026 · periood 05.03.2023–12.12.2026</span>
 <div class="disclaimer" role="note">Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga. See ei ole ametlik hinnang ega valimissoovitus.</div>
-<span style="flex:1"></span><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></header>
+<span style="flex:1"></span><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><a class="btnlink" id="dlBtn" href="#downloads">Lae alla</a><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></header>
 <main>
 <div class="warn" id="warn"><b>Loe enne tõlgendamist.</b> Erakondade protsendid ei ole otse võrreldavad: programmide katvus on osaline ja erinev,
 kontrollimatute lubaduste osakaal on suur ning opositsioonierakond ei saa lubadust üksi ellu viia. Staatus näitab, kas tulemus Eestis saabus;
@@ -90,6 +92,11 @@ järjepidevus näitab, kas erakond tegutses lubadusega kooskõlas.</div>
 <th data-k="staatus">Staatus</th><th data-k="jarjepidevus">Järjepidevus</th><th data-k="taitmise_protsent" class="num">Täitmine %</th><th data-k="usaldusvaarsus">Usaldus</th>
 </tr></thead><tbody></tbody></table></div></section>
 </main>
+<section class="card" id="downloads" style="margin:14px auto 30px;max-width:1500px"><h2>Loe rohkem ja lae alla</h2>
+<p>Kui tahad rohkem teada, siis siit saad kõik auditi failid. Kõige lihtsam on alustada täielikust raportist (PDF).</p>
+<ul class="dl"><li><a href="failid/Erakondade_valimislubaduste_audit.pdf" download><b>Täielik raport (PDF)</b></a> <span class="muted">· PDF · 1,8 MB</span><br><span>Kõige parem lugemiseks. Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja kõik allikad. Umbes 120 lehekülge.</span></li><li><a href="failid/Erakondade_valimislubaduste_audit.xlsx" download><b>Exceli tabel</b></a> <span class="muted">· XLSX · 1,1 MB</span><br><span>Kõik lubadused, filtrid ja valemid. Hea, kui tahad ise sorteerida või arvutada. Avaneb Excelis, LibreOffice'is ja Google Sheetsis.</span></li><li><a href="failid/Riigikogu_loppaaletused.csv" download><b>Riigikogu hääletused (CSV)</b></a> <span class="muted">· CSV · 213 kB</span><br><span>Kõik 598 lõpphääletust aastatel 2023–2026: kuidas iga fraktsioon hääletas. Avaneb Excelis.</span></li><li><a href="failid/Erakondade_valimislubaduste_audit.csv" download><b>Lubadused tabelina (CSV)</b></a> <span class="muted">· CSV · 983 kB</span><br><span>Samad lubadused lihtsa tabelina. Avaneb Excelis.</span></li><li><a href="failid/Erakondade_valimislubaduste_audit.json" download><b>Masinloetavad andmed (JSON)</b></a> <span class="muted">· JSON · 1,4 MB</span><br><span>Programmeerijatele ja andmeanalüütikutele: kõik lubadused, koondtulemused ja metoodika.</span></li><li><a href="failid/Faktikontrolli_aruanne.md" download><b>Faktikontrolli aruanne</b></a> <span class="muted">· MD · 16 kB</span><br><span>Mida sõltumatu kontroll üle vaatas ja mida parandas. Tekstifail.</span></li></ul>
+<p class="muted">Kõik failid ja lähtekood on ka GitHubis: <a href="https://github.com/hexcon/valimislubaduste-audit-2023" target="_blank" rel="noopener">github.com/hexcon/valimislubaduste-audit-2023</a>.
+Hääletuste algandmed: <a href="https://api.riigikogu.ee/" target="_blank" rel="noopener">Riigikogu avaandmete API</a>. Iga lubaduse allikad leiad, kui klõpsad tabelis lubaduse real.</p></section>
 <div id="tip"></div>
 
 <div id="tourHi"></div>
@@ -213,6 +220,7 @@ const TOUR=[
  {sel:"#secTable",t:"Kõik lubadused ükshaaval",x:"<p>Siin on iga lubadus eraldi. Klõpsa real, et näha täpsemalt: mida lubati, mis juhtus ja kust info pärit on.</p><p>Vajuta <b>Näita mulle</b>, ja ma avan ühe lubaduse.</p>",
   act:"Näita mulle",do:()=>{const tr=document.querySelector("#tbl tbody tr.row");if(tr){endTour(true);detail(tr.dataset.id);$("#dlg").addEventListener("close",()=>{if(resumeAt!=null){const i=resumeAt;resumeAt=null;startTour(i)}},{once:true});resumeAt=TI+1}}},
  {sel:"#csv",t:"Laadi andmed alla",x:"<p>See nupp laadib praegu nähtavad lubadused alla failina, mille saad avada Excelis.</p>"},
+ {sel:"#downloads",t:"Tahad rohkem lugeda?",x:"<p>Lehe lõpus saad alla laadida täieliku raporti (PDF), Exceli tabeli ja Riigikogu hääletused.</p><p>Kõige lihtsam on alustada PDF-raportist. Selle nupu leiad ka lehe ülaosast: <b>Lae alla</b>.</p>"},
  {sel:"#glossBtn",t:"Ei tea, mida mõni sõna tähendab?",x:"<p>Vajuta <b>Sõnastik</b>. Seal on kõik lehe sõnad lihtsalt lahti seletatud.</p>"},
  {sel:"#tourBtn",t:"Valmis!",x:"<p>Nüüd oskad lehte kasutada.</p><p>Õpetuse saad alati uuesti avada nupust <b>Kuidas lehte kasutada?</b></p>"},
 ];
