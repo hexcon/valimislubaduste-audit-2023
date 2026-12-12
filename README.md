@@ -11,8 +11,8 @@ Seis 12.12.2026. Vaadeldav periood: 5. märts 2023 kuni 12. detsember 2026.
 
 ## Mis siin on
 
-- **715 lubadust** kuuelt Riigikokku pääsenud erakonnalt: Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
-  Neist 677 on erakondade ametlikest valimisprogrammidest ja 38 erakonnajuhtide valimiseelsetest sõnavõttudest (need on eraldi ega mõjuta protsente).
+- **914 lubadust** kuuelt Riigikokku pääsenud erakonnalt: Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
+  Neist 876 on erakondade ametlikest valimisprogrammidest ja 38 erakonnajuhtide valimiseelsetest sõnavõttudest (need on eraldi ega mõjuta protsente).
 - **Iga lubaduse juures on kirjas, mis sellest sai:** täidetud, osaliselt täidetud, töös, täitmata, tehti hoopis vastupidist või aega on veel. Hinnangu juures on põhjendus ja allikate lingid.
 - **Eraldi on hinnatud, kas erakond ise tegutses oma lubaduse järgi.** Opositsioonierakond ei saa lubadust üksi ellu viia, aga ta saab algatada eelnõu ja hääletada. Nii on opositsioon ja valitsus hinnatud õiglasemalt.
 
@@ -22,7 +22,8 @@ Seis 12.12.2026. Vaadeldav periood: 5. märts 2023 kuni 12. detsember 2026.
 2. Iga lubaduse kohta otsiti allikaid: Riigi Teataja, Riigikogu, ministeeriumid, Statistikaamet ja ERR.
 3. Riigikogu avaandmetest laaditi alla kõik selle koosseisu hääletused (598) ja eelnõud (1123). Nii on näha, kuidas iga fraktsioon tegelikult hääletas ja milliseid eelnõusid algatas, ka neid, mis tagasi lükati.
 4. Sama teemaga lubadusi hinnati kõigi erakondade puhul samade reeglite järgi.
-5. Eraldi agent kontrollis juhuvalimi ja kõik vastuolujuhtumid uuesti üle.
+5. Eraldi agent kontrollis juhuvalimi ja kõik vastuolujuhtumid kaks korda üle.
+6. Iga erakonna programmist on andmestikus hinnanguliselt vähemalt 60% konkreetsetest lubadustest (EKRE lühemast programmist peaaegu kõik).
 
 Kogu metoodika on kirjas täielikus raportis ja kaustas [`analuus/`](analuus/).
 
@@ -42,7 +43,7 @@ Kes tahab süveneda, leiab lehe lõpust ja allolevast tabelist täieliku raporti
 ## Mida silmas pidada
 
 - **Erakondi ei saa protsentide järgi lihtsalt pingeritta panna.** Valitsuses olnud erakonnal oli võimalus oma lubadusi täita, opositsioonil mitte. Ka see, kui suure osa iga erakonna programmist jõudsime läbi vaadata, on erinev.
-- **Kõiki lubadusi ei õnnestunud kontrollida.** 133 programmilubadust on kontrollimatud: 80 puhul ei leitud piisavalt infot ja 53 on liiga üldised, et neid mõõta. „Kontrollimatu” ei tähenda „täitmata”.
+- **Kõiki lubadusi ei õnnestunud kontrollida.** 171 programmilubadust on kontrollimatud: 118 puhul ei leitud piisavalt infot ja 53 on liiga üldised, et neid mõõta. „Kontrollimatu” ei tähenda „täitmata”.
 - **Paljude lubaduste aeg pole veel täis.** Kui lubadusel tähtaega polnud, loetakse tähtajaks Riigikogu koosseisu volituste lõppu märtsis 2027.
 - **Tehisintellekt võib eksida.** Kõik allikad on lingitud, et saaksid ise üle kontrollida.
 
@@ -54,14 +55,14 @@ Kui leiad vea või tead allikat, mis hinnangut muudab, ava siin repositooriumis 
 
 | Fail | Mis see on |
 |---|---|
-| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kõige parem lugemiseks: kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~135 lk). |
+| [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kõige parem lugemiseks: kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~155 lk). |
 | [Exceli tabel](failid/Erakondade_valimislubaduste_audit.xlsx) | Kõik lubadused filtrite ja valemitega, koondtulemused, hääletused, eelnõud ja majandusnäitajad. |
 | [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | Selle koosseisu 598 lõpphääletust fraktsioonide kaupa (allikas: Riigikogu avaandmed). |
 | [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | Selle koosseisu 1123 eelnõu: kes algatas, mis sai ja lühikokkuvõte (allikas: Riigikogu avaandmed). |
-| [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 715 lubadust tabelina. Avaneb Excelis. |
+| [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 914 lubadust tabelina. Avaneb Excelis. |
 | [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Programmeerijatele ja andmeanalüütikutele: lubadused, koondtulemused, metoodika ja leibkondade arvutus. |
 | [Võrguühenduseta versioon](failid/valimislubadused_offline.html) | Sama leht ühe failina. Töötab ka ilma internetita: lae alla ja ava brauseris. |
-| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Sõltumatu pistelise kontrolli tulemused (62 lubadust). Koostatud enne Riigikogu hääletuste ja eelnõude vooru. |
+| [Faktikontrolli aruanne](failid/Faktikontrolli_aruanne.md) | Kahe sõltumatu kontrolli tulemused. Teises kontrollis vaadati üle kõik vastuolujuhtumid ja 40 juhuslikku lubadust; parandati 13 kirjet 70-st. |
 
 ---
 

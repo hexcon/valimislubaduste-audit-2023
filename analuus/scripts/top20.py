@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
+import os
 """Vastuolude erakondadeülene järjestus. Iga kriteerium 0–3 (koostaja hinnang, reeglid metoodikas).
 Kriteeriumid: otsesus, mõjutatud inimesed, rahaline mõju, tõendite kvaliteet, erakonna otsustusõigus.
 Arvesse lähevad ainult kirjed, mis on pärast faktikontrolli staatusega VASTUPIDISELT TEGUTSETUD või järjepidevusega VASTUOLUS."""
-import os
 import json
 
 BASE = os.environ.get("AUDIT_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -14,7 +14,7 @@ SC = {
     "E200-036": (2, 3, 3, 3, 2), "E200-050": (2, 2, 3, 3, 2), "E200-080": (3, 2, 2, 3, 2), "E200-078": (2, 3, 2, 3, 2),
     "E200-018": (3, 1, 1, 2, 3), "E200-042": (2, 1, 1, 2, 2),
     "SDE-023": (3, 2, 2, 3, 2), "SDE-029": (3, 2, 1, 3, 2), "SDE-112": (3, 2, 0, 3, 3), "SDE-051": (3, 2, 1, 3, 2),
-    "SDE-015": (2, 1, 1, 2, 2), "SDE-043": (2, 1, 1, 2, 1), "SDE-012": (1, 1, 2, 1, 2),
+    "SDE-015": (2, 1, 1, 2, 2), "SDE-129": (2, 1, 1, 2, 2), "SDE-043": (2, 1, 1, 2, 1), "SDE-012": (1, 1, 2, 1, 2),
     "KESK-069": (2, 1, 0, 2, 1), "ISA-006": (1, 0, 0, 1, 0),
     "REF-029": (2, 2, 2, 2, 3), "REF-031": (2, 3, 1, 3, 3), "E200-115": (2, 1, 2, 3, 2), "KESK-056": (2, 2, 1, 2, 1), "KESK-055": (3, 2, 1, 3, 1), "KESK-081": (2, 1, 2, 3, 1), "SDE-064": (1, 1, 1, 3, 1),
 }

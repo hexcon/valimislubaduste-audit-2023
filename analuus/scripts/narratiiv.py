@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Juhtkonna kokkuvõte ja erakondade tekstid. Arvud tulevad koond.json-ist; tekstid viitavad kirjete ID-dele."""
 import os
+"""Juhtkonna kokkuvõte ja erakondade tekstid. Arvud tulevad koond.json-ist; tekstid viitavad kirjete ID-dele."""
 import json, collections
 
 BASE = os.environ.get("AUDIT_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -63,7 +63,7 @@ kokku = [
    "Kolme lapsega pere kaotab kõige rohkem: lasterikka pere toetus vähenes 650 eurolt 450 eurole ja laste täiendav maksuvaba tulu kaotati 2024. aastal.",
  ]},
  {"pealkiri": "Kõige olulisemad metodoloogilised piirangud", "punktid": [
-   "Programmide katvus on osaline ja erinev (hinnanguliselt 15–70% konkreetsetest lubadustest), seega ei ole erakondade protsendid otse võrreldavad.",
+   "Programmide katvus on osaline: andmestikus on hinnanguliselt 60–63% iga erakonna konkreetsetest lubadustest (EKRE lühem programm peaaegu täielikult). Protsendid ei ole erakondade vahel täpselt võrreldavad.",
    f"{c['KONTROLLIMATU']} programmilubadust jäi kontrollimatuks; „kontrollimatu” ei tähenda „täitmata”.",
    "Wayback Machine oli blokeeritud, mistõttu programmide hilisemat muutmist ei saanud kontrollida. Osa programme loeti Sõna ja Tegu registri kaudu.",
    "Riigi Teataja lehti ei õnnestunud avada; mitme seaduse jõustumiskuupäev põhineb Riigikogu ja ERR-i andmetel.",
@@ -85,7 +85,7 @@ ER = {
  "Keskerakond": {
   "saavutused": "Realiseerunud Keskerakonna lubadused (kaitsekulud, riigikaitseõpetus, põllumajandusdiisli aktsiis ELi miinimumis) langevad kokku valitsuse otsustega. Üksikvanema lapse toetus tõusis 100 eurole (KESK-024, osaliselt täidetud).",
   "ebaonnestumised": "Keskerakonna eelnõud toiduainete käibemaksu langetamiseks, astmelise tulumaksu ja pangamaksu kehtestamiseks lükati tagasi. Keskmise pensioni tulumaksuvabastus kadus (KESK-018) ja lastetoetus jäi 80 eurole (KESK-023). Erakond hääletas Euroopa Parlamendi valimiste vanusepiiri muudatuse vastu, kuigi lubas kandideerimisea langetamist (KESK-069). Fraktsioon hääletas ka seaduse 849 SE poolt, mis lubab ülikoolidel võtta tasu üheaastastes eestikeelsetes magistriõppekavades, kuigi programm lubas tasuta eestikeelset kõrgharidust (KESK-055).",
-  "positsioon": "Keskerakond oli kogu perioodi opositsioonis ja tema fraktsioon kahanes 16 liikmelt 7 liikmeni. Tema lubadustest jäi kontrollimatuks suur osa, sest programmi algtekst oli kättesaadav ainult teisese registri kaudu.",
+  "positsioon": "Keskerakond oli kogu perioodi opositsioonis ja tema fraktsioon kahanes 16 liikmelt 7 liikmeni. Kuuendas voorus loeti programm erakonna enda PDF-ist ja lisati 55 lubadust; paljud kohalikud lubadused (rajatised, spordiobjektid) jäid tõenditeta.",
  },
  "Eesti 200": {
   "saavutused": "Haridusministeeriumi juhtinud Eesti 200 viis ellu mitu hariduslubadust: õpetajate karjäärimudel (E200-003), koolikohustus 18. eluaastani (E200-004) ja eestikeelse õppe algus lasteaias ja 1. klassis (E200-006). Kehtestati abieluvõrdsus (E200-073) ja lõpetati katuserahade jagamine (E200-052).",

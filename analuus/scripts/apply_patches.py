@@ -5,7 +5,7 @@ BASE = os.environ.get("AUDIT_BASE", os.path.dirname(os.path.dirname(os.path.absp
 PREF = ["REF", "EKRE", "KESK", "E200", "ISA", "SDE"]
 ALLOWED = {"staatus", "algvaartus", "sihtvaartus", "mootuhik", "tegelik_vaartus", "taitmise_protsent", "hilinemine", "erakonna_roll",
            "jarjepidevus", "vastuolu_liik", "toendusmaterjal", "allikate_urlid", "pohjendus", "usaldusvaarsus",
-           "viimase_kontrolli_kuupaev", "tahtaeg"}
+           "viimase_kontrolli_kuupaev", "tahtaeg", "kokkuvote", "originaalsonastus_viide", "peatykk"}
 STATUSES = {"TÄIDETUD", "OSALISELT TÄIDETUD", "ELLUVIIMISEL", "TÄITMATA", "VASTUPIDISELT TEGUTSETUD",
             "TÄHTAEG POLE SAABUNUD", "KONTROLLIMATU", "ENNE VALIMISI TÄIDETUD"}
 os.makedirs(f"{D}/v1", exist_ok=True)
@@ -19,6 +19,16 @@ stat = collections.Counter(); log = []
 for pf in sorted(glob.glob(f"{BASE}/patch/*.json")):
     try: d = json.load(open(pf, encoding="utf-8"))
     except Exception as e: print("VIGANE", pf, e); continue
+    # Uued kirjed (katvuse laiendamine): lisatakse erakonna faili, kui sellist ID-d veel pole.
+    for rec in d.get("uued_kirjed", []):
+        pref = rec.get("id", "").split("-")[0]
+        if pref not in files or rec["id"] in idx: stat["uus kirje vahele jäetud"] += 1; continue
+        if rec.get("staatus") not in STATUSES: stat["uus kirje vigane staatus"] += 1; continue
+        rec = dict(rec); rec["kontrollivoor"] = d.get("voor", 5)
+        files[pref]["lubadused"].append(rec); idx[rec["id"]] = rec; stat["uusi kirjeid"] += 1
+    # Katvuse hinnangu uuendus erakonna kohta.
+    for pref, kat in (d.get("katvus") or {}).items():
+        if pref in files: files[pref]["katvus"] = kat; stat["katvus uuendatud"] += 1
     for pt in d.get("patches", []):
         r = idx.get(pt.get("id"))
         if not r: stat["tundmatu id"] += 1; continue

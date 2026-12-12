@@ -6,7 +6,7 @@ const sw = (i, t) => `<span class="dot" style="background:var(--s${i})"></span><
 
 function steps(app) {
   return [
-    { sel: null, t: "Tere tulemast!", x: "<p>See leht näitab, kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid.</p><p>Vaatasime läbi 715 lubadust kuuelt erakonnalt. Iga lubaduse juures on kirjas, mis juhtus ja kust see info pärit on.</p><p>Vajuta <b>Edasi</b>. Õpetuse saad iga hetk kinni panna.</p>" },
+    { sel: null, t: "Tere tulemast!", x: "<p>See leht näitab, kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid.</p><p>Vaatasime läbi 914 lubadust kuuelt erakonnalt. Iga lubaduse juures on kirjas, mis juhtus ja kust see info pärit on.</p><p>Vajuta <b>Edasi</b>. Õpetuse saad iga hetk kinni panna.</p>" },
     { sel: "#warn", t: "Loe seda kõigepealt", x: "<p>Erakondi ei saa lihtsalt protsentide järgi pingeritta panna.</p><p>Valitsuses olnud erakond saab oma lubadusi ise ellu viia. Opositsioonis olev erakond ei saa, sest tal pole Riigikogus piisavalt hääli.</p>" },
     { sel: "#filters", t: "Vali, mida näha tahad", x: "<p>Siin saad valida ühe erakonna, ühe teema (näiteks pensionid) või ühe tulemuse. Kõik graafikud ja tabelid muutuvad kohe.</p><p>Vajuta <b>Näita mulle</b>, ja ma valin teemaks „Pensionid”.</p>",
       act: "Näita mulle", run: () => app.setFilters({ dom: "Pensionid" }) },

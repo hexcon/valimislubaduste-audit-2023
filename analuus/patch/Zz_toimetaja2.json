@@ -1,0 +1,11 @@
+{
+ "cluster": "ZZ_toimetaja2",
+ "patches": [
+  {
+   "id": "KESK-149",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": null,
+   "pohjendus": "Platvormitöö õigusraamistik on loodud (1003 SE), kuid lubatud kindlustuste tagamist seadus ei sisalda. Keskerakond hääletas seaduse vastu; põhjendust ei leitud. Kuna seadus täidab lubadust vaid osaliselt, ei ole vastuhääl lubadusega otseses vastuolus. Hinnatud samamoodi nagu E200-136 ja faktikontrolli teises voorus leevendatud osalised vastuolud: OSALISELT KOOSKÕLAS, roll VASTANE."
+  }
+ ]
+}

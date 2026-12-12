@@ -4,11 +4,11 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 
 | Kaust või fail | Sisu |
 |---|---|
-| `BRIEF.md` … `BRIEF4.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register). |
+| `BRIEF.md` … `BRIEF6.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine). |
 | `HANDOFF.md` | Töö seis, tehtud sammud, lahtised küsimused ja piirangud. |
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
 | `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
-| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja. |
+| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zz toimetaja. |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
 
@@ -28,6 +28,7 @@ python3 scripts/narratiiv.py       # kokkuvõtte tekstid
 python3 scripts/metoodika.py
 python3 scripts/build_xlsx.py
 python3 scripts/build_pdf.py
+python3 scripts/build_json.py
 python3 scripts/export_app_data.py # veebirakenduse andmed -> ../assets/data/
 ```
 
