@@ -8,6 +8,7 @@ Reformierakond, EKRE, Keskerakond, Eesti 200, Isamaa ja SDE.
 - 715 kirjet: 677 ametliku programmi lubadust ja 38 kampaanialubadust.
 - Iga kirje juures on staatus, erakonna järjepidevus ja roll, põhjendus ning allikate lingid.
 - Töölaud töötab ühe HTML-failina ilma serverita: filtrid, otsing, erakondade võrdlus, detailvaade ja CSV eksport.
+- Lehel on samm-sammuline õpetus (nupp „Kuidas lehte kasutada?”) ja lihtsas keeles sõnastik.
 
 ## Piirangud
 
