@@ -1,0 +1,14 @@
+{
+  "name": "valimislubaduste-audit-2023",
+  "private": true,
+  "description": "Eesti erakondade 2023. aasta Riigikogu valimislubaduste audit: veebirakendus",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "build:offline": "node tools/build-offline.mjs",
+    "test": "python3 tests/e2e.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

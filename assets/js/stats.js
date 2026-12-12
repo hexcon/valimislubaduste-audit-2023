@@ -1,0 +1,33 @@
+// Koondnäitajad. Sama metoodika nagu raportis (vt analuus/scripts/compute.py).
+import { STATUSES, ASSESSABLE, WEIGHTS, CONSISTENCY, POSITION } from "./config.js";
+
+export function stats(rows) {
+  const c = Object.fromEntries(STATUSES.map((s) => [s, 0]));
+  const j = Object.fromEntries(CONSISTENCY.map((s) => [s, 0]));
+  for (const r of rows) {
+    c[r.staatus] = (c[r.staatus] || 0) + 1;
+    j[r.jarjepidevus] = (j[r.jarjepidevus] || 0) + 1;
+  }
+  const ass = ASSESSABLE.reduce((a, s) => a + c[s], 0);
+  const act = j["KOOSKÕLAS"] + j["OSALISELT KOOSKÕLAS"] + j["VASTUOLUS"];
+  const weighted = Object.entries(WEIGHTS).reduce((a, [s, w]) => a + w * c[s], 0);
+  return {
+    n: rows.length, c, j, ass, act,
+    range: ass ? (100 * c["TÄIDETUD"]) / ass : null,
+    kaalutud: ass ? (100 * weighted) / ass : null,
+    jarjep: act ? (100 * (j["KOOSKÕLAS"] + 0.5 * j["OSALISELT KOOSKÕLAS"])) / act : null,
+    vastup: act ? (100 * j["VASTUOLUS"]) / act : null,
+  };
+}
+
+export function filterRows(rows, f) {
+  const q = (f.q || "").trim().toLowerCase();
+  return rows.filter((r) =>
+    (!f.party || r.erakond === f.party) &&
+    (!f.dom || r.valdkond === f.dom) &&
+    (!f.status || r.staatus === f.status) &&
+    (!f.gov || POSITION[r.erakond] === f.gov) &&
+    (!f.type || r.tyyp === f.type) &&
+    (!q || [r.id, r.kokkuvote, r.toendusmaterjal, r.pohjendus, r.alamvaldkond, r.valdkond]
+      .join(" ").toLowerCase().includes(q)));
+}

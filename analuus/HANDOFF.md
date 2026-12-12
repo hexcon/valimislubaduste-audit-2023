@@ -9,10 +9,10 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
    Kokku 715 kirjet (677 programmi, 38 kampaania). Muutmata koopia tekib `data/v1/` esimesel `apply_patches.py` käivitusel.
 3. Viiteandmed: `data/koalitsioonid.json`, `data/haaletused.json` (45 kirjet), `data/majandus.json` (41 näitajat),
    `data/maksuparameetrid.json` (2023–2027).
-4. Algtekstid, loetud töölauarakenduse brauseriga: EKRE programm ja riigikaitseprogramm (`data/_EKRE_programm_punktid.md`),
-   Eesti 200 programm (`src/E200_rk2023.txt`).
+4. Algtekstid, loetud brauseriga: EKRE programm ja riigikaitseprogramm (ümbersõnastatud punktid `data/_EKRE_programm_punktid.md`),
+   Eesti 200 programm (algtekst ei ole repos).
 5. Skriptid (`scripts/`): `compute.py` (koond, tundlikkus, heatmap, CSV), `leibkonnad.py`, `worklists.py`,
-   `apply_patches.py`, `metoodika.py`, `build_xlsx.py`, `build_pdf.py`, `build_html.py`, `shot.py` ja `tour_test.py` (HTML-i brauseritest, vajab Playwrighti).
+   `apply_patches.py`, `metoodika.py`, `build_xlsx.py`, `build_pdf.py`, `export_app_data.py` (veebirakenduse andmed). Rakenduse testid: repo `tests/e2e.py`.
 6. Proovifailid `out/` kaustas: XLSX (recalc 0 viga), PDF (~85 lk), HTML (brauseris testitud, konsoolivigu pole).
 
 ## Valmis
@@ -31,8 +31,8 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
 ## Uuendamine tulevikus
 
 1. Lisa parandused uue failina `patch/` kausta (sama vorming, vt BRIEF2.md).
-2. Käivita järjekorras: rk_fetch.py ja rk_build.py (kui vaja uusi hääletusi), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, build_html.py.
-3. Kopeeri out/Erakondade_valimislubaduste_dashboard.html repo kausta nimega index.html ja tee push.
+2. Käivita järjekorras: rk_fetch.py ja rk_build.py (kui vaja uusi hääletusi), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, export_app_data.py; repo juurkaustas `npm run build:offline` ja `npm test`.
+3. Veebirakendus (repo juurkaust: index.html, assets/) loeb andmeid kaustast assets/data/. Tee push; GitHub Pages avaldab muudatuse.
 4. Kontrolli: narratiiv.py prindib tundmatud ID-d; top20.py prindib hinnanguta vastuolud (lisa neile punktid SC sõnastikku).
 
 ## Lahtised küsimused faktikontrollist

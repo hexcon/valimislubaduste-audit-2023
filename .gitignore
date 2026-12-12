@@ -1,0 +1,5 @@
+node_modules/
+analuus/out/
+analuus/rk/
+__pycache__/
+tests/_*.png

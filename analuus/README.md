@@ -28,11 +28,11 @@ python3 scripts/narratiiv.py       # kokkuvõtte tekstid
 python3 scripts/metoodika.py
 python3 scripts/build_xlsx.py
 python3 scripts/build_pdf.py
-python3 scripts/build_html.py      # out/Erakondade_valimislubaduste_dashboard.html
+python3 scripts/export_app_data.py # veebirakenduse andmed -> ../assets/data/
 ```
 
-Väljundid tekivad kausta `out/`. Avalik leht on repo juurkaustas `index.html`: selle uuendamiseks kopeeri
-`out/Erakondade_valimislubaduste_dashboard.html` nimega `index.html` repo juurkausta.
+Väljundid tekivad kausta `out/`. Veebirakendus asub repo juurkaustas ja loeb andmeid kaustast `assets/data/`.
+Võrguühenduseta versiooni koostamine ja testid on kirjeldatud repo juurkausta README-s.
 
 Riigikogu hääletuste uuendamiseks käivita `scripts/rk_fetch.py` ja `scripts/rk_build.py`. Need laadivad andmed
 avaandmete API-st (`api.riigikogu.ee`) ja kirjutavad `data/rk_loppaaletused.json`. Vahemälu (`rk/`) ei ole repos.
