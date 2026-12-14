@@ -71,7 +71,9 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - ISA-134: sisenemispiirangu erandid on laiemad kui humanitaarsed; rangemalt OSALISELT TÄIDETUD.
 - SDE-099 ja E200-031 on mõlemad PEAMINE ALGATAJA: E200 ministeerium valmistas ette 662 SE, SDE algatas varjendikohustuse eelnõu 635 SE.
 - KESK-095, REF-051: Kultuuriministeeriumi register (adr.rik.ee/kum) ei võimalda otsingut; peegelsaidi viited jäävad, märgitud.
-- KESK-105, KESK-107: Kaitseministeeriumi PDF jäi avamata (luba aegus).
+- KESK-105, KESK-107: Kaitseministeeriumi PDF („2026. aasta riigikaitses”) avati hiljem ja faktid kinnitati (toimetaja märge kirjetes).
+- KESK-144: vahehindamise aruanne ei nimeta rakenduskava koostamise kuupäeva; staatus jääb ENNE VALIMISI TÄIDETUD.
+- Ajakontroll 14.12.2026: ühelgi „TÄHTAEG POLE SAABUNUD” kirjel ei ole tähtaeg möödas; „jõustuma” vormid seitsmes kirjes on ajalooliselt õiged (edasilükkamised).
 
 5. voorust:
 
