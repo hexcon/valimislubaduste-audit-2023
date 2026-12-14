@@ -4,13 +4,17 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 
 | Kaust või fail | Sisu |
 |---|---|
-| `BRIEF.md` … `BRIEF10V.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine, 7. voor uute kirjete kontroll, 8. voor erakonna tegevus muudest hääletustest, 8V selle kontroll, 9. voor kontrollimata tulemused ja eelnõude muudatusettepanekud, 9V selle kontroll, 10. voor viimane kontrollimata tulemuste otsing, 10V selle kontroll). |
+| `BRIEF.md` … `BRIEF11.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine, 7. voor uute kirjete kontroll, 8. voor erakonna tegevus muudest hääletustest, 8V selle kontroll, 9. voor kontrollimata tulemused ja eelnõude muudatusettepanekud, 9V selle kontroll, 10. voor viimane kontrollimata tulemuste otsing, 10V selle kontroll). |
 | `HANDOFF.md` | Töö seis, tehtud sammud, lahtised küsimused ja piirangud. |
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
 | `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
 | `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja, Zzz 8. voor, Zzzz neljas faktikontroll, Zzzzz toimetaja, Zzzzzz 9. voor, Zzzzzzz viies faktikontroll, Zzzzzzzz toimetaja, Zzzzzzzzz 10. voor, Zzzzzzzzzz kuues faktikontroll, Zzzzzzzzzzz toimetaja. |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
+
+## Kõik korraga
+
+`bash analuus/scripts/run_all.sh` (repo juurest) ehitab kõik uuesti: Riigikogu andmed, parandused, arvutused, väljundfailid ja veebirakenduse andmed. `SKIP_FETCH=1` jätab Riigikogu API päringud vahele.
 
 ## Kordamine
 

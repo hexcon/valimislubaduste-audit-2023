@@ -1821,19 +1821,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE fraktsioon esitas Riigikogu otsuse eelnõu 966 OE, millega paluti valitsusel välja töötada seadus ebaregulaarse sissetulekuga loovisikute ravikindlustuse tagamiseks; 18.11.2026 eelnõu ei saanud vajalikku häälteenamust (33 poolt, nõutud vähemalt 51). Vabakutseliste loovisikute ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteemi loomist ei tuvastatud. 966 OE hääletus 18.11.2026 toimus SDE opositsiooniperioodil (alates 11.03.2025): SDE fraktsioon 7 poolt, 2 puudus (kokku 33 poolt, 0 vastu; API staatus: tagasi lükatud).",
+   "toendusmaterjal": "SDE fraktsioon esitas Riigikogu otsuse eelnõu 966 OE, millega paluti valitsusel välja töötada seadus ebaregulaarse sissetulekuga loovisikute ravikindlustuse tagamiseks; 18.11.2026 eelnõu ei saanud vajalikku häälteenamust (33 poolt, nõutud vähemalt 51). Vabakutseliste loovisikute ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteemi loomist ei tuvastatud. 966 OE hääletus 18.11.2026 toimus SDE opositsiooniperioodil (alates 11.03.2025): SDE fraktsioon 7 poolt, 2 puudus (kokku 33 poolt, 0 vastu; API staatus: tagasi lükatud). Eesti Kultuurkapitali seaduse ja hasartmängumaksu seaduse muutmise seadus 338 SE (kultuurikomisjoni eelnõu, vastu võetud 20.03.2024: 54 poolt, 1 vastu; API üksikhäältest SDE fraktsioon 5 poolt, 3 ei hääletanud, 1 puudus) nimetas Kultuurkapitali loometöötoetuse loometöötasuks, mida makstakse käsunduslepinguga ja millega kaasnevad sotsiaalmaksuga seotud kaitsed. Muudatus puudutab ainult Kultuurkapitali loometöötasu saajaid, mitte kõiki vabakutselisi loovisikuid (sama tõend on kirjes KESK-114).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
-    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638"
+    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0984addc-1900-4a8f-aaf0-46e9b2831709",
+    "https://api.riigikogu.ee/api/votings/b5269394-dbe5-42eb-917a-c4d891328def"
    ],
-   "pohjendus": "Lubatud süsteemi ei ole loodud. SDE tegi opositsioonis vastava ettepaneku, mis ei läinud läbi. Vaikimisi tähtaeg pole möödas. [Hääletusandmed 12.12.2026: lisatud 966 OE hääletuse kirje; hinnang muutmata]",
+   "pohjendus": "Lubatud süsteemi ei ole loodud. SDE tegi opositsioonis vastava ettepaneku, mis ei läinud läbi. Vaikimisi tähtaeg pole möödas. [Hääletusandmed 12.12.2026: lisatud 966 OE hääletuse kirje; hinnang muutmata] [Toimetaja, 14.12.2026: lisatud 338 SE (loometöötasu) ja SDE poolthääl. Staatus jääb TÄHTAEG POLE SAABUNUD: lubatud süsteemi kõigile vabakutselistele loovisikutele (ravi-, töötus- ja pensionikindlustus ning vanemahüvitis) ei loodud ja loometöötasu katab vaid kitsast rühma; erinevus KESK-114-st (OSALISELT TÄIDETUD, lubadus „sotsiaalsed garantiid“) tuleneb lubaduse sõnastusest. Järjepidevus ja roll jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },

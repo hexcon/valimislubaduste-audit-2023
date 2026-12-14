@@ -3298,12 +3298,14 @@
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 11.04.2026: uue suursaarte parvlaeva ehitab Poola laevatehas CRIST (50 mln eurot); laev on elektriline (kaldalt laetavad akud, diisel varuvõimalusena), valmib 2028. a lõpuks ja sõidab vaid Virtsu–Kuivastu liinil. Varasem hübriid- ja vesinikulaeva hange kukkus 2024. a läbi. ERR 11.04.2026: riigiettevõtte TS Laevad hankel tellitud uue suursaarte parvlaeva puhul kaitses taristuminister Kuldar Leis (Reformierakond) laeva tehnilisi valikuid; laev on akutoitel ja kaldalt laetav, diisel on varuks.",
+   "toendusmaterjal": "ERR 11.04.2026: uue suursaarte parvlaeva ehitab Poola laevatehas CRIST (50 mln eurot); laev on elektriline (kaldalt laetavad akud, diisel varuvõimalusena), valmib 2028. a lõpuks ja sõidab vaid Virtsu–Kuivastu liinil. Varasem hübriid- ja vesinikulaeva hange kukkus 2024. a läbi. ERR 11.04.2026: riigiettevõtte TS Laevad hankel tellitud uue suursaarte parvlaeva puhul kaitses taristuminister Kuldar Leis (Reformierakond) laeva tehnilisi valikuid; laev on akutoitel ja kaldalt laetav, diisel on varuks. ERR 10.04.2026 (Kliimaministeeriumi teade hanke tulemusest): viienda suursaarte parvlaeva hanget korraldati kolmandat korda (võistlev dialoog) ja selle võitis Poola laevatehas CRIST S.A. (49,93 mln eurot, sh 28 mln eurot EL-i moderniseerimisfondist, ülejäänu CO2-vahenditest); uus laev peab üle võtma asenduslaeva Regula (ehitatud 1971), mille teenistusaeg lõpeb 2028. a lõpus. ERR 20.05.2026: riigilaevastik sõlmis CRIST-iga lepingu; laev valmib 30 kuu jooksul ja esimesed reisid on kavas 2028. a lõpus; põhiliin on Virtsu–Kuivastu, võimalik ka Rohuküla–Heltermaa; põhienergia on kaldalt laetav aku (3 MWh), biodiiselgeneraatorid on raskemate olude ja hädaolukorra jaoks; taristuminister K. Leis (Reformierakond) kommenteeris lepingut. Laev peab olema Regulast 64% energiatõhusam. Sama hange on kirjes REF-130 (viies parvlaev).",
    "allikate_urlid": [
     "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
-    "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi"
+    "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi",
+    "https://www.err.ee/1609991926/viienda-suursaarte-uhenduse-parvlaeva-ehitab-poola-tehas",
+    "https://www.err.ee/1610029369/viies-parvlaev-valmib-2028-aastal"
    ],
-   "pohjendus": "Üks akutoitel parvlaev on tellitud, kuid see pole täiesti heitevaba (diisel varuks) ega ole veel valmis; teiste laevade asendamist ei kontrollitud. Erakonna minister toetas valdavalt elektritoitel laeva soetamist, mis on lubadusega samas suunas; laev ei ole täielikult heitevaba ja asendab esialgu vaid ühe laeva. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; Reformierakonna taristuministri tegevus 2026. a parvlaevahankes]",
+   "pohjendus": "Üks akutoitel parvlaev on tellitud, kuid see pole täiesti heitevaba (diisel varuks) ega ole veel valmis; teiste laevade asendamist ei kontrollitud. Erakonna minister toetas valdavalt elektritoitel laeva soetamist, mis on lubadusega samas suunas; laev ei ole täielikult heitevaba ja asendab esialgu vaid ühe laeva. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; Reformierakonna taristuministri tegevus 2026. a parvlaevahankes] [Toimetaja, 14.12.2026: lisatud hanke tulemus ja leping (ERR 10.04 ja 20.05.2026; varumootorid on biodiiselgeneraatorid). REF-093 ja REF-130 käsitlevad sama hanget: laev asendab Regulat (1971), tõendid ühtlustatud; staatus ELLUVIIMISEL ja järjepidevus jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4069,7 +4071,7 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": 61,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "OSALISELT TÄIDETUD",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
@@ -4083,7 +4085,7 @@
     "https://kliimaministeerium.ee/sites/default/files/documents/2026-03/KEKK_lo%CC%83pparuanne.pdf",
     "https://kliimaministeerium.ee/sites/default/files/documents/2025-05/2025.05.05%20KEKKide%20koostamine%20ja%20rakendamine%20kokkuv%C3%B5te.pdf"
    ],
-   "pohjendus": "Programm lubab omavalitsustele võimalust (mitte kohustust) koostada pikaajalised kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Kliimaministeeriumi tellitud analüüsi (Civitta, veebruar 2026) järgi oli 2025. a lõpus kehtiv kohalik energia- ja kliimakava 61 omavalitsusel 79-st (77%); 80% kavadest koostati 2022–2023, seega suur osa enne valimisi või nende paiku, EL-i ühtekuuluvusfondide ja EMP vahendite toel. Analüüsi järgi tuginevad kavad KOHAK 2030-le, kliimapoliitika põhialustele 2050, riiklikule energia- ja kliimakavale jt; riigi elukeskkonna arengukava nende hulgas ei ole ja sellist dokumenti ei leitud. Omavalitsuste kavade koostamise võimalus on seega suures osas kasutusel, kuid lubatud riiklik alus puudub: OSALISELT TÄIDETUD. Menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Kliimaministeeriumi KEKK-analüüs (61 omavalitsust 79-st); faktikontrolli märkus jääb]",
+   "pohjendus": "Programm lubab omavalitsustele võimalust (mitte kohustust) koostada pikaajalised kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Kliimaministeeriumi tellitud analüüsi (Civitta, veebruar 2026) järgi oli 2025. a lõpus kehtiv kohalik energia- ja kliimakava 61 omavalitsusel 79-st (77%); 80% kavadest koostati 2022–2023, seega suur osa enne valimisi või nende paiku, EL-i ühtekuuluvusfondide ja EMP vahendite toel. Analüüsi järgi tuginevad kavad KOHAK 2030-le, kliimapoliitika põhialustele 2050, riiklikule energia- ja kliimakavale jt; riigi elukeskkonna arengukava nende hulgas ei ole ja sellist dokumenti ei leitud. Omavalitsuste kavade koostamise võimalus on seega suures osas kasutusel, kuid lubatud riiklik alus puudub. Menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Kliimaministeeriumi KEKK-analüüs (61 omavalitsust 79-st); faktikontrolli märkus jääb] [Toimetaja, 14.12.2026: OSALISELT TÄIDETUD → TÄHTAEG POLE SAABUNUD. Lubaduse uus osa on riigi elukeskkonna arengukava kui omavalitsuste kavade alus; sellist dokumenti ei ole (Civitta 2026; toimetaja otsing 14.12.2026 kinnitatud dokumenti ei leidnud). Omavalitsustel oli võimalus kavasid koostada juba enne valimisi ja 80% kehtivatest kavadest koostati 2022–2023 EL-i ja EMP toel, seega ei ole see lubaduse tulemus. Vaikimisi tähtaeg (märts 2027) pole möödas ja 928 SE on menetluses. Faktikontroll 6 nimetas OSALISELT TÄIDETUD hinnangut piiripealseks; tegelik_vaartus (61 KEKK-i) jääb praeguse seisu näitajaks; järjepidevus ja roll jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4502,21 +4504,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 9.04.2024: suursaarte viienda parvlaeva ehitushange (eesmärk liinile 2026) kukkus läbi, sest ainus pakkumus lükati tagasi. ERR 11.04.2026: uue parvlaeva ehitab Poola CRIST (50 mln eurot), laev valmib 2028. a lõpuks ja saab sõita vaid Virtsu–Kuivastu liinil; artikkel ei ütle, kas laev lisandub laevastikule või asendab Regulat.",
+   "toendusmaterjal": "ERR 9.04.2024: suursaarte viienda parvlaeva ehitushange (eesmärk liinile 2026) kukkus läbi, sest ainus pakkumus lükati tagasi. ERR 11.04.2026: uue parvlaeva ehitab Poola CRIST (50 mln eurot), laev valmib 2028. a lõpuks ja saab sõita vaid Virtsu–Kuivastu liinil; see artikkel ei ütle, kas laev lisandub laevastikule või asendab Regulat (vt ERR 10.04.2026 allpool). ERR 10.04.2026 (Kliimaministeeriumi teade hanke tulemusest): viienda suursaarte parvlaeva hanget korraldati kolmandat korda (võistlev dialoog) ja selle võitis Poola laevatehas CRIST S.A. (49,93 mln eurot, sh 28 mln eurot EL-i moderniseerimisfondist, ülejäänu CO2-vahenditest); uus laev peab üle võtma asenduslaeva Regula (ehitatud 1971), mille teenistusaeg lõpeb 2028. a lõpus. ERR 20.05.2026: riigilaevastik sõlmis CRIST-iga lepingu; laev valmib 30 kuu jooksul ja esimesed reisid on kavas 2028. a lõpus; põhiliin on Virtsu–Kuivastu, võimalik ka Rohuküla–Heltermaa; põhienergia on kaldalt laetav aku (3 MWh), biodiiselgeneraatorid on raskemate olude ja hädaolukorra jaoks; taristuminister K. Leis (Reformierakond) kommenteeris lepingut. Sama hange on kirjes REF-093 (süsinikuheiteta laevad).",
    "allikate_urlid": [
     "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi",
-    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil"
+    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
+    "https://www.err.ee/1609991926/viienda-suursaarte-uhenduse-parvlaeva-ehitab-poola-tehas",
+    "https://www.err.ee/1610029369/viies-parvlaev-valmib-2028-aastal"
    ],
-   "pohjendus": "Laev on tellitud, kuid valmib pärast valimisperioodi ja selle roll viienda laevana on ebaselge.",
+   "pohjendus": "Viies parvlaev on tellitud (leping 20.05.2026), kuid valmib pärast valimisperioodi (2028. a lõpus), seega ELLUVIIMISEL. Tegu on viienda parvlaeva hankega, mille laev asendab Regulat; kas seda kasutatakse vajaduspõhiselt ja hooajaliselt, nagu programm lubab, allikad ei ütle (TS Laevad kavatseb seda kasutada ühe põhilaevana). Hanke viis lõpule Kliimaministeerium, mille taristuvaldkonda juhtis Reformierakonna minister K. Leis; erakonna tegevus on lubadusega samas suunas, nagu kirjes REF-093. [Toimetaja, 14.12.2026: REF-130 ja REF-093 käsitlevad sama hanget (viienda suursaarte parvlaeva hange, leping CRIST S.A.-ga 20.05.2026); tõendid ühtlustatud, staatus ELLUVIIMISEL on mõlemas sama. Järjepidevus TÕENDAMATA → KOOSKÕLAS ja roll → TOETAJA nagu REF-093 (sama tegu, sama hinnang). Varasem lause, et laeva roll viienda laevana on ebaselge, asendatud: ERR 10.04.2026 järgi asendab laev Regulat]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-131",

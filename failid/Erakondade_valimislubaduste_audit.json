@@ -69,32 +69,32 @@
  "koond": {
   "Reformierakond": {
    "kokku": 139,
-   "hinnatavaid": 104,
-   "hinnatava_tegevusega": 106,
+   "hinnatavaid": 103,
+   "hinnatava_tegevusega": 107,
    "TÄIDETUD": 33,
    "TÄIDETUD %": 23.7,
-   "OSALISELT TÄIDETUD": 28,
-   "OSALISELT TÄIDETUD %": 20.1,
+   "OSALISELT TÄIDETUD": 27,
+   "OSALISELT TÄIDETUD %": 19.4,
    "ELLUVIIMISEL": 31,
    "ELLUVIIMISEL %": 22.3,
    "TÄITMATA": 8,
    "TÄITMATA %": 5.8,
    "VASTUPIDISELT TEGUTSETUD": 4,
    "VASTUPIDISELT TEGUTSETUD %": 2.9,
-   "TÄHTAEG POLE SAABUNUD": 24,
-   "TÄHTAEG POLE SAABUNUD %": 17.3,
+   "TÄHTAEG POLE SAABUNUD": 25,
+   "TÄHTAEG POLE SAABUNUD %": 18.0,
    "KONTROLLIMATU": 8,
    "KONTROLLIMATU %": 5.8,
    "ENNE VALIMISI TÄIDETUD": 3,
    "ENNE VALIMISI TÄIDETUD %": 2.2,
-   "J:KOOSKÕLAS": 66,
+   "J:KOOSKÕLAS": 67,
    "J:OSALISELT KOOSKÕLAS": 33,
    "J:VASTUOLUS": 7,
-   "J:TÕENDAMATA": 33,
-   "range_maar": 31.7,
-   "kaalutud_maar": 52.6,
-   "jarjepidevuse_indeks": 77.8,
-   "vastupidise_tegevuse_maar": 6.6,
+   "J:TÕENDAMATA": 32,
+   "range_maar": 32.0,
+   "kaalutud_maar": 52.7,
+   "jarjepidevuse_indeks": 78.0,
+   "vastupidise_tegevuse_maar": 6.5,
    "kampaanialubadusi": 4
   },
   "EKRE": {
@@ -117,13 +117,13 @@
    "KONTROLLIMATU %": 21.5,
    "ENNE VALIMISI TÄIDETUD": 0,
    "ENNE VALIMISI TÄIDETUD %": 0.0,
-   "J:KOOSKÕLAS": 58,
-   "J:OSALISELT KOOSKÕLAS": 17,
+   "J:KOOSKÕLAS": 57,
+   "J:OSALISELT KOOSKÕLAS": 18,
    "J:VASTUOLUS": 0,
    "J:TÕENDAMATA": 55,
    "range_maar": 12.5,
-   "kaalutud_maar": 41.2,
-   "jarjepidevuse_indeks": 88.7,
+   "kaalutud_maar": 41.3,
+   "jarjepidevuse_indeks": 88.0,
    "vastupidise_tegevuse_maar": 0.0,
    "kampaanialubadusi": 6
   },
@@ -189,12 +189,12 @@
   },
   "Isamaa": {
    "kokku": 140,
-   "hinnatavaid": 68,
+   "hinnatavaid": 69,
    "hinnatava_tegevusega": 65,
    "TÄIDETUD": 21,
    "TÄIDETUD %": 15.0,
-   "OSALISELT TÄIDETUD": 23,
-   "OSALISELT TÄIDETUD %": 16.4,
+   "OSALISELT TÄIDETUD": 24,
+   "OSALISELT TÄIDETUD %": 17.1,
    "ELLUVIIMISEL": 21,
    "ELLUVIIMISEL %": 15.0,
    "TÄITMATA": 3,
@@ -205,14 +205,14 @@
    "TÄHTAEG POLE SAABUNUD %": 35.7,
    "KONTROLLIMATU": 20,
    "KONTROLLIMATU %": 14.3,
-   "ENNE VALIMISI TÄIDETUD": 2,
-   "ENNE VALIMISI TÄIDETUD %": 1.4,
+   "ENNE VALIMISI TÄIDETUD": 1,
+   "ENNE VALIMISI TÄIDETUD %": 0.7,
    "J:KOOSKÕLAS": 46,
    "J:OSALISELT KOOSKÕLAS": 19,
    "J:VASTUOLUS": 0,
    "J:TÕENDAMATA": 75,
-   "range_maar": 30.9,
-   "kaalutud_maar": 55.5,
+   "range_maar": 30.4,
+   "kaalutud_maar": 55.4,
    "jarjepidevuse_indeks": 85.4,
    "vastupidise_tegevuse_maar": 0.0,
    "kampaanialubadusi": 6
@@ -250,15 +250,15 @@
  },
  "tundlikkus": {
   "Reformierakond": {
-   "Põhikaalud (1 / 0,5 / 0,25)": 52.6,
-   "Range (1 / 0,25 / 0)": 38.5,
-   "Ilma elluviimiseta (1 / 0,5 / 0)": 45.2,
-   "Lahke (1 / 0,75 / 0,5)": 66.8,
-   "Mõõdetud täitmisprotsendiga (0–100% piiratud)": 52.8,
-   "Saabumata tähtaeg loetud nulliks": 42.8
+   "Põhikaalud (1 / 0,5 / 0,25)": 52.7,
+   "Range (1 / 0,25 / 0)": 38.6,
+   "Ilma elluviimiseta (1 / 0,5 / 0)": 45.1,
+   "Lahke (1 / 0,75 / 0,5)": 66.7,
+   "Mõõdetud täitmisprotsendiga (0–100% piiratud)": 52.9,
+   "Saabumata tähtaeg loetud nulliks": 42.4
   },
   "EKRE": {
-   "Põhikaalud (1 / 0,5 / 0,25)": 41.2,
+   "Põhikaalud (1 / 0,5 / 0,25)": 41.3,
    "Range (1 / 0,25 / 0)": 20.6,
    "Ilma elluviimiseta (1 / 0,5 / 0)": 28.8,
    "Lahke (1 / 0,75 / 0,5)": 61.9,
@@ -282,12 +282,12 @@
    "Saabumata tähtaeg loetud nulliks": 26.9
   },
   "Isamaa": {
-   "Põhikaalud (1 / 0,5 / 0,25)": 55.5,
-   "Range (1 / 0,25 / 0)": 39.3,
+   "Põhikaalud (1 / 0,5 / 0,25)": 55.4,
+   "Range (1 / 0,25 / 0)": 39.1,
    "Ilma elluviimiseta (1 / 0,5 / 0)": 47.8,
    "Lahke (1 / 0,75 / 0,5)": 71.7,
    "Mõõdetud täitmisprotsendiga (0–100% piiratud)": 55.1,
-   "Saabumata tähtaeg loetud nulliks": 32.0
+   "Saabumata tähtaeg loetud nulliks": 32.1
   },
   "SDE": {
    "Põhikaalud (1 / 0,5 / 0,25)": 49.1,
@@ -4009,12 +4009,14 @@
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 11.04.2026: uue suursaarte parvlaeva ehitab Poola laevatehas CRIST (50 mln eurot); laev on elektriline (kaldalt laetavad akud, diisel varuvõimalusena), valmib 2028. a lõpuks ja sõidab vaid Virtsu–Kuivastu liinil. Varasem hübriid- ja vesinikulaeva hange kukkus 2024. a läbi. ERR 11.04.2026: riigiettevõtte TS Laevad hankel tellitud uue suursaarte parvlaeva puhul kaitses taristuminister Kuldar Leis (Reformierakond) laeva tehnilisi valikuid; laev on akutoitel ja kaldalt laetav, diisel on varuks.",
+   "toendusmaterjal": "ERR 11.04.2026: uue suursaarte parvlaeva ehitab Poola laevatehas CRIST (50 mln eurot); laev on elektriline (kaldalt laetavad akud, diisel varuvõimalusena), valmib 2028. a lõpuks ja sõidab vaid Virtsu–Kuivastu liinil. Varasem hübriid- ja vesinikulaeva hange kukkus 2024. a läbi. ERR 11.04.2026: riigiettevõtte TS Laevad hankel tellitud uue suursaarte parvlaeva puhul kaitses taristuminister Kuldar Leis (Reformierakond) laeva tehnilisi valikuid; laev on akutoitel ja kaldalt laetav, diisel on varuks. ERR 10.04.2026 (Kliimaministeeriumi teade hanke tulemusest): viienda suursaarte parvlaeva hanget korraldati kolmandat korda (võistlev dialoog) ja selle võitis Poola laevatehas CRIST S.A. (49,93 mln eurot, sh 28 mln eurot EL-i moderniseerimisfondist, ülejäänu CO2-vahenditest); uus laev peab üle võtma asenduslaeva Regula (ehitatud 1971), mille teenistusaeg lõpeb 2028. a lõpus. ERR 20.05.2026: riigilaevastik sõlmis CRIST-iga lepingu; laev valmib 30 kuu jooksul ja esimesed reisid on kavas 2028. a lõpus; põhiliin on Virtsu–Kuivastu, võimalik ka Rohuküla–Heltermaa; põhienergia on kaldalt laetav aku (3 MWh), biodiiselgeneraatorid on raskemate olude ja hädaolukorra jaoks; taristuminister K. Leis (Reformierakond) kommenteeris lepingut. Laev peab olema Regulast 64% energiatõhusam. Sama hange on kirjes REF-130 (viies parvlaev).",
    "allikate_urlid": [
     "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
-    "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi"
+    "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi",
+    "https://www.err.ee/1609991926/viienda-suursaarte-uhenduse-parvlaeva-ehitab-poola-tehas",
+    "https://www.err.ee/1610029369/viies-parvlaev-valmib-2028-aastal"
    ],
-   "pohjendus": "Üks akutoitel parvlaev on tellitud, kuid see pole täiesti heitevaba (diisel varuks) ega ole veel valmis; teiste laevade asendamist ei kontrollitud. Erakonna minister toetas valdavalt elektritoitel laeva soetamist, mis on lubadusega samas suunas; laev ei ole täielikult heitevaba ja asendab esialgu vaid ühe laeva. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; Reformierakonna taristuministri tegevus 2026. a parvlaevahankes]",
+   "pohjendus": "Üks akutoitel parvlaev on tellitud, kuid see pole täiesti heitevaba (diisel varuks) ega ole veel valmis; teiste laevade asendamist ei kontrollitud. Erakonna minister toetas valdavalt elektritoitel laeva soetamist, mis on lubadusega samas suunas; laev ei ole täielikult heitevaba ja asendab esialgu vaid ühe laeva. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; Reformierakonna taristuministri tegevus 2026. a parvlaevahankes] [Toimetaja, 14.12.2026: lisatud hanke tulemus ja leping (ERR 10.04 ja 20.05.2026; varumootorid on biodiiselgeneraatorid). REF-093 ja REF-130 käsitlevad sama hanget: laev asendab Regulat (1971), tõendid ühtlustatud; staatus ELLUVIIMISEL ja järjepidevus jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "REF"
@@ -4804,7 +4806,7 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": 61,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "OSALISELT TÄIDETUD",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
@@ -4818,7 +4820,7 @@
     "https://kliimaministeerium.ee/sites/default/files/documents/2026-03/KEKK_lo%CC%83pparuanne.pdf",
     "https://kliimaministeerium.ee/sites/default/files/documents/2025-05/2025.05.05%20KEKKide%20koostamine%20ja%20rakendamine%20kokkuv%C3%B5te.pdf"
    ],
-   "pohjendus": "Programm lubab omavalitsustele võimalust (mitte kohustust) koostada pikaajalised kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Kliimaministeeriumi tellitud analüüsi (Civitta, veebruar 2026) järgi oli 2025. a lõpus kehtiv kohalik energia- ja kliimakava 61 omavalitsusel 79-st (77%); 80% kavadest koostati 2022–2023, seega suur osa enne valimisi või nende paiku, EL-i ühtekuuluvusfondide ja EMP vahendite toel. Analüüsi järgi tuginevad kavad KOHAK 2030-le, kliimapoliitika põhialustele 2050, riiklikule energia- ja kliimakavale jt; riigi elukeskkonna arengukava nende hulgas ei ole ja sellist dokumenti ei leitud. Omavalitsuste kavade koostamise võimalus on seega suures osas kasutusel, kuid lubatud riiklik alus puudub: OSALISELT TÄIDETUD. Menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Kliimaministeeriumi KEKK-analüüs (61 omavalitsust 79-st); faktikontrolli märkus jääb]",
+   "pohjendus": "Programm lubab omavalitsustele võimalust (mitte kohustust) koostada pikaajalised kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Kliimaministeeriumi tellitud analüüsi (Civitta, veebruar 2026) järgi oli 2025. a lõpus kehtiv kohalik energia- ja kliimakava 61 omavalitsusel 79-st (77%); 80% kavadest koostati 2022–2023, seega suur osa enne valimisi või nende paiku, EL-i ühtekuuluvusfondide ja EMP vahendite toel. Analüüsi järgi tuginevad kavad KOHAK 2030-le, kliimapoliitika põhialustele 2050, riiklikule energia- ja kliimakavale jt; riigi elukeskkonna arengukava nende hulgas ei ole ja sellist dokumenti ei leitud. Omavalitsuste kavade koostamise võimalus on seega suures osas kasutusel, kuid lubatud riiklik alus puudub. Menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Kliimaministeeriumi KEKK-analüüs (61 omavalitsust 79-st); faktikontrolli märkus jääb] [Toimetaja, 14.12.2026: OSALISELT TÄIDETUD → TÄHTAEG POLE SAABUNUD. Lubaduse uus osa on riigi elukeskkonna arengukava kui omavalitsuste kavade alus; sellist dokumenti ei ole (Civitta 2026; toimetaja otsing 14.12.2026 kinnitatud dokumenti ei leidnud). Omavalitsustel oli võimalus kavasid koostada juba enne valimisi ja 80% kehtivatest kavadest koostati 2022–2023 EL-i ja EMP toel, seega ei ole see lubaduse tulemus. Vaikimisi tähtaeg (märts 2027) pole möödas ja 928 SE on menetluses. Faktikontroll 6 nimetas OSALISELT TÄIDETUD hinnangut piiripealseks; tegelik_vaartus (61 KEKK-i) jääb praeguse seisu näitajaks; järjepidevus ja roll jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "REF"
@@ -5250,21 +5252,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 9.04.2024: suursaarte viienda parvlaeva ehitushange (eesmärk liinile 2026) kukkus läbi, sest ainus pakkumus lükati tagasi. ERR 11.04.2026: uue parvlaeva ehitab Poola CRIST (50 mln eurot), laev valmib 2028. a lõpuks ja saab sõita vaid Virtsu–Kuivastu liinil; artikkel ei ütle, kas laev lisandub laevastikule või asendab Regulat.",
+   "toendusmaterjal": "ERR 9.04.2024: suursaarte viienda parvlaeva ehitushange (eesmärk liinile 2026) kukkus läbi, sest ainus pakkumus lükati tagasi. ERR 11.04.2026: uue parvlaeva ehitab Poola CRIST (50 mln eurot), laev valmib 2028. a lõpuks ja saab sõita vaid Virtsu–Kuivastu liinil; see artikkel ei ütle, kas laev lisandub laevastikule või asendab Regulat (vt ERR 10.04.2026 allpool). ERR 10.04.2026 (Kliimaministeeriumi teade hanke tulemusest): viienda suursaarte parvlaeva hanget korraldati kolmandat korda (võistlev dialoog) ja selle võitis Poola laevatehas CRIST S.A. (49,93 mln eurot, sh 28 mln eurot EL-i moderniseerimisfondist, ülejäänu CO2-vahenditest); uus laev peab üle võtma asenduslaeva Regula (ehitatud 1971), mille teenistusaeg lõpeb 2028. a lõpus. ERR 20.05.2026: riigilaevastik sõlmis CRIST-iga lepingu; laev valmib 30 kuu jooksul ja esimesed reisid on kavas 2028. a lõpus; põhiliin on Virtsu–Kuivastu, võimalik ka Rohuküla–Heltermaa; põhienergia on kaldalt laetav aku (3 MWh), biodiiselgeneraatorid on raskemate olude ja hädaolukorra jaoks; taristuminister K. Leis (Reformierakond) kommenteeris lepingut. Sama hange on kirjes REF-093 (süsinikuheiteta laevad).",
    "allikate_urlid": [
     "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi",
-    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil"
+    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
+    "https://www.err.ee/1609991926/viienda-suursaarte-uhenduse-parvlaeva-ehitab-poola-tehas",
+    "https://www.err.ee/1610029369/viies-parvlaev-valmib-2028-aastal"
    ],
-   "pohjendus": "Laev on tellitud, kuid valmib pärast valimisperioodi ja selle roll viienda laevana on ebaselge.",
+   "pohjendus": "Viies parvlaev on tellitud (leping 20.05.2026), kuid valmib pärast valimisperioodi (2028. a lõpus), seega ELLUVIIMISEL. Tegu on viienda parvlaeva hankega, mille laev asendab Regulat; kas seda kasutatakse vajaduspõhiselt ja hooajaliselt, nagu programm lubab, allikad ei ütle (TS Laevad kavatseb seda kasutada ühe põhilaevana). Hanke viis lõpule Kliimaministeerium, mille taristuvaldkonda juhtis Reformierakonna minister K. Leis; erakonna tegevus on lubadusega samas suunas, nagu kirjes REF-093. [Toimetaja, 14.12.2026: REF-130 ja REF-093 käsitlevad sama hanget (viienda suursaarte parvlaeva hange, leping CRIST S.A.-ga 20.05.2026); tõendid ühtlustatud, staatus ELLUVIIMISEL on mõlemas sama. Järjepidevus TÕENDAMATA → KOOSKÕLAS ja roll → TOETAJA nagu REF-093 (sama tegu, sama hinnang). Varasem lause, et laeva roll viienda laevana on ebaselge, asendatud: ERR 10.04.2026 järgi asendab laev Regulat]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "REF"
   },
   {
@@ -9442,18 +9446,19 @@
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
-   "jarjepidevus": "KOOSKÕLAS",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE (välismaalasele rahvusvahelise kaitse andmise seadus, vastu võetud 18.05.2026: 53 poolt, 20 vastu; EKRE 9 vastu; jõustus 12.06.2026): § 1 ja § 19 lg 9 (taustakontroll määruse (EL) 2024/1356 alusel), § 78 lg 1 p 4 (keeldumine julgeolekuohu korral), järelevalve PPA ja KAPO poolt; VSS § 615 (välismaalase taustakontroll).",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE (välismaalasele rahvusvahelise kaitse andmise seadus, vastu võetud 18.05.2026: 53 poolt, 20 vastu; EKRE 9 vastu; jõustus 12.06.2026): § 1 ja § 19 lg 9 (taustakontroll määruse (EL) 2024/1356 alusel), § 78 lg 1 p 4 (keeldumine julgeolekuohu korral), järelevalve PPA ja KAPO poolt; VSS § 615 (välismaalase taustakontroll). 831 SE kolmas lugemine 18.05.2026 (stenogramm): M. Helme põhjendas EKRE fraktsiooni nimel vastuseisu EL-i solidaarsusmehhanismiga (rändajate ümberjagamine liikmesriikide vahel või rahaline panus), mida ta pidas riigi suveräänsuse rikkumiseks, ning sisserände ja madala sündimuse ohuga rahvastikule; taustakontrolli ega kaitse saajate viibimisnõudeid ta ei käsitlenud. Lõpphääletus (API üksikhäältest): EKRE 9 vastu.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
     "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/106613d7-8ba8-4a99-af92-b53a6fea7a3a",
     "https://api.riigikogu.ee/api/files/df10ccbb-929b-4dfe-8624-38ac6488fad9/download",
-    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5"
+    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5",
+    "https://stenogrammid.riigikogu.ee/202605181500"
    ],
-   "pohjendus": "Kontroll on kohustuslikuks tehtud osa saabujate suhtes. 12.06.2026 jõustunud uue välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) järgi teeb PPA rahvusvahelise kaitse taotlejate suhtes EL-i määruse 2024/1356 kohase taustakontrolli ning väljasõidukohustuse ja sissesõidukeelu seaduse uue § 615 järgi ka teiste määrusega hõlmatud välismaalaste suhtes; PPA-l ja KAPO-l on õigus kontrollida kaitse saajate viibimist, elamist ja töötamist. Ajutise kaitse taotlejatele kohaldatakse isikusamasuse kontrolli ja elamisloast võib keelduda julgeolekuohu korral (§ 78), kuid kõigi saabunud täiskasvanute ühetaolist täielikku julgeolekukontrolli seadus ette ei näe: OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust ei kontrollitud, seetõttu järjepidevust ei muudetud. Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu nägi ette kõigi kaitse saajate ja taotlejate taustakontrolli, mis vastab lubaduse sisule; eelnõu võeti tagasi ja seda ei hääletatud. Järjepidevus on kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE lõpptekst (taustakontroll, § 78) ja lõpphääletus]",
+   "pohjendus": "Kontroll on kohustuslikuks tehtud osa saabujate suhtes. 12.06.2026 jõustunud uue välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) järgi teeb PPA rahvusvahelise kaitse taotlejate suhtes EL-i määruse 2024/1356 kohase taustakontrolli ning väljasõidukohustuse ja sissesõidukeelu seaduse uue § 615 järgi ka teiste määrusega hõlmatud välismaalaste suhtes; PPA-l ja KAPO-l on õigus kontrollida kaitse saajate viibimist, elamist ja töötamist. Ajutise kaitse taotlejatele kohaldatakse isikusamasuse kontrolli ja elamisloast võib keelduda julgeolekuohu korral (§ 78), kuid kõigi saabunud täiskasvanute ühetaolist täielikku julgeolekukontrolli seadus ette ei näe: OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust 10. voorus ei kontrollitud (toimetaja leidis selle stenogrammist, vt allpool). Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu nägi ette kõigi kaitse saajate ja taotlejate taustakontrolli, mis vastab lubaduse sisule; eelnõu võeti tagasi ja seda ei hääletatud. Järjepidevus on kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE lõpptekst (taustakontroll, § 78) ja lõpphääletus] Erakonna oma ettepanek 282 OE vastas lubadusele, kuid fraktsioon hääletas vastu seadusele (831 SE), mis kehtestas taustakontrolli osaliselt. Vastuhääle põhjus oli EL-i solidaarsusmehhanism ja ränne üldiselt, mitte taustakontroll. 5. vooru reegli järgi (põhjendusega hääl või osaline vastuolu) on järjepidevus OSALISELT KOOSKÕLAS. [Toimetaja, 14.12.2026: järjepidevus KOOSKÕLAS → OSALISELT KOOSKÕLAS; lisatud EKRE vastuhääle põhjus 831 SE kolmandalt lugemiselt (M. Helme fraktsiooni nimel, 18.05.2026); roll jääb]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "EKRE"
@@ -9481,7 +9486,7 @@
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE lõpptekst § 79 lg 2: ajutise kaitse saaja elamisluba tunnistatakse kehtetuks eelkõige, kui eemalviibimine Eestist on kestnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul (seletuskirja § 79 selgitus); tööle asumise nõuet lõpptekstis ei ole. Lõpphääletus 18.05.2026: EKRE 9 vastu.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE lõpptekst § 79 lg 2: ajutise kaitse saaja elamisluba tunnistatakse kehtetuks eelkõige, kui eemalviibimine Eestist on kestnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul (seletuskirja § 79 selgitus); tööle asumise nõuet lõpptekstis ei ole. Lõpphääletus 18.05.2026: EKRE 9 vastu. 831 SE kolmas lugemine 18.05.2026 (stenogramm): M. Helme põhjendas EKRE fraktsiooni nimel vastuseisu EL-i solidaarsusmehhanismiga (rändajate ümberjagamine liikmesriikide vahel või rahaline panus), mida ta pidas riigi suveräänsuse rikkumiseks, ning sisserände ja madala sündimuse ohuga rahvastikule; taustakontrolli ega kaitse saajate viibimisnõudeid ta ei käsitlenud. Lõpphääletus (API üksikhäältest): EKRE 9 vastu.",
    "allikate_urlid": [
     "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
@@ -9490,9 +9495,10 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/106613d7-8ba8-4a99-af92-b53a6fea7a3a",
     "https://api.riigikogu.ee/api/files/df10ccbb-929b-4dfe-8624-38ac6488fad9/download",
     "https://api.riigikogu.ee/api/files/ee75cc38-e818-4338-af93-1aebd4a183d8/download",
-    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5"
+    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5",
+    "https://stenogrammid.riigikogu.ee/202605181500"
    ],
-   "pohjendus": "Riigis viibimise ajaline nõue on kehtestatud, tööle asumise nõuet ei leitud. 12.06.2026 jõustunud välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) § 79 lõike 2 järgi tunnistatakse ajutise kaitse saaja elamisluba kehtetuks eelkõige siis, kui ta on Eestist eemal olnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul. Seaduse lõpptekstist tööle asumise tähtaega ega kohustust ei leitud. Kas samasugune viibimisnõue kehtis juba enne valimisi, ei kontrollitud. OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust ei kontrollitud, seetõttu järjepidevust ei muudetud. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu seadis ajutise kaitse saajatele selged ajalised nõuded riigis viibimisele (3 päeva, 15 päeva), kuid tööle asumise nõue oli vaid kaudne (riik tasuks tervisekindlustuse ainult 150 päeva eest). Seega katab tegevus lubadusest osa ja järjepidevus on osaliselt kooskõlas. Eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE § 79 lg 2 (90/180 päeva); 4. vooru järeldus, et selliseid nõudeid seadvat eelnõu ei ole, ei pea paika]",
+   "pohjendus": "Riigis viibimise ajaline nõue on kehtestatud, tööle asumise nõuet ei leitud. 12.06.2026 jõustunud välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) § 79 lõike 2 järgi tunnistatakse ajutise kaitse saaja elamisluba kehtetuks eelkõige siis, kui ta on Eestist eemal olnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul. Seaduse lõpptekstist tööle asumise tähtaega ega kohustust ei leitud. Kas samasugune viibimisnõue kehtis juba enne valimisi, ei kontrollitud. OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust 10. voorus ei kontrollitud (toimetaja leidis selle stenogrammist, vt allpool). Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu seadis ajutise kaitse saajatele selged ajalised nõuded riigis viibimisele (3 päeva, 15 päeva), kuid tööle asumise nõue oli vaid kaudne (riik tasuks tervisekindlustuse ainult 150 päeva eest). Seega katab tegevus lubadusest osa ja järjepidevus on osaliselt kooskõlas. Eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE § 79 lg 2 (90/180 päeva); 4. vooru järeldus, et selliseid nõudeid seadvat eelnõu ei ole, ei pea paika] Fraktsioon hääletas vastu seadusele, mis kehtestas lubatud viibimisnõude osaliselt; vastuhääle põhjus (EL-i solidaarsusmehhanism ja ränne üldiselt) ei olnud lubadusega seotud. [Toimetaja, 14.12.2026: lisatud EKRE vastuhääle põhjus 831 SE kolmandalt lugemiselt (M. Helme fraktsiooni nimel, 18.05.2026); järjepidevus OSALISELT KOOSKÕLAS ja roll jäävad (282 OE katab lubadusest osa ning vastuhäälel on lubadusega mitteseotud põhjus; sama hinnang nagu EKRE-110)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "EKRE"
@@ -12171,7 +12177,7 @@
     "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
     "https://www.err.ee/1609879543/ajateenijatele-juhilubade-kompenseerimine-meeldib-nii-kaitsevaele-kui-ka-noortele"
    ],
-   "pohjendus": "Riigi ainus leitud juhiloa toetus on ajateenijate 1000-eurone juhilubade hüvitis: see kehtib alates 1.04.2023 kaitseväeteenistuse seaduse muudatuse alusel ja seda makstakse ajateenijale, kellel on teenistusse asumisel vähemalt B-kategooria juhiluba (ERR 8.12.2025; Kaitseressursside Ameti andmetel 4421 saajat). Meede on kitsam kui lubadus (ainult ajateenijad, mitte kõik koolilõpetajad) ja see võeti vastu enne valimisi. Kõigile koolilõpetajatele riigi toel B-kategooria juhiloa võimaldamise eelnõud ega meedet ei leitud; Keskerakonna 1066 SE käsitleb vaid juhtimisõiguse vanust. Vaikimisi tähtaeg (2027. a märts) ei ole möödas ja loobumist ei leitud, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit: liiklusseaduse muudatused (sh Keskerakonna 614, 840 ja 1066 SE) juhiloa riiklikku toetust ei käsitle. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud ajateenijate juhilubade hüvitis (ERR 8.12.2025)]",
+   "pohjendus": "Riigi ainus leitud juhiloa toetus on ajateenijate 1000-eurone juhilubade hüvitis: ERR-i järgi kehtib see alates 1.04.2023 kaitseväeteenistuse seaduse muudatuse alusel ja seda makstakse ajateenijale, kellel on teenistusse asumisel vähemalt B-kategooria juhiluba (ERR 8.12.2025; Kaitseressursside Ameti andmetel 4421 saajat). Meede on kitsam kui lubadus (ainult ajateenijad, mitte kõik koolilõpetajad). Millal hüvitise õiguslik alus vastu võeti, jäi kinnitamata: faktikontroll 6 avas kaks 1.04.2023 jõustunud kaitseväeteenistuse seaduse muudatust (vastu võetud 11.01.2023 ja 15.02.2023) ja kumbki seda sätet ei sisalda. Kõigile koolilõpetajatele riigi toel B-kategooria juhiloa võimaldamise eelnõud ega meedet ei leitud; Keskerakonna 1066 SE käsitleb vaid juhtimisõiguse vanust. Vaikimisi tähtaeg (2027. a märts) ei ole möödas ja loobumist ei leitud, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit: liiklusseaduse muudatused (sh Keskerakonna 614, 840 ja 1066 SE) juhiloa riiklikku toetust ei käsitle. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud ajateenijate juhilubade hüvitis (ERR 8.12.2025)] [Toimetaja, 14.12.2026: eemaldatud kinnitamata väide, et hüvitis võeti vastu enne valimisi (faktikontroll 6); hinnang muutmata]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2,
    "prefiks": "KESK"
@@ -15735,13 +15741,13 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 kiitis heaks juhtrühm 7.04.2021 ja kinnitas tervise- ja tööministri käskkiri nr 46 (30.04.2021). Vahehindamine (2026) leidis, et elluviimine on ebaühtlane: osa tegevusi on tehtud (nt HPV-vaktsineerimine poistele 2024, solaariumikeeld alaealistele), paljud osaliselt või alustamata; takistusteks inimressurss, rahastus ja juhtimine. Vahehindamise lõpparuande (2026) dokumendianalüüs tehti tegevuskava rakenduskava 14 teemaploki alusel ja aruanne kirjeldab tegevusi alates 2021. aastast (nt HPV kodutest sõeluuringu sihtrühmale alates 2021); rakenduskava koostamise kuupäeva aruande avatud osa ei esita.",
+   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 kiitis heaks juhtrühm 7.04.2021 ja kinnitas tervise- ja tööministri käskkiri nr 46 (30.04.2021). Vahehindamine (2026) leidis, et elluviimine on ebaühtlane: osa tegevusi on tehtud (nt HPV-vaktsineerimine poistele 2024, solaariumikeeld alaealistele), paljud osaliselt või alustamata; takistusteks inimressurss, rahastus ja juhtimine. Vahehindamise lõpparuande (2026) dokumendianalüüs tehti tegevuskava rakenduskava 14 teemaploki alusel ja aruanne kirjeldab tegevusi alates 2021. aastast (nt HPV kodutest sõeluuringu sihtrühmale alates 2021); rakenduskava koostamise kuupäeva aruande avatud osa ei esita. Toimetaja kontroll 14.12.2026: tegevuskava (kinnitatud 30.04.2021) kokkuvõtte (lk 7) järgi koostatakse esimene rakendusplaan, mis määrab tegevuste vastutajad ja tähtajad, 2021. a esimesel poolaastal ja see katab aastaid 2021–2024. Vahehindamise lõpparuande tabelite märkuste järgi sisaldab rakenduskava prioriteetseid tegevusi aastateks 2021–2025 ning tegevustel on rakenduskavas vastutajad. Rakenduskava kinnitamise kuupäeva ükski avatud allikas ei nimeta.",
    "allikate_urlid": [
     "https://www.Tervisekassa.ee/sites/default/files/V%C3%A4hit%C3%B5rje_tegevuskava_2021%E2%80%932030.pdf",
     "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Tegevuskava oli koostatud ja kinnitatud 2021. aastal ning selle elluviimine oli alanud enne valimisi; hilisem elluviimine on ebaühtlane. Rakenduskava olemasolu on vahehindamisega kinnitatud, kuid selle koostamise aeg (enne või pärast 5.03.2023) jäi kontrollimata; kui see koostati pärast valimisi, oleks õige staatus TÄIDETUD. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 34) lubab välja töötada tegevuskava „2020–2030“ rakenduskava ja alustada elluviimist, mitte koostada tegevuskava ennast; lisatud vahehindamise tõend; usaldusväärsus kõrge → keskmine; staatus muutmata]",
+   "pohjendus": "Tegevuskava oli koostatud ja kinnitatud 2021. aastal ning selle elluviimine oli alanud enne valimisi; hilisem elluviimine on ebaühtlane. Rakenduskava olemasolu on vahehindamisega kinnitatud, kuid selle koostamise aeg (enne või pärast 5.03.2023) jäi kontrollimata; kui see koostati pärast valimisi, oleks õige staatus TÄIDETUD. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 34) lubab välja töötada tegevuskava „2020–2030“ rakenduskava ja alustada elluviimist, mitte koostada tegevuskava ennast; lisatud vahehindamise tõend; usaldusväärsus kõrge → keskmine; staatus muutmata] [Toimetaja, 14.12.2026: rakenduskava kinnitamise kuupäeva ei leitud (tegevuskava, vahehindamise lõpparuanne, TAI ülevaated; 2 otsingut). Allikad viitavad koostamisele 2021. aastal ja tegevusperioodile alates 2021, mitte koostamisele pärast 5.03.2023, seega staatus ENNE VALIMISI TÄIDETUD jääb]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "KESK"
@@ -20791,19 +20797,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 17.10.2024: Ühendkuningriik määras Eesti kaitseks oma 4. brigaadi, mida hoitakse alates juulist 2025 kõrges valmiduses Ühendkuningriigis; brigaad ei paikne Eestis alaliselt. Eestis on alates 2017. aastast Briti lahingugrupp, mis kuulub Eesti 1. jalaväebrigaadi koosseisu, ning Eesti diviisi toetavad Briti staabiohvitserid. ERR News 17.07.2026: Briti lahingugrupp (u 800 sõdurit) kasvab 2027. aastal u 1200-ni, Eestisse eelpaigutatakse varustust ja laskemoona, et brigaad saaks kriisis kiiremini reageerida; 4. brigaad tuleb 2027. aastal Eestisse õppustele.",
+   "toendusmaterjal": "ERR 17.10.2024: Ühendkuningriik määras Eesti kaitseks oma 4. brigaadi, mida hoitakse alates juulist 2025 kõrges valmiduses Ühendkuningriigis; brigaad ei paikne Eestis alaliselt. Eestis on alates 2017. aastast Briti lahingugrupp, mis kuulub Eesti 1. jalaväebrigaadi koosseisu, ning Eesti diviisi toetavad Briti staabiohvitserid. ERR News 17.07.2026: Briti lahingugrupp (u 800 sõdurit) kasvab 2027. aastal u 1200-ni, Eestisse eelpaigutatakse varustust ja laskemoona, et brigaad saaks kriisis kiiremini reageerida; 4. brigaad tuleb 2027. aastal Eestisse õppustele. Ehitusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus 789 SE (riigikaitseliste ehitiste planeerimise ja ehitamise kiirendamine; Kaitseministeeriumi eelnõu, mille seletuskiri nimetab muu hulgas liitlaste vastuvõtmist) lõpphääletusel 21.04.2026 hääletas Eesti 200 fraktsioon poolt (13 poolt). Seadus ei käsitle liitlaste brigaadi alalist paiknemist Eestis.",
    "allikate_urlid": [
     "https://www.err.ee/1609494649/uhendkuningriik-pani-paika-eesti-kaitseks-maaratud-brigaadi",
-    "https://news.err.ee/1610079607/uk-to-deploy-more-soldiers-and-preposition-ammunition-in-estonia"
+    "https://news.err.ee/1610079607/uk-to-deploy-more-soldiers-and-preposition-ammunition-in-estonia",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd1a3db-3915-49c0-a198-24121528596f",
+    "https://api.riigikogu.ee/api/votings/61cb23e1-74e3-4f3b-b319-a711b5a1af30"
    ],
-   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 eraldi tegevust ei tuvastatud. [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105]",
+   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 hääletas 789 SE poolt, kuid see seadus kiirendab riigikaitseliste ehitiste rajamist üldiselt ja seos alalise brigaadi lubadusega on kaudne; Eesti 200 otsest tegevust brigaadi alaliseks paigutamiseks ei tuvastatud, seega järjepidevus jääb TÕENDAMATA (erinevalt ISA-046-st, mille lubadus hõlmab otse taristu rajamist liitlastele). [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105] [Toimetaja, 14.12.2026: lisatud 789 SE poolthääl ja hinnang, et seos alalise brigaadi lubadusega on kaudne; ainult sõnastus, hinnangud muutmata]",
    "usaldusvaarsus": "keskmine",
    "prefiks": "E200",
    "kontrollivoor": 2
@@ -23137,12 +23145,12 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. 10. voor: Tartu Ülikooli ja Haridus- ja Teadusministeeriumi haldusleping 2026–2028, p 3.2.6: eesmärk on, et igas valdkonnas oskaks vähemalt 50% doktorantuuri lõpetajatest eesti keelt vähemalt B2-tasemel. Tegeliku tulemuse andmeid ei leitud.",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. 10. voor: Tartu Ülikooli ja Haridus- ja Teadusministeeriumi haldusleping 2026–2028, p 3.2.6: ülikool tagab (lepingus kohustus, mitte üksnes eesmärk), et igas valdkonnas oskaks vähemalt 50% doktorantuuri lõpetajatest eesti keelt vähemalt B2-tasemel. Tegeliku tulemuse andmeid ei leitud.",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://ut.ee/sites/default/files/2026-05/HL_2026_TU%CC%88.pdf"
    ],
-   "pohjendus": "Sihi elluviimiseks on sõlmitud konkreetne leping, kuid tulemus pole teada. Tartu Ülikooli ja Haridus- ja Teadusministeeriumi haldusleping 2026–2028 (p 3.2.6) seab eesmärgiks suurendada vähemalt B2-tasemel eesti keelt oskavate doktorantuuri lõpetajate arvu, nii et igas valdkonnas oskaks seda vähemalt 50% lõpetajatest. Lõpetajate tegelikku keeleoskust kajastavat statistikat ei leitud ja lepingu lisas sellekohast näitajat ei ole. Teiste ülikoolide lepinguid ei kontrollitud. Varasemate voorude märkused: doktorantuuri lõpetajate eesti keele oskuse statistikat ei õnnestunud avada. 9. voorus kontrolliti eelnõude registrit: 849 SE (kõrgharidusseaduse muudatus 2026) ei sea doktorantide eesti keele oskuse nõuet; statistikat ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL (TÜ haldusleping 2026–2028 p 3.2.6)]",
+   "pohjendus": "Sihi elluviimiseks on sõlmitud konkreetne leping, kuid tulemus pole teada. Tartu Ülikooli ja Haridus- ja Teadusministeeriumi haldusleping 2026–2028 (p 3.2.6) kohustab ülikooli tagama („tagab“), et igas valdkonnas oskaks vähemalt 50% doktorantuuri lõpetajatest eesti keelt vähemalt B2-tasemel. Lõpetajate tegelikku keeleoskust kajastavat statistikat ei leitud ja lepingu lisas sellekohast näitajat ei ole. Teiste ülikoolide lepinguid ei kontrollitud. Varasemate voorude märkused: doktorantuuri lõpetajate eesti keele oskuse statistikat ei õnnestunud avada. 9. voorus kontrolliti eelnõude registrit: 849 SE (kõrgharidusseaduse muudatus 2026) ei sea doktorantide eesti keele oskuse nõuet; statistikat ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL (TÜ haldusleping 2026–2028 p 3.2.6)] [Toimetaja, 14.12.2026: p 3.2.6 kirjeldus parandatud faktikontrolli 6 järgi: lepingu sõnastus on „tagab“ (kohustus), mitte eesmärk; hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "ISA"
@@ -24013,7 +24021,7 @@
    "sihtvaartus": null,
    "mootuhik": "mln eurot aastas (Kaitseliidu sihtotstarbeline toetus)",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": 58.2,
+   "tegelik_vaartus": 55.2,
    "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
@@ -24030,7 +24038,7 @@
     "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-04/sojalise_riigikaitse_ja_heidutuse_programmi_avalik.pdf",
     "https://www.err.ee/1608890510/kaitseliit-saab-132-miljoni-euro-eest-maakaitsevarustust"
    ],
-   "pohjendus": "Kaitseliidule eraldatud raha on suurenenud. ERR-i (19.02.2023) järgi oli Kaitseliidu riigieelarveline eraldis 2023. aastal 50 mln eurot (2022: 48,5 mln). Kaitseministeeriumi programmi 2025–2028 tabeli 3 järgi on Kaitseliidule eraldatav sihtotstarbeline toetus 55,2 mln (2024), 58,2 mln (2025) ja 60,0 mln eurot (2026); 2025. ja 2026. a summad on programmi koostamisaegsed kavandatud summad. Kirjes varem toodud tegevuse „Kaitsetahe“ summad ei näita Kaitseliidu kogu toetust, sest programmi joonealuse märkuse järgi jaotub see mitme tegevuse vahel. Lisaks hangib RKIK maakaitsele varustust eraldi. Varasemate voorude märkused: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida; Kaitseliidu toetust sisaldav programmi tegevus 'Kaitsetahe' püsis 2024–2027 ligikaudu 28–33 mln euro juures ning Kaitseliidu enda eelarvet eraldi ei esitata. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. [4. voor 12.12.2026: lisatud Kaitseministeeriumi programmi andmed; hinnang muutmata] 9. voorus avati Kaitseministeeriumi esitlus „Sõjaline riigikaitse 2026. aastal“ ja 2026. a riigieelarve seletuskirja Kaitseministeeriumi osa; kumbki ei esita Kaitseliidu eraldi rahastust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD (Kaitseliidu sihtotstarbeline toetus 50 → 55,2 mln eurot 2023–2024)]",
+   "pohjendus": "Kaitseliidule eraldatud raha on suurenenud. ERR-i (19.02.2023) järgi oli Kaitseliidu riigieelarveline eraldis 2023. aastal 50 mln eurot (2022: 48,5 mln). Kaitseministeeriumi programmi 2025–2028 tabeli 3 järgi on Kaitseliidule eraldatav sihtotstarbeline toetus 55,2 mln (2024), 58,2 mln (2025) ja 60,0 mln eurot (2026); 2025. ja 2026. a summad on programmi koostamisaegsed kavandatud summad. Kirjes varem toodud tegevuse „Kaitsetahe“ summad ei näita Kaitseliidu kogu toetust, sest programmi joonealuse märkuse järgi jaotub see mitme tegevuse vahel. Lisaks hangib RKIK maakaitsele varustust eraldi. Varasemate voorude märkused: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida; Kaitseliidu toetust sisaldav programmi tegevus 'Kaitsetahe' püsis 2024–2027 ligikaudu 28–33 mln euro juures ning Kaitseliidu enda eelarvet eraldi ei esitata. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. [4. voor 12.12.2026: lisatud Kaitseministeeriumi programmi andmed; hinnang muutmata] 9. voorus avati Kaitseministeeriumi esitlus „Sõjaline riigikaitse 2026. aastal“ ja 2026. a riigieelarve seletuskirja Kaitseministeeriumi osa; kumbki ei esita Kaitseliidu eraldi rahastust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD (Kaitseliidu sihtotstarbeline toetus 50 → 55,2 mln eurot 2023–2024)] [Toimetaja, 14.12.2026: tegelik_vaartus 58,2 → 55,2 (2024. a eraldis; 58,2 oli programmi koostamisaegne 2025. a kavandatud summa) faktikontrolli 6 märkuse järgi; staatus muutmata]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "ISA"
@@ -26176,7 +26184,7 @@
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Looduskaitseseaduse, jahiseaduse ja riigivaraseaduse muutmise seaduse eelnõu 612 SE (valitsuse eelnõu, vastu võetud 17.06.2026, §-d 1 ja 3–5 jõustuvad 1.09.2026) algtekst oleks vähendanud teatud juhtudel poole võrra kaitstava kinnisasja väärtust, mille alusel riik selle omandab (§ 1 p 13 ja 14). Isamaa fraktsiooni muudatusettepanekud (P. Sibul) nõudsid nende punktide väljajätmist; teise lugemise loetelus on need nr 11 ja 12 ning juhtivkomisjon arvestas need täielikult (samuti nr 8). Vastuvõetud seaduse tekstis väärtuse poolitamise sätet ei ole. Isamaa ettepanekud nr 22 (kohaliku omavalitsuse tasandil kaitstava ala ja rohevõrgustiku kitsenduste hüvitamine ja kinnisasja omandamine) ja nr 39 (omandamise ja vahetuse hüvitise tulumaksuvabastus) jäeti arvestamata; nende üle täiskogus ei hääletatud. 612 SE lõpphääletusel Isamaa fraktsioon ei osalenud (7 ei hääletanud, 1 puudus). I lugemisel (15.05.2025) hääletas Isamaa eelnõu tagasilükkamise poolt (6 poolt, 2 ei hääletanud) ja 10.06.2026 II lugemise katkestamise poolt (7 poolt). Natura 2000 toetuste muutumist ei tuvastatud: ERR 29.05.2024 järgi oli range piiranguga metsa hüvitis 134 €/ha ja ministeerium kavatses seda veidi tõsta; ERR 29.08.2024 järgi taotles kliimaminister 7,4 mln eurot Natura 2000 erametsatoetuse tõstmiseks aastatel 2025–2027, kuid otsust artiklid ei kirjelda. 10. voor: Natura 2000 erametsades elurikkuse soodustamise toetuse määrus, § 3 lg 1: RT I, 22.03.2023, 15 redaktsioonis 134 eurot/ha sihtkaitsevööndis; kehtivas redaktsioonis (RT I, 02.08.2025, 14; muudatus RT I, 27.12.2024, 30, jõust. 1.01.2025) 160 eurot/ha. Piiranguvööndis ja hoiualal ilma metsaelupaigata on toetus kuni 60 eurot/ha nii enne kui ka pärast muudatust.",
+   "toendusmaterjal": "Looduskaitseseaduse, jahiseaduse ja riigivaraseaduse muutmise seaduse eelnõu 612 SE (valitsuse eelnõu, vastu võetud 17.06.2026, §-d 1 ja 3–5 jõustuvad 1.09.2026) algtekst oleks vähendanud teatud juhtudel poole võrra kaitstava kinnisasja väärtust, mille alusel riik selle omandab (§ 1 p 13 ja 14). Isamaa fraktsiooni muudatusettepanekud (P. Sibul) nõudsid nende punktide väljajätmist; teise lugemise loetelus on need nr 11 ja 12 ning juhtivkomisjon arvestas need täielikult (samuti nr 8). Vastuvõetud seaduse tekstis väärtuse poolitamise sätet ei ole. Isamaa ettepanekud nr 22 (kohaliku omavalitsuse tasandil kaitstava ala ja rohevõrgustiku kitsenduste hüvitamine ja kinnisasja omandamine) ja nr 39 (omandamise ja vahetuse hüvitise tulumaksuvabastus) jäeti arvestamata; nende üle täiskogus ei hääletatud. 612 SE lõpphääletusel Isamaa fraktsioon ei osalenud (7 ei hääletanud, 1 puudus). I lugemisel (15.05.2025) hääletas Isamaa eelnõu tagasilükkamise poolt (6 poolt, 2 ei hääletanud) ja 10.06.2026 II lugemise katkestamise poolt (7 poolt). Natura 2000 toetuste muutumist ei tuvastatud: ERR 29.05.2024 järgi oli range piiranguga metsa hüvitis 134 €/ha ja ministeerium kavatses seda veidi tõsta; ERR 29.08.2024 järgi taotles kliimaminister 7,4 mln eurot Natura 2000 erametsatoetuse tõstmiseks aastatel 2025–2027, kuid otsust artiklid ei kirjelda. 10. voor: Natura 2000 erametsades elurikkuse soodustamise toetuse määrus, § 3 lg 1: RT I, 22.03.2023, 15 redaktsioonis 134 eurot/ha sihtkaitsevööndis; kehtivas redaktsioonis (RT I, 02.08.2025, 14; muudatus RT I, 27.12.2024, 30, jõust. 1.01.2025) 160 eurot/ha. Piiranguvööndis ja hoiualal ilma metsaelupaigata on toetus kuni 60 eurot/ha nii enne kui ka pärast muudatust. 610 SE (looduskaitseseaduse muutmine, Natura hindamine; valitsuse eelnõu) esimene lugemine 14.05.2025: tagasilükkamise ettepaneku esitasid samasisuliselt Isamaa, SDE ja EKRE fraktsioon; hääletus 28 poolt, 46 vastu, 27 ei hääletanud (API üksikhäältest: Isamaa 6 poolt, 2 ei hääletanud). Stenogrammi järgi rääkis A. Metsoja Isamaa fraktsiooni nimel, et piirangutega kaasnevad kulud (nt Natura asjakohane hindamine, alates u 10 000 eurost) jäävad maaomaniku kanda, et asjakohane hüvitis oleks u 200 €/ha koos maamaksuvabastusega ja et piiranguga alade toetust võiks maksta automaatselt, ilma taotluseta.",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8eed247b-9a67-4fe2-851e-aa950aec0515",
@@ -26187,9 +26195,12 @@
     "https://www.err.ee/1609355883/ministeerium-kavatseb-veidi-tosta-huvitist-range-piiranguga-metsale",
     "https://www.err.ee/1609438100/kliimaminister-taotleb-raha-erametsaomanike-huvitiste-suurendamiseks",
     "https://www.riigiteataja.ee/akt/102082025014",
-    "https://www.riigiteataja.ee/akt/122032023015"
+    "https://www.riigiteataja.ee/akt/122032023015",
+    "https://api.riigikogu.ee/api/votings/36a37a66-8f9c-4fa2-a9db-a6e680e73c10",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a6b943c2-17a1-4c20-8803-26592eefdd14",
+    "https://stenogrammid.riigikogu.ee/202505141400"
    ],
-   "pohjendus": "Natura 2000 toetust on suurendatud, kuid kogu lubadus pole täidetud. Natura 2000 erametsades elurikkuse soodustamise toetuse määrust (maaeluministri 23.12.2022 määrus nr 78) muudeti 17.12.2024 (RT I, 27.12.2024, 30). Alates 1.01.2025 tõusis toetus sihtkaitsevööndis ja piiranguvööndi metsaelupaigas 134 eurolt 160 eurole hektari kohta aastas. Madalama määraga alade (piiranguvöönd ja hoiuala ilma metsaelupaigata) toetus jäi kuni 60 eurole. Lubaduse laiemat osa, õiglast hüvitist kõigi looduskaitseliste piirangute eest, ei saa selle põhjal täidetuks lugeda. Järjepidevuse ja rolli hinnang (9. voor) jääb muutmata. Varasemate voorude märkused: Natura 2000 toetuste muutust ei õnnestunud kinnitada. 9. voorus avati ERR-i 2024. a artiklid hüvitise tõstmise kavatsusest ja taotlusest, kuid otsust nendes ei ole; Kliimaministeeriumi Natura 2000 korralduse seletuskiri (2025) määrasid ei käsitle. Järjepidevus: Isamaa fraktsiooni muudatusettepanekud 612 SE-le kaitsesid otse maaomaniku hüvitise taset (väärtuse poolitamise väljajätmine võeti seadusesse üle) ja taotlesid kohaliku tasandi kitsenduste hüvitamist. Lubaduse teist osa, Natura 2000 toetuste suurendamist, need ei käsitle, seega OSALISELT KOOSKÕLAS. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa muudatusettepanekud 612 SE nr 11, 12 arvestati, nr 22 ja 39 mitte); staatus jääb KONTROLLIMATU] [Faktikontroll 5, 14.12.2026: 612 SE lõpphääletuse Isamaa arvud parandatud (kirjes olid Keskerakonna arvud); lisatud tagasilükkamise ja katkestamise hääletus; hinnang muutmata] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD (Natura 2000 metsatoetus 134 → 160 €/ha alates 2025)]",
+   "pohjendus": "Natura 2000 toetust on suurendatud, kuid kogu lubadus pole täidetud. Natura 2000 erametsades elurikkuse soodustamise toetuse määrust (maaeluministri 23.12.2022 määrus nr 78) muudeti 17.12.2024 (RT I, 27.12.2024, 30). Alates 1.01.2025 tõusis toetus sihtkaitsevööndis ja piiranguvööndi metsaelupaigas 134 eurolt 160 eurole hektari kohta aastas. Madalama määraga alade (piiranguvöönd ja hoiuala ilma metsaelupaigata) toetus jäi kuni 60 eurole. Lubaduse laiemat osa, õiglast hüvitist kõigi looduskaitseliste piirangute eest, ei saa selle põhjal täidetuks lugeda. Järjepidevuse ja rolli hinnang (9. voor) jääb muutmata. Varasemate voorude märkused: Natura 2000 toetuste muutust ei õnnestunud kinnitada. 9. voorus avati ERR-i 2024. a artiklid hüvitise tõstmise kavatsusest ja taotlusest, kuid otsust nendes ei ole; Kliimaministeeriumi Natura 2000 korralduse seletuskiri (2025) määrasid ei käsitle. Järjepidevus: Isamaa fraktsiooni muudatusettepanekud 612 SE-le kaitsesid otse maaomaniku hüvitise taset (väärtuse poolitamise väljajätmine võeti seadusesse üle) ja taotlesid kohaliku tasandi kitsenduste hüvitamist. Lubaduse teist osa, Natura 2000 toetuste suurendamist, need ei käsitle, seega OSALISELT KOOSKÕLAS. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa muudatusettepanekud 612 SE nr 11, 12 arvestati, nr 22 ja 39 mitte); staatus jääb KONTROLLIMATU] [Faktikontroll 5, 14.12.2026: 612 SE lõpphääletuse Isamaa arvud parandatud (kirjes olid Keskerakonna arvud); lisatud tagasilükkamise ja katkestamise hääletus; hinnang muutmata] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD (Natura 2000 metsatoetus 134 → 160 €/ha alates 2025)] [Toimetaja, 14.12.2026: lisatud 610 SE tagasilükkamise hääletus 14.05.2025 (Isamaa oli üks ettepaneku esitajaid, 6 poolt; A. Metsoja põhjendas fraktsiooni nimel maaomaniku kulude ja ebapiisava hüvitisega). Hääl on lubadusega kooskõlas, nagu SDE-086 puhul. Järjepidevus OSALISELT KOOSKÕLAS ja roll jäävad, sest Natura 2000 toetuste suurendamise ettepanekut Isamaa ei teinud (kõnes nimetati vaid soovitavat taset)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "ISA"
@@ -26599,7 +26610,7 @@
     "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
     "https://www.riigikontroll.ee/sites/default/files/documents/2025-11/19840_RKTR_6605_2-1.4_2350_002-1.pdf"
    ],
-   "pohjendus": "Püsivat iga-aastast baasrahastust ei ole tõendatud. Riigikontrolli 22.09.2025 ülevaate järgi rahuldati 2023. ja 2024. aastal riigiasutuste IT-kulude vajadusest umbes pool. Puudujääki kaeti lisaeelarvete ja toetusfondide rahaga. Baasrahastuse mehhanismi ülevaade ei maini. Alates 2026. aastast esitatakse kolme ministeeriumi IT-kulud riigieelarves programmina, kuid seda ei saa käsitleda baasrahastusena. Vaikimisi tähtaeg (märts 2027) pole möödas. Varasemate voorude märkused: püsiva iga-aastase digiriigi baasrahastuse mehhanismi olemasolu ei õnnestunud allikast kontrollida; 2027. a eelarves on küberturvalisusele ja tehisintellektile eraldi summad, kuid see ei tõenda baasrahastuse põhimõtet. 9. voorus avatud ERR 16.07.2026 (valitsuse digiriigi reform, IT-majade liitmine) ei kirjelda iga-aastase baasrahastuse mehhanismi. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (Riigikontroll 2025: IT-vajadusi rahuldati poolde mahtu, baasrahastust pole)]",
+   "pohjendus": "Püsivat iga-aastast baasrahastust ei ole tõendatud. Riigikontrolli 22.09.2025 ülevaate järgi rahuldati 2023. ja 2024. aastal riigiasutuste IT-kulude vajadusest umbes pool. Lisaeelarvete ja toetusfondide kaudu lisati raha, kuid puudujääk jäi alles. Baasrahastuse mehhanismi ülevaade ei maini. Alates 2026. aastast esitatakse kolme ministeeriumi IT-kulud riigieelarves programmina, kuid seda ei saa käsitleda baasrahastusena. Vaikimisi tähtaeg (märts 2027) pole möödas. Varasemate voorude märkused: püsiva iga-aastase digiriigi baasrahastuse mehhanismi olemasolu ei õnnestunud allikast kontrollida; 2027. a eelarves on küberturvalisusele ja tehisintellektile eraldi summad, kuid see ei tõenda baasrahastuse põhimõtet. 9. voorus avatud ERR 16.07.2026 (valitsuse digiriigi reform, IT-majade liitmine) ei kirjelda iga-aastase baasrahastuse mehhanismi. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (Riigikontroll 2025: IT-vajadusi rahuldati poolde mahtu, baasrahastust pole)] [Toimetaja, 14.12.2026: lause „puudujääki kaeti“ parandatud faktikontrolli 6 järgi: allika järgi lisati raha, kuid puudus jäi alles; hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "ISA"
@@ -27248,14 +27259,14 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "ENNE VALIMISI TÄIDETUD",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Eestis väljastatud turistiviisaga Venemaa kodanike sisenemine peatati 18.08.2022 ja Vabariigi Valitsuse 8.09.2022 määrusega nr 247 keelati 19.09.2022 alates Venemaa kodanike sisenemine lühiajalise Schengeni viisaga turismi, spordi, kultuuri ja külastuse eesmärgil; erandid on lähisugulaste külastus, diplomaadid, töö- ja õpiviisad, rahvusvaheline vedu ning humanitaarsed põhjused (kriis.ee). Välisministeeriumi teatel jäid 2023. a juunis viisade väljastamise eranditeks humanitaarjuhud ja pereliikmed. 2025.–2026. a lisandusid sissesõidukeelud enam kui 2000 Ukrainas sõdinud Venemaa kodanikule ning Eesti koos kümne riigiga taotles 4.06.2026 Vene turistiviisade peatamist kogu Schengeni alas. Isamaa fraktsioon algatas otsuse eelnõud 562 OE (13.01.2025, lükati tagasi 20.03.2025) ja 722 OE (16.09.2025, lükati tagasi 11.11.2025) ning 1012 OE (14.09.2026, vastu võetud 18.11.2026: 37 poolt, 2 vastu), mis teevad valitsusele ettepaneku sulgeda Eesti–Vene ajutine kontrolljoon; kõigil hääletustel oli Isamaa poolt.",
+   "toendusmaterjal": "Eestis väljastatud turistiviisaga Venemaa kodanike sisenemine peatati 18.08.2022 ja Vabariigi Valitsuse 8.09.2022 määrusega nr 247 keelati 19.09.2022 alates Venemaa kodanike sisenemine lühiajalise Schengeni viisaga turismi, spordi, kultuuri ja külastuse eesmärgil; erandid on lähisugulaste külastus, diplomaadid, töö- ja õpiviisad, rahvusvaheline vedu ning humanitaarsed põhjused (kriis.ee). Välisministeeriumi teatel jäid 2023. a juunis viisade väljastamise eranditeks humanitaarjuhud ja pereliikmed. 2025.–2026. a lisandusid sissesõidukeelud enam kui 2000 Ukrainas sõdinud Venemaa kodanikule ning Eesti koos kümne riigiga taotles 4.06.2026 Vene turistiviisade peatamist kogu Schengeni alas. Isamaa fraktsioon algatas otsuse eelnõud 562 OE (13.01.2025, lükati tagasi 20.03.2025) ja 722 OE (16.09.2025, lükati tagasi 11.11.2025) ning 1012 OE (14.09.2026, vastu võetud 18.11.2026: 37 poolt, 2 vastu), mis teevad valitsusele ettepaneku sulgeda Eesti–Vene ajutine kontrolljoon; kõigil hääletustel oli Isamaa poolt. kriis.ee (avatud 14.12.2026), Vabariigi Valitsuse 8.09.2022 korraldus nr 247: piirang ei kehti ka pikaajalise (D-)viisaga isikutele; lähisugulase, abikaasa või ühise alaealise lapse vanema külastus on lubatud, kui võõrustaja on Eesti kodanik või Eestis elav pikaajalise elamisloa omanik; erandid on ka lühiajalise viisaga registreeritud töötamisele ja õppimisele, rahvusvahelisele veole, diplomaatidele ning humanitaarsetel põhjustel ja dissidentidele.",
    "allikate_urlid": [
     "https://www.kriis.ee/en/travelling-crossing-state-border/travelling-estonia/visas-russian-citizens",
     "https://www.err.ee/1608687829/neljapaevast-on-eesti-maismaapiir-turistiviisaga-venemaalastele-kinni",
@@ -27266,9 +27277,9 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9d515270-b79d-4840-92c8-bf493824f820",
     "https://api.riigikogu.ee/api/votings/a021e6b4-32ab-4fe8-8f22-c1b06687dcf7"
    ],
-   "pohjendus": "Venemaa kodanike sisenemise piirang humanitaarsete eranditega kehtestati 2022. a, enne valimisi, ning seda ei ole teadaolevalt kaotatud; piirangu kehtivat redaktsiooni Riigi Teatajas ei kontrollitud. Isamaa on opositsioonis ise algatanud veelgi rangemaid ettepanekuid (kontrolljoone sulgemine), mis on lubadusega samasuunalised.",
+   "pohjendus": "Venemaa kodanike sisenemise piirang humanitaarsete eranditega kehtestati 2022. a, enne valimisi, ning seda ei ole teadaolevalt kaotatud; piirangu kehtivat redaktsiooni Riigi Teatajas ei kontrollitud. Isamaa on opositsioonis ise algatanud veelgi rangemaid ettepanekuid (kontrolljoone sulgemine), mis on lubadusega samasuunalised. [Toimetaja, 14.12.2026: ENNE VALIMISI TÄIDETUD → OSALISELT TÄIDETUD. Programm lubab erandeid ainult humanitaarsetel põhjustel, kuid kehtiva piirangu erandid on laiemad (lähisugulaste külastus, töö- ja õpiviisa, D-viisa, rahvusvaheline vedu, diplomaadid). Enne valimisi saavutati seega märkimisväärne osa lubadusest, mitte kogu tulemus, ja hilisemad sissesõidukeelud puudutavad üksikisikuid. ENNE VALIMISI TÄIDETUD eeldab, et tulemus oli enne valimisi täielikult saavutatud. Sama käsitlus nagu SDE-108 (enne valimisi alanud ja hiljem jätkunud meede, OSALISELT TÄIDETUD); järjepidevus ja roll jäävad]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "ISA"
   },
   {
@@ -29258,19 +29269,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE fraktsioon esitas Riigikogu otsuse eelnõu 966 OE, millega paluti valitsusel välja töötada seadus ebaregulaarse sissetulekuga loovisikute ravikindlustuse tagamiseks; 18.11.2026 eelnõu ei saanud vajalikku häälteenamust (33 poolt, nõutud vähemalt 51). Vabakutseliste loovisikute ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteemi loomist ei tuvastatud. 966 OE hääletus 18.11.2026 toimus SDE opositsiooniperioodil (alates 11.03.2025): SDE fraktsioon 7 poolt, 2 puudus (kokku 33 poolt, 0 vastu; API staatus: tagasi lükatud).",
+   "toendusmaterjal": "SDE fraktsioon esitas Riigikogu otsuse eelnõu 966 OE, millega paluti valitsusel välja töötada seadus ebaregulaarse sissetulekuga loovisikute ravikindlustuse tagamiseks; 18.11.2026 eelnõu ei saanud vajalikku häälteenamust (33 poolt, nõutud vähemalt 51). Vabakutseliste loovisikute ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteemi loomist ei tuvastatud. 966 OE hääletus 18.11.2026 toimus SDE opositsiooniperioodil (alates 11.03.2025): SDE fraktsioon 7 poolt, 2 puudus (kokku 33 poolt, 0 vastu; API staatus: tagasi lükatud). Eesti Kultuurkapitali seaduse ja hasartmängumaksu seaduse muutmise seadus 338 SE (kultuurikomisjoni eelnõu, vastu võetud 20.03.2024: 54 poolt, 1 vastu; API üksikhäältest SDE fraktsioon 5 poolt, 3 ei hääletanud, 1 puudus) nimetas Kultuurkapitali loometöötoetuse loometöötasuks, mida makstakse käsunduslepinguga ja millega kaasnevad sotsiaalmaksuga seotud kaitsed. Muudatus puudutab ainult Kultuurkapitali loometöötasu saajaid, mitte kõiki vabakutselisi loovisikuid (sama tõend on kirjes KESK-114).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
-    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638"
+    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0984addc-1900-4a8f-aaf0-46e9b2831709",
+    "https://api.riigikogu.ee/api/votings/b5269394-dbe5-42eb-917a-c4d891328def"
    ],
-   "pohjendus": "Lubatud süsteemi ei ole loodud. SDE tegi opositsioonis vastava ettepaneku, mis ei läinud läbi. Vaikimisi tähtaeg pole möödas. [Hääletusandmed 12.12.2026: lisatud 966 OE hääletuse kirje; hinnang muutmata]",
+   "pohjendus": "Lubatud süsteemi ei ole loodud. SDE tegi opositsioonis vastava ettepaneku, mis ei läinud läbi. Vaikimisi tähtaeg pole möödas. [Hääletusandmed 12.12.2026: lisatud 966 OE hääletuse kirje; hinnang muutmata] [Toimetaja, 14.12.2026: lisatud 338 SE (loometöötasu) ja SDE poolthääl. Staatus jääb TÄHTAEG POLE SAABUNUD: lubatud süsteemi kõigile vabakutselistele loovisikutele (ravi-, töötus- ja pensionikindlustus ning vanemahüvitis) ei loodud ja loometöötasu katab vaid kitsast rühma; erinevus KESK-114-st (OSALISELT TÄIDETUD, lubadus „sotsiaalsed garantiid“) tuleneb lubaduse sõnastusest. Järjepidevus ja roll jäävad]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2,
    "prefiks": "SDE"

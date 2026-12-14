@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Laeb Riigikogu API-st kõik XV koosseisu eelnõud koos algatajate, sisukokkuvõtte ja lugemistega."""
+import datetime as dt
 import json, os, time, urllib.request, concurrent.futures as cf
 
 BASE = os.path.join(os.environ.get("AUDIT_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "rk")
@@ -22,7 +23,7 @@ def get(url, path=None):
 
 lst, page = [], 0
 while True:
-    d = get(f"{API}/volumes/drafts?membership=15&page={page}&size=100&lang=et", os.path.join(CACHE, f"drafts_p{page}.json"))
+    d = get(f"{API}/volumes/drafts?membership=15&page={page}&size=100&lang=et", os.path.join(CACHE, f"drafts_p{page}_{dt.date.today()}.json"))
     lst += d.get("_embedded", {}).get("content", [])
     if page + 1 >= d["page"]["totalPages"]: break
     page += 1

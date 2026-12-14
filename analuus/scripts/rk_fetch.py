@@ -21,13 +21,16 @@ def get(url, path=None, tries=4):
 
 
 # 1) hääletuste nimekiri kuude kaupa
-start, end = dt.date(2023, 4, 10), dt.date(2026, 12, 12)
+start = dt.date(2023, 4, 10)
+end = dt.date.fromisoformat(os.environ["RK_END"]) if os.environ.get("RK_END") else dt.date.today()
 sessions = []
 d = start
 while d <= end:
     e = min((d.replace(day=28) + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1), end)
-    sessions += get(f"{API}/votings?startDate={d}&endDate={e}&lang=et", f"{CACHE}/list_{d}.json")
+    # viimase ~kuu nimekirja ei hoita vahemälus, et uued hääletused jõuaksid kohale
+    sessions += get(f"{API}/votings?startDate={d}&endDate={e}&lang=et", None if e > end - dt.timedelta(days=35) else f"{CACHE}/list_{d}.json")
     d = e + dt.timedelta(days=1)
+json.dump(sessions, open(f"{CACHE}/sessions_all.json", "w", encoding="utf-8"), ensure_ascii=False)
 votes = [v | {"sittingTitle": s["title"], "membership": s.get("membership")} for s in sessions for v in s.get("votings", [])
          if v.get("type", {}).get("code") != "KOHALOLEKU_KONTROLL"]
 final = [v for v in votes if "lõpphääletus" in (v.get("description") or "").lower()]

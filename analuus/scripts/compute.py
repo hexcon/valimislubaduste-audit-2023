@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Koondarvutused: loeb erakondade JSON-failid, normaliseerib, arvutab skoorid."""
+import math
 import json, csv, sys, os, collections, itertools
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("AUDIT_BASE", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -68,8 +69,13 @@ def load():
     return rows, meta, problems
 
 
+def r1(x):
+    # Pool üles ühe komakohani, samade tehetega nagu veebirakenduses (assets/js/util.js fmt).
+    return math.floor(x * 10 + 1e-9 + 0.5) / 10
+
+
 def pct(a, b):
-    return round(100 * a / b, 1) if b else None
+    return r1(100 * a / b) if b else None
 
 
 def score(rows, w=(1, .5, .25), use_pct=False, future_as_zero=False):
@@ -89,7 +95,7 @@ def score(rows, w=(1, .5, .25), use_pct=False, future_as_zero=False):
                 tot += {"TÄIDETUD": w[0], "OSALISELT TÄIDETUD": w[1], "ELLUVIIMISEL": w[2]}.get(s, 0)
     else:
         tot = c["TÄIDETUD"] * w[0] + c["OSALISELT TÄIDETUD"] * w[1] + c["ELLUVIIMISEL"] * w[2]
-    return round(100 * tot / n, 1)
+    return r1(100 * tot / n)
 
 
 def summarize(rows):

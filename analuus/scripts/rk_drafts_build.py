@@ -54,7 +54,7 @@ for d in raw:
         "url": f'https://www.riigikogu.ee/tegevus/eelnoud/eelnou/{d["uuid"]}', "api_url": f'https://api.riigikogu.ee/api/volumes/drafts/{d["uuid"]}',
     })
 out.sort(key=lambda r: r["algatatud"])
-json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 12.12.2026",
+json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud " + __import__("datetime").date.today().strftime("%d.%m.%Y"),
            "selgitus": "XV Riigikogu kõik eelnõud. Algatajate fraktsioon: fraktsiooni algatatud eelnõu puhul see fraktsioon; "
                        "üksikliikmete puhul liikme fraktsioon algatamise ajal (lõpphääletuste andmetest).",
            "eelnoud": out}, open(os.path.join(ROOT, "data", "rk_eelnoud.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

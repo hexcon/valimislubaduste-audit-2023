@@ -1,6 +1,6 @@
 {
- "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 12.12.2026",
- "selgitus": "XV Riigikogu täiskogu lõpphääletused 10.04.2023–12.12.2026. Fraktsioon on liikme fraktsioon hääletuse hetkel. 'Fraktsioonitud' on fraktsiooni mittekuuluvad liikmed. Fraktsiooni seisukoht: poolt/vastu, kui üle poole fraktsiooni liikmetest hääletas nii; 'ei osalenud', kui üle poole ei hääletanud või puudus; muidu 'jagunenud'. Eelnõu vastuvõtmist ei saa häälte arvust järeldada (osa otsuseid vajab koosseisu häälteenamust); vaata eelnõu lehte.",
+ "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 14.12.2026",
+ "selgitus": "XV Riigikogu täiskogu lõpphääletused 10.04.2023–14.12.2026. Fraktsioon on liikme fraktsioon hääletuse hetkel. 'Fraktsioonitud' on fraktsiooni mittekuuluvad liikmed. Fraktsiooni seisukoht: poolt/vastu, kui üle poole fraktsiooni liikmetest hääletas nii; 'ei osalenud', kui üle poole ei hääletanud või puudus; muidu 'jagunenud'. Eelnõu vastuvõtmist ei saa häälte arvust järeldada (osa otsuseid vajab koosseisu häälteenamust); vaata eelnõu lehte.",
  "haaletused": [
   {
    "kuupaev": "2023-04-12",

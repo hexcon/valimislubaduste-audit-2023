@@ -87,9 +87,16 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - `BRIEF10V.md` järgi sõltumatu kontroll: `patch/Zzzzzzzzzz_fk6_{A,B}.json`, `qa/faktikontroll6_{A,B}.md`. Kõik 37 muutunud hinnangut kinnitati; parandati 3 faktiviga (REF-086, SDE-083, SDE-086) ja ühtlustati SDE-105 (nagu KESK-106).
 - Toimetaja `patch/Zzzzzzzzzzz_toimetaja5.json`: KESK-108 → TÄHTAEG POLE SAABUNUD (nagu EKRE-072); E200-022 → OSALISELT KOOSKÕLAS (894 AE poolthääl, nagu REF-098).
 
+## Toimetaja parandused ja automaatne uuendus (14.12.2026 õhtu)
+
+- `BRIEF11.md` järgi lahendati HANDOFF-i väikesed küsimused: `patch/Zzzzzzzzzzzz_toimetaja6.json`, aruanne `qa/toimetaja6.md`. Hinnang muutus neljal: ISA-134 → OSALISELT TÄIDETUD (sisenemiskeelul on laiemad erandid), REF-117 → TÄHTAEG POLE SAABUNUD (riiklikku kava ei ole), EKRE-110 järjepidevus → OSALISELT KOOSKÕLAS (831 SE vastuhäält põhjendati muuga), REF-130 → nagu REF-093 (sama parvlaevahange). REF-051 ja KESK-095: esmaallikat ei ole, peegelsaidi viide jääb.
+- Ümardamine: `compute.py` `r1()` ja veebirakenduse `fmt()` ümardavad mõlemad pool üles samade tehetega (EKRE kaalutud 41,25 → 41,3 kõikjal).
+- `scripts/run_all.sh` ehitab kõik uuesti (Riigikogu andmed tänase kuupäevaga, parandused, arvutused, failid, veebirakenduse andmed, võrguühenduseta fail). `SKIP_FETCH=1` jätab API päringud vahele, `RECALC=<recalc.py tee>` arvutab Exceli valemid ümber. Riigikogu skriptid kasutavad nüüd tänast kuupäeva (`RK_END` kirjutab üle).
+- Ajastatud töö „Valimislubaduste audit: kuine uuendus” käivitub iga kuu 1. kuupäeval kell 3.17 (Tallinn): laadib uued hääletused ja eelnõud, uuendab pooleliolevad lubadused agentidega, laseb muudatused sõltumatult kontrollida ning avab haru `uuendus-<AAAA-KK>` pull requesti. Avaldamine toimub alles siis, kui omanik selle main-i liidab. Pärast 2027. a märtsi valimisi tuleks ajastatud töö välja lülitada.
+
 ## Lõppseis 14.12.2026 ja peatumise põhjus
 
-- Programmilubadusi 876: kontrollimata 38, ebamääraseid 53, tõendamata järjepidevusega 381, vastuolude loendis 24 kirjet (VASTUPIDISELT TEGUTSETUD 16).
+- Programmilubadusi 876: kontrollimata 38, ebamääraseid 53, tõendamata järjepidevusega 380 (pärast toimetaja parandusi), vastuolude loendis 24 kirjet (VASTUPIDISELT TEGUTSETUD 16).
 - Otsing peatati, sest allikad on ammendunud: tavaliste eelnõude muudatusettepanekud andsid 9. voorus 3,5% saagi; ülejäänud 38 kontrollimata lubaduse kohta ei ole avalikke andmeid (salastatud NATO sihid, avaldamata koolitus- ja palgaandmed, abortide 2023–2025 statistika, sõjaväelaste palgad inflatsiooni suhtes jm). Tõendamata järjepidevus tähendab enamasti, et teemaga seotud eelnõu ega hääletust Riigikogus ei olnud.
 - Lahtised väiksemad küsimused: REF-117 piiripealne; ISA-109 kirjes puudub 610 SE hääletus; REF-130 ja REF-093 võivad olla sama hange; E200-126 seos 789 SE-ga on kaudne; EKRE hääletas 831 SE vastu, põhjust ei kontrollitud (EKRE-110, -111).
 

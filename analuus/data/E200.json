@@ -4670,19 +4670,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 17.10.2024: Ühendkuningriik määras Eesti kaitseks oma 4. brigaadi, mida hoitakse alates juulist 2025 kõrges valmiduses Ühendkuningriigis; brigaad ei paikne Eestis alaliselt. Eestis on alates 2017. aastast Briti lahingugrupp, mis kuulub Eesti 1. jalaväebrigaadi koosseisu, ning Eesti diviisi toetavad Briti staabiohvitserid. ERR News 17.07.2026: Briti lahingugrupp (u 800 sõdurit) kasvab 2027. aastal u 1200-ni, Eestisse eelpaigutatakse varustust ja laskemoona, et brigaad saaks kriisis kiiremini reageerida; 4. brigaad tuleb 2027. aastal Eestisse õppustele.",
+   "toendusmaterjal": "ERR 17.10.2024: Ühendkuningriik määras Eesti kaitseks oma 4. brigaadi, mida hoitakse alates juulist 2025 kõrges valmiduses Ühendkuningriigis; brigaad ei paikne Eestis alaliselt. Eestis on alates 2017. aastast Briti lahingugrupp, mis kuulub Eesti 1. jalaväebrigaadi koosseisu, ning Eesti diviisi toetavad Briti staabiohvitserid. ERR News 17.07.2026: Briti lahingugrupp (u 800 sõdurit) kasvab 2027. aastal u 1200-ni, Eestisse eelpaigutatakse varustust ja laskemoona, et brigaad saaks kriisis kiiremini reageerida; 4. brigaad tuleb 2027. aastal Eestisse õppustele. Ehitusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus 789 SE (riigikaitseliste ehitiste planeerimise ja ehitamise kiirendamine; Kaitseministeeriumi eelnõu, mille seletuskiri nimetab muu hulgas liitlaste vastuvõtmist) lõpphääletusel 21.04.2026 hääletas Eesti 200 fraktsioon poolt (13 poolt). Seadus ei käsitle liitlaste brigaadi alalist paiknemist Eestis.",
    "allikate_urlid": [
     "https://www.err.ee/1609494649/uhendkuningriik-pani-paika-eesti-kaitseks-maaratud-brigaadi",
-    "https://news.err.ee/1610079607/uk-to-deploy-more-soldiers-and-preposition-ammunition-in-estonia"
+    "https://news.err.ee/1610079607/uk-to-deploy-more-soldiers-and-preposition-ammunition-in-estonia",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd1a3db-3915-49c0-a198-24121528596f",
+    "https://api.riigikogu.ee/api/votings/61cb23e1-74e3-4f3b-b319-a711b5a1af30"
    ],
-   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 eraldi tegevust ei tuvastatud. [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105]",
+   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 hääletas 789 SE poolt, kuid see seadus kiirendab riigikaitseliste ehitiste rajamist üldiselt ja seos alalise brigaadi lubadusega on kaudne; Eesti 200 otsest tegevust brigaadi alaliseks paigutamiseks ei tuvastatud, seega järjepidevus jääb TÕENDAMATA (erinevalt ISA-046-st, mille lubadus hõlmab otse taristu rajamist liitlastele). [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105] [Toimetaja, 14.12.2026: lisatud 789 SE poolthääl ja hinnang, et seos alalise brigaadi lubadusega on kaudne; ainult sõnastus, hinnangud muutmata]",
    "usaldusvaarsus": "keskmine",
    "prefiks": "E200",
    "kontrollivoor": 2

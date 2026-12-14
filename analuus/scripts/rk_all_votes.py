@@ -13,7 +13,10 @@ def get(url, path):
             err = e; time.sleep(3 * (i + 1))
     raise err
 sess = []
-for f in sorted(glob.glob(f"{CACHE}/list_*.json")): sess += json.load(open(f, encoding="utf-8"))
+if os.path.exists(f"{CACHE}/sessions_all.json"):  # rk_fetch.py kirjutab kogu nimekirja siia
+    sess = json.load(open(f"{CACHE}/sessions_all.json", encoding="utf-8"))
+else:
+    for f in sorted(glob.glob(f"{CACHE}/list_*.json")): sess += json.load(open(f, encoding="utf-8"))
 votes = [v for s in sess for v in s.get("votings", []) if v.get("type", {}).get("code") != "KOHALOLEKU_KONTROLL"
          and "lõpphääletus" not in (v.get("description") or "").lower()]
 print("muid hääletusi", len(votes), flush=True)
@@ -51,7 +54,7 @@ for x in det:
                 "fraktsioonid": {f: dict(c) for f, c in byf.items()}, "fraktsiooni_seisukoht": {f: summ(c) for f, c in byf.items()},
                 "api_url": f"{API}/votings/{x['uuid']}", "eelnou_url": e["url"] if e else None})
 out.sort(key=lambda r: (r["kuupaev"], r["haaletuse_nr"]))
-json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 14.12.2026",
+json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud " + __import__("datetime").date.today().strftime("%d.%m.%Y"),
            "selgitus": "XV koosseisu kõik hääletused peale lõpphääletuste ja kohaloleku kontrolli. Tagasilükkamise hääletusel tähendab 'poolt' eelnõu tagasilükkamise poolt olemist.",
            "haaletused": out}, open(f"{B}/data/rk_muud_haaletused.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 FR = ["Reformierakond", "Eesti 200", "SDE", "Isamaa", "Keskerakond", "EKRE"]

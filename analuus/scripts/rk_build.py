@@ -58,8 +58,8 @@ for x in raw:
                  "fraktsiooni_seisukoht": {f: summ(c) for f, c in byf.items()},
                  "api_url": f"{API}/votings/{x['uuid']}", "stenogramm": it.get("steno")})
 recs.sort(key=lambda r: (r["kuupaev"], r["haaletuse_nr"]))
-json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 12.12.2026",
-           "selgitus": "XV Riigikogu täiskogu lõpphääletused 10.04.2023–12.12.2026. Fraktsioon on liikme fraktsioon hääletuse hetkel. "
+json.dump({"allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud " + __import__("datetime").date.today().strftime("%d.%m.%Y"),
+           "selgitus": "XV Riigikogu täiskogu lõpphääletused 10.04.2023–" + __import__("datetime").date.today().strftime("%d.%m.%Y") + ". Fraktsioon on liikme fraktsioon hääletuse hetkel. "
                        "'Fraktsioonitud' on fraktsiooni mittekuuluvad liikmed. Fraktsiooni seisukoht: poolt/vastu, kui üle poole fraktsiooni liikmetest hääletas nii; "
                        "'ei osalenud', kui üle poole ei hääletanud või puudus; muidu 'jagunenud'. Eelnõu vastuvõtmist ei saa häälte arvust järeldada (osa otsuseid vajab koosseisu häälteenamust); vaata eelnõu lehte.",
            "haaletused": recs}, open(f"{BASE}/../data/rk_loppaaletused.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -79502,6 +79502,61 @@
    },
    "api_url": "https://api.riigikogu.ee/api/votings/9bd9a9f7-20ea-42b8-8ae4-fe60a83f6eae",
    "eelnou_url": null
+  },
+  {
+   "kuupaev": "2026-12-14",
+   "haaletuse_nr": 104565,
+   "liik": "muu",
+   "kirjeldus": "Päevakorra kinnitamine",
+   "eelnou_nr": null,
+   "eelnou_pealkiri": null,
+   "eelnou_algatajad": null,
+   "poolt": 45,
+   "vastu": 41,
+   "erapooletuid": 15,
+   "fraktsioonid": {
+    "Fraktsioonitud": {
+     "vastu": 14,
+     "poolt": 2,
+     "ei hääletanud": 2,
+     "puudus": 2
+    },
+    "Reformierakond": {
+     "poolt": 32,
+     "puudus": 4
+    },
+    "SDE": {
+     "puudus": 1,
+     "ei hääletanud": 1,
+     "vastu": 7
+    },
+    "EKRE": {
+     "vastu": 9
+    },
+    "Keskerakond": {
+     "puudus": 3,
+     "vastu": 4
+    },
+    "Isamaa": {
+     "vastu": 7,
+     "ei hääletanud": 1
+    },
+    "Eesti 200": {
+     "poolt": 11,
+     "puudus": 1
+    }
+   },
+   "fraktsiooni_seisukoht": {
+    "Fraktsioonitud": "vastu",
+    "Reformierakond": "poolt",
+    "SDE": "vastu",
+    "EKRE": "vastu",
+    "Keskerakond": "vastu",
+    "Isamaa": "vastu",
+    "Eesti 200": "poolt"
+   },
+   "api_url": "https://api.riigikogu.ee/api/votings/0d6ea089-8b05-48cf-b132-3025e00b55ff",
+   "eelnou_url": null
   }
  ]
 }
