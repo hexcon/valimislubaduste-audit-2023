@@ -23,7 +23,7 @@ meta = {m["erakond"]: {"katvus": (m.get("katvus") or {}).get("hinnanguline_katvu
         for m in koond["meta"].values()}
 
 FILES = [
-    ("Erakondade_valimislubaduste_audit.pdf", "Täielik raport (PDF)", "Kõige parem lugemiseks. Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja kõik allikad. Umbes 155 lehekülge."),
+    ("Erakondade_valimislubaduste_audit.pdf", "Täielik raport (PDF)", "Kõige parem lugemiseks. Kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja kõik allikad. Umbes 170 lehekülge."),
     ("Erakondade_valimislubaduste_audit.xlsx", "Exceli tabel", "Kõik lubadused, filtrid ja valemid. Hea, kui tahad ise sorteerida või arvutada. Avaneb Excelis, LibreOffice'is ja Google Sheetsis."),
     ("Riigikogu_loppaaletused.csv", "Riigikogu hääletused (CSV)", "Kõik 598 lõpphääletust aastatel 2023–2026: kuidas iga fraktsioon hääletas. Avaneb Excelis."),
     ("Riigikogu_muud_haaletused.csv", "Riigikogu muud hääletused (CSV)", "Kõik 1369 muud täiskogu hääletust aastatel 2023–2026: eelnõude tagasilükkamised, muudatusettepanekud ja katkestamised fraktsioonide kaupa. Tagasilükkamisel tähendab „poolt” tagasilükkamise poolt. Avaneb Excelis."),

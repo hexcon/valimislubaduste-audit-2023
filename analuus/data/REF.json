@@ -3061,20 +3061,22 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Euroopa Komisjoni vesinikuvaatluskeskuse andmetel on Eestil 2023. a dokument 'Eesti vesiniku teekaart' (periood 2021–2030), viidatud Kliimaministeeriumi kaudu; vastuvõtmise kuupäeva ja staatust leht ei näita. Valitsus otsustas 6.01.2022 (enne valimisi) toetada vesiniku väärtusahela IPCEI-projekte.",
+   "toendusmaterjal": "Euroopa Komisjoni vesinikuvaatluskeskuse andmetel on Eestil 2023. a dokument 'Eesti vesiniku teekaart' (periood 2021–2030), viidatud Kliimaministeeriumi kaudu; vastuvõtmise kuupäeva ja staatust leht ei näita. Valitsus otsustas 6.01.2022 (enne valimisi) toetada vesiniku väärtusahela IPCEI-projekte. ERR 8.01.2026: valitsus kinnitas ENMAK 2035. ENMAK 2035 (koda.ee, jaanuar 2026; kaanel „Kliimaministeerium, 2025“, tekstis nimetatud eelnõuks) tabel 4: meetme „Taastuvgaaside soodustamine“ tegevuste hulgas on „vesiniku teekaart ja tegevuskava“, rea tähtaeg 2035 (eraldi algusaastat tabel ei nimeta); eraldi vesinikustrateegiat ega vesinikuoru osalust dokument ei nimeta.",
    "allikate_urlid": [
     "https://observatory.clean-hydrogen.europa.eu/hydrogen-landscape/policies-and-standards/national-strategies/estonia",
     "https://www.valitsus.ee/en/news/government-supports-development-hydrogen-value-chain-projects-estonia",
-    "https://www.err.ee/1608898856/riik-on-asunud-tosisemalt-toetama-vesinikuenergia-kasutamist"
+    "https://www.err.ee/1608898856/riik-on-asunud-tosisemalt-toetama-vesinikuenergia-kasutamist",
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://www.koda.ee/sites/default/files/content-type/content/2026-01/ENMAK%202035%20%281%29.pdf"
    ],
-   "pohjendus": "Kontrollimata: vesiniku teekaart on olemas, kuid ei õnnestunud kinnitada, kas valitsus selle strateegiana kinnitas. 9. voorus avatud ERR 27.02.2023 (vesiniku teekaart valmis Keskkonnaministeeriumis, kinnitamist ei mainita) ja Hydrogen Valley Estonia leht (ettevõtete ja ülikooli konsortsium, riigi liitumist ei mainita); valitsuse kinnitust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, 2 lehte)]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Eraldi vesinikustrateegiat ei ole kinnitatud. Valitsus kinnitas 8.01.2026 energiamajanduse arengukava aastani 2035 (ERR 8.01.2026); arengukava 2026. a jaanuari versioon käsitleb vesinikku gaasi-, transpordi- ja salvestuse osas ning näeb tabelis 4 vesiniku teekaardi ja tegevuskava ette taastuvgaaside meetme tegevusena, mille tähtaeg on 2035. Euroopa vesinikuoruga liitumise kohta allikat ei leitud. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. 9. voorus avatud ERR 27.02.2023 (vesiniku teekaart valmis Keskkonnaministeeriumis, kinnitamist ei mainita) ja Hydrogen Valley Estonia leht (ettevõtete ja ülikooli konsortsium, riigi liitumist ei mainita); valitsuse kinnitust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, 2 lehte)] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud ENMAK 2035 (kinnitatud 8.01.2026) vesinikumeetmed (1 veebiotsing)] [Faktikontroll 6, 14.12.2026: parandatud ENMAK 2035 tabeli 4 kirjeldus – vesiniku teekaardi ja tegevuskava rea tähtaeg on 2035, algusaastat 2027 dokumendis ei ole; staatus TÄHTAEG POLE SAABUNUD kinnitatud]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3453,19 +3455,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Kõrghariduse rahastuse osakaalu SKP-st ei leitud. Rektorite hinnangul (ERR 21.11.2025) jäid 2025. ja 2026. a lubatud 15% tõusud osaliselt tegemata (üle 34 mln euro) ning 2027–2028 tegevustoetus külmutatakse (vt ka REF-048). Riigikogu avaldus 894 AE „Kõrghariduse toetuseks“ (algatajad SDE ja Keskerakonna liikmed; vastu võetud 14.10.2026, 65 poolt, 0 vastu; Reformierakond 30 poolt) kutsub valitsusi üles jätkama eestikeelse kõrghariduse rahastamise suurendamist ning kõrvaldama takistused kõrgkoolide ja ettevõtete koostöölt; arvulist sihti (1,5% SKP-st) ega erarahastuse soodustamist avaldus ei sisalda.",
+   "toendusmaterjal": "Kõrghariduse rahastuse osakaalu SKP-st ei leitud. Rektorite hinnangul (ERR 21.11.2025) jäid 2025. ja 2026. a lubatud 15% tõusud osaliselt tegemata (üle 34 mln euro) ning 2027–2028 tegevustoetus külmutatakse (vt ka REF-048). Riigikogu avaldus 894 AE „Kõrghariduse toetuseks“ (algatajad SDE ja Keskerakonna liikmed; vastu võetud 14.10.2026, 65 poolt, 0 vastu; Reformierakond 30 poolt) kutsub valitsusi üles jätkama eestikeelse kõrghariduse rahastamise suurendamist ning kõrvaldama takistused kõrgkoolide ja ettevõtete koostöölt; arvulist sihti (1,5% SKP-st) ega erarahastuse soodustamist avaldus ei sisalda. ERR 9.12.2024 (T. Viik): kõrghariduse kulude osakaal SKP-st 2012. a 1,4%, 2021. a umbes 1%; stsenaariumi järgi alates 2027. a alla 1,1%; rektorite hinnangul vajab kõrgharidus 1,5% SKP-st.",
    "allikate_urlid": [
     "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eb6fe433-5083-4ed0-92e0-0768c63ed9a4",
-    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f",
+    "https://www.err.ee/1609545769/tonu-viik-kui-palju-korgharidust-eesti-vajab-ja-kust-selleks-raha-leida"
    ],
-   "pohjendus": "Kontrollimata: kõrghariduse kogurahastuse (avalik + era) osakaalu SKP-st ei õnnestunud leida; riigi rahastuse kasv on pidurdunud. Erakond toetas mittesiduvat avaldust kõrghariduse rahastuse suurendamiseks, kuid tema juhitud valitsus külmutas 2027.–2028. a tegevustoetuse (vt REF-048). Tõend on kahesuunaline ja kaudne. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll TOETAJA; lisatud 894 AE lõpphääletus]",
+   "pohjendus": "Tõnu Viigi ERR-is 9.12.2024 avaldatud analüüsi järgi langes kõrghariduse kulude osakaal SKP-st aastatel 2012–2021 1,4%-lt umbes 1%-ni ja stsenaariumi järgi jääb see alates 2027. aastast alla 1,1%; rektorite hinnangul (ERR 21.11.2025) jäid lubatud rahastuse tõusud osaliselt tegemata. Valimisjärgset ametlikku SKP-osakaalu ei leitud, kuid 1,5% sihti ei ole saavutatud ja tulemus ei liigu sihi suunas. Vaikimisi tähtaeg (2027. a märts) ei ole möödas ja ametlikku loobumist ei leitud, seega TÄHTAEG POLE SAABUNUD. Erakond toetas mittesiduvat avaldust kõrghariduse rahastuse suurendamiseks, kuid tema juhitud valitsus külmutas 2027.–2028. a tegevustoetuse (vt REF-048). Tõend on kahesuunaline ja kaudne. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll TOETAJA; lisatud 894 AE lõpphääletus] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud kõrghariduse kulude SKP-osakaal (ERR 9.12.2024)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3711,21 +3714,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "XV Riigikogus võeti vastu 950 SE (keskkonnamõju hindamise jt seaduste ning muinsuskaitseseaduse muutmine, vastu võetud 9.12.2026, 64 poolt; Reformierakonna fraktsioon poolt), mille kokkuvõte käsitleb peamiselt KMH lihtsustamist. Muinsuskaitseameti rolli muutmise kohta allikat ei leitud.",
+   "toendusmaterjal": "XV Riigikogus võeti vastu 950 SE (keskkonnamõju hindamise jt seaduste ning muinsuskaitseseaduse muutmine, vastu võetud 9.12.2026, 64 poolt; Reformierakonna fraktsioon poolt), mille kokkuvõte käsitleb peamiselt KMH lihtsustamist. Muinsuskaitseameti rolli muutmise kohta allikat ei leitud. Kultuuriministeerium, LIFE heritageHOME: muinsuskodude omanike töötubade kokkuvõte (detsember 2024): soovitud ühtne nõustamiskoht; infoportaali ja nõustamisteenuse visioon 2025. a lõpuks, piloot 2026.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/81064b97-7a7e-4a00-a998-f8add1e606e6",
-    "https://api.riigikogu.ee/api/votings/fcb61ce6-5ace-4f87-ab2a-88f4a19f9aa6"
+    "https://api.riigikogu.ee/api/votings/fcb61ce6-5ace-4f87-ab2a-88f4a19f9aa6",
+    "https://kul.ee/sites/default/files/documents/2025-01/Kokkuvo%CC%83te%20omanike%20koosolekutest_jaan%202025.pdf"
    ],
-   "pohjendus": "Kontrollimata: ameti tegevuspõhimõtete muutust ei õnnestunud tuvastada.",
+   "pohjendus": "Ebamäärane lubadus: programm ei sea mõõdetavat tulemust (nõustamise maht, menetlusajad vms), mille järgi Muinsuskaitseameti rolli muutust hinnata. Taust: Kultuuriministeeriumi juhitud LIFE heritageHOME projekti (2023–2026) omanike töötubade kokkuvõtte (detsember 2024) järgi soovisid muinsuskodude omanikud ühte nõustamiskohta; ühtse infoportaali ja nõustamisteenuse visioon pidi valmima 2025. a lõpuks ja piloot toimuma 2026. aastal. Ameti rolli ametlikku muutmist dokument ei kirjelda. 950 SE muudab ka muinsuskaitseseadust, kuid käsitleb peamiselt KMH lihtsustamist. [10. voor 14.12.2026: Kontrollimata → Ebamäärane lubadus, staatus jääb KONTROLLIMATU; lisatud LIFE heritageHOME töötubade kokkuvõte (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-107",
@@ -3879,9 +3883,11 @@
    "toendusmaterjal": "ERR 6.02.2024: Tallinna ja Tartu tervishoiu kõrgkool võtavad õppesse kokku üle 700 õeõppija aastas ja õppekohtade arv on viimase kolme aasta jooksul kasvanud (aastaseid arve ei antud). ERR 17.08.2026: Eestis on u 6,6 õde 1000 elaniku kohta ja puudu vähemalt 4000 õde; koolitustellimuse arve artikkel ei esita.",
    "allikate_urlid": [
     "https://www.err.ee/1609245057/riik-ei-joua-koolitada-piisavalt-odesid",
-    "https://www.err.ee/1610112355/huvi-oeks-oppimise-vastu-on-kasvanud-kuid-odesid-on-endiselt-puudu"
+    "https://www.err.ee/1610112355/huvi-oeks-oppimise-vastu-on-kasvanud-kuid-odesid-on-endiselt-puudu",
+    "https://www.ttk.ee/sites/default/files/2026-02/Tallinna%20Tervishoiu%20K%C3%B5rgkooli%20majandusaasta%20aruanne%202024.pdf",
+    "https://www.err.ee/1609770543/huvi-oeks-oppimise-vastu-kasvab-ent-odesid-on-endiselt-puudu"
    ],
-   "pohjendus": "Kontrollimata: õppekohtade kasv on osaliselt valimiste-eelne ja riikliku koolitustellimuse aastaseid andmeid ning õppekoha maksumuse muutust ei leitud. 9. voorus tehti üks veebiotsing ning avati ERR 6.02.2024 ja 17.08.2026 lood uuesti; koolitustellimuse aastaarve ega õppekoha maksumuse muutust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: õppekohtade kasv on osaliselt valimiste-eelne ja riikliku koolitustellimuse aastaseid andmeid ning õppekoha maksumuse muutust ei leitud. 9. voorus tehti üks veebiotsing ning avati ERR 6.02.2024 ja 17.08.2026 lood uuesti; koolitustellimuse aastaarve ega õppekoha maksumuse muutust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus avati Tallinna Tervishoiu Kõrgkooli 2024. a majandusaasta aruanne (õe õppekava vastuvõtt 2023/2024: 443, 2024/2025: 444; konsensusleppe siht 440, kehtiv lepe hõlmab õppeaastaid 2022/2023–2025/2026) ja ERR 14.08.2025; valimisjärgset koolitustellimuse suurendamist ega õppekoha maksumuse tõusu ei leitud, Tartu Tervishoiu Kõrgkooli andmeid ei kontrollitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, TTK aruanne)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3910,9 +3916,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Selle auditivooru otsingutes ei kontrollitud, kas kolme samba koondvaade on loodud; seotud kogumispensionide seaduse muudatusi (nt 464 SE, 935 SE) eelnõude registris on, kuid nende sisu portaali osas ei analüüsitud.",
    "allikate_urlid": [
-    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf"
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/preparing-retirement"
    ],
-   "pohjendus": "Kontrollimata: portaali olemasolu ega funktsionaalsust ei kontrollitud. 9. voorus tehtud veebiotsing (kolme pensionisamba koondvaade) ei andnud allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: portaali olemasolu ega funktsionaalsust ei kontrollitud. 9. voorus tehtud veebiotsing (kolme pensionisamba koondvaade) ei andnud allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus kontrolliti Sotsiaalkindlustusameti pensioniks valmistumise lehte (pensionikalkulaator) ja tehti üks veebiotsing; kolme samba kogumeid ühes vaates reaalajas näitavat portaali ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4058,23 +4065,25 @@
    "lubaduse_kuupaev": "2023-01",
    "algvaartus": null,
    "sihtvaartus": null,
-   "mootuhik": null,
+   "mootuhik": "omavalitsust kehtiva energia- ja kliimakavaga (79-st)",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": null,
+   "tegelik_vaartus": 61,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Kliimakindla majanduse seaduse eelnõu 928 SE (valitsuse eelnõu, algatatud 21.05.2026) on 12.12.2026 seisuga teisel lugemisel. ERR 10.07.2026: keskkonnakomisjoni muudatusettepanekud paneksid heitkoguste vähendamise kohustused vaid riigisektorile; omavalitsuste kavade kohustust artikkel ei maini. Programmi lk 54 tekst sõnastab kavade koostamise omavalitsuste võimalusena ('saavad koostada'), mitte kohustusena; riigi elukeskkonna arengukava olemasolu ei kontrollitud. Kliimakindla majanduse seaduse eelnõu 928 SE valmistas ette Kliimaministeerium (toimik KLIM/24-0805). Algatatud 928 SE tekst (§ 14) näeb ette, et kohaliku omavalitsuse üksus koostab kohaliku energia- ja kliimakava kliimamuutuste leevendamise ja kohanemise eesmärkide ning tegevuskavaga (§ 19: kinnitada kahe aasta jooksul pärast jõustumist). Eelnõu algatamise ajal (21.05.2026) juhtis Kliimaministeeriumi keskkonna- ja kliimavaldkonda Reformierakonna minister Andres Sutt. Reformierakonna fraktsioon hääletas 9.06.2026 eelnõu tagasilükkamise vastu (33 vastu).",
+   "toendusmaterjal": "Kliimakindla majanduse seaduse eelnõu 928 SE (valitsuse eelnõu, algatatud 21.05.2026) on 12.12.2026 seisuga teisel lugemisel. ERR 10.07.2026: keskkonnakomisjoni muudatusettepanekud paneksid heitkoguste vähendamise kohustused vaid riigisektorile; omavalitsuste kavade kohustust artikkel ei maini. Programmi lk 54 tekst sõnastab kavade koostamise omavalitsuste võimalusena ('saavad koostada'), mitte kohustusena; riigi elukeskkonna arengukava olemasolu ei kontrollitud. Kliimakindla majanduse seaduse eelnõu 928 SE valmistas ette Kliimaministeerium (toimik KLIM/24-0805). Algatatud 928 SE tekst (§ 14) näeb ette, et kohaliku omavalitsuse üksus koostab kohaliku energia- ja kliimakava kliimamuutuste leevendamise ja kohanemise eesmärkide ning tegevuskavaga (§ 19: kinnitada kahe aasta jooksul pärast jõustumist). Eelnõu algatamise ajal (21.05.2026) juhtis Kliimaministeeriumi keskkonna- ja kliimavaldkonda Reformierakonna minister Andres Sutt. Reformierakonna fraktsioon hääletas 9.06.2026 eelnõu tagasilükkamise vastu (33 vastu). Kliimaministeerium/Civitta, „Kohalike omavalitsuste energia- ja kliimakavade analüüs“ (veebruar 2026): 2025. a lõpus kehtiv KEKK 61 KOV-il, puudub 18-l; 80% kavadest koostatud 2022–2023; kavad tuginevad KOHAK 2030-le (92%), kliimapoliitika põhialustele 2050 (75%), REKK 2030-le (66%). Kliimaministeeriumi koosoleku kokkuvõte 5.05.2025: KEKK 61 KOV-il, koostamise toetus (KIK, EMP) sisuliselt ammendunud.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7e58c8fd-5d85-4fd7-a05c-ff856fbfdafe",
     "https://www.err.ee/1610074570/kliimaseaduse-ettepanekute-voor-labi-kohustused-tuleks-ainult-riigile",
-    "https://api.riigikogu.ee/api/votings/acd71dfc-6ec0-4e9a-b58d-1e921a22e48e"
+    "https://api.riigikogu.ee/api/votings/acd71dfc-6ec0-4e9a-b58d-1e921a22e48e",
+    "https://kliimaministeerium.ee/sites/default/files/documents/2026-03/KEKK_lo%CC%83pparuanne.pdf",
+    "https://kliimaministeerium.ee/sites/default/files/documents/2025-05/2025.05.05%20KEKKide%20koostamine%20ja%20rakendamine%20kokkuv%C3%B5te.pdf"
    ],
-   "pohjendus": "Kontrollimata: programm ei luba omavalitsustele kohustust, vaid võimalust koostada kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Riigi elukeskkonna arengukava olemasolu ega omavalitsuste kavade koostamist ei kontrollitud; menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses ja staatus jääb. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus]",
+   "pohjendus": "Programm lubab omavalitsustele võimalust (mitte kohustust) koostada pikaajalised kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Kliimaministeeriumi tellitud analüüsi (Civitta, veebruar 2026) järgi oli 2025. a lõpus kehtiv kohalik energia- ja kliimakava 61 omavalitsusel 79-st (77%); 80% kavadest koostati 2022–2023, seega suur osa enne valimisi või nende paiku, EL-i ühtekuuluvusfondide ja EMP vahendite toel. Analüüsi järgi tuginevad kavad KOHAK 2030-le, kliimapoliitika põhialustele 2050, riiklikule energia- ja kliimakavale jt; riigi elukeskkonna arengukava nende hulgas ei ole ja sellist dokumenti ei leitud. Omavalitsuste kavade koostamise võimalus on seega suures osas kasutusel, kuid lubatud riiklik alus puudub: OSALISELT TÄIDETUD. Menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Kliimaministeeriumi KEKK-analüüs (61 omavalitsust 79-st); faktikontrolli märkus jääb]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4093,22 +4102,23 @@
    "sihtvaartus": 120498,
    "mootuhik": "tonni aastas",
    "tahtaeg": "2026 (kolm aastat)",
-   "tegelik_vaartus": null,
+   "tegelik_vaartus": 138789,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
-   "taitmise_protsent": null,
+   "staatus": "OSALISELT TÄIDETUD",
+   "taitmise_protsent": 69.6,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Euroopa Komisjoni toidukao ja -jäätmete keskuse andmetel oli Eesti toidujäätmete kogus 2020. a 167 000 t, 2021. a 170 501 t ja 2022. a 180 747 t; 2023.–2025. a andmeid lehel ei olnud. Riiklik eesmärk on jäätmekavas 2023–2028 seotud ÜRO säästva arengu eesmärgiga 12.3. Kliimaministeeriumi eelnõud: 430 SE (jäätmeseaduse ja pakendiseaduse muutmine, toimik KLIM/23-1418, algatatud 6.05.2024, kui ministeeriumi juhtis Reformierakonna kliimaminister Kristen Michal) sätestab toidujäätmete vältimisel toidu annetamise ja inimtoiduks ümberjaotamise eelistuse; vastu võetud 11.12.2024 (58 poolt, 10 vastu; Reformierakond 29 poolt). 1108 SE (jäätmeseaduse muutmine, toimik KLIM/26-0771, algatatud 26.11.2026, minister Erkki Keldo, Reformierakond; menetluses) seab eesmärgi vähendada 2030. aastaks toidujäätmeid 2021–2023. a keskmisega võrreldes toidutööstuses vähemalt 10% ning jaekaubanduses, toitlustuses ja kodumajapidamistes kokku 30% elaniku kohta.",
+   "toendusmaterjal": "Euroopa Komisjoni toidukao ja -jäätmete keskuse andmetel oli Eesti toidujäätmete kogus 2020. a 167 000 t, 2021. a 170 501 t ja 2022. a 180 747 t; 2023.–2025. a andmeid lehel ei olnud. Riiklik eesmärk on jäätmekavas 2023–2028 seotud ÜRO säästva arengu eesmärgiga 12.3. Kliimaministeeriumi eelnõud: 430 SE (jäätmeseaduse ja pakendiseaduse muutmine, toimik KLIM/23-1418, algatatud 6.05.2024, kui ministeeriumi juhtis Reformierakonna kliimaminister Kristen Michal) sätestab toidujäätmete vältimisel toidu annetamise ja inimtoiduks ümberjaotamise eelistuse; vastu võetud 11.12.2024 (58 poolt, 10 vastu; Reformierakond 29 poolt). 1108 SE (jäätmeseaduse muutmine, toimik KLIM/26-0771, algatatud 26.11.2026, minister Erkki Keldo, Reformierakond; menetluses) seab eesmärgi vähendada 2030. aastaks toidujäätmeid 2021–2023. a keskmisega võrreldes toidutööstuses vähemalt 10% ning jaekaubanduses, toitlustuses ja kodumajapidamistes kokku 30% elaniku kohta. Eurostat env_wasfw (Eesti, kõik tegevusalad): 2020: 166 513 t (125 kg/el), 2021: 170 501 t, 2022: 180 747 t (134 kg/el), 2023: 180 140 t (131 kg/el), 2024: 138 789 t (101 kg/el); kodumajapidamised 2023: 107 334 t, 2024: 66 087 t.",
    "allikate_urlid": [
     "https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/eu-member-state-page/show/EE",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7e4e0fd2-da41-4a6d-bd05-f0246c9f144e",
     "https://api.riigikogu.ee/api/votings/2387ab23-d76d-46d9-8baa-f65c0ca55c87",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5af870e5-42ed-4251-9635-ef011612a186"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5af870e5-42ed-4251-9635-ef011612a186",
+    "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wasfw?geo=EE&lang=en"
    ],
-   "pohjendus": "Kontrollimata: valimisjärgseid toidujäätmete andmeid ei leitud; kolmeaastane tähtaeg (umbes 2026) on möödumas. Erakonna ministri ministeerium on algatanud toidujäätmete vähendamise meetmed; 1108 SE eesmärk on lubatuga samas suurusjärgus, kuid tähtaeg (2030) on hilisem kui lubatud kolm aastat ja tööstuse siht väiksem. Tulemusandmed puuduvad, staatus jääb. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 430 SE ja 1108 SE (Kliimaministeeriumi eelnõud)] [Faktikontroll 4, 14.12.2026: järjepidevus KOOSKÕLAS → OSALISELT KOOSKÕLAS (roll PEAMINE ALGATAJA jääb): 430 SE toetab lubadust, kuid erakonna ministri ministeeriumi 1108 SE seab lubatud kolme aasta asemel tähtajaks 2030 ja toidutööstusele väiksema sihi (10%); erakonna enda algatus jääb lubadusest osaliselt maha. Sama käsitlus nagu REF-065 puhul, kus ministeeriumi kava lubatust lühem ajahorisont andis OSALISELT KOOSKÕLAS]",
+   "pohjendus": "Eurostati andmetel (env_wasfw) oli Eesti toidujäätmete kogus 2022. a 180 747 t (134 kg elaniku kohta), 2023. a 180 140 t ja 2024. a 138 789 t (101 kg elaniku kohta). 2022. aastaga võrreldes vähenes kogus 23%, mis on umbes 70% lubatud kolmandikust. 2024. a järsk langus tuleneb peamiselt kodumajapidamistest (2023: 107 334 t, 2024: 66 087 t); ei ole selge, kas see peegeldab tegelikku vähenemist või mõõtmise muutust. 2025.–2026. a andmeid veel ei ole. Kolmeaastane tähtaeg (umbes 2026) on käes ja viimaste andmete järgi on siht osaliselt saavutatud: OSALISELT TÄIDETUD. Erakonna ministri ministeerium on algatanud toidujäätmete vähendamise meetmed; 1108 SE eesmärk on lubatuga samas suurusjärgus, kuid tähtaeg (2030) on hilisem kui lubatud kolm aastat ja tööstuse siht väiksem. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 430 SE ja 1108 SE (Kliimaministeeriumi eelnõud)] [Faktikontroll 4, 14.12.2026: järjepidevus KOOSKÕLAS → OSALISELT KOOSKÕLAS (roll PEAMINE ALGATAJA jääb): 430 SE toetab lubadust, kuid erakonna ministri ministeeriumi 1108 SE seab lubatud kolme aasta asemel tähtajaks 2030 ja toidutööstusele väiksema sihi (10%); erakonna enda algatus jääb lubadusest osaliselt maha. Sama käsitlus nagu REF-065 puhul, kus ministeeriumi kava lubatust lühem ajahorisont andis OSALISELT KOOSKÕLAS] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud Eurostati 2023.–2024. a andmed; faktikontrolli märkus jääb]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4171,7 +4181,7 @@
    "allikate_urlid": [
     "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf"
    ],
-   "pohjendus": "Kontrollimata: inventuuri seisu ei kontrollitud. 9. voorus tehtud kaks veebiotsingut andsid vaid kaudseid allikaid; vääriselupaikade inventuuri lõpetamise kohta allikat ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (2 veebiotsingut)]",
+   "pohjendus": "Kontrollimata: inventuuri seisu ei kontrollitud. 9. voorus tehtud kaks veebiotsingut andsid vaid kaudseid allikaid; vääriselupaikade inventuuri lõpetamise kohta allikat ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (2 veebiotsingut)] 10. voorus tehtud veebiotsing andis vaid ERR 1.04.2024 (õiguskantsler loodusväärtuste inventeerimisest erametsas maaomanikku teavitamata) ja ERR 28.07.2023 (metsaregistri andmed); vääriselupaikade inventuuri lõpetamise kohta allikat ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4270,9 +4280,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Selle auditivooru otsingutes ei leitud allikat rohelise eelarvestamise põhimõtete kehtestamise kohta.",
    "allikate_urlid": [
-    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf"
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://www.fin.ee/sites/default/files/documents/2025-09/10%20Kliima%2C%20energeetika%20ja%20elurikkus.pdf"
    ],
-   "pohjendus": "Kontrollimata: riigieelarve koostamise juhendeid ei kontrollitud. 9. voorus kontrolliti riigi eelarvestrateegia 2026–2029 avatud osa ja tehti üks veebiotsing; rohelise eelarvestamise põhimõtete kehtestamist ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, RES 2026–2029)]",
+   "pohjendus": "Kontrollimata: riigieelarve koostamise juhendeid ei kontrollitud. 9. voorus kontrolliti riigi eelarvestrateegia 2026–2029 avatud osa ja tehti üks veebiotsing; rohelise eelarvestamise põhimõtete kehtestamist ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, RES 2026–2029)] 10. voorus kontrolliti Rahandusministeeriumi riigi eelarvestrateegia 2026–2029 valdkonna „Kliima, energeetika ja elurikkus“ lehte ning Euroopa Komisjoni rohelise eelarvestamise lehte ja aruteludokumenti (2023); rohelise eelarvestamise põhimõtteid ega kulude kliimamärgistust Eestis ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },

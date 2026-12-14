@@ -1,0 +1,22 @@
+{
+ "cluster": "Zzzzzzzzzzz_toimetaja5",
+ "patches": [
+  {
+   "id": "KESK-108",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "allikate_urlid": [
+    "https://www.err.ee/1608507290/kaitsevae-kaplanaadi-asemel-jaab-tegevteenistusse-ainult-peakaplan",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://ojs.utlib.ee/index.php/st/article/download/26817/20294/43014"
+   ],
+   "pohjendus": "taastamise kohta ei leitud otsust ega ümberlükkavat allikat; hinnang on sama mis EKRE-072 kirjes. Keskerakonna tegevust selles küsimuses ei leitud. 9. voorus andis otsing taas ainult 2021–2022 artikleid kaplaniteenistuse kaotamisest; taastamise otsust ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] 10. voorus andis otsing taas ainult 2021–2022 artikleid kaplaniteenistuse kaotamisest (tegevteenistusse jäi peakaplan); taastamise otsust ei leitud. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [Toimetaja, 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; ühtlustatud kirjega EKRE-072 (sama lubadus ja sama allikas: Sõjateadlane 2025, kaplaniteenistust ei ole taastatud)]"
+  },
+  {
+   "id": "E200-022",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Ministeeriumi andmetel kasvas kõrghariduse rahastus 2022–2027 kokku 125,6 mln euro võrra (2027: 330,6 mln eurot; 2027–2030 lisandub 13,3 mln aastas uuteks õppekohtadeks). Erakondadeülese kokkuleppe sõlmimist allikad ei kinnita. Rektorite Nõukogu aruanne haridus- ja teadusministrile (11.11.2025, halduslepingute täitmine) ei maini erakondadeülest rahastamiskokkulepet. ERR 7.09.2023: rektorid soovivad pikaajalist rahastusplaani, minister K. Kallas märkis, et rahastus tuleb igal eelarveaastal uuesti kokku leppida. Riigikogu avaldus 894 AE (lõpphääletus 14.10.2026): Eesti 200 fraktsioonist 10 poolt, 2 ei hääletanud. Eesti 200 fraktsioon hääletas 14.10.2026 avalduse 894 AE (kõrghariduse rahastamise pikaajaline kokkulepe) poolt (10 poolt); avaldus ei ole siduv kokkulepe.",
+   "pohjendus": "Erakondadeülest kõrghariduse rahastamise kokkulepet ei ole sõlmitud: Rektorite Nõukogu 11.11.2025 halduslepingute aruanne käsitleb vaid valitsuse, ministeeriumi ja Riigikogu otsuseid ega maini erakondadevahelist kokkulepet; 2023. a septembris ütles haridusminister, et rahastus lepitakse kokku igal eelarveaastal uuesti (ERR 7.09.2023). Lähim erakondadeülene dokument on Riigikogu mittesiduv avaldus 894 AE „Kõrghariduse toetuseks“ (vastu võetud 14.10.2026, Eesti 200 fraktsioonist 10 poolt), mis ei sisalda rahastamise kokkulepet ega arvulisi kohustusi. Vaikimisi tähtaeg (2027. a märts) ei ole möödas, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud Rektorite Nõukogu 11.11.2025 aruanne, ERR 7.09.2023 ja avaldus 894 AE] [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA: poolthääl mittesiduvale avaldusele 894 AE; ühtlustatud kirjega REF-098 (sama hääletus)]"
+  }
+ ]
+}

@@ -877,19 +877,22 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Ministeeriumi andmetel kasvas kõrghariduse rahastus 2022–2027 kokku 125,6 mln euro võrra (2027: 330,6 mln eurot; 2027–2030 lisandub 13,3 mln aastas uuteks õppekohtadeks). Erakondadeülese kokkuleppe sõlmimist allikad ei kinnita.",
+   "toendusmaterjal": "Ministeeriumi andmetel kasvas kõrghariduse rahastus 2022–2027 kokku 125,6 mln euro võrra (2027: 330,6 mln eurot; 2027–2030 lisandub 13,3 mln aastas uuteks õppekohtadeks). Erakondadeülese kokkuleppe sõlmimist allikad ei kinnita. Rektorite Nõukogu aruanne haridus- ja teadusministrile (11.11.2025, halduslepingute täitmine) ei maini erakondadeülest rahastamiskokkulepet. ERR 7.09.2023: rektorid soovivad pikaajalist rahastusplaani, minister K. Kallas märkis, et rahastus tuleb igal eelarveaastal uuesti kokku leppida. Riigikogu avaldus 894 AE (lõpphääletus 14.10.2026): Eesti 200 fraktsioonist 10 poolt, 2 ei hääletanud. Eesti 200 fraktsioon hääletas 14.10.2026 avalduse 894 AE (kõrghariduse rahastamise pikaajaline kokkulepe) poolt (10 poolt); avaldus ei ole siduv kokkulepe.",
    "allikate_urlid": [
     "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
     "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
-    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf",
+    "https://www.err.ee/1609091600/rektorid-soovivad-korghariduse-rahastusse-pikka-plaani",
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
    ],
-   "pohjendus": "Kontrollimata: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Erakondadeülest kõrghariduse rahastamise kokkulepet ei ole sõlmitud: Rektorite Nõukogu 11.11.2025 halduslepingute aruanne käsitleb vaid valitsuse, ministeeriumi ja Riigikogu otsuseid ega maini erakondadevahelist kokkulepet; 2023. a septembris ütles haridusminister, et rahastus lepitakse kokku igal eelarveaastal uuesti (ERR 7.09.2023). Lähim erakondadeülene dokument on Riigikogu mittesiduv avaldus 894 AE „Kõrghariduse toetuseks“ (vastu võetud 14.10.2026, Eesti 200 fraktsioonist 10 poolt), mis ei sisalda rahastamise kokkulepet ega arvulisi kohustusi. Vaikimisi tähtaeg (2027. a märts) ei ole möödas, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud Rektorite Nõukogu 11.11.2025 aruanne, ERR 7.09.2023 ja avaldus 894 AE] [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA: poolthääl mittesiduvale avaldusele 894 AE; ühtlustatud kirjega REF-098 (sama hääletus)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -952,9 +955,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf"
    ],
-   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud] 9. voorus tehtud veebiotsing kõiki kõrgkoole hõlmava e-ülikooli kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud] 9. voorus tehtud veebiotsing kõiki kõrgkoole hõlmava e-ülikooli kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus tehtud veebiotsing ja Rektorite Nõukogu 11.11.2025 halduslepingute aruanne ei maini kõiki kõrgkoole hõlmavat e-ülikooli ega ühist e-õppe platvormi. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1815,9 +1819,11 @@
    "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1609452596/valitsus-kiitis-heaks-suurte-investeeringute-toetusmeetme"
+    "https://www.err.ee/1609452596/valitsus-kiitis-heaks-suurte-investeeringute-toetusmeetme",
+    "https://www.err.ee/1610179312/riigikogu-arutab-suurinvesteeringute-eestisse-toomise-kiirendamist",
+    "https://www.err.ee/1609582561/valitsus-loi-100-miljoni-euro-suuruse-kaitsetoostuse-fondi"
    ],
-   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada] 9. voorus tehtud veebiotsing leidis vaid kaitsetööstuse fondi (SmartCap) ja suurinvesteeringute toetusmeetme, mitte suurprojektide riiklikku investeerimisfondi. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada] 9. voorus tehtud veebiotsing leidis vaid kaitsetööstuse fondi (SmartCap) ja suurinvesteeringute toetusmeetme, mitte suurprojektide riiklikku investeerimisfondi. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus leitud ka planeerimisseaduse muudatus strateegiliste suurinvesteeringute kiirmenetluseks (ERR 28.10.2026, menetluses) ja 100 mln euro kaitsetööstuse fond (ERR 21.01.2025); kumbki ei ole suurprojektide riiklik investeerimisfond. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3075,9 +3081,10 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1609987830/mullu-tallinnas-alustanud-valveperearsti-tulevik-on-lahtine",
-    "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded"
+    "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded",
+    "https://www.err.ee/1610007718/tervisekassa-tahab-tugevdada-perearstiabi-ja-siduda-rahastuse-ravitulemusega"
    ],
-   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud] 9. voorus kontrollitud ERR 25.03.2026: sotsiaalministri uued perearstiabi nõuded (alates 1.05.2026) kohustavad keskusi olema avatud kell 7–21 vähemalt 8 tundi, kuid ei nõua tööajavälist valveteenust ega anna maakondlikku ülevaadet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud] 9. voorus kontrollitud ERR 25.03.2026: sotsiaalministri uued perearstiabi nõuded (alates 1.05.2026) kohustavad keskusi olema avatud kell 7–21 vähemalt 8 tundi, kuid ei nõua tööajavälist valveteenust ega anna maakondlikku ülevaadet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus kontrollitud Tervisekassa arengukava kajastus (ERR 27.04.2026) ja veebiotsing: maakondlikku tööajavälise esmatasandi valveteenuse ülevaadet ei leitud. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3565,7 +3572,7 @@
     "https://www.err.ee/1609450208/investorid-markisid-eesti-riigivolakirjade-emissiooni-neli-korda-ule",
     "https://fin.ee/sites/default/files/documents/2025-05/Fiskaalriskid%20Eestis_2025.pdf"
    ],
-   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.05.2026 riigivõlakirjade emissiooni teade ja kaks veebiotsingut ei maini riiklikku rohevõlakirja; Eesti Energia rohevõlakiri (2026) ei ole riigi võlakiri] 9. voorus kontrollitud ERR 11.09.2024 (2024. a jaevõlakiri, tavaline riigivõlakiri) ja Rahandusministeeriumi „Fiskaalriskid Eestis 2025“ (riigi võlakirjaportfelli kirjeldus): kumbki ei maini riiklikku rohevõlakirja, kuid ametlikku emissioonide loetelu ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.05.2026 riigivõlakirjade emissiooni teade ja kaks veebiotsingut ei maini riiklikku rohevõlakirja; Eesti Energia rohevõlakiri (2026) ei ole riigi võlakiri] 9. voorus kontrollitud ERR 11.09.2024 (2024. a jaevõlakiri, tavaline riigivõlakiri) ja Rahandusministeeriumi „Fiskaalriskid Eestis 2025“ (riigi võlakirjaportfelli kirjeldus): kumbki ei maini riiklikku rohevõlakirja, kuid ametlikku emissioonide loetelu ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus tehtud veebiotsing riigi rohevõlakirjade raamistiku kohta leidis vaid Eesti Energia rohevõlakirjad (2026), mitte riigi rohevõlakirja; ametlikku emissioonide loetelu ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3988,26 +3995,28 @@
    "peatykk": "Regionaalareng",
    "lubaduse_kuupaev": "2023-01-15",
    "algvaartus": null,
-   "sihtvaartus": null,
-   "mootuhik": null,
+   "sihtvaartus": 66.7,
+   "mootuhik": "% maakonnaga seotud ÜKP toetustest väljaspool Harjumaad",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": null,
+   "tegelik_vaartus": 54,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "VASTANE",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": "koalitsioonikompromiss",
-   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 957 OE lõpphääletus 11.11.2026: 30 poolt, 47 vastu, 24 erapooletut; Eesti 200 fraktsioon 10 vastu, 2 ei hääletanud (seisukoht: vastu). SDE fraktsiooni Riigikogu otsuse eelnõu 957 OE tegi valitsusele ettepaneku töötada välja EL-i 2028–2034 vahendite regionaalselt tasakaalustatud jaotamise põhimõtted; eelnõu ei saanud koosseisu häälteenamust. Eelnõu tekst seab eesmärgiks, et 2028–2034 programmiperioodil suunatakse vähemalt 75% EL-i ühtekuuluvus- ja regionaalpoliitika eesmärke teenivatest investeeringutest väljapoole Tallinna ja Tartu linnapiirkondade majanduslikke mõjualasid (eelnõu tekst, kontrollitud faktikontrollis 4); see on lubadusega samasuunaline, kuid hõlmab ainult ühtekuuluvusvahendeid ja järgmist perioodi ega ole siduv. Eesti 200 fraktsiooni põhjendust auditis ei leitud. Stenogramm 11.11.2026 (957 OE esimene ja ainus lugemine): eelnõu algataja A. Allase ja Isamaa saadiku A. Froschi kirjelduse järgi oleks ettepanek suunanud 2028–2034 ühtekuuluvusvahenditest 75% ühtekuuluvus- ja regionaalpoliitika eesmärkidele, s.t pealinnapiirkonnast välja. Juhtivkomisjoni (rahanduskomisjon) ettekandja M. Võrklaev põhjendas eitavat seisukohta sellega, et juba varem on otsustatud suunata 40% ettevõtlustoetustest regionaalselt, Eesti seisab EL-i läbirääkimistel piirialade lisavahendite eest ja ettepanekuga kaasneks liigne analüüsikoormus. Eesti 200 fraktsiooni eraldi sõnavõttu ei olnud.",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 957 OE lõpphääletus 11.11.2026: 30 poolt, 47 vastu, 24 erapooletut; Eesti 200 fraktsioon 10 vastu, 2 ei hääletanud (seisukoht: vastu). SDE fraktsiooni Riigikogu otsuse eelnõu 957 OE tegi valitsusele ettepaneku töötada välja EL-i 2028–2034 vahendite regionaalselt tasakaalustatud jaotamise põhimõtted; eelnõu ei saanud koosseisu häälteenamust. Eelnõu tekst seab eesmärgiks, et 2028–2034 programmiperioodil suunatakse vähemalt 75% EL-i ühtekuuluvus- ja regionaalpoliitika eesmärke teenivatest investeeringutest väljapoole Tallinna ja Tartu linnapiirkondade majanduslikke mõjualasid (eelnõu tekst, kontrollitud faktikontrollis 4); see on lubadusega samasuunaline, kuid hõlmab ainult ühtekuuluvusvahendeid ja järgmist perioodi ega ole siduv. Eesti 200 fraktsiooni põhjendust auditis ei leitud. Stenogramm 11.11.2026 (957 OE esimene ja ainus lugemine): eelnõu algataja A. Allase ja Isamaa saadiku A. Froschi kirjelduse järgi oleks ettepanek suunanud 2028–2034 ühtekuuluvusvahenditest 75% ühtekuuluvus- ja regionaalpoliitika eesmärkidele, s.t pealinnapiirkonnast välja. Juhtivkomisjoni (rahanduskomisjon) ettekandja M. Võrklaev põhjendas eitavat seisukohta sellega, et juba varem on otsustatud suunata 40% ettevõtlustoetustest regionaalselt, Eesti seisab EL-i läbirääkimistel piirialade lisavahendite eest ja ettepanekuga kaasneks liigne analüüsikoormus. Eesti 200 fraktsiooni eraldi sõnavõttu ei olnud. Rahandusministeeriumi ÜKP 2021–2027 rakenduskava vaheülevaade (märts 2025, lk 38–40, seis 31.12.2024): rakenduskava mahust on kohustustega kaetud 68%, sellest 39% mitme asukoha või digitaalse keskkonna projektid; kindla maakonnaga seotud projektide toetusest u 46% (636 mln eurot) Harjumaale, 27% Ida-Virumaale ja 27% teistele maakondadele; Õiglase Ülemineku Fondi arvestamata ei ole osa väljaspool Harju- ja Tartumaad kasvanud; Ühtekuuluvusfondi otsustatud investeeringutest 73% (388 mln eurot) Harjumaale, peamiselt raudteeprojektide tõttu. Vaheülevaate täiendus (12.2025) uuendatud regionaalset jaotust ei anna.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
     "https://api.riigikogu.ee/api/votings/68d307d4-25b1-41ec-9c5f-4b8dcb7077b5",
     "https://stenogrammid.riigikogu.ee/202611111400",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/16dc5d80-7086-48d2-9425-0e164995f70f"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/16dc5d80-7086-48d2-9425-0e164995f70f",
+    "https://www.fin.ee/sites/default/files/documents/2025-03/2021-2027%20vaheulevaade_l%C3%B5plik_03.2025_0.pdf",
+    "https://fin.ee/sites/default/files/documents/2025-11/2021-2027%20vaheulevaate%20t%C3%A4iendus.pdf"
    ],
-   "pohjendus": "Kontrollimata: EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida. [Hääletusandmed 12.12.2026: lisatud 957 OE hääletus (fraktsioon vastu); hinnang muutmata, sest ettepanek ei sätestanud lubatud 2/3 jaotust ja vastuhääletuse põhjust ei leitud] [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; EL-i toetuste maakondliku jaotuse koondandmeid 2021–2027 perioodi kohta ei leitud] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 hääletas vastu 957 OE-le, mis oleks valitsuselt nõudnud EL-i vahendite regionaalselt tasakaalustatud jaotust (stenogrammi järgi 75% regioonidesse) ehk lubadusega samasuunalist sammu. Vastuolu on kaudne (siduva jõuta ettepanek, lubatud 2/3 jaotust otse ei sätestanud) ja hääletust põhjendati juhtivkomisjonis olemasolevate meetmetega, seega OSALISELT KOOSKÕLAS; staatus KONTROLLIMATU muutmata] [Faktikontroll 4, 14.12.2026: parandatud fakt – 957 OE sisaldas arvulist sihti (vähemalt 75% ühtekuuluvus- ja regionaalpoliitika investeeringutest väljapoole Tallinna ja Tartu linnapiirkondi); hinnang OSALISELT KOOSKÕLAS jääb, sest ettepanek oli siduva jõuta, puudutas järgmist perioodi ja ainult osa EL-i vahenditest ning juhtivkomisjon esitas lubadusega mitteseotud põhjendused]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027) ja siht pole saavutatud. Rahandusministeeriumi ÜKP 2021–2027 vaheülevaate (märts 2025) järgi läks 31.12.2024 seisuga kindla maakonnaga seotud projektide toetusest u 46% Harjumaale ja 54% mujale (Ida-Virumaa 27%, ülejäänud maakonnad 27%), seega on väljaspool Tallinna ja Harjumaad 54%, mitte lubatud vähemalt 2/3; ilma Õiglase Ülemineku Fondita ei ole see osa kasvanud. Hinnang hõlmab ainult ÜKP vahendeid ning 39% kohustustest (mitme asukoha ja digiprojektid) ei ole maakonniti jaotatud, seetõttu usaldusväärsus keskmine. Järjepidevuse ja rolli hinnang ei muutu. Varasem hinnang (enne 10. vooru): EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida. [Hääletusandmed 12.12.2026: lisatud 957 OE hääletus (fraktsioon vastu); hinnang muutmata, sest ettepanek ei sätestanud lubatud 2/3 jaotust ja vastuhääletuse põhjust ei leitud] [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; EL-i toetuste maakondliku jaotuse koondandmeid 2021–2027 perioodi kohta ei leitud] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 hääletas vastu 957 OE-le, mis oleks valitsuselt nõudnud EL-i vahendite regionaalselt tasakaalustatud jaotust (stenogrammi järgi 75% regioonidesse) ehk lubadusega samasuunalist sammu. Vastuolu on kaudne (siduva jõuta ettepanek, lubatud 2/3 jaotust otse ei sätestanud) ja hääletust põhjendati juhtivkomisjonis olemasolevate meetmetega, seega OSALISELT KOOSKÕLAS; staatus KONTROLLIMATU muutmata] [Faktikontroll 4, 14.12.2026: parandatud fakt – 957 OE sisaldas arvulist sihti (vähemalt 75% ühtekuuluvus- ja regionaalpoliitika investeeringutest väljapoole Tallinna ja Tartu linnapiirkondi); hinnang OSALISELT KOOSKÕLAS jääb, sest ettepanek oli siduva jõuta, puudutas järgmist perioodi ja ainult osa EL-i vahenditest ning juhtivkomisjon esitas lubadusega mitteseotud põhjendused] [10. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud RM-i vaheülevaate regionaalne jaotus (54% väljaspool Harjumaad, siht 66,7%)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -4035,9 +4044,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609667345/avaliku-sektori-tootajate-arv-on-parast-2023-aastat-600-vorra-kasvanud"
    ],
-   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; leitud allikad käsitlevad 2016–2019 riigiasutuste kolimise kava, 2023–2026 andmeid ega Eesti 200 algatust ei leitud] 9. voorus tehtud veebiotsing andis taas vaid 2016–2019 kolimiskava artikleid; 2023–2026 andmeid ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; leitud allikad käsitlevad 2016–2019 riigiasutuste kolimise kava, 2023–2026 andmeid ega Eesti 200 algatust ei leitud] 9. voorus tehtud veebiotsing andis taas vaid 2016–2019 kolimiskava artikleid; 2023–2026 andmeid ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus tehtud veebiotsing andis taas 2016–2019 kolimiskava artikleid; ERR 20.04.2025 avaliku sektori töötajate arvu ülevaade regionaalset jaotust ei anna. [10. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },

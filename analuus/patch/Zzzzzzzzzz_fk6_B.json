@@ -1,0 +1,27 @@
+{
+ "cluster": "Faktikontroll 6, rühm B: 10. vooru muudatuste kontroll (Keskerakond, Isamaa; KESK, ISA, E200, SDE jäägid)",
+ "patches": [
+  {
+   "id": "SDE-105",
+   "staatus": "OSALISELT TÄIDETUD",
+   "algvaartus": 50.0,
+   "tegelik_vaartus": 58.2,
+   "mootuhik": "mln eurot aastas (Kaitseliidu sihtotstarbeline toetus)",
+   "toendusmaterjal": "2023. a koalitsioonilepe: Kaitseliidu maakaitse isikkoosseis 20 000 inimeseni. Rahastuse muutust ei kontrollitud. Faktikontroll 6: Kaitseministeeriumi „Sõjalise riigikaitse ja heidutuse programm 2025–2028“, tabel 3, rida „sh Kaitseliidule eraldatav sihtotstarbeline toetus“: 55,2 (2024), 58,2 (2025), 60,0 (2026), 63,6 (2027) ja 66,2 mln eurot (2028); joonealuse märkuse 2 järgi jaotub Kaitseliidu eraldis mitme programmi tegevuse vahel. ERR 19.02.2023: Kaitseliidu eraldis 2023. aastal 50 mln eurot (2022: 48,5 mln, 2021: 38,6 mln). Palgataseme andmeid ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.err.ee/1608890510/kaitseliit-saab-132-miljoni-euro-eest-maakaitsevarustust",
+    "https://fin.ee/sites/default/files/documents/2025-09/15%20Julgeolek%20ja%20riigikaitse.pdf",
+    "https://api.riigikogu.ee/api/files/2b3d7111-0c6a-4499-9efa-5da3f0034667/download",
+    "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-04/sojalise_riigikaitse_ja_heidutuse_programmi_avalik.pdf"
+   ],
+   "pohjendus": "Lubaduse rahastuse osa on täidetud, palgataseme osa ei ole tõendatud. Kaitseliidu riigieelarveline eraldis oli 2023. aastal 50 mln eurot (ERR 19.02.2023; 2022: 48,5 mln). Kaitseministeeriumi „Sõjalise riigikaitse ja heidutuse programm 2025–2028“ (tabel 3) järgi on Kaitseliidule eraldatav sihtotstarbeline toetus 55,2 mln (2024), 58,2 mln (2025) ja 60,0 mln eurot (2026); 2025. ja 2026. a summad on programmi koostamisaegsed kavandatud summad. Sama fakt on ISA-048 ja KESK-106 kirjes. Kaitseliidu palgataseme muutust programm ega teised avatud allikad ei esita. Kaheosalise lubaduse puhul, mille üks osa on täidetud ja teine tõendamata, on hinnang OSALISELT TÄIDETUD, nagu KESK-106 puhul. Järjepidevuse ja rolli hinnang jääb muutmata. Varasemate voorude märkused: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. 9. voorus leitud lähteväärtus: ERR 19.02.2023 järgi oli Kaitseliidu riigieelarveline eraldis 2023. a 50 mln eurot (2021: 38,6 mln); 2026. a eelarve seletuskirja riigikaitse osa Kaitseliidu eraldist ega palgataset eraldi ei näita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus kontrollitud Kaitseministeeriumi valitsemisala eelarve 2026–2029 esitlus (Riigikogu dokument: Kaitseliidu toetus 3% 2026. a kaitsekuludest, summat ega palgataset pole) ja ERR 28.09.2026 riigikaitse eelarve uudis (Kaitseliitu ei käsitle). [10. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] [Faktikontroll 6, 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD ühtluse parandusena (sama Kaitseministeeriumi programmi tabel 3 kui ISA-048 ja KESK-106); eemaldatud „Kontrollimata:“]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Kontrolliti 18 kirjet, mille staatus muutus failides Zzzzzzzzz_r10_B.json (15) ja Zzzzzzzzz_r10_D.json (3); järjepidevus ja roll ei muutunud ühelgi. Kõik 18 kinnitati. Ainus patš on ühtluse parandus SDE-105 (10. vooru C-faili ainult märkustega kirje), mis jäi KONTROLLIMATU, kuigi sama Kaitseliidu rahastuse fakt hinnati ISA-048 ja KESK-106 juures. Vt qa/faktikontroll6_B.md."
+}

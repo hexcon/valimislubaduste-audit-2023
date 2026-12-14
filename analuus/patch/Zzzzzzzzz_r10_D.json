@@ -1,0 +1,137 @@
+{
+ "cluster": "r10_D",
+ "patches": [
+  {
+   "id": "SDE-108",
+   "pohjendus": "E-residentsuse programm hüvitab Ukraina kodanikele e-residendi digi-ID riigilõivu (kuni 150 eurot) ja koos teenusepakkujaga ettevõtte registreerimise lõivu; algatus käivitus 6.04.2022 ehk enne valimisi ning 2026. a kampaania tingimuste järgi tuleb ettevõte registreerida enne 31.12.2026 (e-resident.gov.ee teabebaas, uuendatud 13.11.2026). Eraldi programm on seega olemas ja jätkub, kuid e-residentsus on tasuta üksnes tingimusel, et Ukraina kodanik registreerib uue Eesti ettevõtte teenusepakkuja kaudu; tingimusteta tasuta e-residentsust ei ole. Seetõttu OSALISELT TÄIDETUD. Algatus pärineb ajast enne valimisi ja seda haldab e-residentsuse programm; erakonna osalust selle jätkamises ei leitud, mistõttu roll ja järjepidevus jäävad tõendamata. Varasem kontroll: Ukraina kodanike tasuta e-residentsuse programmi kohta allikat ei leitud (otsitud ka 12.12.2026); riigilõivu soodustust ei kontrollitud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud otsingu tulemus] 9. voorus kontrollitud e-residentsust muutvate eelnõude 572 SE ja 905 SE kokkuvõtted: Ukraina kodanike tasuta e-residentsust need ei sätesta. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud e-residentsuse programmi riigilõivu hüvitamise kampaania Ukraina kodanikele]",
+   "allikate_urlid": [
+    "https://learn.e-resident.gov.ee/hc/en-us/articles/5245803640977-E-Residency-state-fee-reimbursement-for-Ukrainian-citizens",
+    "https://www.e-resident.gov.ee/e-residency-supports-ukraine/",
+    "https://www.e-resident.gov.ee/ukrainian-entrepreneurs"
+   ],
+   "toendusmaterjal": "4. vooru veebiotsing (12.12.2026) andis vaid Ukraina enda e-residentsuse (uResidency) teateid; XV Riigikogu eelnõude hulgas Ukraina kodanike tasuta e-residentsuse eelnõu ei ole (e-residentsust puudutavad valitsuse eelnõud 572 SE ja 905 SE). E-residentsuse teabebaas (uuendatud 13.11.2026): Ukraina kodanik, kellele anti e-residentsus 24.02.2022 või hiljem ja kes registreerib heakskiidetud teenusepakkuja kaudu uue Eesti ettevõtte enne 31.12.2026, saab tagasi e-residendi digi-ID riigilõivu (kuni 150 eurot, 2027. a 165 eurot); ettevõtte registreerimise lõivu (265 eurot) hüvitab teenusepakkuja; hüvitis makstakse vaid siis, kui nii e-residentsus kui ettevõtte registreerimine on lõpule viidud. E-residentsuse leht „e-Residency supports Ukraine“: algatus käivitus 6.04.2022, algne tähtaeg 31.12.2022.",
+   "staatus": "OSALISELT TÄIDETUD",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-051",
+   "pohjendus": "Riigi ainus leitud juhiloa toetus on ajateenijate 1000-eurone juhilubade hüvitis: see kehtib alates 1.04.2023 kaitseväeteenistuse seaduse muudatuse alusel ja seda makstakse ajateenijale, kellel on teenistusse asumisel vähemalt B-kategooria juhiluba (ERR 8.12.2025; Kaitseressursside Ameti andmetel 4421 saajat). Meede on kitsam kui lubadus (ainult ajateenijad, mitte kõik koolilõpetajad) ja see võeti vastu enne valimisi. Kõigile koolilõpetajatele riigi toel B-kategooria juhiloa võimaldamise eelnõud ega meedet ei leitud; Keskerakonna 1066 SE käsitleb vaid juhtimisõiguse vanust. Vaikimisi tähtaeg (2027. a märts) ei ole möödas ja loobumist ei leitud, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit: liiklusseaduse muudatused (sh Keskerakonna 614, 840 ja 1066 SE) juhiloa riiklikku toetust ei käsitle. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud ajateenijate juhilubade hüvitis (ERR 8.12.2025)]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
+    "https://www.err.ee/1609879543/ajateenijatele-juhilubade-kompenseerimine-meeldib-nii-kaitsevaele-kui-ka-noortele"
+   ],
+   "toendusmaterjal": "XV Riigikogu eelnõude loetelus ei ole koolilõpetajate B-kategooria juhiloa riikliku toetamise eelnõud. Keskerakonna fraktsiooni eelnõu 1066 SE (algatatud 20.10.2026, menetluses) langetaks B-kategooria juhtimisõiguse saamise vanuse 18-lt 17-le, kuid riigi rahalist toetust ei näe ette. ERR 8.12.2025: alates 1.04.2023 (kaitseväeteenistuse seaduse muudatus) makstakse ajateenijale, kellel on teenistusse tulles vähemalt B-kategooria juhiluba, 1000 eurot juhilubade hüvitist; KRA andmetel on hüvitist saanud 4421 ajateenijat (kokku 4,421 mln eurot); juhiloaga ajateenijate osakaal tõusis ligi 70%-ni. Kõigile koolilõpetajatele mõeldud toetust artikkel ei maini.",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-022",
+   "pohjendus": "Erakondadeülest kõrghariduse rahastamise kokkulepet ei ole sõlmitud: Rektorite Nõukogu 11.11.2025 halduslepingute aruanne käsitleb vaid valitsuse, ministeeriumi ja Riigikogu otsuseid ega maini erakondadevahelist kokkulepet; 2023. a septembris ütles haridusminister, et rahastus lepitakse kokku igal eelarveaastal uuesti (ERR 7.09.2023). Lähim erakondadeülene dokument on Riigikogu mittesiduv avaldus 894 AE „Kõrghariduse toetuseks“ (vastu võetud 14.10.2026, Eesti 200 fraktsioonist 10 poolt), mis ei sisalda rahastamise kokkulepet ega arvulisi kohustusi. Vaikimisi tähtaeg (2027. a märts) ei ole möödas, seega TÄHTAEG POLE SAABUNUD. Varasem kontroll: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud Rektorite Nõukogu 11.11.2025 aruanne, ERR 7.09.2023 ja avaldus 894 AE]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf",
+    "https://www.err.ee/1609091600/rektorid-soovivad-korghariduse-rahastusse-pikka-plaani",
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
+   ],
+   "toendusmaterjal": "Ministeeriumi andmetel kasvas kõrghariduse rahastus 2022–2027 kokku 125,6 mln euro võrra (2027: 330,6 mln eurot; 2027–2030 lisandub 13,3 mln aastas uuteks õppekohtadeks). Erakondadeülese kokkuleppe sõlmimist allikad ei kinnita. Rektorite Nõukogu aruanne haridus- ja teadusministrile (11.11.2025, halduslepingute täitmine) ei maini erakondadeülest rahastamiskokkulepet. ERR 7.09.2023: rektorid soovivad pikaajalist rahastusplaani, minister K. Kallas märkis, et rahastus tuleb igal eelarveaastal uuesti kokku leppida. Riigikogu avaldus 894 AE (lõpphääletus 14.10.2026): Eesti 200 fraktsioonist 10 poolt, 2 ei hääletanud.",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "madal",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-014",
+   "pohjendus": "Kontrollimata: kaasava eelarve rakendamise kohta riigieelarves allikaid ei avatud. 9. voorus kontrolliti eelnõude registrit: riigieelarves kaasava eelarve põhimõtet sätestavat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] 10. voorus tehtud veebiotsing (riigi kaasav eelarve, riigieelarve muudatusettepanekud) ei leidnud riigieelarves kaasava eelarve meedet ega selle puudumist kinnitavat allikat. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-016",
+   "pohjendus": "Kontrollimata: kodanikupalga piloodi kohta 2023–2026 allikaid ei leitud; seda ei saa käsitleda tõendina, et pilooti ei ole. Lisakontroll: pilootprojekti kohta allikat ei leitud ka 4. voorus, puudumist kinnitavat ametlikku allikat samuti mitte. [4. voor 12.12.2026: lisaotsing ja eelnõude loetelu; jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit (märksõnad kodanikupalk, baassissetulek): vastavat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] 10. voorus tehtud veebiotsing (kodanikupalk, baassissetulek, pilootprojekt) andis vaid Soome katse ja varasemate erakondade ettepanekute kajastusi, mitte Eesti 2023–2026 pilooti. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-091",
+   "pohjendus": "Kontrollimata: miljardi euro suuruse riikliku abipaketi käivitamist ei leitud, kuid puudumist kinnitavat allikat ei avatud. 9. voorus kontrolliti eelnõude registrit: miljardi euro suurust ettevõtluse abipaketti käsitlevat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] 10. voorus tehtud veebiotsing leidis vaid 160 mln euro suuruse suurinvesteeringute toetusmeetme (vt E200-049), mitte miljardi euro suurust abipaketti; ettevõtlustoetuste koondülevaadet ei leitud. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-032",
+   "pohjendus": "Kontrollimata: kultuuritaristu auditi tegemist ega taristu ajakohastamise programmi ei õnnestunud allikast kontrollida. 9. voorus ei andnud otsing kultuuritaristu auditi ega kaardistuse kohta tulemust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU] 10. voorus kontrollitud Kultuuriministeeriumi 2026. a eelarve seletuskirja osa (fin.ee, kinnisvaraportfelli ja hoonete seisukorra hinnangud, Rahvusraamatukogu rekonstrueerimine) ja Riigikontrolli 17.07.2026 kirja ning ERR-i pärandihoidlate artiklit (2026): kultuuritaristu auditit ega taristu ajakohastamise programmi ei mainita. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://fin.ee/sites/default/files/documents/2025-09/6.%20KUM.pdf",
+    "https://www.err.ee/1610173684/parandihoidlate-plaan-jai-taas-riigi-rahasustita"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-024",
+   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud] 9. voorus tehtud veebiotsing kõiki kõrgkoole hõlmava e-ülikooli kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus tehtud veebiotsing ja Rektorite Nõukogu 11.11.2025 halduslepingute aruanne ei maini kõiki kõrgkoole hõlmavat e-ülikooli ega ühist e-õppe platvormi. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-049",
+   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada] 9. voorus tehtud veebiotsing leidis vaid kaitsetööstuse fondi (SmartCap) ja suurinvesteeringute toetusmeetme, mitte suurprojektide riiklikku investeerimisfondi. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus leitud ka planeerimisseaduse muudatus strateegiliste suurinvesteeringute kiirmenetluseks (ERR 28.10.2026, menetluses) ja 100 mln euro kaitsetööstuse fond (ERR 21.01.2025); kumbki ei ole suurprojektide riiklik investeerimisfond. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609452596/valitsus-kiitis-heaks-suurte-investeeringute-toetusmeetme",
+    "https://www.err.ee/1610179312/riigikogu-arutab-suurinvesteeringute-eestisse-toomise-kiirendamist",
+    "https://www.err.ee/1609582561/valitsus-loi-100-miljoni-euro-suuruse-kaitsetoostuse-fondi"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-086",
+   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud] 9. voorus kontrollitud ERR 25.03.2026: sotsiaalministri uued perearstiabi nõuded (alates 1.05.2026) kohustavad keskusi olema avatud kell 7–21 vähemalt 8 tundi, kuid ei nõua tööajavälist valveteenust ega anna maakondlikku ülevaadet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust] 10. voorus kontrollitud Tervisekassa arengukava kajastus (ERR 27.04.2026) ja veebiotsing: maakondlikku tööajavälise esmatasandi valveteenuse ülevaadet ei leitud. [10. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609987830/mullu-tallinnas-alustanud-valveperearsti-tulevik-on-lahtine",
+    "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded",
+    "https://www.err.ee/1610007718/tervisekassa-tahab-tugevdada-perearstiabi-ja-siduda-rahastuse-ravitulemusega"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "Ukraina kodanike e-residentsuse riigilõivu hüvitamine",
+   "fakt": "E-residentsuse programm hüvitab alates 6.04.2022 Ukraina kodanikele e-residendi riigilõivu, kui nad registreerivad uue Eesti ettevõtte; 2026. a kampaania tähtaeg on 31.12.2026.",
+   "allikad": [
+    "https://learn.e-resident.gov.ee/hc/en-us/articles/5245803640977-E-Residency-state-fee-reimbursement-for-Ukrainian-citizens",
+    "https://www.e-resident.gov.ee/e-residency-supports-ukraine/"
+   ],
+   "kirjed": [
+    "SDE-108"
+   ]
+  },
+  {
+   "teema": "Riiklik juhiloa toetus",
+   "fakt": "Alates 1.04.2023 makstakse juhiloaga ajateenijale 1000 eurot hüvitist; kõigile koolilõpetajatele mõeldud toetust ei ole.",
+   "allikad": [
+    "https://www.err.ee/1609879543/ajateenijatele-juhilubade-kompenseerimine-meeldib-nii-kaitsevaele-kui-ka-noortele"
+   ],
+   "kirjed": [
+    "KESK-051"
+   ]
+  },
+  {
+   "teema": "Erakondadeülene kõrghariduse rahastamise kokkulepe",
+   "fakt": "Kokkulepet ei ole sõlmitud; Riigikogu võttis 14.10.2026 vastu mittesiduva avalduse 894 AE.",
+   "allikad": [
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf",
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
+   ],
+   "kirjed": [
+    "E200-022"
+   ]
+  }
+ ],
+ "markused": "Grupp D: 10 kirjet, 3 lahendatud (SDE-108, KESK-051, E200-022), 7 jääb KONTROLLIMATU. Riigi Teataja tavaleht nõuab JavaScripti; kasutati public-api blob-html otspunkti. WebSearch kasutatud 16 korda."
+}

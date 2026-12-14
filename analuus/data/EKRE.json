@@ -525,20 +525,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Tõendusmaterjali ei leitud. ERR 29.02.2024: prokuratuur lõpetas Swedbanki rahapesukahtluse kriminaalasja (eelkuritegu ja raha kriminaalset päritolu ei õnnestunud tõendada). ERR 17.04.2023: prokuratuur esitas rahapesusüüdistuse kuuele Danske Eesti filiaali endisele töötajale pärast umbes viieaastast uurimist.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a35f2ed4-f2b2-4b84-99cd-2b30077de89b"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a35f2ed4-f2b2-4b84-99cd-2b30077de89b",
+    "https://www.err.ee/1609267686/prokuratuur-lopetas-swedbanki-rahapesukahtluse-kriminaalasja",
+    "https://www.err.ee/1608950605/prokuratuur-esitas-rahapesusuudistuse-kuuele-danske-eesti-ekstootajale"
    ],
-   "pohjendus": "Kontrollimata: rahapesujuhtumite uurimise uuesti algatamist ei õnnestunud allikast kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole rahapesujuhtumite uurimise uuesti algatamist käsitlevat eelnõu; vastu võetud 924 SE (MTA ja Rahapesu Andmebüroo andmesaamise õigused) ja menetluses 640 UA puudutavad rahapesu tõkestamist, mitte varasemate juhtumite uurimist. Prokuratuuri otsuseid ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Lõpetatud rahapesuasjade uuesti algatamise kohta allikat ei leitud ja suund on olnud vastupidine. Prokuratuur lõpetas 29.02.2024 Swedbanki rahapesukahtluse kriminaalasja, sest raha kriminaalset päritolu ei õnnestunud tõendada (ERR 29.02.2024). Danske Banki Eesti filiaali asjas esitas prokuratuur 17.04.2023 süüdistuse kuuele endisele töötajale, kuid see oli umbes viis aastat kestnud menetluse jätk, mitte uuesti algatamine (ERR 17.04.2023). EKRE oli opositsioonis. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole rahapesujuhtumite uurimise uuesti algatamist käsitlevat eelnõu; vastu võetud 924 SE (MTA ja Rahapesu Andmebüroo andmesaamise õigused) ja menetluses 640 UA puudutavad rahapesu tõkestamist, mitte varasemate juhtumite uurimist. Prokuratuuri otsuseid ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud Swedbanki asja lõpetamine ja Danske süüdistus (1 veebiotsing)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -903,9 +905,11 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Tõendusmaterjali ei leitud.",
    "allikate_urlid": [
-    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.Tervisekassa.ee/sites/default/files/2022-11/Rakendusjuhend_%C3%A4mmaemandusabi_teenusele.pdf",
+    "https://sm.ee/sites/default/files/documents/2025-02/Esmatasandi%20tervishoiu%20arengukava%202035.pdf"
    ],
-   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ämmaemandavalvet käsitlevat eelnõu; haiglate kaupa valvekorraldust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] 9. voorus avatud ERR 15.09.2025 (sünnitusosakondade sulgemine) ei maini ämmaemandavalve nõuet ega perearstikeskuste ämmaemandateenust; üks veebiotsing. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ämmaemandavalvet käsitlevat eelnõu; haiglate kaupa valvekorraldust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] 9. voorus avatud ERR 15.09.2025 (sünnitusosakondade sulgemine) ei maini ämmaemandavalve nõuet ega perearstikeskuste ämmaemandateenust; üks veebiotsing. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus avati Tervisekassa ämmaemandusabi rakendusjuhend (muudetud juunis 2022; esmatasandi tervisekeskuses ämmaemanda iseseisev vastuvõtt vähemalt 5 tundi nädalas) ja Sotsiaalministeeriumi esmatasandi tervishoiu arengukava 2035 (1.02.2024 seisuga 63 tervisekeskust; ülevaade, millised keskused osutavad ämmaemandateenust ise, puudub); valimisjärgset laiendamist ega ämmaemandavalvet suletud sünnitusosakondadega haiglates ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1020,20 +1024,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Tõendusmaterjali ei leitud. ERR 10.11.2026: kogu Eestis on avatud vaid kolm ööpäevaringset valveapteeki; väiksemates asulates on apteeke suletud; valitsuse ravimiseaduse muudatus lubaks apteegiautomaate (jõustuks 1.03.2027). Esmatasandi tervishoiu arengukava 2035: ööpäevaringse esmatasandi abi rahastusmudel ja õigusraamistik on vaja luua.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d139c9c6-1caa-4470-90c1-0e2379072f9d"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d139c9c6-1caa-4470-90c1-0e2379072f9d",
+    "https://www.err.ee/1610191213/proviisorid-kardavad-apteegiautomaatide-tulekuga-maa-apteekide-sulgemist",
+    "https://sm.ee/sites/default/files/documents/2025-02/Esmatasandi%20tervishoiu%20arengukava%202035.pdf"
    ],
-   "pohjendus": "Kontrollimata: valveaegade ja valveapteekide olemasolu omavalitsuste kaupa ei õnnestunud kontrollida. Kontrollitud 12.12.2026: valitsuse eelnõu 1080 SE (algatatud 09.11.2026, menetluses) näeb ette apteegiautomaadid ravimite kättesaadavuse parandamiseks väiksemates asulates, kuid mitte valveapteeki igas omavalitsuses; omavalitsuste kaupa andmeid ei leitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik (1080 SE); staatus jäi KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Lubatud tulemust ei ole saavutatud. ERR-i (10.11.2026) järgi on kogu Eestis avatud vaid kolm ööpäevaringset valveapteeki ning väiksemates asulates on apteeke viimasel ajal suletud. Sotsiaalministeeriumi esmatasandi tervishoiu arengukava 2035 dokumendi järgi on ööpäevaringse esmatasandi abi rahastusmudel ja õiguslik raamistik alles loomata. Kui valveapteegi all mõeldakse pikendatud lahtiolekuga apteeki, siis selle kohta omavalitsuste kaupa andmeid ei leitud. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. Kontrollitud 12.12.2026: valitsuse eelnõu 1080 SE (algatatud 09.11.2026, menetluses) näeb ette apteegiautomaadid ravimite kättesaadavuse parandamiseks väiksemates asulates, kuid mitte valveapteeki igas omavalitsuses; omavalitsuste kaupa andmeid ei leitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik (1080 SE); staatus jäi KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud ERR 10.11.2026 (3 ööpäevaringset valveapteeki) ja esmatasandi tervishoiu arengukava (1 veebiotsing)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2038,7 +2044,7 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f780b62-89ba-4931-9eec-0355a6a4a8cd",
     "https://api.riigikogu.ee/api/votings/33932fa2-d2ed-4c4b-918a-7164c6580bd5"
    ],
-   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab kaitseringkondade struktuuri; tegevus on lubadusega kooskõlas. 4. vooru veebiotsing ega eelnõude andmestik ei andnud allikat kaitseringkondade taastamise kohta, seetõttu jääb staatus kontrollimatuks. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing (kaitseringkondade taastamine) ei andnud 2023–2026 allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab kaitseringkondade struktuuri; tegevus on lubadusega kooskõlas. 4. vooru veebiotsing ega eelnõude andmestik ei andnud allikat kaitseringkondade taastamise kohta, seetõttu jääb staatus kontrollimatuks. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing (kaitseringkondade taastamine) ei andnud 2023–2026 allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus tehtud veebiotsing (Kaitseliidu maakaitseringkonnad) andis vaid ajaloolisi allikaid (Kaitseliidu väljaanne „Kolmas algus“ 1990–1993); kaitseringkondade taastamist 2023–2026 ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2509,19 +2515,20 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR 21.02.2022: kaitseväe juhataja otsusega kaotati tegevteenistuses kaplaniteenistus, alles jäi vaid peakaplan; teenistus korraldati ümber reservkaplanite põhiseks. Taastamise otsust pärast 2023. aastat ei leitud.",
+   "toendusmaterjal": "ERR 21.02.2022: kaitseväe juhataja otsusega kaotati tegevteenistuses kaplaniteenistus, alles jäi vaid peakaplan; teenistus korraldati ümber reservkaplanite põhiseks. Taastamise otsust pärast 2023. aastat ei leitud. T. Schvak, Sõjateadlane 25 (2025): pärast 2021. a otsust jäi tegevteenistusse ainult peakaplan; kaplaniteenistus toetub peamiselt lepingu alusel ja vabatahtlikult tegutsevatele reservkaplanitele.",
    "allikate_urlid": [
     "https://www.err.ee/1608507290/kaitsevae-kaplanaadi-asemel-jaab-tegevteenistusse-ainult-peakaplan",
-    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://ojs.utlib.ee/index.php/st/article/download/26817/20294/43014"
    ],
-   "pohjendus": "Kontrollimata: tegevteenistuse kaplaniteenistus kaotati 2021/2022; selle taastamise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ühe otsinguga kinnitada. Kontrollitud 12.12.2026: veebiotsing andis vaid 2021.–2022. a allikaid kaplaniteenistuse kaotamise kohta; taastamise kohta allikat ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing andis taas vaid 2021.–2022. a allikad kaplaniteenistuse kaotamise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tegevteenistuse kaplaniteenistus kaotati 2021/2022 ja tegevteenistusse jäi ainult peakaplan (ERR). Ajakirja Sõjateadlane 2025. a artikli järgi põhineb kaplaniteenistus nüüd peamiselt lepingu alusel ja vabatahtlikult tegutsevatel reservkaplanitel, seega ei ole tegevteenistuse kaplaniteenistust taastatud. EKRE oli opositsioonis. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. Kontrollitud 12.12.2026: veebiotsing andis vaid 2021.–2022. a allikaid kaplaniteenistuse kaotamise kohta; taastamise kohta allikat ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing andis taas vaid 2021.–2022. a allikad kaplaniteenistuse kaotamise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud Sõjateadlane 2025 (1 veebiotsing). Sama fakt puudutab KESK-108]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2554,7 +2561,7 @@
     "https://api.riigikogu.ee/api/votings/2bd892ee-c6a3-4efe-8df3-0fc830bd5b39",
     "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
    ],
-   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] Kontrollitud 12.12.2026: veebiotsing ega Kaitseministeeriumi 2026. a ülevaade ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] Kontrollitud 12.12.2026: veebiotsing ega Kaitseministeeriumi 2026. a ülevaade ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus tehtud veebiotsing andis reservväelaste õppekogunemiste ja üksuse valiku uudiseid, kuid mitte isikliku varustuse kodusele hoiule andmise korda. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2637,7 +2644,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -2650,7 +2657,7 @@
     "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal. Kontrollitud 12.12.2026: ERR 23.04.2025 (kindralmajor V. Karus): tegevväelaste palk oli 2020. a ~30% üle Eesti keskmise, 2025. a kevadeks ligikaudu keskmise tasemel; Kaitseministeeriumi 06.02.2026 ülevaade märgib tasude tõusu ilma arvudeta. Palga ja elukalliduse võrdlust ei leitud. [4. voor 12.12.2026: lisatud kontrollitud allikad; staatus jäi KONTROLLIMATU]",
+   "pohjendus": "Kontrollimata: kaitseväelaste palga täpset muutust ei õnnestunud allikast mõõta. Taust: kaitseväe juhataja sõnul langes ohvitseride ja allohvitseride palk 2025. a kevadeks ligikaudu Eesti keskmisele (2020: ~130%); Kaitseministeeriumi järgi tõusevad palgad 2026. aastal. Kontrollitud 12.12.2026: ERR 23.04.2025 (kindralmajor V. Karus): tegevväelaste palk oli 2020. a ~30% üle Eesti keskmise, 2025. a kevadeks ligikaudu keskmise tasemel; Kaitseministeeriumi 06.02.2026 ülevaade märgib tasude tõusu ilma arvudeta. Palga ja elukalliduse võrdlust ei leitud. [4. voor 12.12.2026: lisatud kontrollitud allikad; staatus jäi KONTROLLIMATU] 10. voorus avati Kaitseministeeriumi sõjalise riigikaitse ja heidutuse programmi 2026–2029 avalik osa, Riigikaitse toetajate infokiri (veebruar 2026) ning ERR 21.03.2025 ja 3.07.2026; tegevväelaste palgatõusu protsente aastate kaupa ega võrdlust elukallidusega ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (2 veebiotsingut)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2768,20 +2775,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Kaitsetööstuspoliitika 2024–2030 kirjeldab kaitsetööstuse koostöökomisjoni (Kaitseministeerium, tööstusliit, Kaitsevägi, julgeolekuasutused jt) ning ülikoole hõlmavat testimisvõrgustikku (TalTech, Tartu Ülikool, Sisekaitseakadeemia jt), kuid mitte ülikoolide, kaitsetööstuse ning kaitse- ja siseministeeriumi ühist arendusplatvormi; nende struktuuride loomise aega ei kontrollitud.",
+   "toendusmaterjal": "Kaitsetööstuspoliitika 2024–2030 kirjeldab kaitsetööstuse koostöökomisjoni (Kaitseministeerium, tööstusliit, Kaitsevägi, julgeolekuasutused jt) ning ülikoole hõlmavat testimisvõrgustikku (TalTech, Tartu Ülikool, Sisekaitseakadeemia jt), kuid mitte ülikoolide, kaitsetööstuse ning kaitse- ja siseministeeriumi ühist arendusplatvormi; nende struktuuride loomise aega ei kontrollitud. Kaitsetööstuspoliitika 2024–2030 (2025): koostöökomitee lk 8 (Siseministeeriumi ega ülikoole liikmete seas ei nimetata); testimiskeskuste võrgustik lk 12 ja 16; kaitsetööstusfond lk 14–15 (Kaitse- ja Siseministeerium hindavad tehnoloogiaid, ülikoole ei nimetata).",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
     "https://www.kaitseministeerium.ee/sites/default/files/documents/2026-03/kaitsetoostuspoliitika_2024_2030_0.pdf"
    ],
-   "pohjendus": "Kontrollimata: lubatud kujul koostööplatvormi ei leitud, olemasolevate sarnaste struktuuride loomisaeg ja sisu jäid kontrollimata. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole koostööplatvormi loomist käsitlevat eelnõu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Lubatud kujul koostööplatvormi ei leitud. Kaitseministeeriumi kaitsetööstuspoliitika 2024–2030 (2025. a väljaanne) kirjeldab kaitsetööstuse koostöökomiteed (Kaitseministeerium, kaitsetööstusliit, Kaitsevägi, Kaitseliit, RKIK, julgeolekuasutused), mis ei ole arendustegevuse platvorm ning kuhu ülikoolid ja Siseministeerium ei kuulu, ning testimiskeskuste võrgustikku (TalTech, Tartu Ülikool, Sisekaitseakadeemia jt), mis on mõeldud testimiseks, mitte ühiseks arendustegevuseks. Ühtegi neli osapoolt ühendavat arendusplatvormi dokument ei nimeta. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole koostööplatvormi loomist käsitlevat eelnõu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; kaitsetööstuspoliitika 2024–2030 struktuurid loetud läbi]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3232,18 +3239,19 @@
    "mootuhik": "mld USD",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei leitud.",
+   "toendusmaterjal": "Tõendusmaterjali ei leitud. ERR 6.07.2024: FMF Eestile 2022: 140,5 mln USD, 2023: 38 mln, 2024: 47,3 mln; Balti julgeolekualgatus (kolm riiki kokku) 2021: 169 mln, 2022: 180 mln, 2023: 225 mln, 2024: 228 mln USD; jaotus riikide vahel avalikustamata.",
    "allikate_urlid": [
-    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid"
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.err.ee/1609389700/eesti-on-saanud-usa-lt-kumnete-miljonite-dollarite-vaartuses-julgeolekuabi"
    ],
-   "pohjendus": "Kontrollimata: USA-lt taotletud ja saadud sõjalise abi mahtu ei õnnestunud allikast kontrollida; EKRE oli opositsioonis. Kontrollitud 12.12.2026: Riigikogu eelnõude ja hääletuste andmestikus seda teemat ei käsitleta; USA sõjalise abi mahtu ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU]",
+   "pohjendus": "USA-lt saadud sõjaline abi jäi lubatud mahust kaugele. ERR-i (6.07.2024) järgi sai Eesti USA välisriikide sõjalise rahastamise (FMF) programmist 2022. a 140,5 mln, 2023. a 38 mln ja 2024. a 47,3 mln dollarit; Balti julgeolekualgatuse kaudu eraldati kolmele Balti riigile kokku 225 mln (2023) ja 228 mln dollarit (2024). Kas valitsus taotles kuni 1 miljardi dollari suurust abi, ei ole avalikest allikatest teada, ja Euroopa suurriikidelt abi küsimist ei kontrollitud. EKRE oli opositsioonis. Vaikimisi tähtaeg (2027. a märts) ei ole möödas: TÄHTAEG POLE SAABUNUD. Kontrollitud 12.12.2026: Riigikogu eelnõude ja hääletuste andmestikus seda teemat ei käsitleta; USA sõjalise abi mahtu ei kontrollitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] [10. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; lisatud USA FMF ja BSI summad (ERR 6.07.2024, 1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3825,19 +3833,22 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE (välismaalasele rahvusvahelise kaitse andmise seadus, vastu võetud 18.05.2026: 53 poolt, 20 vastu; EKRE 9 vastu; jõustus 12.06.2026): § 1 ja § 19 lg 9 (taustakontroll määruse (EL) 2024/1356 alusel), § 78 lg 1 p 4 (keeldumine julgeolekuohu korral), järelevalve PPA ja KAPO poolt; VSS § 615 (välismaalase taustakontroll).",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
-    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download"
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/106613d7-8ba8-4a99-af92-b53a6fea7a3a",
+    "https://api.riigikogu.ee/api/files/df10ccbb-929b-4dfe-8624-38ac6488fad9/download",
+    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5"
    ],
-   "pohjendus": "Kontrollimata: kõigi saabujate julgeolekukontrolli kohta allikat ei avatud. Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu nägi ette kõigi kaitse saajate ja taotlejate taustakontrolli, mis vastab lubaduse sisule; eelnõu võeti tagasi ja seda ei hääletatud. Järjepidevus on kooskõlas; staatus jääb kontrollimata. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)]",
+   "pohjendus": "Kontroll on kohustuslikuks tehtud osa saabujate suhtes. 12.06.2026 jõustunud uue välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) järgi teeb PPA rahvusvahelise kaitse taotlejate suhtes EL-i määruse 2024/1356 kohase taustakontrolli ning väljasõidukohustuse ja sissesõidukeelu seaduse uue § 615 järgi ka teiste määrusega hõlmatud välismaalaste suhtes; PPA-l ja KAPO-l on õigus kontrollida kaitse saajate viibimist, elamist ja töötamist. Ajutise kaitse taotlejatele kohaldatakse isikusamasuse kontrolli ja elamisloast võib keelduda julgeolekuohu korral (§ 78), kuid kõigi saabunud täiskasvanute ühetaolist täielikku julgeolekukontrolli seadus ette ei näe: OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust ei kontrollitud, seetõttu järjepidevust ei muudetud. Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu nägi ette kõigi kaitse saajate ja taotlejate taustakontrolli, mis vastab lubaduse sisule; eelnõu võeti tagasi ja seda ei hääletatud. Järjepidevus on kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE lõpptekst (taustakontroll, § 78) ja lõpphääletus]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -3858,20 +3869,24 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest.",
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. 831 SE lõpptekst § 79 lg 2: ajutise kaitse saaja elamisluba tunnistatakse kehtetuks eelkõige, kui eemalviibimine Eestist on kestnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul (seletuskirja § 79 selgitus); tööle asumise nõuet lõpptekstis ei ole. Lõpphääletus 18.05.2026: EKRE 9 vastu.",
    "allikate_urlid": [
     "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
-    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download"
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/106613d7-8ba8-4a99-af92-b53a6fea7a3a",
+    "https://api.riigikogu.ee/api/files/df10ccbb-929b-4dfe-8624-38ac6488fad9/download",
+    "https://api.riigikogu.ee/api/files/ee75cc38-e818-4338-af93-1aebd4a183d8/download",
+    "https://api.riigikogu.ee/api/votings/1c7a071b-5a8c-4d84-b24c-0d7d2ec653f5"
    ],
-   "pohjendus": "Kontrollimata: Eesti siseriiklikke ajalisi nõudeid ajutise kaitse saajate viibimisele ja tööle asumisele ei õnnestunud kontrollida. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu seadis ajutise kaitse saajatele selged ajalised nõuded riigis viibimisele (3 päeva, 15 päeva), kuid tööle asumise nõue oli vaid kaudne (riik tasuks tervisekindlustuse ainult 150 päeva eest). Seega katab tegevus lubadusest osa ja järjepidevus on osaliselt kooskõlas. Eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)]",
+   "pohjendus": "Riigis viibimise ajaline nõue on kehtestatud, tööle asumise nõuet ei leitud. 12.06.2026 jõustunud välismaalasele rahvusvahelise kaitse andmise seaduse (831 SE) § 79 lõike 2 järgi tunnistatakse ajutise kaitse saaja elamisluba kehtetuks eelkõige siis, kui ta on Eestist eemal olnud üle 90 päeva mis tahes 180-päevase ajavahemiku jooksul. Seaduse lõpptekstist tööle asumise tähtaega ega kohustust ei leitud. Kas samasugune viibimisnõue kehtis juba enne valimisi, ei kontrollitud. OSALISELT TÄIDETUD. EKRE fraktsioon hääletas 18.05.2026 lõpphääletusel 831 SE vastu (9 vastu); seadus võtab üle kogu EL-i rände- ja varjupaigareformi, vastuhääle põhjust ei kontrollitud, seetõttu järjepidevust ei muudetud. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu seadis ajutise kaitse saajatele selged ajalised nõuded riigis viibimisele (3 päeva, 15 päeva), kuid tööle asumise nõue oli vaid kaudne (riik tasuks tervisekindlustuse ainult 150 päeva eest). Seega katab tegevus lubadusest osa ja järjepidevus on osaliselt kooskõlas. Eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)] [10. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; lisatud 831 SE § 79 lg 2 (90/180 päeva); 4. vooru järeldus, et selliseid nõudeid seadvat eelnõu ei ole, ei pea paika]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -4015,7 +4030,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid). Kontrollitud 12.12.2026: veebiotsing andis vaid üksikuid kohtulahendeid elamislubade kehtetuks tunnistamise kohta; üldist poliitikamuutust ega sellekohast eelnõu ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing andis vaid üksikuid kohtulahendeid, mitte üldist poliitikat ega arve. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid). Kontrollitud 12.12.2026: veebiotsing andis vaid üksikuid kohtulahendeid elamislubade kehtetuks tunnistamise kohta; üldist poliitikamuutust ega sellekohast eelnõu ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing andis vaid üksikuid kohtulahendeid, mitte üldist poliitikat ega arve. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus tehtud veebiotsing andis taas vaid üksikuid kohtulahendeid; PPA statistikat elamislubade kehtetuks tunnistamise kohta karistatuse või vaenuliku tegevuse tõttu ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4475,9 +4490,10 @@
     "https://www.err.ee/1609001282/omal-soovil-katkestatud-raseduste-arv-kasvas-mullu-veidi",
     "https://www.err.ee/1610037769/esmasunnitaja-keskmine-vanus-uletas-30-aasta-piiri",
     "https://statistika.tai.ee/pxweb/en/Andmebaas/Andmebaas__01Rahvastik__03Abordid/RK01.px",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f9c36d17-b286-45f7-9022-8ae49f36571b"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f9c36d17-b286-45f7-9022-8ae49f36571b",
+    "https://ojs.utlib.ee/index.php/EA/article/download/26129/19868/41024"
    ],
-   "pohjendus": "Kontrollimata: 2025. a langus võrreldes 2024. aastaga on teada, kuid 2025. a taset võrreldes 2022. a lähtetasemega (3282) ei saanud kontrollida. Kui langus kinnitub, ei tulene see EKRE meetmest (rahastuse lõpetamist ei tehtud). EKRE fraktsiooni liikme eelnõu 459 SE on lubatud meetmega kooskõlas. 9. voorus avati uuesti ERR 8.06.2023 (2022: 3282) ja ERR 26.05.2026 (2025: 259 võrra vähem kui 2024); 2023–2025 absoluutarve ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "pohjendus": "Kontrollimata: 2025. a langus võrreldes 2024. aastaga on teada, kuid 2025. a taset võrreldes 2022. a lähtetasemega (3282) ei saanud kontrollida. Kui langus kinnitub, ei tulene see EKRE meetmest (rahastuse lõpetamist ei tehtud). EKRE fraktsiooni liikme eelnõu 459 SE on lubatud meetmega kooskõlas. 9. voorus avati uuesti ERR 8.06.2023 (2022: 3282) ja ERR 26.05.2026 (2025: 259 võrra vähem kui 2024); 2023–2025 absoluutarve ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)] 10. voorus avati Eesti Arsti 2025. a artikkel (2023. a 3356–3395 raseduse katkestamist, kõik katkestamise liigid koos; omal soovil katkestamisi eraldi ei esitata) ja TAI tabel RK01 (andmed 1996–2025, väärtusi ei õnnestunud kuvada); 2023.–2025. a omal soovil katkestamiste absoluutarve ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (2 veebiotsingut)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2,
    "prefiks": "EKRE"
@@ -4567,7 +4583,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4579,9 +4595,9 @@
     "https://mil.ee/wp-content/uploads/2025/02/Kubervajuhatuse_pohimaarus.pdf",
     "https://www.err.ee/1609824522/kaitsevae-koosseisu-luuakse-tulevikuvoime-ja-innovatsiooni-vaejuhatus"
    ],
-   "pohjendus": "Kontrollimata: küberväejuhatus hõlmab küber- ja infooperatsioone, kuid mitte elektroonilist võitlust; ei selgunud, kas 2024. a põhimäärus oli pärast valimisi tehtud ümberkorraldus või varasema struktuuri kinnitamine. EKRE tegevust selles küsimuses ei leitud.",
+   "pohjendus": "Kontrollimata: küberväejuhatus hõlmab küber- ja infooperatsioone, kuid mitte elektroonilist võitlust; ei selgunud, kas 2024. a põhimäärus oli pärast valimisi tehtud ümberkorraldus või varasema struktuuri kinnitamine. EKRE tegevust selles küsimuses ei leitud. 10. voorus tehtud veebiotsing andis vaid küberväejuhatuse loomise aegseid uudiseid ja 2025. a tulevikuvõime ja innovatsiooni väejuhatuse uudise; elektroonilise võitluse liitmist küberväejuhatusega ei leitud. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "EKRE"
   },
   {
@@ -4669,7 +4685,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4678,11 +4694,12 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "NATO väevõime-eesmärgid ei ole avalikud. Kaitseministeeriumi 2026. a ülevaate järgi on Ühendkuningriigi juhitud NATO lahingugrupp Eesti diviisi koosseisus ja Eestis teenib üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; brigaadi tasemel eesmärke allikas ei nimeta.",
    "allikate_urlid": [
-    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf"
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://www.err.ee/1609405807/eesti-saab-nato-uute-voime-eesmarkidega-veelgi-suuremad-ulesanded"
    ],
-   "pohjendus": "Kontrollimata: NATO väevõime-eesmärgid on salastatud ja kontrollnimekirja sõnastusest ei selgu, kas mõeldud on riikide endi või liitlaste brigaade; avalikest allikatest ei saanud tulemust kindlaks teha.",
+   "pohjendus": "Kontrollimata: NATO väevõime-eesmärgid on salastatud ja kontrollnimekirja sõnastusest ei selgu, kas mõeldud on riikide endi või liitlaste brigaade; avalikest allikatest ei saanud tulemust kindlaks teha. 10. voorus avati ERR 25.07.2024: Eesti uute NATO võime-eesmärkide sisu ei ole avalik ja need anti NATO poliitilise juhise alusel (kinnitamine kavandati 2025. aastasse); brigaadi tasemel eesmärke Balti riikidele allikas ei nimeta. [10. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "EKRE"
   },
   {
