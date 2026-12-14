@@ -1,0 +1,19 @@
+{
+ "cluster": "Zzzzzzz_fk5_A",
+ "patches": [
+  {
+   "id": "REF-126",
+   "staatus": "ENNE VALIMISI TÄIDETUD",
+   "pohjendus": "Lubatud 10 mln eurot sihitud toetust toidujulgeolekuks ja põllumajanduse konkurentsivõimeks eraldati 2023. a riigieelarves ning erakorralise toetuse kord kehtestati 2023. aastal. 2023. a riigieelarve, millesse eraldis kavandati, kehtis valimiste ajaks juba (Baltic Times 6.10.2022; PRIA seletuskirja järgi on raha 2023. a riigieelarvest ja riigiabi teatis esitati Euroopa Komisjonile 3.03.2023). Lubatud eraldis oli seega tehtud enne 5.03.2023 valimisi: ENNE VALIMISI TÄIDETUD. Sama käsitlus on E200-143 (2022. a sügisel tehtud rahastusotsus, mis kehtis 2023. aastast), KESK-022, SDE-138 ja REF-101 puhul. Väljamaksete tegelikku summat ei kontrollitud. Eraldise kavandas 2022. a sügisel Reformierakonna maaeluminister U. Kruuse, seega on erakonna tegu lubadusega kooskõlas (PEAMINE ALGATAJA). Tegu tehti enne valimisi, toetuskord kehtestati pärast valimisi. [9. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD; TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA (PRIA seletuskiri, Baltic Times 6.10.2022)] [Faktikontroll 5, 14.12.2026: staatus TÄIDETUD → ENNE VALIMISI TÄIDETUD; eraldis sisaldus juba enne valimisi kehtinud 2023. a riigieelarves, ühtlustatud E200-143, KESK-022, SDE-138 ja REF-101-ga]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-015",
+   "toendusmaterjal": "Varasemates voorudes kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. ERR 3.09.2026: riik lõpetas digiõpikute litsentsitasude hüvitamise; kirjastaja A. Kenniku sõnul on digiteeritud õppematerjali vähe ja eesmärk digiteerida suurem osa materjalidest (algselt 2016, hiljem u 2020) ei ole enam päevakorras; e-õpikuid kasutatakse peamiselt 7.–9. klassis. ERR 25.05.2024: riigi tellitud eestikeelsele õppele ülemineku õppekomplekt ei saanud 2024. a sügiseks valmis.",
+   "pohjendus": "Kogu õppekava katvat eestikeelset digiõppevara ei ole: ERR-i (3.09.2026) järgi on digiteeritud õppematerjali vähe, osa digiõpikuid on tasulised ja riik lõpetas litsentsitasude hüvitamise. Vaikimisi tähtaeg (märts 2027) ei ole möödas; suund ei ole lubaduse poole liikunud. [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (vastavat eelnõud ei ole) ja ERR 3.09.2026: kõik digiõpikud ei ole tasuta saadaval ning riik lõpetas digiõpikute litsentsitasude hüvitamise; kogu õppekava katvuse kohta andmeid ei leitud] [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud (ERR 3.09.2026 ja 25.05.2024)] [Faktikontroll 5, 14.12.2026: toendusmaterjalist eemaldatud vananenud väide, et sõltumatut tõendit ei õnnestunud avada (ERR 3.09.2026 ja 25.05.2024 on avatud); hinnang jääb]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Faktikontroll 5, rühm A (14.12.2026): kontrolliti kõik 21 kirjet, mille staatus, järjepidevus või roll muutus failides Zzzzzz_r9_A.json (REF 10, EKRE 3) ja Zzzzzz_r9_C.json (E200 2, SDE 6). Patšid ainult kindlate vigade kohta: REF-126 (staatus, ühtlustamine eelvalimisaegse otsuse pretsedendiga) ja E200-015 (tekstiviga). Aruanne: qa/faktikontroll5_A.md."
+}

@@ -642,20 +642,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
+   "toendusmaterjal": "Varasemates voorudes kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. ERR 3.09.2026: riik lõpetas digiõpikute litsentsitasude hüvitamise; kirjastaja A. Kenniku sõnul on digiteeritud õppematerjali vähe ja eesmärk digiteerida suurem osa materjalidest (algselt 2016, hiljem u 2020) ei ole enam päevakorras; e-õpikuid kasutatakse peamiselt 7.–9. klassis. ERR 25.05.2024: riigi tellitud eestikeelsele õppele ülemineku õppekomplekt ei saanud 2024. a sügiseks valmis.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1610125231/koolidel-napib-raha-opikute-uuendamiseks"
+    "https://www.err.ee/1610125231/koolidel-napib-raha-opikute-uuendamiseks",
+    "https://www.err.ee/1609352250/kogu-uleminekuks-vajalik-oppematerjal-koolidele-sugiseks-valmis-ei-saa"
    ],
-   "pohjendus": "Kontrollimata: eestikeelse digiõppevara katvust kogu õppekava ulatuses ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (vastavat eelnõud ei ole) ja ERR 3.09.2026: kõik digiõpikud ei ole tasuta saadaval ning riik lõpetas digiõpikute litsentsitasude hüvitamise; kogu õppekava katvuse kohta andmeid ei leitud]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kogu õppekava katvat eestikeelset digiõppevara ei ole: ERR-i (3.09.2026) järgi on digiteeritud õppematerjali vähe, osa digiõpikuid on tasulised ja riik lõpetas litsentsitasude hüvitamise. Vaikimisi tähtaeg (märts 2027) ei ole möödas; suund ei ole lubaduse poole liikunud. [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (vastavat eelnõud ei ole) ja ERR 3.09.2026: kõik digiõpikud ei ole tasuta saadaval ning riik lõpetas digiõpikute litsentsitasude hüvitamise; kogu õppekava katvuse kohta andmeid ei leitud] [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud (ERR 3.09.2026 ja 25.05.2024)] [Faktikontroll 5, 14.12.2026: toendusmaterjalist eemaldatud vananenud väide, et sõltumatut tõendit ei õnnestunud avada (ERR 3.09.2026 ja 25.05.2024 on avatud); hinnang jääb]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -875,7 +876,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -888,7 +889,7 @@
     "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada]",
+   "pohjendus": "Kontrollimata: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -942,7 +943,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -953,7 +954,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud]",
+   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud] 9. voorus tehtud veebiotsing kõiki kõrgkoole hõlmava e-ülikooli kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1804,7 +1805,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -1816,7 +1817,7 @@
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1609452596/valitsus-kiitis-heaks-suurte-investeeringute-toetusmeetme"
    ],
-   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada]",
+   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada] 9. voorus tehtud veebiotsing leidis vaid kaitsetööstuse fondi (SmartCap) ja suurinvesteeringute toetusmeetme, mitte suurprojektide riiklikku investeerimisfondi. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3063,7 +3064,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3073,9 +3074,10 @@
    "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata.",
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
-    "https://www.err.ee/1609987830/mullu-tallinnas-alustanud-valveperearsti-tulevik-on-lahtine"
+    "https://www.err.ee/1609987830/mullu-tallinnas-alustanud-valveperearsti-tulevik-on-lahtine",
+    "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded"
    ],
-   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud]",
+   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud] 9. voorus kontrollitud ERR 25.03.2026: sotsiaalministri uued perearstiabi nõuded (alates 1.05.2026) kohustavad keskusi olema avatud kell 7–21 vähemalt 8 tundi, kuid ei nõua tööajavälist valveteenust ega anna maakondlikku ülevaadet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3548,7 +3550,7 @@
    "mootuhik": null,
    "tahtaeg": "2024",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3559,9 +3561,11 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
     "https://www.err.ee/1610016994/valitsus-emiteeris-uhe-miljardi-euro-vaartuses-volakirju",
-    "https://www.err.ee/1610015623/eesti-emiteerib-riigivolakirju-esimest-korda-kohaliku-oiguse-alusel"
+    "https://www.err.ee/1610015623/eesti-emiteerib-riigivolakirju-esimest-korda-kohaliku-oiguse-alusel",
+    "https://www.err.ee/1609450208/investorid-markisid-eesti-riigivolakirjade-emissiooni-neli-korda-ule",
+    "https://fin.ee/sites/default/files/documents/2025-05/Fiskaalriskid%20Eestis_2025.pdf"
    ],
-   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.05.2026 riigivõlakirjade emissiooni teade ja kaks veebiotsingut ei maini riiklikku rohevõlakirja; Eesti Energia rohevõlakiri (2026) ei ole riigi võlakiri]",
+   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.05.2026 riigivõlakirjade emissiooni teade ja kaks veebiotsingut ei maini riiklikku rohevõlakirja; Eesti Energia rohevõlakiri (2026) ei ole riigi võlakiri] 9. voorus kontrollitud ERR 11.09.2024 (2024. a jaevõlakiri, tavaline riigivõlakiri) ja Rahandusministeeriumi „Fiskaalriskid Eestis 2025“ (riigi võlakirjaportfelli kirjeldus): kumbki ei maini riiklikku rohevõlakirja, kuid ametlikku emissioonide loetelu ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3647,20 +3651,24 @@
    "mootuhik": "% olmejäätmetest",
    "tahtaeg": "2030",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "TOETAJA",
-   "jarjepidevus": "TÕENDAMATA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Jäätmeseaduse ja pakendiseaduse muudatused (430 SE) läbisid 2024. a detsembris Riigikogus teise lugemise; ringlussevõtu määra auditis ei kontrollitud.",
+   "toendusmaterjal": "Jäätmeseaduse ja pakendiseaduse muudatused (430 SE) läbisid 2024. a detsembris Riigikogus teise lugemise; ringlussevõtu määra auditis ei kontrollitud. Lõpphääletused: 430 SE (jäätmeseaduse ja pakendiseaduse muutmine) 11.12.2024 – Eesti 200 11 poolt; 657 SE (jäätmeseaduse jt muutmine; eesmärk vähendada ladestamist ja põletamist ning suurendada liigiti kogumist ringlussevõtu kasuks; valitsuse eelnõu) 9.12.2025 – Eesti 200 12 poolt, 1 ei hääletanud. 657 SE II lugemisel (3.12.2025) hääletas Eesti 200 komisjoni ettepanekute nr 11, 21 ja 22 poolt ning Isamaa ettepaneku nr 10 vastu. Kumbki seadus ei sätesta 70% sihti.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
-    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/2387ab23-d76d-46d9-8baa-f65c0ca55c87",
+    "https://api.riigikogu.ee/api/votings/38c63720-89d4-4a3e-8f2b-9e7ca752b251",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8aa1855d-8b2d-4e90-9fbc-d1e6be048aae"
    ],
-   "pohjendus": "Tähtaeg on 2030; tegelik määr on kontrollimata.",
-   "usaldusvaarsus": "madal"
+   "pohjendus": "Tähtaeg on 2030; tegelik määr on kontrollimata. Eesti 200 hääletas kahe ringlussevõttu suurendama mõeldud jäätmeseaduse muudatuse poolt; vastassuunalist tegu ei leitud. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS (430 SE ja 657 SE lõpphääletused, Eesti 200 poolt)]",
+   "usaldusvaarsus": "madal",
+   "kontrollivoor": 2
   },
   {
    "id": "E200-104",
@@ -4018,7 +4026,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4029,7 +4037,7 @@
    "allikate_urlid": [
     "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; leitud allikad käsitlevad 2016–2019 riigiasutuste kolimise kava, 2023–2026 andmeid ega Eesti 200 algatust ei leitud]",
+   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; leitud allikad käsitlevad 2016–2019 riigiasutuste kolimise kava, 2023–2026 andmeid ega Eesti 200 algatust ei leitud] 9. voorus tehtud veebiotsing andis taas vaid 2016–2019 kolimiskava artikleid; 2023–2026 andmeid ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },

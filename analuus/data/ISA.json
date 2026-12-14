@@ -274,22 +274,27 @@
    "mootuhik": "eurot",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": 70,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": -133.3,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigilõivuseaduse § 338 järgi tasutakse abielukande tegemise eest riigilõivu 70 eurot (RT I, 29.06.2024, 3 – jõust. 1.01.2025); sama määr on ka 1.07.2027 jõustuvas redaktsioonis. Valitsuse algatatud 417 SE seletuskirja järgi oli määr varem 30 eurot ja seda tõsteti kulupõhimõtte alusel 70 euroni. Isamaa fraktsioon hääletas 417 SE lõpphääletusel (12.06.2024) vastu (6 vastu, 1 puudus, 1 ei hääletanud); eelnõu muutis paljude eri valdkondade riigilõive, seega ei tõenda hääletus eraldi seisukohta abielu riigilõivu kohta. Isamaa eelnõu abielu riigilõivu kaotamiseks ei leitud.",
+   "toendusmaterjal": "Riigilõivuseaduse § 338 järgi tasutakse abielukande tegemise eest riigilõivu 70 eurot (RT I, 29.06.2024, 3 – jõust. 1.01.2025); sama määr on ka 1.07.2027 jõustuvas redaktsioonis. Valitsuse algatatud 417 SE seletuskirja järgi oli määr varem 30 eurot ja seda tõsteti kulupõhimõtte alusel 70 euroni. Isamaa fraktsioon hääletas 417 SE lõpphääletusel (12.06.2024) vastu (6 vastu, 1 puudus, 1 ei hääletanud); eelnõu muutis paljude eri valdkondade riigilõive, seega ei tõenda hääletus eraldi seisukohta abielu riigilõivu kohta. Isamaa eelnõu abielu riigilõivu kaotamiseks ei leitud. 9. voor: Isamaa fraktsioon esitas 417 SE kohta muudatusettepanekud (dokument 1-1/15-417/4, H.-V. Seeder), mille nr 4 oleks tunnistanud riigilõivuseaduse § 338 kehtetuks eesmärgiga muuta abielu sõlmimine riigilõivuvabaks. Teise lugemise muudatusettepanekute loetelus on see nr 27, juhtivkomisjon jättis selle arvestamata. Täiskogu hääletusel 6.06.2024 (nr 27) toetas ettepanekut 6 Riigikogu liiget, vastu oli 34; Isamaa fraktsioonist hääletas poolt 1 liige ja 7 ei hääletanud (fraktsiooni seisukoht „ei osalenud“). Faktikontroll 5: Isamaa fraktsiooni dokument sisaldab ainult nelja ettepanekut (loetelus nr 13, 14, 17 ja 27), seega ei ole tegu menetluse takistamiseks esitatud massiettepanekutega. Hääletused toimusid öisel istungil 6.06.2024 (nr 27 kell 03.07). Isamaa osalus kahanes istungi jooksul kõigil hääletustel: fraktsiooni enda ettepanekute nr 13, 14 ja 17 poolt oli 3 liiget ja 5 ei hääletanud, nr 25–27 ja II lugemise katkestamise hääletusel 1 poolt ja 7 ei hääletanud. Vastu ei hääletanud ükski Isamaa liige.",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.riigiteataja.ee/public-api/api/v1/akt/117112026035/blob-html",
     "https://api.riigikogu.ee/api/files/c77ef937-94c4-4a7c-8f8b-bd8836bed74e/download",
-    "https://api.riigikogu.ee/api/votings/d023603a-c1db-4d01-99c1-091ff444fd37"
+    "https://api.riigikogu.ee/api/votings/d023603a-c1db-4d01-99c1-091ff444fd37",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5650d6d8-ad18-48cc-b47d-3c367ce23e2e",
+    "https://api.riigikogu.ee/api/documents/6a69f01e-1ffb-4585-9148-7d8c9bb920c1",
+    "https://api.riigikogu.ee/api/files/f04425b6-cffd-4f9b-a395-789839f9232d/download",
+    "https://api.riigikogu.ee/api/votings/94b32bbb-426b-49ed-8778-fbba697f41d1",
+    "https://api.riigikogu.ee/api/votings/89663839-8333-4af3-acb5-8c144200c7ca"
    ],
-   "pohjendus": "Abielu riigilõivu ei ole kaotatud; vastupidi, see tõsteti 1.01.2025 30 eurolt 70 eurole. Vaikimisi tähtaeg (märts 2027) pole möödas ja Isamaa oli opositsioonis, seega TÄHTAEG POLE SAABUNUD, kuid tulemus on liikunud lubadusele vastupidises suunas (algväärtus 30, siht 0, tegelik 70 eurot). Isamaa hääletas lõivutõusu sisaldanud koondeelnõu 417 SE vastu, kuid see hõlmas palju muid lõive, seega järjepidevust ei saa tõendada. [4. voor 12.12.2026: staatus KONTROLLIMATU -> TÄHTAEG POLE SAABUNUD (riigilõivuseadus § 338, 417 SE)]",
-   "usaldusvaarsus": "kõrge",
+   "pohjendus": "Abielu riigilõivu ei ole kaotatud; vastupidi, see tõsteti 1.01.2025 30 eurolt 70 eurole. Vaikimisi tähtaeg (märts 2027) pole möödas ja Isamaa oli opositsioonis, seega TÄHTAEG POLE SAABUNUD, kuid tulemus on liikunud lubadusele vastupidises suunas (algväärtus 30, siht 0, tegelik 70 eurot). Isamaa hääletas lõivutõusu sisaldanud koondeelnõu 417 SE vastu, kuid see hõlmas palju muid lõive, seega see hääletus üksi järjepidevust ei tõenda. [4. voor 12.12.2026: staatus KONTROLLIMATU -> TÄHTAEG POLE SAABUNUD (riigilõivuseadus § 338, 417 SE)] 9. vooru lisandus: Isamaa fraktsiooni enda muudatusettepanek 417 SE-le oleks lubaduse otse täitnud, seega on erakonnal lubadusega samasuunaline tegu. Täiskogu hääletusel oli fraktsiooni seisukoht „ei osalenud“ (1 poolt, 7 ei hääletanud), kuid see vastab Isamaa osalusele kõigil selle öise istungi hääletustel ja vastuhääli ei olnud. Ettepanek ei olnud massiettepanek. Seega kehtib reegel, et fraktsiooni sihtotstarbeline muudatusettepanek loeb, ja mitteosalemisest ei järeldata toetust ega vastuseisu: KOOSKÕLAS (sama käsitlus mis ISA-039 ja EKRE-118 puhul). [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa muudatusettepanek 417 SE nr 27, hääletus 6.06.2024)] [Faktikontroll 5, 14.12.2026: järjepidevus OSALISELT KOOSKÕLAS → KOOSKÕLAS; massiettepaneku reegel ei kehti (4 ettepanekut), mitteosalemine öisel istungil ei ole ettepanekuga seotud tegu]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -477,22 +482,28 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Eraldi pedofiilide registrit ei ole loodud. ERR-i (9.10.2026) järgi saatis justiits- ja digiministeerium kooskõlastusele eelnõu, millega lisataks karistusregistrisse lastega töötamise piiranguga isikute dokumendifotod; register ei muutuks avalikuks, päringuid saaksid teha tööandjad, lastega seotud tegevuslubade väljastajad ja lapse seaduslikud esindajad; kavandatud jõustumine 1.06.2030. Valitsuse eelnõu 1071 SE (algatatud 26.10.2026, II lugemine) pikendab alaealiste vastaste seksuaalkuritegude aegumistähtaegu. Isamaa esimees Urmas Reinsalu kritiseeris 2026. a aprillis karistuspoliitikat ja pakkus kaaluda miinimumkaristusi (ERR 5.04.2026), kuid Isamaa eelnõu registri loomiseks ei leitud.",
+   "toendusmaterjal": "Eraldi pedofiilide registrit ei ole loodud. ERR-i (9.10.2026) järgi saatis justiits- ja digiministeerium kooskõlastusele eelnõu, millega lisataks karistusregistrisse lastega töötamise piiranguga isikute dokumendifotod; register ei muutuks avalikuks, päringuid saaksid teha tööandjad, lastega seotud tegevuslubade väljastajad ja lapse seaduslikud esindajad; kavandatud jõustumine 1.06.2030. Valitsuse eelnõu 1071 SE (algatatud 26.10.2026, II lugemine) pikendab alaealiste vastaste seksuaalkuritegude aegumistähtaegu. Isamaa esimees Urmas Reinsalu kritiseeris 2026. a aprillis karistuspoliitikat ja pakkus kaaluda miinimumkaristusi (ERR 5.04.2026), kuid Isamaa eelnõu registri loomiseks ei leitud. 9. voor: lastekaitseseaduse muutmise eelnõu 427 SE jätkatud teise lugemise muudatusettepanekute loetelus (3.12.2024) on Isamaa fraktsiooni liikme Riina Solmani neli ettepanekut (nr 1–4): laiendada kuritegude loetelu, mille korral lastega töötamise piirang jääb kehtima ka pärast karistusandmete kustutamist registrist, ja kohustada tööandjat kontrollima piirangut isikukoodi alusel, et nime muutnud pedofiile ei jääks kontrollis tuvastamata. Juhtivkomisjon jättis need arvestamata. Täiskogu hääletustel 3.12.2024 oli Isamaa nr 1 ja 2 puhul jagunenud (4 poolt, 4 ei hääletanud), nr 3 ja 4 puhul poolt (5 poolt, 3 ei hääletanud); EKRE ettepanekute nr 5 ja 6 poolt oli Isamaast samuti 5 liiget. 427 SE lõpphääletusel (11.12.2024) oli Isamaa vastu (7).",
    "allikate_urlid": [
     "https://www.err.ee/1610078080/lapsevastase-seksuaalkuriteo-aegumistarmin-voib-pikeneda-ohvri-50-eluaastani",
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.err.ee/1610161906/karistusregister-hakkab-naitama-pedofiilide-fotosid",
     "https://www.err.ee/1609987173/poliitikutel-pole-uksmeelt-kui-rangelt-karistada-pedofiile",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/46f73f1d-72fa-4dd8-9358-58cfbab69430"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/46f73f1d-72fa-4dd8-9358-58cfbab69430",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/03aee7a7-9111-4ac8-ad6a-142b4816eaca",
+    "https://api.riigikogu.ee/api/documents/419535c6-f870-40e9-b7b9-ca4b0b323d5e",
+    "https://api.riigikogu.ee/api/files/a14a8454-25c9-4c66-b222-dd63b6388c83/download",
+    "https://api.riigikogu.ee/api/votings/d333fce2-a8da-4584-90c7-a179c13aa0cf",
+    "https://api.riigikogu.ee/api/votings/a52a56da-c7b4-40ab-990d-1ec78633fe60",
+    "https://api.riigikogu.ee/api/votings/9e68dc3d-3391-4135-8bb2-bffffa8abe6b"
    ],
-   "pohjendus": "Pedofiilide registrit ei ole loodud; olemasolevat karistusregistrit kavatsetakse täiendada fotodega alles eelnõu kooskõlastusetapis ja jõustumisega 2030. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Isamaa juhi avalikud seisukohad ei ole erakonna tegevus eelnõu või hääletuse tähenduses, järjepidevus jääb tõendamata. [4. voor 12.12.2026: staatus KONTROLLIMATU -> TÄHTAEG POLE SAABUNUD (ERR 9.10.2026)]",
+   "pohjendus": "Pedofiilide registrit ei ole loodud; olemasolevat karistusregistrit kavatsetakse täiendada fotodega alles eelnõu kooskõlastusetapis ja jõustumisega 2030. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Isamaa juhi avalikud seisukohad ei ole erakonna tegevus eelnõu või hääletuse tähenduses, järjepidevus jääb tõendamata. [4. voor 12.12.2026: staatus KONTROLLIMATU -> TÄHTAEG POLE SAABUNUD (ERR 9.10.2026)] 9. vooru lisandus: Isamaa liikme muudatusettepanekud 427 SE-le karmistaksid lastega töötamise piirangut ja selle kontrolli karistusregistri kaudu. Need on lubadusega samasuunalised, kuid ei loo eraldi pedofiilide registrit, seega katavad need lubadusest ainult osa. Hinnang OSALISELT KOOSKÕLAS. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (R. Solmani muudatusettepanekud 427 SE nr 1–4, hääletused 3.12.2024)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -829,7 +840,7 @@
    "mootuhik": "% lõpetajatest",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -840,7 +851,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: doktorantuuri lõpetajate eesti keele oskuse statistikat ei õnnestunud avada.",
+   "pohjendus": "Kontrollimata: doktorantuuri lõpetajate eesti keele oskuse statistikat ei õnnestunud avada. 9. voorus kontrolliti eelnõude registrit: 849 SE (kõrgharidusseaduse muudatus 2026) ei sea doktorantide eesti keele oskuse nõuet; statistikat ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1128,7 +1139,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -1139,7 +1150,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: kultuuritaristu auditi tegemist ega taristu ajakohastamise programmi ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Kontrollimata: kultuuritaristu auditi tegemist ega taristu ajakohastamise programmi ei õnnestunud allikast kontrollida. 9. voorus ei andnud otsing kultuuritaristu auditi ega kaardistuse kohta tulemust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1258,20 +1269,22 @@
    "mootuhik": "minutit liikumist koolipäevas",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": 20,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Vabariigi Valitsuse 7.07.2025 määrus nr 52 'Nõuded statsionaarse õppega üldhariduskooli õppekeskkonnale, terviseriskide ohjamisele ja riskitegurite vähendamisele õppekeskkonnas ning õppe ja kasvatuse korraldamisele' (RT I, 09.07.2025, 2; jõust. 1.09.2025) § 14 lg 2 nõuab, et kooli päevakavas oleks õpilastele võimalus liikuda õues vähemalt 20 minutit järjest, ja lg 3 võimalust liikuda tunni ajal või sirutuspausideks. 60-minutilist igapäevase aktiivse liikumise nõuet määrus ei sisalda.",
+   "toendusmaterjal": "Vabariigi Valitsuse 7.07.2025 määrus nr 52 'Nõuded statsionaarse õppega üldhariduskooli õppekeskkonnale, terviseriskide ohjamisele ja riskitegurite vähendamisele õppekeskkonnas ning õppe ja kasvatuse korraldamisele' (RT I, 09.07.2025, 2; jõust. 1.09.2025) § 14 lg 2 nõuab, et kooli päevakavas oleks õpilastele võimalus liikuda õues vähemalt 20 minutit järjest, ja lg 3 võimalust liikuda tunni ajal või sirutuspausideks. 60-minutilist igapäevase aktiivse liikumise nõuet määrus ei sisalda. 9. voor: Isamaa fraktsioon hääletas 12.11.2026 poolt (6 poolt, 2 ei hääletanud) Keskerakonna fraktsiooni otsuse eelnõule 944 OE, mis tegi valitsusele ettepaneku taastada noorte koolispordi toetus; eelnõu lükati tagasi (21 poolt, 40 vastu).",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.riigiteataja.ee/public-api/api/v1/akt/109072025002/blob-html",
-    "https://www.err.ee/1609666082/uued-nouded-kooli-soogivahetund-peab-olema-pikem-ja-muru-niidetud"
+    "https://www.err.ee/1609666082/uued-nouded-kooli-soogivahetund-peab-olema-pikem-ja-muru-niidetud",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8040cf6c-ab4c-48dd-8b3b-372259206df4",
+    "https://api.riigikogu.ee/api/votings/3accb100-468c-450f-96f1-49cb3320d2f8"
    ],
-   "pohjendus": "Alates 1.09.2025 kehtib koolidele kohustus võimaldada igas koolipäevas vähemalt 20 minutit järjestikust õues liikumist, mis on lubaduse suunaline, kuid lubatud 60 minutist väiksem; seega osaliselt täidetud. Isamaa rolli ei tuvastatud (valitsuse määrus). [4. voor 12.12.2026: staatus KONTROLLIMATU -> OSALISELT TÄIDETUD (VV määrus nr 52, 2025)]",
+   "pohjendus": "Alates 1.09.2025 kehtib koolidele kohustus võimaldada igas koolipäevas vähemalt 20 minutit järjestikust õues liikumist, mis on lubaduse suunaline, kuid lubatud 60 minutist väiksem; seega osaliselt täidetud. Isamaa rolli ei tuvastatud (valitsuse määrus). [4. voor 12.12.2026: staatus KONTROLLIMATU -> OSALISELT TÄIDETUD (VV määrus nr 52, 2025)] 9. vooru lisandus: Isamaa toetas hääletusel koolispordi toetuse taastamise ettepanekut (944 OE). See on lubadusega samasuunaline, kuid kaudne tegu, sest 60-minutilist liikumist koolipäevas eelnõu ei nõudnud. Seega OSALISELT KOOSKÕLAS (sama hinnang mis KESK-103 kirjes). [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA (944 OE poolthääl 12.11.2026, kaudne)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -1291,7 +1304,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -1303,7 +1316,7 @@
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://api.riigikogu.ee/api/files/d3eea27e-b0c8-4f25-9aab-4c57765dc832/download"
    ],
-   "pohjendus": "Kontrollimata: piirkondlike spordiliitude juurde loodud lapssportlaste toetuskeskuste kohta allikaid ei leitud.",
+   "pohjendus": "Kontrollimata: piirkondlike spordiliitude juurde loodud lapssportlaste toetuskeskuste kohta allikaid ei leitud. 9. voorus kontrolliti eelnõude registrit: spordiliitude juurde toetuskeskusi loovat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1365,13 +1378,13 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029). Päästeameti peadirektori sõnul (ERR 27.01.2026) sai Päästeamet umbes neli aastat varem elanikkonnakaitse arendamiseks ühekordselt 51 mln eurot, kuid järgmistel aastatel on rahastus pidevalt vähenenud (artiklis nimetatud summad 10, 7, 5 ilma aastate täpsustuseta). Isamaa fraktsiooni muudatusettepanekutes 2024. a riigieelarve eelnõule (306 SE, usaldusküsimusega seotud eelnõu muudatusettepanekute loetelu) oli ettepanek suurendada siseministeeriumi programmi tegevust „Elanikkonnakaitse, kriisideks valmisolek ja kriiside lahendamine“ 20 mln euro võrra evakuatsiooni-, varjumis- ja kriisivarude süsteemi jaoks; valitsus jättis selle arvestamata.",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029). Päästeameti peadirektori sõnul (ERR 27.01.2026) sai Päästeamet umbes neli aastat varem elanikkonnakaitse arendamiseks ühekordselt 51 mln eurot, kuid järgmistel aastatel on rahastus pidevalt vähenenud (artiklis nimetatud summad 10, 7, 5 ilma aastate täpsustuseta). Isamaa fraktsiooni muudatusettepanekutes 2024. a riigieelarve eelnõule (306 SE, usaldusküsimusega seotud eelnõu muudatusettepanekute loetelu) oli ettepanek suurendada siseministeeriumi programmi tegevust „Elanikkonnakaitse, kriisideks valmisolek ja kriiside lahendamine“ 20 mln euro võrra evakuatsiooni-, varjumis- ja kriisivarude süsteemi jaoks; valitsus jättis selle arvestamata. 9. voor: ERR 24.09.2025 järgi kasvavad 2026. a eelarves kaitsekulud vähemalt 5%-ni SKP-st ehk 844,5 mln eurot võrreldes 2025. aastaga. Siseministeerium jätkab artikli järgi investeerimist elanikkonnakaitsesse, kuid summat ei nimetata.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
     "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
@@ -1381,7 +1394,7 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
     "https://api.riigikogu.ee/api/files/319b962c-0625-4d77-95ca-991ec813f2c7/download"
    ],
-   "pohjendus": "Kontrollimata: suunalubadusel puudub lähtetase ja allikad on vastuolulised. 2025. a lisaeelarves anti laiapindse riigikaitse projektidele 44,2 mln eurot, kuid Päästeameti peadirektori sõnul on elanikkonnakaitse arendamise rahastus pärast 2022. a ühekordset 51 mln euro eraldist pidevalt vähenenud; kogukulude muutust 2022. a tasemega võrreldes ei õnnestunud esmaallikast kinnitada. [4. voor 12.12.2026: lisatud Päästeameti juhi hinnang rahastuse vähenemise kohta; hinnang muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa fraktsiooni muudatusettepanek +20 mln eurot elanikkonnakaitsele 2024. a eelarvesse, 306 SE); staatus muutmata]",
+   "pohjendus": "Suunalubadusel puudub lähtetase, kuid kulude liikumise suunda saab hinnata. Laiapindse riigikaitse kulud on kasvanud: 2025. a lisaeelarves anti laiapindse riigikaitse projektidele 44,2 mln eurot ja 2026. a eelarves kasvavad kaitsekulud vähemalt 5%-ni SKP-st (+844,5 mln eurot, ERR 24.09.2025). Elanikkonnakaitse arendamise rahastus on Päästeameti peadirektori sõnul pärast 2022. a ühekordset 51 mln euro eraldist aga pidevalt vähenenud. Üks lubaduse osa on täidetud ja teine mitte, seega OSALISELT TÄIDETUD. Elanikkonnakaitse kogukulude täpset muutust esmaallikast ei kinnitatud, mistõttu usaldusväärsus on madal. [4. voor 12.12.2026: lisatud Päästeameti juhi hinnang rahastuse vähenemise kohta; hinnang muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa fraktsiooni muudatusettepanek +20 mln eurot elanikkonnakaitsele 2024. a eelarvesse, 306 SE); staatus muutmata] [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (laiapindse riigikaitse kulud kasvasid, elanikkonnakaitse arendusraha vähenes)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1543,18 +1556,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
+   "toendusmaterjal": "ERR 1.02.2024: väliskomisjoni esimees M. Mihkelson nentis, et täielikku kaubandusembargot Venemaa suhtes ei ole ja sanktsioneerimata kaubandus jätkub. ERR 10.02.2025: president A. Karis kutsus Euroopat kaaluma täielikku kaubandusembargot ja märkis, et EL on endiselt maailma suurim Vene LNG ostja. Isamaa fraktsiooni eelnõu ega hääletust embargo toetuseks XV Riigikogu eelnõude registrist ei leitud (otsing märksõnadega embargo ja sanktsioon).",
    "allikate_urlid": [
-    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609240395/mihkelson-taielik-kaubandusembargo-venemaale-aitaks-idavedusid-ara-hoida",
+    "https://www.err.ee/1609600520/karis-kutsus-euroopat-lopetama-igasugust-kaubandust-venemaaga"
    ],
-   "pohjendus": "Kontrollimata: Lääne täieliku kaubandusembargo kehtestamist ega Isamaa tegevust selles küsimuses ei õnnestunud allikast kontrollida.",
+   "pohjendus": "Lääne täielikku kaubandusembargot Venemaa suhtes ei ole kehtestatud: ELi sanktsioonid on sektoripõhised ja kaubandus jätkub (ERR 2024 ja 2025). Hilisemat, 2026. a seisu ei kontrollitud. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Isamaa juhi 2022. a avaldus (enne valimisi) ei ole erakonna tegu analüüsiperioodil, järjepidevus jääb tõendamata. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (ERR 1.02.2024 ja 10.02.2025: täielikku embargot ei ole)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1679,7 +1694,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -1693,7 +1708,7 @@
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://kaitseministeerium.ee/sites/default/files/documents/2026-04/kaitseministeerium_sojalise_riigikaitse_ja_heidutuse_programm.pdf"
    ],
-   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida; Kaitseliidu toetust sisaldav programmi tegevus 'Kaitsetahe' püsis 2024–2027 ligikaudu 28–33 mln euro juures ning Kaitseliidu enda eelarvet eraldi ei esitata. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. [4. voor 12.12.2026: lisatud Kaitseministeeriumi programmi andmed; hinnang muutmata]",
+   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida; Kaitseliidu toetust sisaldav programmi tegevus 'Kaitsetahe' püsis 2024–2027 ligikaudu 28–33 mln euro juures ning Kaitseliidu enda eelarvet eraldi ei esitata. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. [4. voor 12.12.2026: lisatud Kaitseministeeriumi programmi andmed; hinnang muutmata] 9. voorus avati Kaitseministeeriumi esitlus „Sõjaline riigikaitse 2026. aastal“ ja 2026. a riigieelarve seletuskirja Kaitseministeeriumi osa; kumbki ei esita Kaitseliidu eraldi rahastust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3244,20 +3259,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. RPKS § 24 lg 1¹ p 2–3 (viimane avaldatud terviktekst) annab 3,5 aastahinde suuruse pensionilisa 2013. a ja hiljem sündinud lapse eest vanemale, kes ei ole kohustatud kogumispensioni liige (enne 1983 sündinud vanemad lastele, kes sündisid 2013 kuni augustini 2021; alates septembrist 2021 sündinud laste puhul vanemad, kes lapse esimesel kolmel eluaastal ei olnud II samba liikmed). Pärast valimisi muudeti sõnastust 2023. a vaid registreeritud elukaaslase lisamiseks. Programmi täpset sõnastust (kelle võrra õigust laiendada) ei õnnestunud uuesti avada (isamaa.ee PDF-i laadimine blokeeriti).",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. RPKS § 24 lg 1¹ p 2–3 (viimane avaldatud terviktekst) annab 3,5 aastahinde suuruse pensionilisa 2013. a ja hiljem sündinud lapse eest vanemale, kes ei ole kohustatud kogumispensioni liige (enne 1983 sündinud vanemad lastele, kes sündisid 2013 kuni augustini 2021; alates septembrist 2021 sündinud laste puhul vanemad, kes lapse esimesel kolmel eluaastal ei olnud II samba liikmed). Pärast valimisi muudeti sõnastust 2023. a vaid registreeritud elukaaslase lisamiseks. Programmi täpset sõnastust (kelle võrra õigust laiendada) ei õnnestunud uuesti avada (isamaa.ee PDF-i laadimine blokeeriti). 9. voor: programmi algtekst avati uuesti (peatükk „Heaolu“, alapealkiri „Perepõhine pensionireform“, lk 23–24). Programm lubab laiendada pensionilisa õigust pärast 31.12.2012 sündinud lapse vanemale, kes ei ole teise sambaga liitunud, ega piira rühma täpsemalt.",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.riigiteataja.ee/public-api/api/v1/akt/112062025012/blob-html"
    ],
-   "pohjendus": "Kontrollimata: kehtiv seadus annab pensionilisa osale II sambaga mitteliitunud 2013+ sündinud laste vanematest juba enne valimisi kehtinud sätete alusel; pärast valimisi pole õigust sisuliselt laiendatud. Kas lubadus puudutas just neid rühmi, mida kehtiv seadus ei kata, ei õnnestunud programmi algteksti uuesti avamata kindlaks teha. [4. voor 12.12.2026: lisatud RPKS § 24 lg 1¹ kontroll; hinnang muutmata]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Programm lubab pensionilisa kõigile pärast 31.12.2012 sündinud laste vanematele, kes ei ole II sambaga liitunud. Kehtiv RPKS § 24 lg 1¹ annab selle vaid osale neist (2013 – august 2021 sündinud laste puhul enne 1983 sündinud vanematele; hilisemate laste puhul vanematele, kes ei olnud lapse esimesel kolmel eluaastal II samba liikmed). Pärast valimisi lisati sättesse vaid registreeritud elukaaslane, õigust laiendatud ei ole. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Isamaa tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (programmi lk 23–24 ja RPKS § 24 lg 1¹ võrdlus)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3276,7 +3291,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3289,7 +3304,7 @@
     "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded",
     "https://sm.ee/sites/default/files/documents/2025-02/Esmatasandi%20tervishoiu%20arengukava%202035.pdf"
    ],
-   "pohjendus": "Kontrollimata: patsiendilepingut ei ole kasutusele võetud (2026. a perearstinõuetes seda pole); isiklik terviseplaan on esmatasandi arengukavas 2035 kirjeldatud, kuid selle tegelikku kasutuselevõttu ei õnnestunud kinnitada. [4. voor 12.12.2026: lisatud 2026. a perearstinõuded ja arengukava; hinnang muutmata]",
+   "pohjendus": "Kontrollimata: patsiendilepingut ei ole kasutusele võetud (2026. a perearstinõuetes seda pole); isiklik terviseplaan on esmatasandi arengukavas 2035 kirjeldatud, kuid selle tegelikku kasutuselevõttu ei õnnestunud kinnitada. [4. voor 12.12.2026: lisatud 2026. a perearstinõuded ja arengukava; hinnang muutmata] 9. voorus kontrolliti eelnõude registrit: perearstiabi muudatused 401 SE (vastu võetud) ja 1044 SE (menetluses) käsitlevad nimistuid ja kättesaadavust, mitte patsiendilepingut ega terviseplaani. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3437,22 +3452,24 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. ERR-i (2.09.2025) järgi oli Tartu Ülikoolis perearsti residentuuris 2025. a 40 õppekohta ja vastu võeti 42 õppijat (7 võrra rohkem kui aasta varem); ERR-i (18.09.2026) järgi alustas 2026. a perearsti residentuuris 46 residenti, läbi aegade suurim arv. Õe õppe vastuvõtukohtade arvu muutust allikad ei esita (ERR 17.08.2026: konkurss Tallinnas 5,1 avaldust kohale).",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. ERR-i (2.09.2025) järgi oli Tartu Ülikoolis perearsti residentuuris 2025. a 40 õppekohta ja vastu võeti 42 õppijat (7 võrra rohkem kui aasta varem); ERR-i (18.09.2026) järgi alustas 2026. a perearsti residentuuris 46 residenti, läbi aegade suurim arv. Õe õppe vastuvõtukohtade arvu muutust allikad ei esita (ERR 17.08.2026: konkurss Tallinnas 5,1 avaldust kohale). 9. voor: ERR 6.02.2024 järgi kasvas õe õppekohtade arv Tallinna ja Tartu tervishoiu kõrgkoolis viimase kolme aasta jooksul ja aastas võetakse vastu üle 700 õppuri; 2024. a lisandus Pärnu õppekoht (30 tudengit). ERR 14.08.2025 järgi võetakse õe õppesse kokku umbes 700 tudengit.",
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.err.ee/1609786053/perearsti-eriala-ootamatu-menu-arstipouda-kuigivord-ei-leevenda",
     "https://www.err.ee/1610141734/eriarstiks-oppijate-arv-tegi-tanavu-rekordi",
-    "https://www.err.ee/1610112355/huvi-oeks-oppimise-vastu-on-kasvanud-kuid-odesid-on-endiselt-puudu"
+    "https://www.err.ee/1610112355/huvi-oeks-oppimise-vastu-on-kasvanud-kuid-odesid-on-endiselt-puudu",
+    "https://www.err.ee/1609245057/riik-ei-joua-koolitada-piisavalt-odesid",
+    "https://www.err.ee/1609770543/huvi-oeks-oppimise-vastu-kasvab-ent-odesid-on-endiselt-puudu"
    ],
-   "pohjendus": "Kontrollimata: perearsti residentuuri vastuvõetute arv on kasvanud (2025: 42, 2026: 46), kuid õppekohtade arvu suurenemist võrreldes 2023. aastaga ega õe õppe vastuvõtukohtade muutust ei õnnestunud allikast kinnitada. [4. voor 12.12.2026: lisatud ERR-i andmed residentuuri kohta; hinnang muutmata]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Perearsti residentuuri vastuvõtt on kasvanud (2024: 35, 2025: 42 vastuvõetut 40 kohale, 2026: 46, läbi aegade suurim). Õe õppe vastuvõtt püsis 2024–2025 umbes 700 juures ja kasvas peamiselt enne 2024. aastat; lisandus Pärnu õppekoht. Seega on üks lubaduse osa täidetud ja teine ainult osaliselt, kokku OSALISELT TÄIDETUD. Hinnang on sama mis KESK-145 kirjes. Isamaa tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (residentuuri kasv, õeõppe vastuvõtt u 700, ERR 6.02.2024 ja 14.08.2025)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3540,7 +3557,7 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
@@ -3548,9 +3565,10 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
    "allikate_urlid": [
-    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf"
    ],
-   "pohjendus": "Ebamäärane lubadus: võrgu laiendamisel ei ole mõõdetavat sihti; palliatiivravi ja hospiitsi teenuste muutusi ei kontrollitud.",
+   "pohjendus": "Palliatiivse ravi rahastus on loodud: teenused on tervishoiuteenuste loetelus alates 2025. aastast, kuid teenus ei ole veel üle Eesti kättesaadav ja voodikohti on vajadusest vähem; võrgu laiendamine käib. Isamaa enda eraldi tegu ei tuvastatud. [Toimetaja, 14.12.2026: Ebamäärane → ELLUVIIMISEL; ühtlustatud kirjega REF-113 (sama tulemus, vähitõrje tegevuskava vahehindamise lõpparuanne 2026)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3570,18 +3588,19 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. 9. voor: programmi algtekst (peatükk „Sotsiaalhoolekanne“, lk 25) kinnitab lubaduse. Sotsiaalkindlustusameti isikukeskse erihoolekande teenusmudeli (ISTE) katsetamise kirjelduse IV versioon (kehtiv alates 1.01.2023, hindamispunktid 2023–2024) järgi on üks katsetuse eesmärke analüüsida isikliku eelarve kujunemist. Teenuse planeerimist ja kulusid arvestatakse inimese kaupa ning inimene saab eraldatud summa piires teenuseosutaja valida. Katsetus algas 2019. aastal ja 2022. aastaks osales 28 omavalitsust.",
    "allikate_urlid": [
-    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://sotsiaalkindlustusamet.ee/sites/default/files/documents/2024-02/teenusmudeli_katsetamise_kirjeldus_iste_2023-2024.pdf"
    ],
-   "pohjendus": "Kontrollimata: isikliku sotsiaalteenuste eelarve piloodi käivitamist ei õnnestunud allikast kinnitada ega ümber lükata.",
+   "pohjendus": "Isikliku eelarve põhimõtet katsetatakse erihoolekande teenusmudeli piloodis (ISTE), mis algas 2019. aastal ja jätkus 2023–2024 uue versiooniga. Pilot hõlmab ainult erihoolekannet ja isiklik eelarve on selles üks analüüsitav osa, mitte üldine sotsiaalteenuste isikliku eelarve süsteem. Seetõttu OSALISELT TÄIDETUD; osa tulemusest eelneb valimistele. Usaldusväärsus on madal, sest piloodi tulemusi ja jätkumist pärast 2024. aastat ei kontrollitud. Isamaa tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (SKA ISTE katsetamise kirjeldus 2023–2024)]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3601,7 +3620,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3613,7 +3632,7 @@
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.err.ee/1610160637/eestis-on-tuhandeid-koduseid-hooldajaid-riik-toetab-neid-keskmiselt-61-euroga"
    ],
-   "pohjendus": "Kontrollimata: sotsiaalteenuste suurima omaosaluse reeglite kehtestamist ei õnnestunud allikast kinnitada. ERR-i (9.10.2026) järgi kasvas avaliku raha osa hooldekodu kuludes 2025. aastaks ligikaudu 53%-ni.",
+   "pohjendus": "Kontrollimata: sotsiaalteenuste suurima omaosaluse reeglite kehtestamist ei õnnestunud allikast kinnitada. ERR-i (9.10.2026) järgi kasvas avaliku raha osa hooldekodu kuludes 2025. aastaks ligikaudu 53%-ni. 9. voorus leidis otsing ainult erihoolekandeteenuste omaosaluse ülempiiri muudatusi, mitte koduteenuse ja hooldekodu omaosaluse vahekorra reeglit. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3766,18 +3785,25 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud.",
+   "toendusmaterjal": "Looduskaitseseaduse, jahiseaduse ja riigivaraseaduse muutmise seaduse eelnõu 612 SE (valitsuse eelnõu, vastu võetud 17.06.2026, §-d 1 ja 3–5 jõustuvad 1.09.2026) algtekst oleks vähendanud teatud juhtudel poole võrra kaitstava kinnisasja väärtust, mille alusel riik selle omandab (§ 1 p 13 ja 14). Isamaa fraktsiooni muudatusettepanekud (P. Sibul) nõudsid nende punktide väljajätmist; teise lugemise loetelus on need nr 11 ja 12 ning juhtivkomisjon arvestas need täielikult (samuti nr 8). Vastuvõetud seaduse tekstis väärtuse poolitamise sätet ei ole. Isamaa ettepanekud nr 22 (kohaliku omavalitsuse tasandil kaitstava ala ja rohevõrgustiku kitsenduste hüvitamine ja kinnisasja omandamine) ja nr 39 (omandamise ja vahetuse hüvitise tulumaksuvabastus) jäeti arvestamata; nende üle täiskogus ei hääletatud. 612 SE lõpphääletusel Isamaa fraktsioon ei osalenud (7 ei hääletanud, 1 puudus). I lugemisel (15.05.2025) hääletas Isamaa eelnõu tagasilükkamise poolt (6 poolt, 2 ei hääletanud) ja 10.06.2026 II lugemise katkestamise poolt (7 poolt). Natura 2000 toetuste muutumist ei tuvastatud: ERR 29.05.2024 järgi oli range piiranguga metsa hüvitis 134 €/ha ja ministeerium kavatses seda veidi tõsta; ERR 29.08.2024 järgi taotles kliimaminister 7,4 mln eurot Natura 2000 erametsatoetuse tõstmiseks aastatel 2025–2027, kuid otsust artiklid ei kirjelda.",
    "allikate_urlid": [
-    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8eed247b-9a67-4fe2-851e-aa950aec0515",
+    "https://api.riigikogu.ee/api/documents/42ff4b25-9701-4aeb-b3a8-019d3ffc8114",
+    "https://api.riigikogu.ee/api/files/ccc93f12-9afe-4307-bb12-4233acb19a32/download",
+    "https://api.riigikogu.ee/api/files/13a0db0e-d224-4ef2-b53f-1728f1662b55/download",
+    "https://api.riigikogu.ee/api/votings/12a0c315-8fca-4081-bea6-4d2d350e6f95",
+    "https://www.err.ee/1609355883/ministeerium-kavatseb-veidi-tosta-huvitist-range-piiranguga-metsale",
+    "https://www.err.ee/1609438100/kliimaminister-taotleb-raha-erametsaomanike-huvitiste-suurendamiseks"
    ],
-   "pohjendus": "Kontrollimata: Natura 2000 toetuste ja looduskaitsepiirangute hüvitiste muutusi ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: Natura 2000 toetuste muutust ei õnnestunud kinnitada. 9. voorus avati ERR-i 2024. a artiklid hüvitise tõstmise kavatsusest ja taotlusest, kuid otsust nendes ei ole; Kliimaministeeriumi Natura 2000 korralduse seletuskiri (2025) määrasid ei käsitle. Järjepidevus: Isamaa fraktsiooni muudatusettepanekud 612 SE-le kaitsesid otse maaomaniku hüvitise taset (väärtuse poolitamise väljajätmine võeti seadusesse üle) ja taotlesid kohaliku tasandi kitsenduste hüvitamist. Lubaduse teist osa, Natura 2000 toetuste suurendamist, need ei käsitle, seega OSALISELT KOOSKÕLAS. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa muudatusettepanekud 612 SE nr 11, 12 arvestati, nr 22 ja 39 mitte); staatus jääb KONTROLLIMATU] [Faktikontroll 5, 14.12.2026: 612 SE lõpphääletuse Isamaa arvud parandatud (kirjes olid Keskerakonna arvud); lisatud tagasilükkamise ja katkestamise hääletus; hinnang muutmata]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3797,7 +3823,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3808,7 +3834,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: mahetoitlustamise kohustuse kehtestamist ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: mahetoitlustamise kohustuse kehtestamist ei õnnestunud allikatest kontrollida. 9. voorus leiti teise kirje (REF-124) allikast, et 2022. a käivitunud haridusasutuste mahetoidu toetus on vabatahtlik ja nõuab vähemalt 20% mahetooret; üleminekukohustust ei leitud, 2024–2026 seisu ei kontrollitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3828,7 +3854,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3839,7 +3865,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: asendusmaa andmise võimaluse loomist ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: asendusmaa andmise võimaluse loomist ei õnnestunud allikatest kontrollida. 9. voorus avatud ERR 21.10.2024 järgi loobus Kliimaministeerium korruptsiooniriski tõttu looduskaitsealuse maa vahetamisest (vahetus on võimalik ainult eriseaduste alusel, nt Rail Baltic, Nursipalu), ja 612 SE (vastu võetud 17.06.2026) asendusmaa võimalust ei loonud; sundvõõrandamise üldregulatsiooni ei kontrollitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3893,7 +3919,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3905,7 +3931,7 @@
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/"
    ],
-   "pohjendus": "Kontrollimata: kaevandamise taluvustasu kehtestamist ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: kaevandamise taluvustasu kehtestamist ei õnnestunud allikatest kontrollida. 9. voorus kontrolliti eelnõude registrit: maapõueseaduse muudatused (296 SE, 435 UA, 698 SE) kaevandamise taluvustasu ei kehtesta. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4024,7 +4050,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4035,7 +4061,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: talude asendusteenistuse toetamist ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: talude asendusteenistuse toetamist ei õnnestunud allikatest kontrollida. 9. voorus ei andnud otsing (PRIA ja ERR) talude asendusteenuse toetuse kohta tulemust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4089,7 +4115,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4100,7 +4126,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: harrastuskalapüügilubade korra muutmist ei õnnestunud allikatest kontrollida.",
+   "pohjendus": "Kontrollimata: harrastuskalapüügilubade korra muutmist ei õnnestunud allikatest kontrollida. 9. voorus kontrolliti eelnõude registrit: kalapüügiseaduse muudatused 859 SE ja 887 SE käsitlevad kutselist püüki ja ELi kontrollinõudeid, mitte randlaste eelisõigust harrastuspüügiloale. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4156,7 +4182,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4168,7 +4194,7 @@
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
     "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga"
    ],
-   "pohjendus": "Kontrollimata: püsiva iga-aastase digiriigi baasrahastuse mehhanismi olemasolu ei õnnestunud allikast kontrollida; 2027. a eelarves on küberturvalisusele ja tehisintellektile eraldi summad, kuid see ei tõenda baasrahastuse põhimõtet.",
+   "pohjendus": "Kontrollimata: püsiva iga-aastase digiriigi baasrahastuse mehhanismi olemasolu ei õnnestunud allikast kontrollida; 2027. a eelarves on küberturvalisusele ja tehisintellektile eraldi summad, kuid see ei tõenda baasrahastuse põhimõtet. 9. voorus avatud ERR 16.07.2026 (valitsuse digiriigi reform, IT-majade liitmine) ei kirjelda iga-aastase baasrahastuse mehhanismi. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4226,7 +4252,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4238,7 +4264,7 @@
     "https://api.riigikogu.ee/api/votings/17dd1bc7-1b7a-48c4-92e6-af961db10825?lang=et",
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: maamaksu hüvitamist keskkonnapiirangute eest ei õnnestunud kontrollida; 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust, kuid hüvitamise sätet selles ei tuvastatud.",
+   "pohjendus": "Kontrollimata: maamaksu hüvitamist keskkonnapiirangute eest ei õnnestunud kontrollida; 2024. a maamaksuseaduse muudatus (437 SE) laiendas omavalitsuste otsustusõigust, kuid hüvitamise sätet selles ei tuvastatud. 9. voorus kontrolliti eelnõude registrit: Isamaa maamaksuseaduse eelnõud (489, 582, 721 ja 792 SE) käsitlesid kodualuse maa maksuvabastust, mitte piirangutest saamata jääva maamaksu hüvitamist. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4258,7 +4284,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4269,7 +4295,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: riigiasutuste Tallinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid.",
+   "pohjendus": "Kontrollimata: riigiasutuste Tallinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. 9. voorus avatud ERR-i arvamuslugu (13.11.2024) kirjeldab kärbete tõttu suletud maakondlikke esindusi, kuid arvulist ülevaadet riigitöökohtade paiknemisest ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4321,7 +4347,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4333,7 +4359,7 @@
     "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: pikaajalist taristuehituse kava ei tuvastatud; olemas on nelja-aastane riigiteede teehoiukava 2026–2029, mis ei ole lubatud pikaajaline kava.",
+   "pohjendus": "Kontrollimata: pikaajalist taristuehituse kava ei tuvastatud; olemas on nelja-aastane riigiteede teehoiukava 2026–2029, mis ei ole lubatud pikaajaline kava. 9. voorus kontrolliti eelnõude registrit: taristuehituse pikaajalist kava käsitlevat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4391,7 +4417,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4402,7 +4428,7 @@
    "allikate_urlid": [
     "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf"
    ],
-   "pohjendus": "Kontrollimata: huvirühmade suuremate annetajate avalikustamise nõuet ei õnnestunud allikast kinnitada.",
+   "pohjendus": "Kontrollimata: huvirühmade suuremate annetajate avalikustamise nõuet ei õnnestunud allikast kinnitada. 9. voorus kontrolliti eelnõude registrit: huvirühmade annetajate avalikustamise eelnõud ei leitud (SDE ja fraktsioonitute 752 SE käsitleb erakonnaannetusi). [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },

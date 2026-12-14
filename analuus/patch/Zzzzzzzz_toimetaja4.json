@@ -1,0 +1,14 @@
+{
+ "cluster": "Zzzzzzzz_toimetaja4",
+ "patches": [
+  {
+   "id": "ISA-102",
+   "staatus": "ELLUVIIMISEL",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf"
+   ],
+   "pohjendus": "Palliatiivse ravi rahastus on loodud: teenused on tervishoiuteenuste loetelus alates 2025. aastast, kuid teenus ei ole veel üle Eesti kättesaadav ja voodikohti on vajadusest vähem; võrgu laiendamine käib. Isamaa enda eraldi tegu ei tuvastatud. [Toimetaja, 14.12.2026: Ebamäärane → ELLUVIIMISEL; ühtlustatud kirjega REF-113 (sama tulemus, vähitõrje tegevuskava vahehindamise lõpparuanne 2026)]"
+  }
+ ]
+}

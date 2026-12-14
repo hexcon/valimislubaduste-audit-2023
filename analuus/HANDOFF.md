@@ -51,7 +51,7 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - `apply_patches.py` toetab nüüd uusi kirjeid ja katvuse plokki; lubatud parandusväljadele lisati `kokkuvote`, `originaalsonastus_viide`, `peatykk` (E200-112 parandus: üürimaja ainult Ida-Virumaa omavalitsustes).
 - Toimetaja ühtlustus `patch/Zz_toimetaja2.json`: KESK-149 VASTUOLUS → OSALISELT KOOSKÕLAS (nagu E200-136). NB: failinimi `Zz_` järjestub pärast `Z_`; `ZZ_` järjestuks enne.
 - SDE-129 (lamellrehvide käibemaks) lisati top20.py SC sõnastikku sama skooriga kui SDE-015.
-- Parandusfailide järjekord: A–E, U, V, W, X, Y (5. voor), Z_katvus (6. voor), Zy (7. voor), Zz (toimetaja), Zzz_r8 (8. voor), Zzzz_fk4 (8. vooru kontroll), Zzzzz_toimetaja3.
+- Parandusfailide järjekord: A–E, U, V, W, X, Y (5. voor), Z_katvus (6. voor), Zy (7. voor), Zz (toimetaja), Zzz_r8 (8. voor), Zzzz_fk4 (8. vooru kontroll), Zzzzz_toimetaja3, Zzzzzz_r9 (9. voor), Zzzzzzz_fk5 (9. vooru kontroll), Zzzzzzzz_toimetaja4.
 - Pärast 6. vooru (ainult programmilubadused, 876): kontrollimata 118, ebamääraseid 53, tõendamata järjepidevusega 467. Vastuolude loendis on 23 kirjet (järjepidevus VASTUOLUS, sh kampaanialubadused); staatusega VASTUPIDISELT TEGUTSETUD on 16 programmilubadust.
 
 ## Seitsmes voor: uute kirjete kontroll (14.12.2026)
@@ -72,6 +72,14 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - E200-109 lisati top20.py SC sõnastikku (2, 1, 2, 3, 2).
 - Pärast 8. vooru (programmilubadused, 876): tõendamata järjepidevusega 397 (enne 463), kontrollimata 111, ebamääraseid 53. Vastuolude loendis 24 kirjet.
 - Lahtised: REF-130 võib olla sama parvlaevahange kui REF-093; E200-126 seos 789 SE-ga on kaudne.
+
+## Üheksas voor: kontrollimata tulemused ja eelnõude muudatusettepanekud (14.12.2026)
+
+- `BRIEF9.md` järgi kolm agenti (A = REF ja EKRE, B = KESK ja ISA, C = E200 ja SDE): `patch/Zzzzzz_r9_{A,B,C}.json` (97 parandust).
+- Kontrollimata tulemusi 111 → 78 (33 said hinnangu), tõendamata järjepidevusega 397 → 383. Tavaliste eelnõude muudatusettepanekute nimekirjadest leiti vähe (2 eelnõud 22-st puudutasid lubadusi).
+- `BRIEF9V.md` järgi sõltumatu kontroll: `patch/Zzzzzzz_fk5_{A,B}.json`, `qa/faktikontroll5_{A,B}.md`; parandati 5 kirjet 40-st (REF-126 → ENNE VALIMISI TÄIDETUD; ISA-007 → KOOSKÕLAS).
+- Toimetaja: ISA-102 → ELLUVIIMISEL (nagu REF-113), `patch/Zzzzzzzz_toimetaja4.json`.
+- Tavaliste eelnõude muudatusettepanekute allikas on ammendunud (saak 3,5%). Kontrollimata tulemused andsid veel 30% saagi.
 
 ## Toimetaja otsused, mis jäeti agendi vaikevalikuks
 
@@ -121,5 +129,5 @@ Esimese faktikontrolli lahtised küsimused (REF-009, E200-052, KESK-069, REF-050
 - Riigi Teataja ja api.riigikogu.ee on alates 12.12.2026 õhtust shellist kättesaadavad (domeenid lubatud). Hääletusandmed sisaldavad ainult lõpphääletusi.
 - KESK ja osaliselt E200, EKRE lubadused eraldati esimeses voorus Sõna ja Tegu registri kaudu; 6. voorus kontrolliti katvust algteksti vastu.
 - 6. voorus loeti PDF-e WebFetchi kokkuvõtete kaudu, mitte sõna-sõnalt; leheküljenumbrid võivad olla ühe võrra nihkes.
-- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast kaheksat vooru on kontrollimata 111 ja ebamääraseid 53 programmilubadust; 397 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
+- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast üheksat vooru on kontrollimata 78 ja ebamääraseid 52 programmilubadust; 383 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
 - Esimene faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru; teine (`qa/faktikontroll2.md`) pärast neljandat vooru. Kolmas (`qa/faktikontroll3_*.md`) kontrollis 6. vooru kõiki uusi kirjeid.

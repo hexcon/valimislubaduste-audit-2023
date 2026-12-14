@@ -867,19 +867,19 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "XV Riigikogu kõigi 1123 eelnõu loetelus (seisuga 12.12.2026) ei ole tööandjapensioni seadustamise eelnõud; ministeeriumi tasandi väljatöötamiskavatsusi ei kontrollitud.",
+   "toendusmaterjal": "XV Riigikogu kõigi 1123 eelnõu loetelus (seisuga 12.12.2026) ei ole tööandjapensioni seadustamise eelnõud; ministeeriumi tasandi väljatöötamiskavatsusi ei kontrollitud. 9. voor: veebiotsing ei leidnud tööandjapensioni seaduse eelnõud ega väljatöötamiskavatsust; SDE-071 kirjes on sama fakt (XV Riigikogu eelnõude hulgas tööandjapensioni eelnõud ei ole) hinnatud TÄHTAEG POLE SAABUNUD.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
    ],
-   "pohjendus": "Kontrollimata: tööandjapensioni seaduse eelnõu ega vastuvõtmist ei õnnestunud kahe otsinguga leida; puudumist ei saa kinnitada. Lisakontroll: Riigikogus vastavat eelnõud ei ole, kuid valitsuse tasandil algatamist ei õnnestunud välistada. [4. voor 12.12.2026: kontrollitud eelnõude loetelu, eelnõud ei leitud; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tööandjapensioni seadustamist ei ole algatatud: XV Riigikogu 1123 eelnõu hulgas sellist eelnõud ei ole ja 9. vooru veebiotsing ei leidnud ka valitsuse väljatöötamiskavatsust. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Hinnang on ühtlustatud SDE-071 kirjega, mis põhineb samal faktil. Keskerakonna eelnõud ei leitud. [4. voor 12.12.2026: kontrollitud eelnõude loetelu, eelnõud ei leitud; jääb KONTROLLIMATU] [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (ühtlustatud SDE-071-ga)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -898,7 +898,7 @@
    "mootuhik": "mln €",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -907,7 +907,7 @@
    "vastuolu_liik": null,
    "toendusmaterjal": "Tõendusmaterjali ei kogutud.",
    "allikate_urlid": [],
-   "pohjendus": "Kontrollimata: kaasava eelarve rakendamise kohta riigieelarves allikaid ei avatud.",
+   "pohjendus": "Kontrollimata: kaasava eelarve rakendamise kohta riigieelarves allikaid ei avatud. 9. voorus kontrolliti eelnõude registrit: riigieelarves kaasava eelarve põhimõtet sätestavat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -956,7 +956,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -968,7 +968,7 @@
     "https://www.err.ee/1608893720/analuus-erakondade-helded-sotsiaalkaitse-lubadused-eeldavad-maksumuudatusi",
     "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
    ],
-   "pohjendus": "Kontrollimata: kodanikupalga piloodi kohta 2023–2026 allikaid ei leitud; seda ei saa käsitleda tõendina, et pilooti ei ole. Lisakontroll: pilootprojekti kohta allikat ei leitud ka 4. voorus, puudumist kinnitavat ametlikku allikat samuti mitte. [4. voor 12.12.2026: lisaotsing ja eelnõude loetelu; jääb KONTROLLIMATU]",
+   "pohjendus": "Kontrollimata: kodanikupalga piloodi kohta 2023–2026 allikaid ei leitud; seda ei saa käsitleda tõendina, et pilooti ei ole. Lisakontroll: pilootprojekti kohta allikat ei leitud ka 4. voorus, puudumist kinnitavat ametlikku allikat samuti mitte. [4. voor 12.12.2026: lisaotsing ja eelnõude loetelu; jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit (märksõnad kodanikupalk, baassissetulek): vastavat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -1646,19 +1646,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i 13.10.2024 artikli järgi jääks uue haiglavõrgu arengukava kavandi kohaselt Eestisse 17 haiglat ja osa maakonnahaiglaid peab tegevust vähendama (nt ööpäevane kirurgiavalve, sünnitusabi); ühegi maakonna haiglata jätmist artikkel ei nimeta ning teenuste jaotus oli otsustamata.",
+   "toendusmaterjal": "ERR-i 13.10.2024 artikli järgi jääks uue haiglavõrgu arengukava kavandi kohaselt Eestisse 17 haiglat ja osa maakonnahaiglaid peab tegevust vähendama (nt ööpäevane kirurgiavalve, sünnitusabi); ühegi maakonna haiglata jätmist artikkel ei nimeta ning teenuste jaotus oli otsustamata. 9. voor: Vabariigi Valitsuse määruse „Haiglavõrgu arengukava“ kehtiv terviktekst (RT I, 05.04.2023, 14, jõust. 8.04.2023; Riigi Teataja märge „hetkel kehtiv“ 14.12.2026) loetleb 19 haiglavõrgu haiglat ja ühe taastusravihaigla. Need katavad kõik 15 maakonda: Harjumaa (Põhja-Eesti Regionaalhaigla, Tallinna Lastehaigla, Ida- ja Lääne-Tallinna Keskhaigla), Tartumaa (Tartu Ülikooli Kliinikum), Ida-Virumaa (Ida-Viru Keskhaigla, Narva Haigla), Pärnumaa, Järvamaa, Saaremaa (Kuressaare), Läänemaa, Lääne-Virumaa (Rakvere), Võrumaa (Lõuna-Eesti Haigla), Viljandimaa, Valgamaa, Hiiumaa, Põlvamaa, Raplamaa ja Jõgevamaa.",
    "allikate_urlid": [
-    "https://www.err.ee/1609489576/osa-maakonnahaiglaid-peab-uue-arengukava-jargi-tood-koomale-tombama"
+    "https://www.err.ee/1609489576/osa-maakonnahaiglaid-peab-uue-arengukava-jargi-tood-koomale-tombama",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/105042023014/blob-html"
    ],
-   "pohjendus": "Kontrollimata: haiglavõrgu haiglate paiknemist maakonniti 2026. a ei õnnestunud kontrollida. Lisakontroll: arengukava kavandi kirjeldus ei nimeta maakonda, kust haigla kaoks, kuid kinnitatud arengukava ja haiglate maakondlikku jaotust 2026. a ei õnnestunud esmaallikast kontrollida. [4. voor 12.12.2026: lisaallikas ERR 13.10.2024; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Mõõdetav osa lubadusest, vähemalt üks haiglavõrgu haigla igas maakonnas, on 14.12.2026 seisuga täidetud: kehtivas haiglavõrgu arengukavas on haigla kõigis 15 maakonnas ja ühtegi maakonda pärast valimisi loetelust välja ei jäetud. „Arendamise“ osa on ebamäärane ja seda eraldi ei mõõdetud. Uue haiglavõrgu arengukava kavand (ERR 13.10.2024) ei nimeta maakonda, kust haigla kaoks. Kuna lubadus on säilitamise lubadus ja vaikimisi tähtaeg on märts 2027, kehtib hinnang hetkeseisu kohta. Keskerakonna enda tegevust ei leitud, järjepidevus jääb tõendamata. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄIDETUD (haiglavõrgu arengukava kehtiv loetelu, RT I, 05.04.2023, 14)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1777,26 +1778,27 @@
    "allika_url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
    "peatykk": "Sotsiaalpoliitika",
    "lubaduse_kuupaev": "2023-01-14",
-   "algvaartus": null,
+   "algvaartus": 250,
    "sihtvaartus": 500,
-   "mootuhik": "€",
+   "mootuhik": "eurot",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
-   "taitmise_protsent": null,
+   "tegelik_vaartus": 250,
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "taitmise_protsent": 0.0,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsuse 2018. a määruse muudatuse (RT I, 30.01.2018, 14) järgi jaotatakse matusetoetuse raha omavalitsustele toetusfondi kaudu ja omavalitsus võib seda kasutada matusekulude toetamiseks; fikseeritud riiklikku summat määrus ei sätesta (ERR 30.11.2016: valitsus taastas 250-eurose riikliku matusetoetuse alates 2018). XV Riigikogu eelnõude loetelus matusetoetust käsitlevat eelnõud ei ole; toetusfondi matusetoetuse mahtu 2023–2026 ei kontrollitud.",
+   "toendusmaterjal": "Valitsuse 2018. a määruse muudatuse (RT I, 30.01.2018, 14) järgi jaotatakse matusetoetuse raha omavalitsustele toetusfondi kaudu ja omavalitsus võib seda kasutada matusekulude toetamiseks; fikseeritud riiklikku summat määrus ei sätesta (ERR 30.11.2016: valitsus taastas 250-eurose riikliku matusetoetuse alates 2018). XV Riigikogu eelnõude loetelus matusetoetust käsitlevat eelnõud ei ole; toetusfondi matusetoetuse mahtu 2023–2026 ei kontrollitud. 9. voor: Tallinna linna teenuselehe (2026) järgi on matusetoetus 250 eurot, ühekordne ja sissetulekust sõltumatu. See vastab 2018. a taastatud riikliku matusetoetuse summale (ERR 30.11.2016). Leht ei nimeta rahastusallikat. Tõusu 500 eurole ei leitud.",
    "allikate_urlid": [
     "https://www.riigiteataja.ee/public-api/api/v1/akt/130012018014/blob-html",
     "https://www.err.ee/578341/valitsus-taastab-250-euro-suuruse-riikliku-matusetoetuse-koigile",
-    "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
+    "https://api.riigikogu.ee/api/volumes/drafts?membership=15",
+    "https://www.tallinn.ee/en/services/funeral-benefit"
    ],
-   "pohjendus": "Kontrollimata: riikliku matusetoetuse 2023–2026 suurust ega muutmist ei õnnestunud allikast kinnitada. Lisakontroll: matusetoetust rahastatakse omavalitsuste kaudu ilma seaduses fikseeritud summata ja seda käsitlevat eelnõud XV Riigikogus ei olnud, kuid toetuse tegelikku suurust 2023–2026 ei õnnestunud kinnitada. [4. voor 12.12.2026: lisaallikad RT I, 30.01.2018, 14 ja ERR 2016, eelnõude loetelu; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Matusetoetus on endiselt 250 eurot (Tallinna teenuseleht 2026; riiklik toetus taastati 2018 sama summaga ja makstakse omavalitsuste kaudu). XV Riigikogus matusetoetust käsitlevat eelnõud ei olnud. Lubatud tõusu 500 eurole ei ole toimunud, kuid vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD (täitmine 0%). Teiste omavalitsuste summasid ei kontrollitud. Keskerakonna tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (Tallinna matusetoetus 250 € 2026; numbrilised väärtused lisatud)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -1851,7 +1853,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -1862,7 +1864,7 @@
    "allikate_urlid": [
     "https://www.err.ee/1610199328/paljude-omavalitsuste-lastekaitsetoos-valitsevad-susteemsed-puudused"
    ],
-   "pohjendus": "Kontrollimata: lastekaitsetöötajate arvu 1000 lapse kohta omavalitsuste lõikes ei õnnestunud allikast kontrollida. Lisakontroll: arvulist normi 1 töötaja 1000 lapse kohta seadusesse ei lisatud (eelnõude kokkuvõtete ja ERR-i järgi), kuid tegelikku töötajate arvu omavalitsuste lõikes ei õnnestunud kontrollida. [4. voor 12.12.2026: lisaallikas ERR 19.11.2026 ja eelnõude kokkuvõtted; jääb KONTROLLIMATU]",
+   "pohjendus": "Kontrollimata: lastekaitsetöötajate arvu 1000 lapse kohta omavalitsuste lõikes ei õnnestunud allikast kontrollida. Lisakontroll: arvulist normi 1 töötaja 1000 lapse kohta seadusesse ei lisatud (eelnõude kokkuvõtete ja ERR-i järgi), kuid tegelikku töötajate arvu omavalitsuste lõikes ei õnnestunud kontrollida. [4. voor 12.12.2026: lisaallikas ERR 19.11.2026 ja eelnõude kokkuvõtted; jääb KONTROLLIMATU] 9. voorus avatud ERR 19.11.2026 (Sotsiaalkindlustusameti järelevalve 19 omavalitsuses) ei esita lastekaitsetöötajate ja laste arvu suhet. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2156,7 +2158,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -2167,7 +2169,7 @@
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
    ],
-   "pohjendus": "Kontrollimata: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU]",
+   "pohjendus": "Kontrollimata: riigi toetusel koolilõpetajatele B-kategooria juhiloa võimaldamise kohta allikaid ei leitud ega ka kinnitust, et seda pole; otsingulimiidi tõttu jäi kontrollimata. Lisakontroll: seadusandlikku meedet ei leitud; programmi- või eelarvetasandi toetust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude loetelu (sh 1066 SE); jääb KONTROLLIMATU] 9. voorus kontrolliti eelnõude registrit: liiklusseaduse muudatused (sh Keskerakonna 614, 840 ja 1066 SE) juhiloa riiklikku toetust ei käsitle. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -2399,20 +2401,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2021. a kärbiti kaitseväe orkestri eelarvet ja koosseisu (ERR 25.10.2021: orkester jääb väiksemaks, kuid saab omatulu teenida). Orkestri hilisemat staatust allikatest ei leitud. ERR-i 2021. a artiklite järgi otsustati kaitseväe orkester kokkuhoiu tõttu koondada ja viia väiksemana Eesti Sõjamuuseumi alla; 2023–2026 orkestri taastamise otsust veebiotsingus ei leitud ja XV Riigikogu eelnõude loetelus teemat ei ole.",
+   "toendusmaterjal": "2021. a kärbiti kaitseväe orkestri eelarvet ja koosseisu (ERR 25.10.2021: orkester jääb väiksemaks, kuid saab omatulu teenida). Orkestri hilisemat staatust allikatest ei leitud. ERR-i 2021. a artiklite järgi otsustati kaitseväe orkester kokkuhoiu tõttu koondada ja viia väiksemana Eesti Sõjamuuseumi alla; 2023–2026 orkestri taastamise otsust veebiotsingus ei leitud ja XV Riigikogu eelnõude loetelus teemat ei ole. 9. voor: Eesti Sõjamuuseumi uudise (20.01.2025) järgi tegutseb Eesti sõjaväeorkester Eesti Sõjamuuseumi koosseisus; Kaitseväe orkestrist sai sõjaväeorkester. Kaitseväe koosseisu tagasiviimisest uudis ei räägi.",
    "allikate_urlid": [
     "https://www.err.ee/1608286611/kaitsevae-orkester-jaab-vaiksemaks-aga-saab-edaspidi-omatulu-teenida",
-    "https://www.err.ee/1608258018/kaitsevae-orkester-viiakse-sojamuuseumi-alla-ppa-oma-tulevik-on-lahtine"
+    "https://www.err.ee/1608258018/kaitsevae-orkester-viiakse-sojamuuseumi-alla-ppa-oma-tulevik-on-lahtine",
+    "https://esm.ee/en/?p=7843"
    ],
-   "pohjendus": "Kontrollimata: orkestrit 2021. a vähendati, kuid selle taastamise kohta 2023–2026 allikat ei leitud. Lisakontroll: taastamise kohta allikat ei leitud; orkestri praegust staatust ei õnnestunud esmaallikast kinnitada (ingliskeelse Vikipeedia lehte ei saanud avada). [4. voor 12.12.2026: lisaotsing; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Kaitseväe orkestrit ei ole taastatud: 2021. a kärbete järel tegutseb orkester sõjaväeorkestrina Eesti Sõjamuuseumi koosseisus (Sõjamuuseumi uudis 20.01.2025). Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Orkestri koosseisu muutust 2025–2026 ei kontrollitud. Keskerakonna tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (Eesti Sõjamuuseumi uudis 20.01.2025)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3064,19 +3067,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i 10.10.2025 artikli järgi jääb tasuta ühistransport Tallinnas pärast 2025. a valimisi tõenäoliselt alles (Keskerakond, SDE ja Eesti 200 toetasid); mitteresidentidele laiendamisest artikkel ei räägi.",
+   "toendusmaterjal": "ERR-i 10.10.2025 artikli järgi jääb tasuta ühistransport Tallinnas pärast 2025. a valimisi tõenäoliselt alles (Keskerakond, SDE ja Eesti 200 toetasid); mitteresidentidele laiendamisest artikkel ei räägi. 9. voor: ERR 29.01.2025 järgi on ühistransport Tallinnas tasuta tallinlastele ja Elroni piletihinna tõus 1. tsoonis puudutab mittetallinlasi. ERR 10.12.2026: Tallinna 2027. a eelarve jätkab tasuta ühistranspordi pakkumist, laiendamist mitteresidentidele artikkel ei nimeta.",
    "allikate_urlid": [
-    "https://www.err.ee/1609825815/tasuta-uhistransport-jaab-tallinnas-ilmselt-alles-ka-parast-valimisi"
+    "https://www.err.ee/1609825815/tasuta-uhistransport-jaab-tallinnas-ilmselt-alles-ka-parast-valimisi",
+    "https://www.err.ee/1609590020/rongipileti-hind-touseb-tallinnas-plaanitust-vahem",
+    "https://www.err.ee/1610221228/tallinna-linnavolikogu-vottis-vastu-2027-aasta-eelarve"
    ],
-   "pohjendus": "Kontrollimata: Tallinna tasuta ühistranspordi laiendamist kõigile (sh mitteresidentidele) ei õnnestunud allikatest kontrollida. Lisakontroll: allikad ei näita tasuta sõidu laiendamist kõigile kasutajatele; linna otsuseid ei õnnestunud kontrollida. [4. voor 12.12.2026: lisaallikas ERR 10.10.2025; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Tasuta ühistransport on Tallinnas endiselt ainult linna elanikele (ERR 29.01.2025); 2027. a eelarve (ERR 10.12.2026) jätkab senist korda ja laiendamisest kõigile kasutajatele allikad ei räägi. Lubatud laiendust ei ole tehtud, vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD. Teiste tasuta ühistranspordiga omavalitsuste korda ei kontrollitud. Keskerakonna tegevust riigi tasandil ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (ERR 29.01.2025, ERR 10.12.2026)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3355,22 +3360,23 @@
    "lubaduse_kuupaev": "2023-01-14",
    "algvaartus": null,
    "sihtvaartus": 75000,
-   "mootuhik": "ha",
+   "mootuhik": "hektarit (metsapindala juurdekasv)",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tõendusmaterjali ei kogutud.",
+   "toendusmaterjal": "ERR 21.01.2026: riik valmistab alles ette eraomanikele metsastamistoetust (u 1500 €/ha, KIK). KIK-i metsaosakonna juhi hinnangul jätkub raha ehk paari tuhande hektari metsastamiseks; metsastamiseks sobivat maad on hinnanguliselt paarkümmend tuhat hektarit. Tenuurprofessor R. Lutteri sõnul metsamaa pindala mitme tegevuse tõttu hoopis väheneb. Riiklikku 75 000 ha metsastamise sihti artikkel ei nimeta.",
    "allikate_urlid": [
-    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus"
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://www.err.ee/1609917602/riik-valmistab-ette-eramaade-metsastamiseks-toetuse-maksmist"
    ],
-   "pohjendus": "Kontrollimata: metsapindala suurendamist 75 000 ha võrra ei õnnestunud allikatest kontrollida.",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Metsapindala suurendamist 75 000 ha võrra ei ole toimunud: väheväärtuslike maade metsastamise toetus oli 2026. a jaanuaris alles ettevalmistamisel ja selle mahuks hinnati paar tuhat hektarit, ekspertide hinnangul metsamaa pindala pigem väheneb. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD; tulemus ei ole sihi suunas liikunud. Täpset metsamaa pindala muutust (statistika) ei kontrollitud. Keskerakonna tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (ERR 21.01.2026 metsastamistoetus)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3456,20 +3462,21 @@
    "mootuhik": "TWh",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ENMAK 2035 lühikokkuvõte (Kliimaministeerium, 2026) seab sihiks suurendada taastuvgaasi osakaal 2035. aastaks kolmandikuni gaasitarbimisest, kuid TWh-põhist biogaasi tootmisvõimekuse eesmärki ei sea.",
+   "toendusmaterjal": "ENMAK 2035 lühikokkuvõte (Kliimaministeerium, 2026) seab sihiks suurendada taastuvgaasi osakaal 2035. aastaks kolmandikuni gaasitarbimisest, kuid TWh-põhist biogaasi tootmisvõimekuse eesmärki ei sea. 9. voor: valitsus kinnitas 8.01.2026 energiamajanduse arengukava ENMAK 2035, mis seab sihiks suurendada 2035. aastaks taastuvgaasi osakaal kolmandikuni gaasitarbimisest (ERR 8.01.2026). Kliimaministeeriumi ENMAK 2035 dokumendi (koostatud 2025, Kaubanduskoja avaldatud koopia 01.2026) tabelis 2 on taastuvgaasi osakaalu sihttase 2035: 33% ehk 1 TWh (indikatiivne, algtase 2023: 6,1% ehk 0,21 TWh). Tegevuste tabelis on eesmärk 1 TWh taastuvgaasi tootmiseks ja kasutuselevõtuks aastaks 2035.",
    "allikate_urlid": [
     "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
-    "https://kliimaministeerium.ee/sites/default/files/documents/2026-01/ENMAK%202035%20l%C3%BChikokkuv%C3%B5te.pdf"
+    "https://kliimaministeerium.ee/sites/default/files/documents/2026-01/ENMAK%202035%20l%C3%BChikokkuv%C3%B5te.pdf",
+    "https://www.koda.ee/sites/default/files/content-type/content/2026-01/ENMAK%202035%20%281%29.pdf"
    ],
-   "pohjendus": "Kontrollimata: biogaasi tootmisvõimekuse eesmärgi seadmist ei õnnestunud allikatest kontrollida; ENMAK 2035 seab taastuvgaasi sihiks kolmandiku gaasitarbimisest 2035. aastaks, kuid see ei ole 1 TWh siht. Lisakontroll: ENMAK 2035 seab osakaalu-, mitte mahueesmärgi; kas see vastab 1 TWh-le, ei saa allikate põhjal kinnitada. [4. voor 12.12.2026: lisaallikas ENMAK 2035 lühikokkuvõte; jääb KONTROLLIMATU]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Valitsuse kinnitatud ENMAK 2035 seab indikatiivse sihi umbes 1 TWh taastuvgaasile aastaks 2035 (kolmandik gaasitarbimisest). See on lubatud mahuga sama suurusjärk, kuid siht on indikatiivne, osakaalupõhine ja hõlmab kõiki taastuvgaase, mitte üksnes biogaasi tootmisvõimekust. Seepärast OSALISELT TÄIDETUD. Kinnitatud lõppversiooni tabelit ei avatud, 1 TWh arv pärineb 2025. a dokumendist. Keskerakonna tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (ENMAK 2035, valitsus 8.01.2026; 1 TWh taastuvgaasi indikatiivne siht)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -3519,7 +3526,7 @@
    "mootuhik": "mln €",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3531,7 +3538,7 @@
     "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/",
     "https://www.err.ee/1608853196/juri-ratas-soovin-valijatele-selget-meelt"
    ],
-   "pohjendus": "Kontrollimata: miljardi euro suuruse riikliku abipaketi käivitamist ei leitud, kuid puudumist kinnitavat allikat ei avatud.",
+   "pohjendus": "Kontrollimata: miljardi euro suuruse riikliku abipaketi käivitamist ei leitud, kuid puudumist kinnitavat allikat ei avatud. 9. voorus kontrolliti eelnõude registrit: miljardi euro suurust ettevõtluse abipaketti käsitlevat eelnõud ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -3616,7 +3623,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3628,7 +3635,7 @@
     "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday",
     "https://api.riigikogu.ee/api/volumes/drafts?membership=15"
    ],
-   "pohjendus": "Kontrollimata: Tallinna linnamuuseumid (11 muuseumi) pakuvad tasuta sissepääsu iga kuu esimesel pühapäeval, kuid see on linna, mitte riigi algatus; riigimuuseumide üleriigilist tasuta pühapäeva ei õnnestunud ei kinnitada ega ümber lükata. Lisakontroll: riigimuuseumide tasuta pühapäeva kohta allikat ei leitud ka 4. voorus. [4. voor 12.12.2026: lisaotsing; jääb KONTROLLIMATU]",
+   "pohjendus": "Kontrollimata: Tallinna linnamuuseumid (11 muuseumi) pakuvad tasuta sissepääsu iga kuu esimesel pühapäeval, kuid see on linna, mitte riigi algatus; riigimuuseumide üleriigilist tasuta pühapäeva ei õnnestunud ei kinnitada ega ümber lükata. Lisakontroll: riigimuuseumide tasuta pühapäeva kohta allikat ei leitud ka 4. voorus. [4. voor 12.12.2026: lisaotsing; jääb KONTROLLIMATU] 9. voorus ei andnud otsing riigimuuseumide üleriigilise tasuta pühapäeva kohta tulemust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4243,19 +4250,22 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-14",
-   "staatus": "KONTROLLIMATU",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE fraktsiooni eelnõu 914 OE (algatatud 13.05.2026, menetluses, I lugemine) teeb valitsusele ettepaneku töötada välja meetmed laste ja noorte liikumisaktiivsuse suurendamiseks, mis viitab, et nõuet ei ole kehtestatud; õppekava või määruse taseme muudatusi ei kontrollitud.",
+   "toendusmaterjal": "SDE fraktsiooni eelnõu 914 OE (algatatud 13.05.2026, menetluses, I lugemine) teeb valitsusele ettepaneku töötada välja meetmed laste ja noorte liikumisaktiivsuse suurendamiseks, mis viitab, et nõuet ei ole kehtestatud; õppekava või määruse taseme muudatusi ei kontrollitud. 9. voor: Vabariigi Valitsuse 7.07.2025 määrus nr 52 (RT I, 09.07.2025, 2; jõust. 1.09.2025; Riigi Teataja märge „hetkel kehtiv“) § 14 lg 2 nõuab kooli päevakavas võimalust liikuda õues vähemalt 20 minutit järjest, lg 3 liikumisvõimalust tunni ajal või sirutuspausideks; 60-minutilist nõuet määrus ei sisalda. Keskerakonna fraktsiooni otsuse eelnõu 944 OE „Ettepaneku tegemine Vabariigi Valitsusele taastada noorte koolispordi toetus“ (algatatud 3.06.2026) lükati 12.11.2026 tagasi (21 poolt, 40 vastu; Keskerakond 3 poolt, 4 ei hääletanud; Isamaa 6 poolt).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/76e4e2dc-9078-4b23-a0f4-47da27f8a1bc",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072025002/blob-html",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8040cf6c-ab4c-48dd-8b3b-372259206df4",
+    "https://api.riigikogu.ee/api/votings/3accb100-468c-450f-96f1-49cb3320d2f8"
    ],
-   "pohjendus": "Kontrollimata: riiklike õppekavade ja koolide päevakava nõudeid ei õnnestunud otse kontrollida; Riigikogu menetluses olev 914 OE näitab, et liikumisaktiivsuse meetmed on alles arutlusel. Keskerakonna tegevust selles küsimuses ei leitud. [Faktikontroll 3, 14.12.2026: kokkuvõte ja viide parandatud: programm (lk 4, korratud lk 32) lubab liikumist igale põhikooli õpilasele, mitte ainult algklassidele; hinnang muutmata]",
-   "usaldusvaarsus": "madal",
+   "pohjendus": "Alates 1.09.2025 kehtiv Vabariigi Valitsuse määrus nr 52 (RT I, 09.07.2025, 2) § 14 lg 2 nõuab, et kooli päevakavas oleks õpilastel võimalus liikuda õues vähemalt 20 minutit järjest, ja lg 3 võimalust liikuda tunni ajal või sirutuspausideks. See on lubaduse suunaline, kuid lubatud 60 minutist väiksem, seega OSALISELT TÄIDETUD (sama hinnang ja allikas mis ISA-036 kirjes). SDE 914 OE (menetluses) näitab, et liikumisaktiivsuse lisameetmed on alles arutlusel. Järjepidevus: Keskerakonna fraktsiooni otsuse eelnõu 944 OE (algatatud 3.06.2026) tegi valitsusele ettepaneku taastada noorte koolispordi toetus. See on lubadusega samasuunaline, kuid kaudne tegu, sest 60-minutilist liikumist koolipäevas see ei nõua. Hääletusel 12.11.2026 (21 poolt, 40 vastu) oli Keskerakonnast poolt 3 liiget ja 4 ei hääletanud. Seega OSALISELT KOOSKÕLAS. [Faktikontroll 3, 14.12.2026: kokkuvõte ja viide parandatud: programm (lk 4, korratud lk 32) lubab liikumist igale põhikooli õpilasele, mitte ainult algklassidele; hinnang muutmata] [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (VV määrus nr 52, ühtlustatud ISA-036-ga); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (944 OE, kaudne)]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -4353,7 +4363,7 @@
     "https://api.riigikogu.ee/api/votings/7db08a72-8eba-4dcc-ad00-763edfd101e6",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: Kaitseliidu tegevusrahastuse muutust ei õnnestunud eraldi välja tuua; olemasolev programmirida ei näita selget kasvu ega võrdsustamist. 335 SE ei käsitle rahastust, seega ei tõenda see järjepidevust. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 6) lubab Kaitseliidu tegevustoetuse suurendamist ja võrdset kohtlemist Kaitseväega varustuse ja väljaõppe osas, mitte rahastuse võrdsustamist; hinnang muutmata]",
+   "pohjendus": "Kontrollimata: Kaitseliidu tegevusrahastuse muutust ei õnnestunud eraldi välja tuua; olemasolev programmirida ei näita selget kasvu ega võrdsustamist. 335 SE ei käsitle rahastust, seega ei tõenda see järjepidevust. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 6) lubab Kaitseliidu tegevustoetuse suurendamist ja võrdset kohtlemist Kaitseväega varustuse ja väljaõppe osas, mitte rahastuse võrdsustamist; hinnang muutmata] 9. voorus avati Kaitseministeeriumi esitlus „Sõjaline riigikaitse 2026. aastal“ ja 2026. a riigieelarve seletuskirja Kaitseministeeriumi osa; kumbki ei esita Kaitseliidu eraldi rahastust. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
    "kontrollivoor": 2
   },
@@ -4405,7 +4415,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4417,9 +4427,9 @@
     "https://www.err.ee/1608507290/kaitsevae-kaplanaadi-asemel-jaab-tegevteenistusse-ainult-peakaplan",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: taastamise kohta ei leitud otsust ega ümberlükkavat allikat; hinnang on sama mis EKRE-072 kirjes. Keskerakonna tegevust selles küsimuses ei leitud.",
+   "pohjendus": "Kontrollimata: taastamise kohta ei leitud otsust ega ümberlükkavat allikat; hinnang on sama mis EKRE-072 kirjes. Keskerakonna tegevust selles küsimuses ei leitud. 9. voorus andis otsing taas ainult 2021–2022 artikleid kaplaniteenistuse kaotamisest; taastamise otsust ei leitud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-109",
@@ -5115,22 +5125,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Keeleseaduse, riigilõivuseaduse ning põhikooli- ja gümnaasiumiseaduse muutmise seadus 740 SE (vastu võetud 17.06.2026, 59 poolt, 0 vastu; Keskerakonna fraktsioon ei osalenud) koondas keeleõppe korralduse Haridus- ja Teadusministeeriumi haldusalasse ja kavandab täiskasvanute eesti keele õppe parandamist.",
+   "toendusmaterjal": "Keeleseaduse, riigilõivuseaduse ning põhikooli- ja gümnaasiumiseaduse muutmise seadus 740 SE (vastu võetud 17.06.2026, 59 poolt, 0 vastu; Keskerakonna fraktsioon ei osalenud) koondas keeleõppe korralduse Haridus- ja Teadusministeeriumi haldusalasse ja kavandab täiskasvanute eesti keele õppe parandamist. 9. voor: Haridus- ja Teadusministeeriumi ülevaate riigikeele nõukoja 2025. a tegevusest (2026) järgi püsis täiskasvanute eesti keele kursuste rahastus 2024. aastal 2023. a tasemel (+2%), kuid kohtade arv vähenes 7%. Alates 2026. aastast ei rahasta Töötukassa enam töötavate inimeste eesti keele õpet koolituskaardi alusel; töötute keelekursused ja tööandja koolitustoetus keelekursusteks jäävad alles. Soovijate ja kohtade vahekorra kohta arve dokument ei esita.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a943ee86-164a-4bff-a29b-307103be881e",
     "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://hm.ee/sites/default/files/documents/2026-03/%C3%9Clevaade%20riigikeele%20n%C3%B5ukoja%202025.%20aasta%20tegevustest.pdf"
    ],
-   "pohjendus": "Kontrollimata: seadus muutis keeleõppe korraldust, kuid ei õnnestunud kontrollida, kas tasuta õpe on kõigile soovijatele kättesaadav (järjekorrad, mahud). Keskerakond lõpphääletusel ei osalenud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Tasuta eesti keele õpe ei ole tagatud kõigile soovijatele: kursuste kohtade arv vähenes 2024. aastal 7% ja alates 2026. aastast ei rahasta Töötukassa enam töötavate inimeste eesti keele õpet koolituskaardi alusel (HTM 2026). 740 SE koondas keeleõppe korralduse, kuid ei loonud õigust tasuta õppele igale soovijale. Vaikimisi tähtaeg (märts 2027) pole möödas, seega TÄHTAEG POLE SAABUNUD; kättesaadavus on liikunud lubadusele vastupidises suunas. Ootejärjekordade suurust ei õnnestunud mõõta. Keskerakond 740 SE lõpphääletusel ei osalenud. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (HTM riigikeele nõukoja ülevaade 2025)] [Faktikontroll 5, 14.12.2026: Töötukassa muudatuse ulatus täpsustatud (ainult koolituskaardi alusel, töötute kursused ja tööandja toetus jäävad); hinnang muutmata]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-130",
@@ -5182,7 +5193,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5194,9 +5205,9 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b18e948a-50ac-48de-a585-bc99888a76f2",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: korrakaitseseaduse ja KOKS-i kehtivat redaktsiooni ei võrreldud 2023. a seisuga; teada on vaid menetluses olev kitsas eelnõu. Keskerakonna tegevust ei leitud.",
+   "pohjendus": "Kontrollimata: korrakaitseseaduse ja KOKS-i kehtivat redaktsiooni ei võrreldud 2023. a seisuga; teada on vaid menetluses olev kitsas eelnõu. Keskerakonna tegevust ei leitud. 9. voorus kontrolliti eelnõude registrit: vastu võetud 774 SE ja 902 SE (korrakaitseseaduse muudatused) ning 931 SE (abipolitseiniku seadus) laiendavad politsei ja Kaitseväe, mitte omavalitsuse volitusi; SDE 537 SE on menetluses. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-132",
@@ -5413,7 +5424,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5425,9 +5436,9 @@
     "https://www.err.ee/881134/seadusemuudatus-toob-sportlasele-stipendiumi-maksmise-hallist-alast-valja",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: sportlaspalga süsteemi loomist ei leitud, kuid ümberlükkavat ametlikku allikat ka ei avatud. Keskerakonna tegevust ei leitud.",
+   "pohjendus": "Kontrollimata: sportlaspalga süsteemi loomist ei leitud, kuid ümberlükkavat ametlikku allikat ka ei avatud. Keskerakonna tegevust ei leitud. 9. voorus kontrolliti eelnõude registrit: 518 SE ja 824 SE muutsid spordieetika ja spordipreemiate korda, sportlaspalka ei loonud ükski eelnõu. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-139",
@@ -5510,7 +5521,7 @@
    "mootuhik": null,
    "tahtaeg": "2025",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5522,9 +5533,9 @@
     "https://news.err.ee/1608812659/tallinn-named-european-capital-of-sport-2025",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: spordipealinna aasta toimus, kuid riigi panust ei õnnestunud kontrollida. Keskerakonna tegevust ei leitud.",
+   "pohjendus": "Kontrollimata: spordipealinna aasta toimus, kuid riigi panust ei õnnestunud kontrollida. Keskerakonna tegevust ei leitud. 9. voorus leidis otsing riigi toetuse kohta ainult kolmanda osapoole peegelsaidil olevaid dokumente, mida allikana ei kasutatud. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-142",
@@ -5641,23 +5652,25 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR (2.09.2025): perearsti residentuuris oli 40 õppekohta ja vastu võeti 42 õppijat; ERR (18.09.2026): 2026. a alustas perearsti residentuuris 46 residenti, läbi aegade suurim arv. Õe õppe vastuvõtukohtade arvu muutust allikad ei esita (sama fakt ISA-099 kirjes).",
+   "toendusmaterjal": "ERR (2.09.2025): perearsti residentuuris oli 40 õppekohta ja vastu võeti 42 õppijat; ERR (18.09.2026): 2026. a alustas perearsti residentuuris 46 residenti, läbi aegade suurim arv. Õe õppe vastuvõtukohtade arvu muutust allikad ei esita (sama fakt ISA-099 kirjes). 9. voor: ERR 6.02.2024 järgi on õe õppekohtade arv Tallinna ja Tartu tervishoiu kõrgkoolis viimase kolme aasta jooksul kasvanud ja kahes koolis võetakse aastas vastu üle 700 õppuri; 2024. a alustas Pärnus õeõpet 30 tudengit. ERR 14.08.2025 järgi võetakse kahe kõrgkooli suvise ja talvise vastuvõtuga õe õppesse kokku umbes 700 tudengit, avalduste arv kasvas (Tallinn u 10%, Tartu u 40%).",
    "allikate_urlid": [
     "https://www.err.ee/1609786053/perearsti-eriala-ootamatu-menu-arstipouda-kuigivord-ei-leevenda",
     "https://www.err.ee/1610141734/eriarstiks-oppijate-arv-tegi-tanavu-rekordi",
     "https://www.err.ee/1610112355/huvi-oeks-oppimise-vastu-on-kasvanud-kuid-odesid-on-endiselt-puudu",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609245057/riik-ei-joua-koolitada-piisavalt-odesid",
+    "https://www.err.ee/1609770543/huvi-oeks-oppimise-vastu-kasvab-ent-odesid-on-endiselt-puudu"
    ],
-   "pohjendus": "Kontrollimata: residentuuri vastuvõtt kasvas, kuid tervishoiuõppe kogu vastuvõtu (sh õed) muutust ei õnnestunud mõõta; hinnang on sama mis ISA-099 kirjes. Keskerakonna tegevust ei leitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Vastuvõtt tervishoiuerialadel on osaliselt suurenenud: perearsti residentuuri alustajate arv kasvas (2024: 35, 2025: 42, 2026: 46). Õeõppe vastuvõtt püsis 2024–2025 umbes 700 juures, kasv toimus peamiselt enne 2024. aastat ja lisandus Pärnu õppekoht (30 tudengit). Kogu tervishoiuõppe vastuvõtu muutust ei õnnestunud mõõta. Hinnang on sama mis ISA-099 kirjes. Keskerakonna tegevust ei leitud. [9. voor 14.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (residentuuri kasv, õeõppe vastuvõtt u 700, ERR 6.02.2024 ja 14.08.2025)]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-146",
@@ -5879,7 +5892,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5892,9 +5905,9 @@
     "https://www.err.ee/614162/sunduurnike-haaled-panevad-valitsuse-kahjude-huvitamist-analuusima",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: hüvitamist seadusega ei ole ette nähtud, kuid valitsuse võimalikke muid meetmeid (nt toetusprogramm) ei õnnestunud kontrollida. Keskerakonna eelnõu ei leitud.",
+   "pohjendus": "Kontrollimata: hüvitamist seadusega ei ole ette nähtud, kuid valitsuse võimalikke muid meetmeid (nt toetusprogramm) ei õnnestunud kontrollida. Keskerakonna eelnõu ei leitud. 9. voorus kontrolliti eelnõude registrit: 693 SE (vastu võetud 2025) tunnistas kehtetuks erastamisest laekuva raha kasutamise seaduse ja likvideeris omandireformi reservfondi; hüvitist ei loonud ükski eelnõu. [9. voor 14.12.2026: kontrollitud uuesti, jääb KONTROLLIMATU]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-153",

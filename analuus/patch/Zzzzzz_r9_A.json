@@ -1,0 +1,255 @@
+{
+ "cluster": "r9_A (REF, EKRE): kontrollimata tulemused ja tavaeelnõude muudatusettepanekud",
+ "patches": [
+  {
+   "id": "REF-055",
+   "pohjendus": "Euroopa sotsiaalõiguste komitee hindab sotsiaalharta artikli 12 lõike 1 järgimisel miinimumpensioni piisavust võrdlustasemega 40% ekvivalentnetosissetuleku mediaanist. 2021. a järeldustes oli see 382 € kuus (2019. a andmed). Eesti rahvapension (221,63 €) jäi sellest allapoole ja olukord ei olnud hartaga kooskõlas. Statistikaameti suhtelise vaesuse piir (60% mediaanist) oli ERR-i (24.11.2026) järgi 893 € kuus, seega on 40% võrdlustase ligikaudu 595 € kuus (tuletatud). Rahvapension on 1.04.2026 alates 414,10 € ehk umbes 70% võrdlustasemest. Tulemus liigub sihi suunas, kuid sihti ei ole saavutatud. Vaikimisi tähtaeg (2027. a märts) ei ole möödas ja ametlikku loobumist ei leitud. Reformierakonna enda tegu rahvapensioni erakorraliseks tõstmiseks sotsiaalharta tasemele ei ole tuvastatud. [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (rahvapensioni erakorralist tõstmist sotsiaalharta tasemele ei leitud, ainult Keskerakonna tagasilükatud pensionieelnõud) ja tehtud üks veebiotsing; sotsiaalharta võrdlustaset ei leitud allikast, millele saaks tugineda] [9. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; võrdlustase leitud Euroopa sotsiaalõiguste komitee 2021. a järeldustest ja tuletatud Statistikaameti vaesuspiirist (ERR 24.11.2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Euroopa sotsiaalõiguste komitee järeldused 2021 (Eesti, art 12 lg 1): võrdlustase 40% ekvivalentnetosissetuleku mediaanist ehk 382 € kuus (Eurostat 2019); rahvapension 221,63 € kuus jäi alla, olukord ei olnud kooskõlas. ERR 24.11.2026: suhtelise vaesuse piir 893 € kuus (60% mediaanist), millest 40% on ligikaudu 595 € kuus. Rahvapension alates 1.04.2026: 414,10 € (2024: 372,05 €, 2025: 393,26 €).",
+   "allikate_urlid": [
+    "https://rm.coe.int/conclusions-2021-estonia-en/1680a5d9f5",
+    "https://www.err.ee/1610204716/suhteline-vaesus-suurenes-lastega-peredes"
+   ],
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "tegelik_vaartus": 414.1,
+   "sihtvaartus": 595,
+   "mootuhik": "eurot kuus",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-095",
+   "pohjendus": "Lubatud laiendus on tehtud. Alates 1.01.2025 saab tööandja tööga seotud terviseriskide ennetamise ja töötervishoiu kulud arvata ettevõtluskuluks, ja erisoodustusmaksuta tervise edendamise kulude ring laienes. Muudatuse algatas Reformierakonna ministri juhitud Rahandusministeerium, seega on järjepidevus KOOSKÕLAS ja roll PEAMINE ALGATAJA. Koondeelnõu reegel seda ei välista, sest hinnang tugineb erakonna ministri eelnõu konkreetsele sättele, mitte üksnes poolthäälele. Sama seadusega seotud kirjed: EKRE-024 (OSALISELT TÄIDETUD, 400-eurone piir jäi) ja REF-031 (ühtse maksuvaba tulu edasilükkamine). [9. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD; TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA (509 SE vastuvõetud tekst: TuMS § 32 lg 2, § 48 lg 5 ja 5⁵)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Valitsuse eelnõu 509 SE (algatatud 26.09.2024; Rahandusministeerium, rahandusminister J. Ligi, Reformierakond; vastu võetud 4.12.2024, Reformierakonna fraktsioon 28 poolt; vastuvõetud seaduse § 3 järgi jõustus tulumaksuseaduse muutmine 1.01.2025) täiendas tulumaksuseaduse § 32 lõiget 2: ettevõtlusega seotud kulud on ka mõistlikud ja vajalikud kulud tervisele ohutu töökeskkonna loomiseks ning töötervishoiu ja tööohutuse nõuete täitmiseks. § 48 lõike 5 muudatuse järgi ei käsitata selliseid kulusid erisoodustusena. Sama seadus laiendas § 48 lõike 5⁵ erisoodustusmaksuta tervise edendamise kulude loetelu (massaaž, hambaravi, taastusravi, psühholoogiline ravi, füsioteraapia, logopeediline ravi, toitumisnõustamine); piir jäi 400 eurole aastas töötaja kohta. 509 SE oli mitut meedet hõlmav eelnõu. Varasem: Seotud kitsas muudatus 260 SE (2023) lubab tööandjal maksta haigestunud rasedale töötajale sotsiaalmaksuvaba haigushüvitist (vastu võetud 8.11.2023, 56 poolt, Reformierakonna fraktsioon poolt).",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ede9e339-67ff-4eb6-85d1-7fb3d08a51ce",
+    "https://api.riigikogu.ee/api/votings/2a7fea6c-dfd6-4a81-b8a4-3017dd27effe",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2",
+    "https://api.riigikogu.ee/api/files/2b7a6958-50ec-41ff-9db7-a858899dcaf3/download"
+   ],
+   "staatus": "TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "kõrge"
+  },
+  {
+   "id": "REF-099",
+   "pohjendus": "Põhikooli lõpueksamite lävend ei takista enam lõpetamist ega edasiõppimist: ERR-i (2.10.2025) järgi kasutatakse 50% lävendit statistikana ja järeleksameid ei tehta (vt REF-097). Valik toimub gümnaasiumi vastuvõtul, kus kool koostab kandidaatide paremusjärjestuse aastahinnete ja eksamitulemuste põhjal; 830 SE täpsustas vastuvõtu reegleid. Üleriigilist sisseastumislävendit järgmisel tasemel ei kehtestatud, vaid valik jääb koolide vastuvõtutingimustele. Lubaduse põhiosa (lävend ei ole enam eelmise taseme lõpus) on saavutatud, süsteemset järgmise taseme lävendit ei ole. [9. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD (ERR 2.10.2025, 830 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "ERR 2.10.2025: põhikooli lõpueksamite 50% lävend jääb statistikaks ega takista lõpetamist ega edasiliikumist; järeleksameid ei tehta; gümnaasium koostab paremusjärjestuse aastahinnete ja eksamitulemuste põhjal ning õppekoha pakkumine toimub 9. juunil. Varasem: Põhikooli lõpetamise lävend kaotati 2026. a kevadest (vt REF-097). Gümnaasiumide vastuvõtu kohta võeti 10.06.2026 vastu 830 SE (71 poolt, 5 vastu; Reformierakonna fraktsioon poolt), mis lubab arvestada õpilaskandidaadi koolieelistusi ja täpsustab vastuvõtu- ja väljaarvamise reegleid.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5bc29682-8960-45a5-b5ca-7350c79396de",
+    "https://api.riigikogu.ee/api/votings/9600dca6-afec-4780-928f-d1d32785e8db",
+    "https://www.err.ee/1609966058/edaspidi-saab-pohikooli-lopetada-ka-uhepunktise-eksamitulemusega",
+    "https://www.err.ee/1609818162/pohikoolilopetajad-saavad-senisest-varem-teada-kuhu-kooli-nad-paasevad"
+   ],
+   "staatus": "OSALISELT TÄIDETUD",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-100",
+   "pohjendus": "Eestikeelsele õppele ülemineku peamises piirkonnas, Ida-Virumaal, makstakse eesti keelt nõuetekohaselt oskavatele haridustöötajatele riigi toel oluliselt kõrgemat palka. Meede kehtib 2023/2024. õppeaastast ja jätkub 2026. a määrusega, seega on regionaalselt eristatud palk olemas. Piirkondliku alustamistoetuse olemasolu ei kontrollitud ja Tallinna ülemineku koolidele sarnast riiklikku palgalisa ei leitud, seetõttu OSALISELT TÄIDETUD. Meetme kavandas eelmine valitsus enne valimisi (haridusminister Isamaast) ja seda rakendab Eesti 200 haridusministri juhitud ministeerium. Reformierakonna enda eraldi tegu ei ole tõendatud. [9. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD (haridus- ja teadusministri määrus RT I, 15.01.2026, 1; ERR 16.10.2022 ja 7.01.2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Haridus- ja teadusministri 13.01.2026 määrus nr 1 (RT I, 15.01.2026, 1) Ida-Virumaa haridustöötajate täiendava tööjõukulu toetuse kohta: eesmärk on tagada nõuetekohase eesti keele oskusega haridustöötajad; täistööajal 985 € kuus üldhariduskooli ja kutseõppeasutuse õpetajale ning tugispetsialistile ja 591 € kuus lasteaiaõpetajale, lisaks tööandja maksud. ERR 16.10.2022: valitsus otsustas maksta 2023/2024. õppeaastast Ida-Virumaa eesti keelt valdavatele kvalifitseeritud õpetajatele 1,5-kordset palka. ERR 7.01.2026: lisatasu sai õppeaasta esimesel poolel üle 1500 haridustöötaja; toetuse maksavad omavalitsused riigi raha eest.",
+   "allikate_urlid": [
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/115012026001/blob-html",
+    "https://www.err.ee/1608753229/ida-viru-opetajate-palgatous-paneb-koolid-palgasurve-alla",
+    "https://www.err.ee/1609903618/ida-virumaa-opetajate-palgatoetus-voib-hilineda"
+   ],
+   "staatus": "OSALISELT TÄIDETUD",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-101",
+   "pohjendus": "Kohustus pakkuda B-võõrkeele valikut vähemalt kahe keele vahel on põhikooli riiklikus õppekavas olemas. Muudatuse võttis vastu Kaja Kallase II valitsus 23.02.2023 ehk enne valimisi, ja see jõustus 11.03.2023. Seega ENNE VALIMISI TÄIDETUD. Haridus- ja Teadusministeeriumi juhtis siis Isamaa minister, nii et Reformierakonna enda eraldi tegu ei ole tõendatud. Gümnaasiumi riiklikku õppekava ei kontrollitud. [9. voor 14.12.2026: KONTROLLIMATU → ENNE VALIMISI TÄIDETUD (põhikooli riiklik õppekava § 15 lg 3³, RT I, 08.03.2023, 1)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Põhikooli riiklik õppekava (Vabariigi Valitsuse 6.01.2011 määrus nr 1), § 15 lg 3³: õpilasele pakutakse B-võõrkeele õppima asumisel võimalust valida kahe või enama võõrkeele vahel. Säte lisati 23.02.2023 vastu võetud muudatusega (RT I, 08.03.2023, 1; jõustus 11.03.2023) ja kehtib terviktekstis RT I, 23.12.2025, 6.",
+   "allikate_urlid": [
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/123122025006/blob-html"
+   ],
+   "staatus": "ENNE VALIMISI TÄIDETUD",
+   "usaldusvaarsus": "kõrge"
+  },
+  {
+   "id": "REF-105",
+   "pohjendus": "Riikliku tähtsusega spordirajatiste üleriigilist rahastussüsteemi kultuurkapitali kaudu ei ole loodud. 2024. a lõpus arutati vaid spordi sihtkapitali rahastusallika muutmist. Vaikimisi tähtaeg ei ole möödas ja ametlikku loobumist ei leitud. [9. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (eelnõude register, ERR 21.11.2024)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "ERR 21.11.2024: Riigikogu kultuurikomisjon toetas ettepanekut siduda kehakultuuri ja spordi sihtkapitali rahastamine lahti alkoholi- ja tubakaaktsiisist, et seda saaks rahastada ka hasartmängumaksust; spordirajatisi eraldi ei käsitletud. XV Riigikogu kultuurkapitali ja hasartmängumaksu seaduste eelnõude seas (146, 338, 793, 823, 984 ja 1106 SE) ei ole eelnõu, mis looks riikliku tähtsusega spordirajatiste rahastussüsteemi. Varasem: Kultuurkapitali seaduse muudatus 338 SE (2024) puudutas kultuuriehitisi, mitte spordirajatisi. Spordirajatiste eraldi rahastussüsteemi loomist XV Riigikogu eelnõude registrist ei leitud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0984addc-1900-4a8f-aaf0-46e9b2831709",
+    "https://www.err.ee/1609527724/kultuurkapital-hakkab-sporti-toetama-ka-joudsalt-laekuvast-hasartmangumaksust"
+   ],
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-113",
+   "pohjendus": "Palliatiivse ravi rahastus on loodud: teenused on tervishoiuteenuste loetelus alates 2025. aastast. Teenus ei ole aga veel üle Eesti kättesaadav ning voodikohti on sihist tunduvalt vähem. Seega ELLUVIIMISEL. Reformierakonna enda eraldi tegu ei tuvastatud. [9. voor 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL (vähitõrje tegevuskava vahehindamise lõpparuanne, Sotsiaalministeerium 2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 vahehindamise lõpparuanne (Sotsiaalministeerium, 2026), peatükk palliatiivsest ja elulõpuravist: teenus käivitus 2024. a pilootprojektina PERH-is ja TÜ Kliinikumis. Alates 1.01.2025 on palliatiivse ravi teenused (meeskonnateenus, koordinaator, raviplaan, voodipäev) tervishoiuteenuste loetelus, kuid mudel ei ole veel süsteemselt toiminud. Üleriigiline võrgustik puudub ja teenused ei ole piirkondlikult võrdselt kättesaadavad. 2026. a alguses oli u 30 palliatiivravi voodikohta (siht 100 aastaks 2030) ja üle 50 hospiitsi voodikoha (siht 80 aastaks 2035).",
+   "allikate_urlid": [
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf"
+   ],
+   "staatus": "ELLUVIIMISEL",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-121",
+   "pohjendus": "Turbapoliitikat ei ole kinnitatud ja turbavarude kasutust aastani 2050 ei ole kaardistatud. Kliimaministeerium on aga tellinud TalTechilt turbasektori meetmete analüüsi, mille koostamisel küsitleti turbatootjaid, aiandusettevõtteid, erialaliite ja teadlasi. Ministeerium kavandab ka turba kaevandamise tasu tõstmist. Seega on tegevus alanud (ELLUVIIMISEL). Ministeeriumi juhtis analüüsi ajal Reformierakonna minister. Tegu katab ainult osa lubadusest (2050. a kaardistust ja poliitikadokumenti ei ole), seetõttu OSALISELT KOOSKÕLAS ja roll PEAMINE ALGATAJA. [9. voor 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL; TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA (TalTechi analüüs Kliimaministeeriumile 12.2024, ERR 17.12.2025)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "TalTech, „Turbasektori meetmete analüüs“ (Kliimaministeeriumi tellimus, töö juuni–detsember 2024, aruanne 7.03.2025): hindab kliimaeesmärkide täitmiseks vajalike turbasektori lisameetmete majanduslikku ja sotsiaalset mõju aastate 2030 ja 2040 vaates; tehti 31 intervjuud, sh 6 turbatootja, 4 aiandusettevõtte, erialaliitude, keskkonnaühenduste ja teadlastega; 2050. a turbavarude kasutust ei kaardistata ja konkreetset poliitikadokumenti ei nimetata. Kliimaministeeriumi juhtisid sel ajal Reformierakonna ministrid K. Michal (kuni 23.07.2024) ja Y. Alender. ERR 17.12.2025: ministeerium kavandab turba kaevandamisõiguse tasu tõstmist 2027–2036; kinnitatud turbapoliitikat artikkel ei nimeta.",
+   "allikate_urlid": [
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://kliimaministeerium.ee/sites/default/files/documents/2025-03/ARUANNE_TalTech%20Kliimaministeerium_Turbasektori%20meetmete%20analu%CC%88u%CC%88s%20%2812_2024%29_07.03.25.pdf",
+    "https://www.err.ee/1609887317/turbatootjad-ministeeriumi-plaani-jargi-lakkab-sektor-peagi-olemast"
+   ],
+   "staatus": "ELLUVIIMISEL",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-122",
+   "pohjendus": "Riik ostab kaitsealust maad välja väärtusele vastava tasu eest ja 2025. a ostumaht oli rekordiline, kuid hüvitis ei ole kohene: üle 460 kinnisasja ootab järjekorras. Seega OSALISELT TÄIDETUD. Reformierakonna ministri eelnõu 612 SE käsitles väljaostu otse. See säilitas väärtusepõhise tasu ja järjekorra, kitsendas omandamise ringi ning sisaldas algselt poole väärtuse reeglit, mis menetluses välja jäeti. Erakonna tegu on lubadusega osaliselt kooskõlas. [9. voor 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA (612 SE tekst ja muudatusettepanekute loetelu, ERR 16.01.2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Looduskaitseseaduse ja teiste seaduste muutmise seadus 612 SE: valitsuse eelnõu, algatatud 7.04.2025 Kliimaministeeriumi poolt (minister A. Sutt, Reformierakond). Tagasilükkamise hääletusel 15.05.2025 oli REF vastu; eelnõu võeti vastu 17.06.2026 (REF 34 poolt) ja avaldati RT-s 9.07.2026. § 20 lg 1 järgi omandab riik kaitsekorraga oluliselt piiratud kinnisasja kokkuleppel omanikuga väärtusele vastava tasu eest. § 20 lg 1¹ järgi riik ei omanda kinnisasja, mis on omandatud kaitse alla võtmise ajal või pärast seda (eranditega). Võõrandamisavaldusi menetletakse ühes järjekorras. Algse eelnõu punktid 13–14 oleks teatud juhtudel arvestanud maa ja metsa väärtuseks poole väärtusest. Isamaa fraktsiooni ettepanekud nr 11 ja 12 need punktid välja jätta arvestas juhtivkomisjon täielikult (muudatusettepanekute loetelu, II lugemine 10.06.2026). ERR 16.01.2026: RMK ostis 2025. a eraomanikelt 911 ha looduskaitselist maad üle 10,2 mln euro eest (rekord); detsembris 2025 ootas riigile omandamise järjekorras üle 460 kinnisasja.",
+   "allikate_urlid": [
+    "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8eed247b-9a67-4fe2-851e-aa950aec0515",
+    "https://api.riigikogu.ee/api/files/3f7de6f2-15f2-447a-82b4-c2b652c28e42/download",
+    "https://api.riigikogu.ee/api/files/ccc93f12-9afe-4307-bb12-4233acb19a32/download",
+    "https://api.riigikogu.ee/api/votings/12a0c315-8fca-4081-bea6-4d2d350e6f95",
+    "https://api.riigikogu.ee/api/votings/e77533b1-ec97-4a16-a055-e470361b7b43",
+    "https://www.err.ee/1609912789/rmk-ostis-mullu-eraomanikelt-rekordkoguses-looduskaitselist-maad"
+   ],
+   "staatus": "OSALISELT TÄIDETUD",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-126",
+   "pohjendus": "Lubatud 10 mln eurot sihitud toetust toidujulgeolekuks ja põllumajanduse konkurentsivõimeks eraldati 2023. a riigieelarves ning erakorralise toetuse kord kehtestati 2023. aastal. Seega TÄIDETUD. Väljamaksete tegelikku summat ei kontrollitud. Eraldise kavandas 2022. a sügisel Reformierakonna maaeluminister U. Kruuse, seega on erakonna tegu lubadusega kooskõlas (PEAMINE ALGATAJA). Tegu tehti enne valimisi, toetuskord kehtestati pärast valimisi. [9. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD; TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA (PRIA seletuskiri, Baltic Times 6.10.2022)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Maaeluministeeriumi seletuskiri regionaalministri määruse eelnõule „Erakorraline toetus toidujulgeoleku tagamiseks ja põllumajanduse konkurentsivõime säilitamiseks“ (PRIA, 2023; viitab 3.03.2023 riigiabi teatisele): 2023. a riigieelarvest 10 mln eurot, umbes pool põllumajandustoodete esmatootmisele ja pool toiduainetööstusele, et osaliselt hüvitada sõja tõttu kallinenud energia-, sööda- ja väetisekulud. Baltic Times 6.10.2022: maaeluminister U. Kruuse (Reformierakond) teatas rahanduskomisjonile täiendavast 10 mln eurost 2023. a eelarves.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/94746a0b-c556-4f5f-86e8-49727344b637",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/28d14ff3-11ab-4a7b-b15b-fe1b27e601ba",
+    "https://www.pria.ee/sites/default/files/2023-05/SK_26_2023.pdf",
+    "https://www.baltictimes.com/estonian_ministry_earmarking_eur_10_mln_in_2023_state_budget_for_ensuring_food_security/"
+   ],
+   "staatus": "TÄIDETUD",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-086",
+   "pohjendus": "Kontrollimata: vesiniku teekaart on olemas, kuid ei õnnestunud kinnitada, kas valitsus selle strateegiana kinnitas. 9. voorus avatud ERR 27.02.2023 (vesiniku teekaart valmis Keskkonnaministeeriumis, kinnitamist ei mainita) ja Hydrogen Valley Estonia leht (ettevõtete ja ülikooli konsortsium, riigi liitumist ei mainita); valitsuse kinnitust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, 2 lehte)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "allikate_urlid": [
+    "https://observatory.clean-hydrogen.europa.eu/hydrogen-landscape/policies-and-standards/national-strategies/estonia",
+    "https://www.valitsus.ee/en/news/government-supports-development-hydrogen-value-chain-projects-estonia",
+    "https://www.err.ee/1608898856/riik-on-asunud-tosisemalt-toetama-vesinikuenergia-kasutamist"
+   ]
+  },
+  {
+   "id": "REF-111",
+   "pohjendus": "Kontrollimata: õppekohtade kasv on osaliselt valimiste-eelne ja riikliku koolitustellimuse aastaseid andmeid ning õppekoha maksumuse muutust ei leitud. 9. voorus tehti üks veebiotsing ning avati ERR 6.02.2024 ja 17.08.2026 lood uuesti; koolitustellimuse aastaarve ega õppekoha maksumuse muutust ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-112",
+   "pohjendus": "Kontrollimata: portaali olemasolu ega funktsionaalsust ei kontrollitud. 9. voorus tehtud veebiotsing (kolme pensionisamba koondvaade) ei andnud allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-120",
+   "pohjendus": "Kontrollimata: inventuuri seisu ei kontrollitud. 9. voorus tehtud kaks veebiotsingut andsid vaid kaudseid allikaid; vääriselupaikade inventuuri lõpetamise kohta allikat ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (2 veebiotsingut)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-123",
+   "pohjendus": "Kontrollimata: riigieelarve koostamise juhendeid ei kontrollitud. 9. voorus kontrolliti riigi eelarvestrateegia 2026–2029 avatud osa ja tehti üks veebiotsing; rohelise eelarvestamise põhimõtete kehtestamist ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing, RES 2026–2029)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-126",
+   "pohjendus": "Riigikaitse vajadusteks vara sundkasutusse võtmise, sundvõõrandamise ja hüvitamise reeglid on nüüd kriisiolukorra ja riigikaitse seaduses ühtselt kehtestatud ja jõustusid 1.10.2026. Seega TÄIDETUD; kas reeglid on „selged“, on hinnanguline. EKRE oli opositsioonis ja püüdis eelnõu esimesel lugemisel tagasi lükata. Põhjendus puudutas kohalike omavalitsuste kriisiplaane ja valitsuse volituste ulatust, mitte otseselt võõrandamise reeglite kehtestamist. Hääletus koos esitatud põhjendusega annab OSALISELT KOOSKÕLAS ja rolli VASTANE, sama nagu sama hääletuse põhjal EKRE-085, -091 ja -092 puhul. [9. voor 14.12.2026: KONTROLLIMATU → TÄIDETUD; TÕENDAMATA → OSALISELT KOOSKÕLAS, roll VASTANE (668 SE vastuvõetud tekst §-d 77–80 ja 162; tagasilükkamise hääletus 10.09.2025)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Kriisiolukorra ja riigikaitse seadus (668 SE, vastu võetud 2.06.2026, jõustub seaduse järgi 1.10.2026): §-d 77–80 sätestavad asja sundkasutusse võtmise ja sundvõõrandamise alused, piirangud, eelotsuse ja menetluse riigikaitselise kriisiolukorra ja eriolukorra ajal; § 162 järgi makstakse sundkasutuse ja sundvõõrandamise korral õiglast hüvitist (otsesed kulud õiglases ulatuses, taotluse alusel). Tagasilükkamise hääletus 10.09.2025: EKRE fraktsioon 7 poolt; stenogrammis põhjendas A. Aller seda kohalike omavalitsuste kriisiplaanide töö ja valitsuse liiga laiade volitustega. Varasem: Riigikogu võttis vastu valitsuse kriisiolukorra ja riigikaitse seaduse (668 SE, lõpphääletus 2.06.2026; EKRE fraktsioon ei osalenud: 3 vastu, 3 ei hääletanud), mis koondab riigikaitseseaduse, erakorralise seisukorra seaduse ja hädaolukorra seaduse; eelnõu kokkuvõttes võõrandamise ja hüvitamise muudatusi eraldi ei nimetata. Valitsuse eelnõu 789 SE (vastu võetud) kiirendab riigikaitseliste ehitiste planeerimist ja ehitamist.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd1a3db-3915-49c0-a198-24121528596f",
+    "https://api.riigikogu.ee/api/files/87a69ec0-0b7d-4321-91ea-2897020e7525/download",
+    "https://api.riigikogu.ee/api/votings/dc4d737c-fc40-47f4-927b-ab503cd5d78f",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-09-10&endDate=2025-09-10&membership=15"
+   ],
+   "staatus": "TÄIDETUD",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-028",
+   "pohjendus": "Uimastisõltlastele mõeldud võõrutuskeskusi ei ole loodud. 2026. a lõpus on võõrutus- ja pikaajalise ravi kohti ministeeriumi enda hinnangul liiga vähe. Vaikimisi tähtaeg ei ole möödas. EKRE oli opositsioonis ja tema tegu selles küsimuses ei leitud. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] [9. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (ERR 25.11.2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "ERR 25.11.2026: Sotsiaalministeeriumi nõuniku K. Mikko sõnul Tallinnas võõrutusravi ei ole. Pikaajalist statsionaarset sõltuvusravi pakuvad ainult Narva ja Viljandi haigla (Viljandis 7 kohta) ja seda on tema sõnul selgelt liiga vähe. Kahjude vähendamise ühing Ööhaldjad kaotas riigi rahastuse. Uute võõrutuskeskuste loomist 2023–2026 artikkel ei maini.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-inimeste-tervise-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610205847/psuhhiaater-impulsis-meil-ei-ole-kuhugi-voorutusravile-saata"
+   ],
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-035",
+   "pohjendus": "Põhikoolis ei ole eesti kultuuriloo kursust sisse viidud, seega ei ole lubadus täidetud. Gümnaasiumi kursuste osa jäi kontrollimata. Vaikimisi tähtaeg ei ole möödas ja EKRE oli opositsioonis. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] [9. voor 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (põhikooli riiklik õppekava, RT I, 23.12.2025, 6)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "toendusmaterjal": "Põhikooli riikliku õppekava kehtiv terviktekst (RT I, 23.12.2025, 6): ainevaldkonnas „Keel ja kirjandus“ on eesti keel ja kirjandus. Eesti kultuuriloo õppeainet ega kursust ei ole kohustuslike ega valikõppeainete hulgas. Gümnaasiumi riiklikku õppekava ei kontrollitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/123122025006/blob-html"
+   ],
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-025",
+   "pohjendus": "Kontrollimata: ämmaemandavalve korraldust suletud sünnitusosakondadega haiglates ei õnnestunud kontrollida. Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ämmaemandavalvet käsitlevat eelnõu; haiglate kaupa valvekorraldust ei õnnestunud kontrollida. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] 9. voorus avatud ERR 15.09.2025 (sünnitusosakondade sulgemine) ei maini ämmaemandavalve nõuet ega perearstikeskuste ämmaemandateenust; üks veebiotsing. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-058",
+   "pohjendus": "Kontrollimata: kaitseringkondade taastamise kohta allikat ei leitud. Taust: 2026. a kriisiseaduse menetluses arutati nelja regionaalse maavanema ametikoha loomist kriisikoordineerimiseks, lõppteksti ei kontrollitud. EKRE algatas ettepaneku, mille seletuskiri sisaldab kaitseringkondade struktuuri; tegevus on lubadusega kooskõlas. 4. vooru veebiotsing ega eelnõude andmestik ei andnud allikat kaitseringkondade taastamise kohta, seetõttu jääb staatus kontrollimatuks. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (322 OE); staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing (kaitseringkondade taastamine) ei andnud 2023–2026 allikat. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-072",
+   "pohjendus": "Kontrollimata: tegevteenistuse kaplaniteenistus kaotati 2021/2022; selle taastamise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ühe otsinguga kinnitada. Kontrollitud 12.12.2026: veebiotsing andis vaid 2021.–2022. a allikaid kaplaniteenistuse kaotamise kohta; taastamise kohta allikat ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing andis taas vaid 2021.–2022. a allikad kaplaniteenistuse kaotamise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-073",
+   "pohjendus": "Kontrollimata: reservväelaste varustuse kodusele hoiule andmise korda ei õnnestunud allikast kontrollida. EKRE algatas lubadusega sama sisuga ettepaneku, mille Riigikogu enamus tagasi lükkas; erakonna tegevus on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: oma ettepaneku 331 OE poolthääl; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (staatus ei muutunud)] Kontrollitud 12.12.2026: veebiotsing ega Kaitseministeeriumi 2026. a ülevaade ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud uus veebiotsing ei andnud allikat reservväelaste isikliku varustuse kodusele hoiule andmise kohta. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-115",
+   "pohjendus": "Kontrollimata: kriminaalkorras karistatud või vaenulike välismaalaste elamislubade tühistamise üldist poliitikat ei õnnestunud allikast kontrollida (leitud vaid üksikud kohtulahendid). Kontrollitud 12.12.2026: veebiotsing andis vaid üksikuid kohtulahendeid elamislubade kehtetuks tunnistamise kohta; üldist poliitikamuutust ega sellekohast eelnõu ei leitud. [4. voor 12.12.2026: veebiotsing tulemuseta; staatus jäi KONTROLLIMATU] 9. voorus tehtud veebiotsing andis vaid üksikuid kohtulahendeid, mitte üldist poliitikat ega arve. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "EKRE-122",
+   "pohjendus": "Kontrollimata: 2025. a langus võrreldes 2024. aastaga on teada, kuid 2025. a taset võrreldes 2022. a lähtetasemega (3282) ei saanud kontrollida. Kui langus kinnitub, ei tulene see EKRE meetmest (rahastuse lõpetamist ei tehtud). EKRE fraktsiooni liikme eelnõu 459 SE on lubatud meetmega kooskõlas. 9. voorus avati uuesti ERR 8.06.2023 (2022: 3282) ja ERR 26.05.2026 (2025: 259 võrra vähem kui 2024); 2023–2025 absoluutarve ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU (1 veebiotsing)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "9. voor, rühm A (Reformierakond, EKRE), 14.12.2026. WebSearch 25/25. Riigi Teataja tekstid avati public-api blob-html kaudu, Riigikogu eelnõude tekstid ja muudatusettepanekute loetelud API kaudu (HTTP 429 korral päringuid aeglustati). Siht 2 (tavaeelnõude muudatusettepanekud): läbi vaadatud 344, 419, 416, 509, 556, 604, 612, 717 ja 786 SE muudatusettepanekute failid või loetelud. 344 SE: EKRE liikmete u 25 dokumenti on massiettepanekud ja Välis-Eesti valimisringkonda (EKRE-116) ükski neist ei sisalda. 556 SE: R. Epleri ettepanekud ei puuduta Eesti Energia kasumit ega Kiisa jaama (EKRE-101, -104). 604 SE: KESK-i ettepanekud käsitlevad elulõpu tahteavaldust, mitte palliatiivravi kättesaadavust (REF-113). 419 ja 786 SE: Isamaa ettepanekud ei kattu REF-i/EKRE TÕENDAMATA lubadustega. EKRE fraktsioon oli 2024. a lõpust enamikul tavaeelnõude muudatusettepanekute hääletustel seisukohaga „ei osalenud“, mistõttu sellest ei saa järeldada. Siht 2 tulemus: 612 SE (REF-122) ja 509 SE (REF-095) tuginevad eelnõu tekstile ja muudatusettepanekute loetelule. Faktikontrolli märkusega REF-117 ja REF-118 jäeti muutmata (uut selget tõendit ei leitud). Muutmata jäid ka kontrollimata REF-098, REF-106, EKRE-014, -029, -076, -080, -093, -110, -111, -125 ja -128: nende kohta selles voorus uut allikat ei otsitud."
+}

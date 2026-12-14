@@ -1,0 +1,286 @@
+{
+ "cluster": "Zzzzzz_r9_C",
+ "patches": [
+  {
+   "id": "SDE-076",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Euroopa Keskkonnaameti andmetel oli 2024. a lõpus kaitse all 20,8% Eesti maismaast (koos suurjärvedega, 1 650 123 ha); 30% sihist jääb puudu umbes 9 protsendipunkti ja EEA hinnangul vajab tempo kiirendamist. Kliimaministeerium kavandas 2024. a kaitsealade laiendamist; 2025. a määras valitsus majandatava metsa osakaaluks 70% metsamaast. Merealade kaitse osakaalu ei kontrollitud. Muudatusettepanekud (612 SE II lugemise loetelu, 10.06.2026; SDE opositsioonis): SDE fraktsiooni ettepanekud nr 3 (SDE fraktsioon üksi) ja nr 4 (esitasid eraldi SDE ja Isamaa fraktsioon) oleksid jätnud eelnõust välja sätted, millega kaitse alla võtmise ettepaneku tegemise õigus jäetakse ainult Keskkonnaametile; selgituse järgi taheti taastada igaühe võimalus teha ettepanekuid kaitsealade loomiseks. Hääletused 10.06.2026: nr 3 – 13 poolt, 50 vastu, SDE 7 poolt; nr 4 – 15 poolt, 47 vastu, SDE 8 poolt. 612 SE lõpphääletusel (17.06.2026) SDE ei osalenud.",
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027); maismaast on kaitse all 20,8%, siht 30% pole saavutatud. SDE fraktsioon esitas 612 SE-le ettepanekud säilitada avalik õigus teha kaitsealade loomise ettepanekuid ja hääletas nende poolt; see toetab kaitsealade laiendamise eeldusi, kuid ei käsitle 30% sihti, seega on kooskõla osaline. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (612 SE muudatusettepanekud nr 3 ja 4 ning nende hääletused; ettepanek katab lubadusest vaid osa)]",
+   "allikate_urlid": [
+    "https://www.eea.europa.eu/en/europe-environment-2025/countries/estonia/terrestrial-protected-areas/",
+    "https://www.err.ee/1609422679/kliimaministeerium-plaanib-kaitsealade-laiendamist-ja-neis-lageraiekeelde",
+    "https://www.err.ee/1609694970/valitsus-maarab-majandatava-metsa-mahuks-70-protsenti-metsamaast",
+    "https://api.riigikogu.ee/api/votings/95dfde3d-ad79-4987-b109-34fbf3a80b88",
+    "https://api.riigikogu.ee/api/votings/d198c54b-691e-4e48-a5be-45f38a7b182f",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8eed247b-9a67-4fe2-851e-aa950aec0515"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-140",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "KAASALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR 8.01.2026: valitsus kinnitas kliimaministeeriumi koostatud energiamajanduse arengukava aastani 2035 (ENMAK 2035; investeeringud u 15 mld eurot kümne aasta jooksul); kava rõhutab vajadust uue juhitava võimsuse järele, jätab tuumaenergia võimaluse avatuks, eelistab turupõhist arengut ja hoiab 100% taastuvelektri sihti pärast 2030. aastat. Kava kinnitamine toimus SDE opositsiooniperioodil (alates 11.03.2025). Muudatusettepanekud (431 OE „Tuumaenergia Eestis kasutuselevõtu toetamine“ II lugemise loetelu, 12.06.2024; SDE valitsuses): ettepanek nr 1 (M. Maastik) nõudis 1.01.2025-ks tegevuskava, mis seab eesmärgi Eestis toodetava elektri ja eraldi juhitavate tootmisvõimsuste mahu kohta – SDE 8 poolt, 1 ei hääletanud (27:42); ettepanek nr 3 (19 Riigikogu liiget, sh SDE fraktsiooni liikmed E. Odinets, T. Maran, R. Rand, P. Lomp, M. Kallas ja A. Allas) seadis tuumaenergia toetamise tingimuseks, et energiamajanduse arengukava aastani 2035 kinnitab tuumajaama vajalikkuse varustuskindluse tagamiseks – SDE 8 poolt, 1 ei hääletanud (27:40). Juhtivkomisjon arvestas ettepanekut nr 3 sisuliselt oma ettepanekuga nr 5 (ENMAK 2035 peab käsitlema tuumaenergia mõjusid). 431 OE lõpphääletusel SDE 8 vastu.",
+   "pohjendus": "Pikaajaline energeetika kava, mis käsitleb juhitava ja taastuvtootmise vahekorda, on valitsuses kinnitatud. Kava valmis pärast SDE valitsusest lahkumist; SDE osalust koostamisel ei tõendatud. Kava sisu (nt 2030. a sihi edasilükkamine) ei pruugi vastata SDE muudele energeetikalubadustele (vt SDE-078). SDE fraktsioon (sh tema liikmete kaasesitatud ettepanek) toetas Riigikogus nõuet, et energeetika valikud tehakse pikaajalise arengukava alusel, mis määrab juhitavate võimsuste vajaduse; see vastab lubaduse sisule. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → KAASALGATAJA (431 OE muudatusettepanekud nr 1 ja 3 ning SDE poolthääled 12.06.2024)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904143/valitsus-kinnitas-energiamajanduse-arengukava-aastani-2035",
+    "https://kliimaministeerium.ee/sites/default/files/documents/2026-01/ENMAK%202035%20l%C3%BChikokkuv%C3%B5te.pdf",
+    "https://api.riigikogu.ee/api/votings/c22f6d78-d490-4f7e-ad51-a5366ba8d314",
+    "https://api.riigikogu.ee/api/votings/fb3a6bb5-3d5d-452d-b53a-8b764cae4daf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/43edf9d0-6b58-42e5-a609-50821f08b833"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-103",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Jäätmeseaduse ja pakendiseaduse muudatused (430 SE) läbisid 2024. a detsembris Riigikogus teise lugemise; ringlussevõtu määra auditis ei kontrollitud. Lõpphääletused: 430 SE (jäätmeseaduse ja pakendiseaduse muutmine) 11.12.2024 – Eesti 200 11 poolt; 657 SE (jäätmeseaduse jt muutmine; eesmärk vähendada ladestamist ja põletamist ning suurendada liigiti kogumist ringlussevõtu kasuks; valitsuse eelnõu) 9.12.2025 – Eesti 200 12 poolt, 1 ei hääletanud. 657 SE II lugemisel (3.12.2025) hääletas Eesti 200 komisjoni ettepanekute nr 11, 21 ja 22 poolt ning Isamaa ettepaneku nr 10 vastu. Kumbki seadus ei sätesta 70% sihti.",
+   "pohjendus": "Tähtaeg on 2030; tegelik määr on kontrollimata. Eesti 200 hääletas kahe ringlussevõttu suurendama mõeldud jäätmeseaduse muudatuse poolt; vastassuunalist tegu ei leitud. [9. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS (430 SE ja 657 SE lõpphääletused, Eesti 200 poolt)]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/sitting-reviews/the-riigikogu-increased-excise-duties-and-established-security-tax/",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/2387ab23-d76d-46d9-8baa-f65c0ca55c87",
+    "https://api.riigikogu.ee/api/votings/38c63720-89d4-4a3e-8f2b-9e7ca752b251",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8aa1855d-8b2d-4e90-9fbc-d1e6be048aae"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-079",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Elektrituruseaduse kehtiv redaktsioon (1.10–31.12.2026) näeb ette liitumistasu (§ 71–72) ega sätesta kuni 30 kW tootjatele tasuta liitumist; alates 14.02.2026 ei kohaldata kuni 15 kW tootmisseadmetele kasutamata tootmisvõimsuse tasu ning võrgueeskiri näeb ette lihtsustatud tingimused alla 15 kW tootjatele. Võrguettevõtjate hinnakirju ei kontrollitud. SDE eelnõu selle kohta XV Riigikogu eelnõude hulgas ei ole. Elektrilevi mikrotootja liitumise leht (vaadatud 14.12.2026): kuni 15 kW mikrotootja liitumistasu määratakse liitumispakkumise koostamisel ja võrgu tugevdamise korral tasub liituja ka lisatööde, seadmete ja materjalide eest; tasuta liitumist ei pakuta. ERR 18.11.2026: uue 10 kW tootmisliitumise tasu oli ühel juhul 689 eurot, võimsuse suurendamisel 15 kW-lt 25 kW-le u 72 000 eurot; Elektrilevi sõnul ei kata võrgutasud tootjate liitumiseks vajalikke investeeringuid.",
+   "pohjendus": "Tasuta liitumist kuni 30 kW tootjatele ei ole: elektrituruseadus näeb ette liitumistasu ja suurim jaotusvõrguettevõtja Elektrilevi võtab ka väiketootjatelt liitumistasu (2026. a näited sadadest eurodest kümnete tuhandeteni). Lubadusel puudub tähtaeg, seega vaikimisi tähtaeg (märts 2027) ei ole möödas; suund ei ole lubaduse poole liikunud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud seadusetekst] [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide „Kontrollimata:“ eemaldatud (Elektrilevi liitumise leht ja ERR 18.11.2026: väiketootja liitumine on tasuline)]",
+   "allikate_urlid": [
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026016/blob-html",
+    "https://elektrilevi.ee/en/liitumised/mikrotootja",
+    "https://www.err.ee/1610199640/vana-elektrivork-sunnib-mikrotootjaid-maksma-liitumise-eest-hiigelsummasid"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-087",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "ERR 29.05.2024: RMK maksis eelmise majandusaasta eest riigile 88,7 mln eurot (75 mln dividende ja 13,7 mln tulumaksu); valitsuskoalitsioon (Reformierakond, Eesti 200, SDE) leppis eelarvepuudujäägi vähendamiseks kokku negatiivses lisaeelarves, mille täiendav dividenditulu pidi rahandusministri sõnul tulema peamiselt RMK-lt; raha läheb riigi üldtuluks. Riigi 2024. a lisaeelarve 456 SE (meetmete hulgas dividendide suurendamine; usaldusküsimusega sidumata) lõpphääletus 19.06.2024: SDE 6 poolt, 3 puudus. Dividendide sihtotstarbelist suunamist metsakaitsesse ega puidu väärindamisse ei leitud.",
+   "pohjendus": "RMK dividendid laekuvad riigieelarve üldtuluna; 2024. a suurendati neid eelarvepuudujäägi katteks, sihtotstarbelist suunamist metsakaitsesse või puidusektorisse ei leitud. Lubadusel puudub tähtaeg (vaikimisi märts 2027), kuid suund on lubadusele vastupidine. SDE oli valitsuses, kui koalitsioon otsustas RMK-lt lisadividendi võtta, ja hääletas lisaeelarve 456 SE poolt; põhjus oli eelarve tasakaal, seega on tegu koalitsioonikompromissiga ja järjepidevus on osaline (lisaeelarve on koondeelnõu, kuid dividendide suurendamine oli selle nimetatud meede). [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, vastuolu_liik → koalitsioonikompromiss (ERR 29.05.2024, 456 SE lõpphääletus)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609355484/rmk-ei-nae-lisadividendide-maksmises-probleemi",
+    "https://api.riigikogu.ee/api/votings/cdc1680c-1a1e-4250-a7c4-cac2e9643e48",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a17529fc-9cd3-46a0-bc61-2f0ef5c7edb4"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-100",
+   "pohjendus": "Kontrollimata: avatud allikad ei kajasta 2024. a riiklikku rohevõlakirja, kuid emissioonide ametlikku loetelu ei õnnestunud kontrollida, mistõttu täitmata jätmist ei saa kindlalt väita. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.05.2026 riigivõlakirjade emissiooni teade ja kaks veebiotsingut ei maini riiklikku rohevõlakirja; Eesti Energia rohevõlakiri (2026) ei ole riigi võlakiri] 9. voorus kontrollitud ERR 11.09.2024 (2024. a jaevõlakiri, tavaline riigivõlakiri) ja Rahandusministeeriumi „Fiskaalriskid Eestis 2025“ (riigi võlakirjaportfelli kirjeldus): kumbki ei maini riiklikku rohevõlakirja, kuid ametlikku emissioonide loetelu ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610016994/valitsus-emiteeris-uhe-miljardi-euro-vaartuses-volakirju",
+    "https://www.err.ee/1610015623/eesti-emiteerib-riigivolakirju-esimest-korda-kohaliku-oiguse-alusel",
+    "https://www.err.ee/1609450208/investorid-markisid-eesti-riigivolakirjade-emissiooni-neli-korda-ule",
+    "https://fin.ee/sites/default/files/documents/2025-05/Fiskaalriskid%20Eestis_2025.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-114",
+   "pohjendus": "Kontrollimata: riigieelarveliste töökohtade pealinnast väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; leitud allikad käsitlevad 2016–2019 riigiasutuste kolimise kava, 2023–2026 andmeid ega Eesti 200 algatust ei leitud] 9. voorus tehtud veebiotsing andis taas vaid 2016–2019 kolimiskava artikleid; 2023–2026 andmeid ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-092",
+   "pohjendus": "Kontrollimata: riigiasutuste töökohtade väljaviimise 2023–2026 andmeid ei leitud; otsing andis vaid 2016–2019 kava kohta käivaid artikleid. 9. voorus tehtud veebiotsing andis taas vaid 2016–2019 riigiasutuste kolimiskava artikleid; 2023–2026 andmeid ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-083",
+   "pohjendus": "Kontrollimata: puidupõletuse tegelikku lõppemist Narva jaamades ei õnnestunud allikatest kinnitada (4. voorus kontrollitud ERR 13.04.2023 ja 24.03.2025 ei kinnita ega välista). SDE viis eesmärgi 2023. a koalitsioonileppesse, mis on lubadusega kooskõlas. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad] 9. voorus kontrollitud ERR 13.04.2023 (koalitsiooni kavatsus, regulatsioon lahtine), ERR 24.03.2025, Riigikontrolli Auvere töökindluse audit (2026) ja Eesti Energia 2025. a aruanne: ükski ei ütle, kas Narva jaamades puidu põletamine elektri tootmiseks lõppes. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://www.err.ee/1608947185/uus-valitsus-keelab-hakkepuidu-poletamise-auvere-elektrijaamas",
+    "https://www.err.ee/1609641869/enefit-power-uurib-kas-polevkivijaama-voiks-kutta-puiduga",
+    "https://www.riigikontroll.ee/sites/default/files/documents/2026-03/KA_80150_Auvere%20elektrijaama%20tookindlus_2024.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-010",
+   "pohjendus": "Kontrollimata: programm on olemas, kuid selle kogumahtu perioodil 2023–2026 ei õnnestunud allikast kinnitada. 9. voorus ei avanenud EIS-i programmi leht (päring jäi loata) ja veebiotsing kogumahtu ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://eis.ee/en/services/programme-for-applied-research/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-090",
+   "pohjendus": "Kontrollimata: hajaasustusprogramm jätkub (2026. a voor), kuid riigipoolse rahastuse mahtu aastate kaupa ei õnnestunud allikast leida, seega suurenemist ei saa hinnata; SDE juhtis programmi eest vastutavat regionaalministeeriumi 2023–märts 2025, kuid erakonna otsuseid rahastuse kohta ei leitud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikas] 9. voorus ei avanenud RTK meetmeleht (päring jäi loata); Valga valla teade 2026. a voorust annab toetuse tingimused, kuid mitte riigi aastaeelarvet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://rtk.ee/meede-hajaasustuse-programm",
+    "https://valga.ee/en/avaneb-hajaasustuse-programmi-taotlusvoor/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-054",
+   "pohjendus": "Kontrollimata: riigimuuseumide tasuta pühapäeva kehtestamist ei leitud; Tallinna linnamuuseumide sarnane kord on linna, mitte riigi otsus. Puudumist ei õnnestunud ametlikust allikast kinnitada (otsitud ka 12.12.2026). [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad] 9. voorus tehtud veebiotsing riigimuuseumide tasuta pühapäeva kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://news.err.ee/1609617857/free-entry-to-some-of-tallinn-s-top-museums-this-sunday"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-103",
+   "pohjendus": "Kontrollimata: noorsoopolitseinike taastamise kohta allikat ei leitud (otsitud ka 12.12.2026); SDE juhtis siseministeeriumi 2023–märts 2025, kuid sellekohast otsust ei tuvastatud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud otsingu tulemus] 9. voorus tehtud veebiotsing andis vaid abipolitseinike ja piirkonnapolitsei teemalisi artikleid. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-098",
+   "pohjendus": "Kontrollimata: elanikkonnakaitse koolituse läbinute arvu ei õnnestunud ametlikust allikast leida. 2025. a hädaolukorra seaduse muudatus (662 SE) kohustab riigi- ja KOV-asutusi oma töötajaid koolitama, kuid see ei mõõda poole elanikkonna koolitamist. SDE fraktsiooni eelnõu 635 SE (opositsiooniperiood) liikus lubaduse suunas, kuid piirdus avaliku sektori ja elutähtsa teenuse osutajate töötajatega, seega on järjepidevus osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (eelnõu 635 SE, opositsiooniperiood); staatus jääb kontrollimata] 9. voorus tehtud veebiotsing koolituse läbinute arvu ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.err.ee/1608950416/reformierakonna-eesti-200-ja-sotsiaaldemokraatide-valitsus-astus-ametisse",
+    "https://www.err.ee/1609629425/karis-vabastas-sotsidest-ministrid-ametist",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/854df69b-4a04-4ac2-bd27-5431ebcf44f8"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-105",
+   "pohjendus": "Kontrollimata: Kaitseliidu eelarve, palgataseme ja ametikohtade muutust ei õnnestunud ametlikust allikast kontrollida. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a mais (u 21 000) ja ICDS-i (6/2026) järgi on Kaitseliidus rekordilised 18 000 liiget. 9. voorus leitud lähteväärtus: ERR 19.02.2023 järgi oli Kaitseliidu riigieelarveline eraldis 2023. a 50 mln eurot (2021: 38,6 mln); 2026. a eelarve seletuskirja riigikaitse osa Kaitseliidu eraldist ega palgataset eraldi ei näita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://www.err.ee/1608890510/kaitseliit-saab-132-miljoni-euro-eest-maakaitsevarustust",
+    "https://fin.ee/sites/default/files/documents/2025-09/15%20Julgeolek%20ja%20riigikaitse.pdf"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-134",
+   "pohjendus": "Kontrollimata: avalikest allikatest ei leitud kinnitust, et filmirežissööri- või heliloojapalk oleks loodud või et seda poleks loodud (loomepalk on toetusmeede, mida ei pruugi seadusena kajastada). SDE kultuuriminister oli ametis kuni 17.04.2023, hiljem juhtis ministeeriumi Reformierakond; SDE tegevust selles küsimuses ei leitud. 9. voorus tehtud veebiotsing ja ERR 22.07.2026 (uus noorte loovisikute stipendium) ei käsitle filmirežissööri- ega heliloojapalka. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://news.err.ee/1608739459/sports",
+    "https://www.err.ee/1610146756/kultuuritootajate-miinimum-ei-touse-palgafond-kasvab-2-9-miljoni-vorra",
+    "https://www.err.ee/1610083429/ministeerium-hakkab-noortele-loojatele-andma-10-000-eurost-stipendiumi"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-046",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Rektorite Nõukogu halduslepingute aruanne (nov 2025): akadeemiliste töötajate palgad tõusid 2023. a keskmiselt 10% ja 2024. a 13%, kuid 30% doktorikraadiga lektoritest saab endiselt üldhariduskooli õpetajate keskmisest madalamat põhipalka (magistrikraadiga lektoritest 54%). Võrdluseks: Eesti keskmine brutokuupalk oli 2025. a 2092 eurot (Statistikaamet), seega oleks lubatud alammäär üle 4180 euro, õpetajate keskmine palk oli 2025. a u 2322 eurot.",
+   "pohjendus": "Lubatud alammäära (kaks Eesti keskmist palka) ei ole: Rektorite Nõukogu andmetel saab 30% doktorikraadiga lektoritest õpetajate keskmisest (u 2300 eurot) madalamat põhipalka, mis jääb kahekordsest keskmisest palgast (2025. a üle 4180 euro) kaugele alla. Palgad on tõusnud (2023 +10%, 2024 +13%). Lubadusel puudub tähtaeg, vaikimisi tähtaeg (märts 2027) ei ole möödas. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud (Rektorite Nõukogu halduslepingute aruanne 2025, Statistikaamet)]",
+   "allikate_urlid": [
+    "https://ut.ee/sites/default/files/2025-11/RN%20halduslepingute%20aruanne.pdf",
+    "https://www.stat.ee/en/news/average-wages-increased-56-last-year"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-057",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "sihtvaartus": 100,
+   "tegelik_vaartus": 50,
+   "mootuhik": "% õpilastest, kes saavutavad nõutava ujumisoskuse",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "ERR 25.06.2026 (Vikerraadio): koolis on ujumisõpe kohustuslik, kuid Eesti Ujumisliidu esindaja K. Mäesepa sõnul saavutab nõutava ujumisoskuse (sh 200 m kompleksnormatiiv) umbes pool õpilastest; liidu siht on, et u 90% esimese kooliastme õpilastest oskaks ujuda. Arv pärineb intervjuust, mitte avaldatud uuringust.",
+   "pohjendus": "Kõik lapsed ei õpi ujuma esimese kooliastme lõpuks: Ujumisliidu andmetel läbib nõutava ujumisoskuse testi umbes pool õpilastest. Lubadusel puudub kalendaarne tähtaeg, vaikimisi tähtaeg (märts 2027) ei ole möödas; arv on intervjuupõhine, seega usaldusväärsus keskmine. [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud (ERR 25.06.2026: u 50% õpilastest saavutab nõutava ujumisoskuse)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610063110/ujula-kaugus-koolist-mojutab-laste-ujumisoskust"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-015",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "usaldusvaarsus": "keskmine",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. ERR 3.09.2026: riik lõpetas digiõpikute litsentsitasude hüvitamise; kirjastaja A. Kenniku sõnul on digiteeritud õppematerjali vähe ja eesmärk digiteerida suurem osa materjalidest (algselt 2016, hiljem u 2020) ei ole enam päevakorras; e-õpikuid kasutatakse peamiselt 7.–9. klassis. ERR 25.05.2024: riigi tellitud eestikeelsele õppele ülemineku õppekomplekt ei saanud 2024. a sügiseks valmis.",
+   "pohjendus": "Kogu õppekava katvat eestikeelset digiõppevara ei ole: ERR-i (3.09.2026) järgi on digiteeritud õppematerjali vähe, osa digiõpikuid on tasulised ja riik lõpetas litsentsitasude hüvitamise. Vaikimisi tähtaeg (märts 2027) ei ole möödas; suund ei ole lubaduse poole liikunud. [4. voor 12.12.2026: jääb KONTROLLIMATU; kontrollitud XV Riigikogu eelnõud (vastavat eelnõud ei ole) ja ERR 3.09.2026: kõik digiõpikud ei ole tasuta saadaval ning riik lõpetas digiõpikute litsentsitasude hüvitamise; kogu õppekava katvuse kohta andmeid ei leitud] [9. voor 14.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD, eesliide eemaldatud (ERR 3.09.2026 ja 25.05.2024)]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610125231/koolidel-napib-raha-opikute-uuendamiseks",
+    "https://www.err.ee/1609352250/kogu-uleminekuks-vajalik-oppematerjal-koolidele-sugiseks-valmis-ei-saa"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-086",
+   "pohjendus": "Kontrollimata: tööajavälise esmatasandi valveteenuse olemasolu maakondade kaupa ei õnnestunud kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 6.04.2026 järgi alustas Tallinnas 2025. a oktoobris valveperearsti pilootteenus, mille jätkumine ja Tervisekassa rahastus on lahtine; maakondade kaupa ülevaadet ei leitud] 9. voorus kontrollitud ERR 25.03.2026: sotsiaalministri uued perearstiabi nõuded (alates 1.05.2026) kohustavad keskusi olema avatud kell 7–21 vähemalt 8 tundi, kuid ei nõua tööajavälist valveteenust ega anna maakondlikku ülevaadet. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609987830/mullu-tallinnas-alustanud-valveperearsti-tulevik-on-lahtine",
+    "https://www.err.ee/1609976820/sotsiaalminister-kehtestas-perearstide-toole-uued-nouded"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-049",
+   "pohjendus": "Kontrollimata: riikliku investeerimisfondi loomist suurprojektide jaoks ei õnnestunud allikast kontrollida. [4. voor 12.12.2026: jääb KONTROLLIMATU; ERR 13.09.2024 järgi kiitis valitsus heaks majandus- ja tööstusministri (Reformierakond) ettepanekul 160 mln euro suuruse suurinvesteeringute toetusmeetme 2025–2028 (toetusmeede, mitte investeerimisfond); riikliku investeerimisfondi loomist ei leitud, kuid puudumist ei saa kinnitada] 9. voorus tehtud veebiotsing leidis vaid kaitsetööstuse fondi (SmartCap) ja suurinvesteeringute toetusmeetme, mitte suurprojektide riiklikku investeerimisfondi. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609452596/valitsus-kiitis-heaks-suurte-investeeringute-toetusmeetme"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-022",
+   "pohjendus": "Kontrollimata: rahastus on kasvanud, kuid erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimist ei leitud ega ka kinnitust, et seda pole sõlmitud; rektorite nõukogu viitab vaid 2022. a valitsuse ja ülikoolide kokkuleppele, mida ei täidetud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; erakondadeülese kõrghariduse rahastamise kokkuleppe sõlmimise kohta 2023–2026 allikat ei leitud, kuid puudumist ei saa ka kinnitada] 9. voorus kontrollitud ERR 21.11.2025: ülikoolid viitavad vaid 2022. a kokkuleppele (tegevustoetuse 15% aastane kasv), mille täitmata osa on üle 34 mln euro; erakondadeülest kokkulepet ei mainita. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
+    "https://hm.ee/uudised/minister-kristina-kallas-opetajate-palk-touseb-ning-korgharidusse-luuakse-uusi-oppekohti-0",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-024",
+   "pohjendus": "Kontrollimata: kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikaid ei leitud. [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing ja kontrollitud XV Riigikogu eelnõud; kõiki kõrgkoole hõlmava e-ülikooli loomise kohta allikat ei leitud] 9. voorus tehtud veebiotsing kõiki kõrgkoole hõlmava e-ülikooli kohta tulemust ei andnud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-086",
+   "pohjendus": "Kontrollimata: erametsaomanike looduskaitsepiirangute hüvitiste muutusi ei õnnestunud allikatest kontrollida. 9. voorus kontrollitud ERR 29.05.2024 (range piiranguga metsa toetus 134 €/ha, leebemal 60 €/ha; ministeeriumi nägemus u 200 €/ha) ja ERR 29.08.2024 (kliimaminister taotles 2025–2027 hüvitisteks 7,4 mln eurot ümberjagamise teel); kas määrasid tõsteti, ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609355883/ministeerium-kavatseb-veidi-tosta-huvitist-range-piiranguga-metsale",
+    "https://www.err.ee/1609438100/kliimaminister-taotleb-raha-erametsaomanike-huvitiste-suurendamiseks"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-039",
+   "pohjendus": "Kontrollimata: tugispetsialistide ja erirühmade õpetajate palga alammäärasid ei õnnestunud allikast kontrollida; üldine õpetaja alammäär on 1970 eurot (2026). 9. voorus kontrollitud Riigi Teataja määrus RT I, 15.01.2026, 1 (Ida-Virumaa haridustöötajate lisatoetus): toetuse tingimusena peab Ida-Virumaa õpetaja ja tugispetsialisti põhitöötasu olema võrdselt vähemalt 2955 eurot, seega 150% suhet ei sätestata; üleriigilist tugispetsialistide alammäära ei leitud. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/115012026001/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-108",
+   "pohjendus": "Kontrollimata: Ukraina kodanike tasuta e-residentsuse programmi kohta allikat ei leitud (otsitud ka 12.12.2026); riigilõivu soodustust ei kontrollitud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud otsingu tulemus] 9. voorus kontrollitud e-residentsust muutvate eelnõude 572 SE ja 905 SE kokkuvõtted: Ukraina kodanike tasuta e-residentsust need ei sätesta. [9. voor 14.12.2026: jääb KONTROLLIMATU; uus kontroll ei andnud tulemust]",
+   "allikate_urlid": [],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "9. voor, rühm C (Eesti 200, SDE). Siht 1: 29 programmi „Kontrollimata:“ kirjet (E200 8, SDE 21); lahendatud 5 (SDE-079, SDE-087, SDE-046, SDE-057, E200-015 → TÄHTAEG POLE SAABUNUD); 16 kirjele lisati kontrolli kirjeldus. Siht 2: läbi vaadatud tavaeelnõude muudatusettepanekute loetelud (215, 308, 344, 416, 419, 431 OE, 443, 505, 507, 509, 555, 556, 602, 612, 645, 657, 684, 728, 740, 772, 793, 892 SE); asjakohased leiud: 612 SE (SDE-076), 431 OE (SDE-140); lisaks lõpphääletused 430 ja 657 SE (E200-103) ning 456 SE (SDE-087). Lüngad: eis.ee ja rtk.ee WebFetch jäi loata; enamik muudatusettepanekuid ei puuduta ühtegi TÕENDAMATA lubadust."
+}
