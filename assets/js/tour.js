@@ -17,7 +17,7 @@ function steps(app) {
         sw(1, "Roheline: tehtud") + sw(2, "Kollane: osaliselt tehtud") + sw(3, "Sinine: töös") + sw(4, "Punane: ei tehtud, aeg läbi") +
         sw(5, "Must: erakond tegi ise vastupidist") + sw(6, "Oranž: aega on veel") + sw(7, "Hall: ei saanud kontrollida") +
         "</div><p>Vii hiir värvilise tüki peale, et näha täpset arvu.</p>" },
-    { sel: "#secRates", t: "Erakondade tulemus protsentides", x: "<p>Mida pikem tulp, seda rohkem lubadusi täitus.</p><p>Ülevalt saad valida, mida mõõta. <b>Järjepidevus</b> näitab, kas erakond ise käitus lubaduse järgi, näiteks kuidas ta hääletas.</p>" },
+    { sel: "#secRates", t: "Erakondade tulemus protsentides", x: "<p>Mida pikem tulp, seda rohkem lubadusi täitus.</p><p>Ülevalt saad valida, mida mõõta. <b>Järjepidevus</b> näitab, kas erakond ise käitus lubaduse järgi, näiteks kuidas ta hääletas.</p><p>All olev <b>„Kuidas see on arvutatud?”</b> näitab iga erakonna arvutust samm-sammult.</p>" },
     { sel: "#secSummary", t: "Sama info numbritena", x: "<p>Siin on iga erakonna kohta täpsed arvud: mitu lubadust täideti, mitu jäi täitmata ja nii edasi.</p><p>Viimane veerg <b>Katvus</b> näitab, kui suure osa erakonna lubadustest me läbi vaatasime.</p>" },
     { sel: "#secHeat", t: "Teemade kaupa", x: "<p>Mida tumedam sinine, seda rohkem lubadusi selles teemas täitus.</p><p>Sulgudes on, mitu lubadust selles teemas hinnata sai. Kui see arv on väike (1 või 2), ära tee sellest suuri järeldusi.</p>" },
     { sel: "#secCmp", t: "Pane kaks erakonda kõrvuti", x: "<p>Vali kaks erakonda ja vaata nende tulemusi kõrvuti.</p><p>All on ka kirjas, kui suure osa ajast erakond oli valitsuses.</p>" },

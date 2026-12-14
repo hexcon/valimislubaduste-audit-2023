@@ -85,3 +85,13 @@ tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .copylink{font-size:12px;margin-left:8px}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 header .actions{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;align-items:center}
+
+.explain{margin-top:10px;font-size:13px;border-top:1px solid var(--line);padding-top:8px}
+.explain>summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.explain p{margin:6px 0}
+.explain table{margin:8px 0;font-size:12px}
+.explain td,.explain th{padding:4px 6px;cursor:default}
+.explain .calc{white-space:nowrap;font-variant-numeric:tabular-nums}
+.explain ul{margin:6px 0 6px 18px;padding:0}
+.explain .tblwrap{overflow-x:auto}
+.explain td.pn{white-space:nowrap}
