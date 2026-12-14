@@ -4118,7 +4118,7 @@
    "valdkond": "Haridus",
    "alamvaldkond": "Huvikooliõpetajate palk",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Haridus- ja teaduspoliitika“, lk 3, alajaotus üld-, kutse- ja alusharidusest, punkt huvikooliõpetajate ja treenerite palga kohta (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Huvikooliõpetajate palk seotakse õpetajate miinimumpalgaga.",
+   "kokkuvote": "Huvihariduse õpetajate ja treenerite palgad seotakse õpetaja töötasu alammääraga.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Haridus- ja teaduspoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -4127,22 +4127,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Huvikooliõpetajate palga seost õpetaja töötasu alammääraga ei ole kehtestatud: riiklik palgatoetuse tingimus (vähemalt 90/100% kooliõpetaja alammäärast) kehtib lasteaiaõpetajatele, huvikooliõpetajate ja noorsootöötajate kohta sellist seost ei tuvastatud (sama fakt SDE-040 kirjes). Keskerakonna fraktsiooni ettepanekud 407 OE (2024) ja 945 OE (2026) suurendada noorte huvitegevuse toetust lükati tagasi; need käsitlesid huvitegevuse rahastust, mitte huvikooliõpetajate palka.",
+   "toendusmaterjal": "Huvikooliõpetajate palga seost õpetaja töötasu alammääraga ei ole kehtestatud: riiklik palgatoetuse tingimus (vähemalt 90/100% kooliõpetaja alammäärast) kehtib lasteaiaõpetajatele, huvikooliõpetajate ja noorsootöötajate kohta sellist seost ei tuvastatud (sama fakt SDE-040 kirjes). Keskerakonna fraktsiooni ettepanekud 407 OE (2024) ja 945 OE (2026) suurendada noorte huvitegevuse toetust lükati tagasi; need käsitlesid huvitegevuse rahastust, mitte huvikooliõpetajate palka. ERR 18.12.2024: riik katab kvalifitseeritud treeneri 1400-eurosest brutokuupalgast poole (2025. aastal 45%) ja treenerite tasu on püsinud kolm aastat samal tasemel; seost õpetaja töötasu alammääraga artikkel ei nimeta ega seda ole kehtestatud.",
    "allikate_urlid": [
     "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/777ea9ab-142f-41f1-886c-397d22dfc101",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat"
    ],
-   "pohjendus": "Lubatud palgaseost ei ole tekkinud; tähtaeg vaikimisi märts 2027. Keskerakonna huvitegevuse rahastamise ettepanekud on seotud, kuid ei käsitle palgaseost, mistõttu järjepidevust ei saa tõendada.",
+   "pohjendus": "Lubatud palgaseost ei ole tekkinud; tähtaeg vaikimisi märts 2027. Keskerakonna huvitegevuse rahastamise ettepanekud on seotud, kuid ei käsitle palgaseost, mistõttu järjepidevust ei saa tõendada. [Faktikontroll 3, 14.12.2026: kokkuvõttesse lisatud treenerid (programmi lk 3 punkt seob õpetaja töötasu alammääraga nii huvihariduse kui ka treenerite palgad); lisatud treenerite palgatoetuse tõend (ERR 18.12.2024); hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-102",
@@ -4182,8 +4183,8 @@
    "tyyp": "programm",
    "valdkond": "Haridus",
    "alamvaldkond": "Liikumine koolipäeval",
-   "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Haridus- ja teaduspoliitika“, lk 5, alajaotus üld-, kutse- ja alusharidusest, viimane punkt (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Algklasside päevakavas tagatakse igale õpilasele vähemalt 60 minutit aktiivset liikumist päevas.",
+   "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Haridus- ja teaduspoliitika“, lk 4, alajaotus „Alus-, põhi-, kesk- ja kutseharidus“, punkt põhikooliõpilaste igapäevasest liikumisest; sama punkt korratud peatükis „Spordipoliitika“, lk 32 (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf)",
+   "kokkuvote": "Igale põhikooli õpilasele tagatakse koolipäeva õppeprogrammi raames vähemalt 60 minutit aktiivset liikumist.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Haridus- ja teaduspoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -4192,7 +4193,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4204,9 +4205,9 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/76e4e2dc-9078-4b23-a0f4-47da27f8a1bc",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: riiklike õppekavade ja koolide päevakava nõudeid ei õnnestunud otse kontrollida; Riigikogu menetluses olev 914 OE näitab, et liikumisaktiivsuse meetmed on alles arutlusel. Keskerakonna tegevust selles küsimuses ei leitud.",
+   "pohjendus": "Kontrollimata: riiklike õppekavade ja koolide päevakava nõudeid ei õnnestunud otse kontrollida; Riigikogu menetluses olev 914 OE näitab, et liikumisaktiivsuse meetmed on alles arutlusel. Keskerakonna tegevust selles küsimuses ei leitud. [Faktikontroll 3, 14.12.2026: kokkuvõte ja viide parandatud: programm (lk 4, korratud lk 32) lubab liikumist igale põhikooli õpilasele, mitte ainult algklassidele; hinnang muutmata]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-104",
@@ -4280,7 +4281,7 @@
    "valdkond": "Riigikaitse",
    "alamvaldkond": "Kaitseliidu rahastus",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Kaitsepoliitika“, lk 6, punkt Kaitseliidu tegevusrahastuse kohta (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Kaitseliidu tegevusrahastust suurendatakse ja Kaitseliitu koheldakse rahastuses Kaitseväega võrdselt.",
+   "kokkuvote": "Kaitseliidu tegevustoetust suurendatakse ning Kaitseliitu koheldakse varustuse ja väljaõppe osas Kaitseväega võrdselt.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Kaitsepoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -4289,7 +4290,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4303,9 +4304,9 @@
     "https://api.riigikogu.ee/api/votings/7db08a72-8eba-4dcc-ad00-763edfd101e6",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Kontrollimata: Kaitseliidu tegevusrahastuse muutust ei õnnestunud eraldi välja tuua; olemasolev programmirida ei näita selget kasvu ega võrdsustamist. 335 SE ei käsitle rahastust, seega ei tõenda see järjepidevust.",
+   "pohjendus": "Kontrollimata: Kaitseliidu tegevusrahastuse muutust ei õnnestunud eraldi välja tuua; olemasolev programmirida ei näita selget kasvu ega võrdsustamist. 335 SE ei käsitle rahastust, seega ei tõenda see järjepidevust. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 6) lubab Kaitseliidu tegevustoetuse suurendamist ja võrdset kohtlemist Kaitseväega varustuse ja väljaõppe osas, mitte rahastuse võrdsustamist; hinnang muutmata]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-107",
@@ -4453,22 +4454,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2023. a alguses Riigikogus olnud metsanduse arengukava aastani 2030 jäi vastu võtmata. Kliimaministeerium teatas augustis 2025, et uus arengukava ulatub 2035. aastani ega sea pikaajalist raiemahtu; Riigikogu pidi selle kinnitama 2025. a jooksul, kinnitamist ei tuvastatud (sama fakt REF-065 ja ISA-107 kirjes).",
+   "toendusmaterjal": "2023. a alguses Riigikogus olnud metsanduse arengukava aastani 2030 jäi vastu võtmata. Kliimaministeerium teatas augustis 2025, et uus arengukava ulatub 2035. aastani ega sea pikaajalist raiemahtu; Riigikogu pidi selle kinnitama 2025. a jooksul, kinnitamist ei tuvastatud (sama fakt REF-065 ja ISA-107 kirjes). ERR 21.08.2025 järgi oli uus arengukava Kliimaministeeriumis valmimas ja Riigikogu pidi selle kinnitama 2025. aasta jooksul; XV Riigikogu eelnõude andmestikus (seis 12.12.2026) arengukava kinnitamise eelnõud ei ole.",
    "allikate_urlid": [
     "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
     "https://www.err.ee/1608950794/kallas-metsanduse-arengukava-voetakse-senisel-kujul-vastu",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Arengukava ei ole vastu võetud; tähtaega programm ei sea (vaikimisi märts 2027). Keskerakonna tegevust ei leitud.",
+   "pohjendus": "Uus metsanduse arengukava (siht 2035) on ministeeriumis koostamisel, kuid seda ei ole Riigikogule esitatud ega vastu võetud; lubatud kiiret vastuvõtmist ei ole toimunud, vaikimisi tähtaeg märts 2027. Koostamine on alanud tegevus, mistõttu staatus on ELLUVIIMISEL nagu ISA-107 kirjes. Keskerakonna tegevust ei leitud. [Faktikontroll 3, 14.12.2026: staatus TÄHTAEG POLE SAABUNUD → ELLUVIIMISEL; ühtlustatud ISA-107-ga (sama tulemus: metsanduse arengukava koostamine ja kinnitamine), kus koostamisel olev uus kava on hinnatud ELLUVIIMISEL]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-112",
@@ -4580,7 +4581,7 @@
    "valdkond": "Põllumajandus",
    "alamvaldkond": "Toiduga varustamine elutähtsa teenusena",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Maaelupoliitika“, lk 13, punkt põllumajandus- ja toidutootjate määramisest elutähtsa teenuse osutajateks (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Suuremad põllumajandus- ja toiduettevõtted määratakse elutähtsa teenuse osutajateks.",
+   "kokkuvote": "Olulised põllumajandus- ja toidutootmise ettevõtted nimetatakse riiklikult elutähtsa teenuse osutajateks.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Maaelupoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -4589,22 +4590,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "TÄIDETUD",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Hädaolukorra seaduse muutmise seadus 426 SE (CER-direktiivi ülevõtmine; vastu võetud 25.09.2024, 63 poolt, 10 vastu; Keskerakonna fraktsioon poolt 6) lisas elutähtsate teenuste hulka teiste seas toiduga varustamise; elutähtsaid teenuseid on 23 ja neid osutavate ettevõtete arv kasvab 315 võrra 424-ni.",
+   "toendusmaterjal": "Hädaolukorra seaduse muutmise seadus 426 SE (CER-direktiivi ülevõtmine; vastu võetud 25.09.2024, 63 poolt, 10 vastu; Keskerakonna fraktsioon poolt 6) lisas elutähtsate teenuste hulka teiste seas toiduga varustamise; elutähtsaid teenuseid on 23 ja neid osutavate ettevõtete arv kasvab 315 võrra 424-ni. Vastuvõetud seaduse § 16 lisas toiduseadusesse §-d 46²–46⁴: elutähtsa teenuse osutajaks määratakse haldusaktiga ettevõtja, kelle aasta müügitulu on oma valdkonnas suurim, kolmes valdkonnas – teravilja-, pagari- või makarontoodete tootmine, liha käitlemine ja piima käitlemine. Põllumajanduslikku esmatootmist see ei hõlma (sama fakt E200-169 kirjes).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/57e67d9e-ba15-412e-8b25-cda84efca58a",
     "https://api.riigikogu.ee/api/votings/61419b52-aaae-4045-a4f2-859e02e3bb1c",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/files/ba02795a-7e5a-435a-8ad1-9ce92d2dc40e/download"
    ],
-   "pohjendus": "Toiduga varustamine on seadusega elutähtis teenus; Keskerakond hääletas seaduse poolt. Eelnõu algatas valitsus (CER-direktiivi ülevõtmine).",
+   "pohjendus": "Toiduga varustamine on seadusega elutähtis teenus ja kolme toidutööstusvaldkonna suurimad ettevõtjad määratakse elutähtsa teenuse osutajaks, kuid põllumajandusettevõtteid see ei hõlma; tulemus on osaline. Keskerakond hääletas seaduse poolt. Eelnõu algatas valitsus (CER-direktiivi ülevõtmine). [Faktikontroll 3, 14.12.2026: staatus TÄIDETUD → OSALISELT TÄIDETUD; vastuvõetud 426 SE § 16 (toiduseaduse §-d 46²–46⁴) määrab elutähtsa teenuse osutajaks vaid kolme toidutööstusvaldkonna suurima müügituluga ettevõtja, põllumajandustootjaid mitte; ühtlustatud E200-169-ga (sama lubadus, sama seadus); kokkuvõte täpsustatud programmi lk 13 järgi]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-116",
@@ -4958,21 +4960,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "SDE fraktsiooni eelnõu 1028 SE (keskkonnatasude seaduse täiendamine Ida-Viru maakonna programmi rahastuse suurendamiseks; algatatud 24.09.2026) lükati tagasi. Keskkonnatasude jaotuse muutusi KOV-idele XV Riigikogu ajal ei õnnestunud kontrollida.",
+   "toendusmaterjal": "Keskkonnatasude seaduse kehtiv redaktsioon (RT I, 12.05.2026, 13; jõust. 1.07.2026) § 55¹ lg 1 p 25: põlevkivi kaevandamisõiguse tasust kantakse kaevandamisala kohaliku omavalitsuse eelarvesse 0,275 eurot tonni kohta; § 55¹ (tasude jaotus riigi ja KOV-ide vahel) ainus pärast 2023. a valimisi jõustunud muudatus (RT I, 05.01.2024, 1) puudutab riigieelarvesse kantavaid tasusid, KOV-ide osa ei ole suurendatud. § 56 lg 1² (redaktsioon RT I, 05.01.2024, 1, jõust. 1.07.2024) järgi eraldab Kliimaministeerium Ida-Viru maakonna KOV-ide põlevkivitööstuse mõjude leevendamiseks keskkonnaprogrammi vähemalt 0,35 eurot kõrvaldatud põlevkivituha jms tonni kohta. SDE fraktsiooni ja nelja liikme eelnõu 1028 SE (algatatud 24.09.2026) oleks eraldanud Ida-Viru keskkonnaprogrammi täiendavalt 25% põlevkivi kaevandamisõiguse tasu laekumisest; eelnõu lükati 25.11.2026 esimesel lugemisel tagasi (40 poolt, 23 vastu, 38 ei hääletanud); Keskerakonna fraktsioon hääletas tagasilükkamise vastu (5 vastu, 2 ei hääletanud; fraktsioonide jaotus arvutatud Riigikogu API üksikhäältest).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d7f8e311-8b76-43ce-afa0-13705550944d",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/akt/112052026013",
+    "https://api.riigikogu.ee/api/votings/a7fc9fe7-48e0-470d-a23f-27b1a60d5c30"
    ],
-   "pohjendus": "Kontrollimata: keskkonnatasude seaduse kehtivat jaotust ei avatud; teadaolevalt lükati Ida-Virumaa programmi rahastust suurendav eelnõu tagasi. Keskerakonna tegevust ei leitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Keskkonnatasude jaotust KOV-ide ega Ida-Virumaa kasuks ei ole muudetud: põlevkivi kaevandamisõiguse tasust laekub kaevandamisala omavalitsusele endiselt 0,275 eurot tonni kohta ja KOV-ide osa ei ole pärast valimisi suurendatud. Vaikimisi tähtaeg (märts 2027) ei ole möödas. Keskerakonna fraktsioon hääletas SDE eelnõu 1028 SE tagasilükkamise vastu; eelnõu oleks suunanud Ida-Viru keskkonnaprogrammi täiendavalt 25% kaevandamisõiguse tasust ehk liikunud osaliselt lubaduse suunas, seega on Keskerakonna tegu lubadusega kooskõlas. Keskkonnatasude üldise KOV-osa suurendamise kohta Keskerakonna eraldi tegevust ei leitud. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; TÕENDAMATA → KOOSKÕLAS; roll ROLLI EI SAA TÕENDADA → TOETAJA; kehtiv keskkonnatasude seadus (RT I, 12.05.2026, 13) ja 1028 SE tagasilükkamise hääletus 25.11.2026 (Riigikogu API); hinnang on E200-115 peegelpilt sama hääletuse põhjal]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-127",
@@ -5312,7 +5316,7 @@
    "valdkond": "Tervishoid",
    "alamvaldkond": "Visiiditasu puudega inimestele",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Sotsiaalpoliitika“, lk 30, alajaotus „Erivajadustega inimesed“, punkt puudega inimeste vabastamisest visiiditasust (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Puudega inimesed vabastatakse tervishoiuteenuse visiiditasust.",
+   "kokkuvote": "Erivajadusega inimesed vabastatakse tervishoiuteenuse visiiditasust.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Sotsiaalpoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -5321,7 +5325,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5334,9 +5338,9 @@
     "https://www.err.ee/1609646450/visiiditasu-tousu-korval-hakkab-kehtima-erinevate-soodustuste-ragastik",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Vabastust ei ole kehtestatud ja visiiditasu ülemmäär tõusis; soodusrühmadel jäi piir 5 eurot. Tähtaeg vaikimisi märts 2027. Keskerakonna sellekohast eelnõu ei leitud.",
+   "pohjendus": "Vabastust ei ole kehtestatud ja visiiditasu ülemmäär tõusis; soodusrühmadel jäi piir 5 eurot. Tähtaeg vaikimisi märts 2027. Keskerakonna sellekohast eelnõu ei leitud. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 30) räägib erivajadusega inimestest, mitte ainult puudega inimestest; hinnang muutmata]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-138",
@@ -5540,7 +5544,7 @@
    "valdkond": "Tervishoid",
    "alamvaldkond": "Vähitõrje tegevuskava",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Tervishoiupoliitika“, lk 34, punkt vähitõrje tegevuskava koostamisest ja elluviimisest (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Koostatakse vähitõrje tegevuskava 2020–2030 ja alustatakse selle elluviimist.",
+   "kokkuvote": "Töötatakse välja „Vähitõrje tegevuskava 2020–2030“ rakenduskava ja alustatakse selle elluviimist.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Tervishoiupoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -5549,22 +5553,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ENNE VALIMISI TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 kiitis heaks juhtrühm 7.04.2021 ja kinnitas tervise- ja tööministri käskkiri nr 46 (30.04.2021). Vahehindamine (2026) leidis, et elluviimine on ebaühtlane: osa tegevusi on tehtud (nt HPV-vaktsineerimine poistele 2024, solaariumikeeld alaealistele), paljud osaliselt või alustamata; takistusteks inimressurss, rahastus ja juhtimine.",
+   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 kiitis heaks juhtrühm 7.04.2021 ja kinnitas tervise- ja tööministri käskkiri nr 46 (30.04.2021). Vahehindamine (2026) leidis, et elluviimine on ebaühtlane: osa tegevusi on tehtud (nt HPV-vaktsineerimine poistele 2024, solaariumikeeld alaealistele), paljud osaliselt või alustamata; takistusteks inimressurss, rahastus ja juhtimine. Vahehindamise lõpparuande (2026) dokumendianalüüs tehti tegevuskava rakenduskava 14 teemaploki alusel ja aruanne kirjeldab tegevusi alates 2021. aastast (nt HPV kodutest sõeluuringu sihtrühmale alates 2021); rakenduskava koostamise kuupäeva aruande avatud osa ei esita.",
    "allikate_urlid": [
     "https://www.Tervisekassa.ee/sites/default/files/V%C3%A4hit%C3%B5rje_tegevuskava_2021%E2%80%932030.pdf",
     "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Tegevuskava oli koostatud ja kinnitatud 2021. aastal ning selle elluviimine oli alanud enne valimisi; hilisem elluviimine on ebaühtlane.",
-   "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "pohjendus": "Tegevuskava oli koostatud ja kinnitatud 2021. aastal ning selle elluviimine oli alanud enne valimisi; hilisem elluviimine on ebaühtlane. Rakenduskava olemasolu on vahehindamisega kinnitatud, kuid selle koostamise aeg (enne või pärast 5.03.2023) jäi kontrollimata; kui see koostati pärast valimisi, oleks õige staatus TÄIDETUD. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm (lk 34) lubab välja töötada tegevuskava „2020–2030“ rakenduskava ja alustada elluviimist, mitte koostada tegevuskava ennast; lisatud vahehindamise tõend; usaldusväärsus kõrge → keskmine; staatus muutmata]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-145",
@@ -5649,23 +5653,24 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Veebiotsing (12.12.2026) andis vaid ERR-i arvamusloo, mis kutsub üles uut harvikhaiguste arengukava koostama; uue arengukava koostamise või kinnitamise teadet ei leitud. Ravikindlustuse seaduse muudatus 764 SE (valitsus; vastu võetud 25.03.2026, 68 poolt, 0 vastu; Keskerakonna fraktsioon poolt 5) lihtsustas ultraharuldaste haigustega inimeste ravile pääsu, kuid ei ole arengukava.",
+   "toendusmaterjal": "Veebiotsing (12.12.2026) andis vaid ERR-i arvamusloo, mis kutsub üles uut harvikhaiguste arengukava koostama; uue arengukava koostamise või kinnitamise teadet ei leitud. Ravikindlustuse seaduse muudatus 764 SE (valitsus; vastu võetud 25.03.2026, 68 poolt, 0 vastu; Keskerakonna fraktsioon poolt 5) lihtsustas ultraharuldaste haigustega inimeste ravile pääsu, kuid ei ole arengukava. Sotsiaalministeeriumi programm „Inimkeskne tervishoid 2026–2029“ käsitleb harvikhaigusi üksnes rahastuse kaudu (harvikhaigusega laste ravi sihtotstarbeline rahastus; harvikhaiguste toetusprogramm, 2026. a 3,83 mln eurot ja 2027–2029 4 mln eurot aastas) ega nimeta harvikhaiguste arengukava koostamist.",
    "allikate_urlid": [
     "https://www.err.ee/1608180340/vallo-tillmann-uut-harvikhaiguste-arengukava-vajavad-arstid-ja-patsiendid",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1708f006-a791-4398-924d-2f5f839e644c",
     "https://api.riigikogu.ee/api/votings/b91434a5-7bad-48e0-9dba-74d0b0de3254",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.sm.ee/sites/default/files/documents/2026-01/Lisa%206%20Inimkeskne%20tervishoid_programm_2026%E2%80%932029.pdf"
    ],
-   "pohjendus": "Kontrollimata: uue arengukava koostamist ei leitud, kuid sotsiaalministeeriumi ametlikku kinnitust selle puudumise kohta ei avatud. Keskerakond toetas seotud ravile pääsu muudatust 764 SE, mis ei ole lubatud arengukava.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Uut riiklikku harvikhaiguste arengukava ei ole koostatud: ministeeriumi 2026–2029 programm seda ei nimeta ja vastavat teadet ei leitud; harvikhaiguste ravi rahastatakse programmi kaudu. Vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakond toetas seotud ravile pääsu muudatust 764 SE, mis ei ole lubatud arengukava, seega järjepidevust ei saa tõendada. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; Sotsiaalministeeriumi programm „Inimkeskne tervishoid 2026–2029“ ei sisalda harvikhaiguste arengukava, harvikhaigusi käsitletakse ainult rahastuse kaudu]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-148",
@@ -5674,7 +5679,7 @@
    "valdkond": "Tööhõive ja palgad",
    "alamvaldkond": "Asenduspuhkepäev",
    "originaalsonastus_viide": "Valimisplatvorm 2023 („Julgelt inimeste heaks!“), peatükk „Tööturupoliitika“, lk 35, punkt riigipühade lisamisest ja nädalavahetusele langeva püha järgsest vabast tööpäevast (PDF https://keskerakond.ee/files/valimisplatvorm3.pdf; sama punkt Sõna ja Tegu loendis)",
-   "kokkuvote": "Kui riigipüha langeb nädalavahetusele, muudetakse järgmine tööpäev puhkepäevaks.",
+   "kokkuvote": "Kui rahvus- või riigipüha langeb nädalavahetusele, muudetakse sellele eelnev või järgnev tööpäev puhkepäevaks.",
    "allika_url": "https://keskerakond.ee/files/valimisplatvorm3.pdf",
    "peatykk": "Tööturupoliitika",
    "lubaduse_kuupaev": "2023-01-14",
@@ -5683,7 +5688,7 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -5696,9 +5701,9 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a611f7e6-779a-4769-b2c5-96f22f994034",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Asenduspuhkepäeva ei ole kehtestatud; samasisuline eelnõu on menetluses. Keskerakonna hääletust 636 SE kohta lõpphääletuste andmetes ei ole.",
+   "pohjendus": "Asenduspuhkepäeva ei ole kehtestatud; samasisuline eelnõu on menetluses. Keskerakonna hääletust 636 SE kohta lõpphääletuste andmetes ei ole. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud: programm lubab puhkepäevaks muuta nädalavahetusele langevale pühale eelneva või järgneva tööpäeva; hinnang muutmata]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-149",
@@ -5730,7 +5735,7 @@
     "https://www.err.ee/1610034739/ak-nadal-kuidas-mojutab-valmiv-platvormitoo-seadus-tootajate-kindlustunnet",
     "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
    ],
-   "pohjendus": "Platvormitöö õigusraamistik on loodud (1003 SE), kuid lubatud kindlustuste tagamist seadus ei sisalda. Keskerakond hääletas seaduse vastu; põhjendust ei leitud. Kuna seadus täidab lubadust vaid osaliselt, ei ole vastuhääl lubadusega otseses vastuolus. Hinnatud samamoodi nagu E200-136 ja faktikontrolli teises voorus leevendatud osalised vastuolud: OSALISELT KOOSKÕLAS, roll VASTANE.",
+   "pohjendus": "Platvormitöö õigusraamistik on loodud (1003 SE), kuid lubatud kindlustuste tagamist seadus ei sisalda. Keskerakond hääletas seaduse vastu; põhjendust ei leitud. Kuna seadus täidab lubadust vaid osaliselt, ei ole vastuhääl lubadusega otseses vastuolus. Hinnatud samamoodi nagu ISA-085 (sama seadus 1003 SE, sama hinnang) ja E200-136 ja faktikontrolli teises voorus leevendatud osalised vastuolud: OSALISELT KOOSKÕLAS, roll VASTANE.",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -5750,21 +5755,25 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "erakonna_roll": "OTSUSTUSPROTSESSIST KÕRVAL",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "2025–2027 koalitsiooniprogramm lubab saatkonnavõrgu tugevdamist üldsõnaliselt; kontrollitud allikates (koalitsiooniprogramm, riigieelarve uudised) uute saatkondade avamist ei kajastata (sama fakt E200-035 kirjes).",
+   "toendusmaterjal": "2025–2027 koalitsiooniprogramm lubab saatkonnavõrgu tugevdamist üldsõnaliselt; kontrollitud allikates (koalitsiooniprogramm, riigieelarve uudised) uute saatkondade avamist ei kajastata (sama fakt E200-035 kirjes). ERR 13.11.2025: välisminister M. Tsahkna teatas, et Eesti avab 2026. aastal viis uut saatkonda (Jerevan, Chișinău, Bakuu, Brasília, Nairobi), et suurendada nähtavust Ladina-Ameerikas, Sahara-taguses Aafrikas ning EL-i kandidaat- ja partnerriikides; ERR 28.04.2026: president kinnitas suursaadikud Keeniasse ja Brasiiliasse; ERR 3.08.2026: Eesti avas 2026. aastal uued saatkonnad Jerevanis, Chișinăus, Bakuus, Brasílias ja Nairobis. Samas sulges välisministeerium 2024. a suvest eelarvekärbete tõttu peakonsulaadid New Yorgis ja San Franciscos (ERR 26.09.2023).",
    "allikate_urlid": [
     "https://reform.ee/app/uploads/2025/05/Eesti-Reformierakonna-ja-Eesti-200-valitsusliidu-programm-aastateks-2025-2027.pdf",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609856913/eesti-avab-jargmisel-aastal-viis-uut-saatkonda",
+    "https://www.err.ee/1610008273/karis-kinnitas-eesti-suursaadikud-keeniasse-ja-brasiiliasse",
+    "https://www.err.ee/1610101654/eesti-uued-suursaadikud-astusid-ametisse",
+    "https://www.err.ee/1609113041/eesti-sulgeb-peakonsulaadid-new-yorgis-ja-san-franciscos"
    ],
-   "pohjendus": "Kontrollimata: saatkondade arvu muutust 2023–2026 ei õnnestunud välisministeeriumi andmetest kontrollida. Keskerakonna tegevust ei leitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Saatkondade võrku laiendati 2026. aastal viie uue saatkonnaga, kuid samal perioodil suleti kaks peakonsulaati USA-s; programm ei sea mõõdetavat sihti, seega on tulemus osaline. Otsused tegi valitsus (välisministeerium); opositsioonis oleva Keskerakonna tegevust selles küsimuses ei leitud. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → OSALISELT TÄIDETUD; roll ROLLI EI SAA TÕENDADA → OTSUSTUSPROTSESSIST KÕRVAL; ERR 13.11.2025, 28.04.2026 ja 3.08.2026 (viis uut saatkonda 2026) ning ERR 26.09.2023 (kahe peakonsulaadi sulgemine 2024)]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "KESK-151",
@@ -5915,21 +5924,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsuse eelnõu 1116 SE (politsei ja piirivalve seaduse ning teiste seaduste muutmine; algatatud 07.12.2026, menetluses) laiendaks kriisirolliga vabatahtlike kaasamist sisejulgeolekus ning kehtestaks väljaõppe nõuded ja tagatised; kas see loob üleriigilise vabatahtlike registri, ei õnnestunud kontrollida.",
+   "toendusmaterjal": "Valitsuse eelnõu 1116 SE (politsei ja piirivalve seaduse ning teiste seaduste muutmine; algatatud 07.12.2026, menetluses) laiendaks kriisirolliga vabatahtlike kaasamist sisejulgeolekus ning kehtestaks väljaõppe nõuded ja tagatised; kas see loob üleriigilise vabatahtlike registri, ei õnnestunud kontrollida. 1116 SE seletuskirja (Riigikogu fail) järgi eelnõuga uusi andmekogusid ei looda: vabatahtlike ja teenistujate reservi liikmete andmeid töödeldakse olemasolevates infosüsteemides (nt riigi personali- ja palgaarvestuse andmekogu). XV Riigikogu eelnõude andmestikus (seis 12.12.2026) ei ole riiklikku vabatahtlike registrit loovat eelnõu.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6ab23add-d6ad-4078-a8d1-a5accc248b78",
-    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/"
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/files/4767e6bc-b7b5-44f4-9d7b-689b89546415/download"
    ],
-   "pohjendus": "Kontrollimata: riikliku vabatahtlike registri loomist ei leitud; menetluses olev eelnõu käsitleb vabatahtlike kaasamist, registri olemasolu ei ole kinnitatud. Keskerakonna tegevust ei leitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Riiklikku vabatahtlikkuse registrit ei ole loodud ja menetluses olev valitsuse eelnõu 1116 SE seda seletuskirja järgi ei loo; sellist registrit loovat õigusakti ei leitud. Vaikimisi tähtaeg (märts 2027) pole möödas. Keskerakonna tegevust ei leitud. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → TÄHTAEG POLE SAABUNUD; 1116 SE seletuskirja järgi eelnõuga uusi andmekogusid ei looda; registrit loovat eelnõu XV Riigikogus ei ole]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   }
  ],
  "markused": "Kontrollitud taust: Keskerakond sai 2023. a valimistel 16 kohta ja jäi opositsiooni; 10.09.2023 valiti esimeheks Mihhail Kõlvart (543 häält, Tanel Kiik 489; ERR); Jüri Ratas lahkus jaanuaris 2024 ja liitus Isamaaga, mitu saadikut lahkus jaanuaris 2024 (Wikipedia viitega ERR-ile); 12.12.2026 seisuga on Riigikogu veebis fraktsioonis 7 liiget (esimees Lauri Laats, aseesimees Vadim Belobrovtsev). Endised Keskerakonna saadikud Kiik, Aab, Karuse ja Hanimägi esinevad 2025–2026 SDE fraktsiooni eelnõude kaasalgatajatena. Novembris 2025 moodustasid Isamaa ja Keskerakond Tallinnas linnakoalitsiooni (ERR). Andmelüngad: (1) veebiotsing ei olnud tulemuste uurimise ajal kasutatav, seetõttu tugineb tõendus Riigikogu API eelnõukaartidele, EMTA, SKA, Tervisekassa, Sotsiaalministeeriumi ja Päästeameti lehtedele ning üksikutele ERR-i artiklitele; (2) Riigi Teataja (nõuab JavaScripti), Statistikaameti, Kaitseministeeriumi, HTMi ja Kliimaministeeriumi lehti ei õnnestunud lugeda; (3) hääletuste arvulisi tulemusi ega fraktsioonide kaupa hääli ei kuvatud, seega lubadusega vastuolus hääletusi ei saanud süstemaatiliselt otsida ja VASTUPIDISELT TEGUTSETUD juhtumeid ei tuvastatud; (4) osa eelnõukaarte (nt 746 OE, 783 OE, 672 OE, 729 SE, 818 SE) ei avanenud, mistõttu võib erakonna algatuste loetelu olla puudulik; (5) üksikvanema lapse toetuse suuruse osas on SKA leht (100 €) ja eelnõu 876 SE kirjeldus (80 €) vastuolus; (6) keskmise vanaduspensioni väärtus on tuletatud SKA piirmäärast, mitte võetud statistikast."

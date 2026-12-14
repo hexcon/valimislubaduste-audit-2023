@@ -1,3 +1,606 @@
+# Sõltumatu faktikontroll 3, rühm A: Reformierakond ja EKRE (6. vooru kirjed)
+
+Kontrolli kuupäev on 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.
+
+**Mida kontrolliti:**
+- Reformierakonna 6. vooru kirjed REF-081…REF-139 (59 kirjet, `patch/Z_katvus_REF.json`).
+- EKRE 6. vooru kirjed EKRE-117…EKRE-130 (14 kirjet, `patch/Z_katvus_EKRE.json`).
+- Lisaülesanded REF-058 ja REF-051.
+
+**Väljund:**
+- `patch/Zy_faktikontroll3_A.json`: 14 patši, JSON on valideeritud. Väljad kuuluvad `apply_patches.py` ALLOWED-hulka ning staatuse, järjepidevuse ja rolli väärtused on lubatud nimekirjast.
+- Patšide järjekord: fail järjestub pärast `Z_katvus_*.json` faile, nii et uued kirjed on patšimise ajaks juba lisatud, ja enne faili `Zz_toimetaja2.json`. Selle failiga ega rühmade B ja C failidega ID-de kattuvust ei ole.
+- `apply_patches.py` ja edasisi skripte ma ei käivitanud.
+
+**Kasutatud tööriistad ja meetod:**
+- **Eelnõud ja hääletused.** Kõik viidatud eelnõud ja hääletused kontrollisin programmiga `rk_eelnoud.json`-i ja `rk_loppaaletused.json`-i vastu: number, staadium, kuupäevad, häälte arv ja fraktsiooni jaotus.
+- **Riigikogu API (u 25 päringut):**
+  - eelnõukirjed ja EIS-i toimikute tähised, millest selgub eelnõu ette valmistanud ministeerium;
+  - 293 SE hääletus;
+  - 889 SE vastuvõetud tekst;
+  - 17 SE ja 662 SE sissejuhatused.
+- **Riigi Teataja:** LEADER-määrus RT I, 16.01.2026, 3.
+- **WebFetch:** avasin kõik 56 ERR-i viidet ja kõik muud viidatud lehed. Kaks jäid avamata: Tervisekassa leht, mille avamiseks luba ei saadud, ja TAI andmetabel.
+- **Programmide tekstid:**
+  - Reformierakonna programmi PDF lugesin 7 sihitud päringuga (lk 6–75).
+  - EKRE programmi ekre.ee lehte ei saanud avada (kliendiviga; Wayback on blokeeritud). EKRE kirjeid võrdlesin kontrollnimekirjaga `data/_EKRE_programm_punktid.md`.
+- **WebSearch:** 16 päringut 25 lubatust.
+
+Rakendasin faktikontroll 2 reegleid. Valitsuse eelnõu loeb erakonna enda algatuseks (PEAMINE ALGATAJA) ainult siis, kui eelnõu ette valmistanud ministeeriumi juhtis algatamise ajal selle erakonna minister. Ministeeriumi tuvastasin EIS-i toimiku tähisest (MKM, KLIM, SOM, HTM, REM, JDM, SIM, RK) ja ministri `koalitsioonid.json`-ist.
+
+## (a) Tulemus kirjete kaupa
+
+Programmi teksti vastavus: kõigi 59 REF-kirje sõnastus vastab programmile, välja arvatud REF-088 ja REF-117 (parandatud) ning lisaülesanne REF-058. Kõik 14 EKRE kirjet vastavad kontrollnimekirjale. Väljamõeldud eelnõunumbreid, kuupäevi, summasid ega tsitaate ei leidnud. Kõik viidatud hääletuste arvud ja fraktsioonide jaotused klappisid API-ga.
+
+### Reformierakond
+
+| ID | Tulemus | Märkus |
+|---|---|---|
+| REF-081 | kinnitatud | 963 SE (17.06.2026, I lugemine). Algatajate seas on Reformierakonna fraktsiooni liige. Programmi lk 7 sõnastus vastab. |
+| REF-082 | kinnitatud | 668 SE: 64:14, Reformierakond 35 poolt, RT 30.06.2026. Märkus rolli kohta tabeli all. |
+| REF-083 | kinnitatud | ERR 18.07.2026 (Briti üksus u 300 inimese võrra suurem) ja 5.07.2026 (USA-st alla 100) vastavad. |
+| REF-084 | **parandatud** | KONTROLLIMATU → TÄIDETUD. 359 SE (Kliimaministeerium, minister Michal) sätestas taastuvenergia projektide ülekaaluka avaliku huvi, RT 10.10.2024. Roll → PEAMINE ALGATAJA, järjepidevus → KOOSKÕLAS. |
+| REF-085 | kinnitatud, märkusega | ERR 20.02.2025 ja 12.08.2025 vastavad. OSALISELT KOOSKÕLAS on piiripealne, vt ühtluskontroll. |
+| REF-086 | lahtine | Vesiniku teekaart valmis Keskkonnaministeeriumis juba 2023. a veebruaris (ERR 27.02.2023). Valitsuse kinnitust ei leidnud, KONTROLLIMATU jääb. |
+| REF-087 | **parandatud** | Roll TOETAJA → PEAMINE ALGATAJA. 906 SE toimik on MKM/26-0394; ministeeriumi juhtis Keldo (Reformierakond). |
+| REF-088 | **parandatud** | Kokkuvõte: programm lubab ettevõtjaid 2% tasemele *innustada*, mitte tagada kulude tõusu. Hinnang jäi samaks. |
+| REF-089 | **parandatud** | Roll TOETAJA → PEAMINE ALGATAJA. 602 UA toimik on MKM/24-0575 (minister Keldo). Hääletusandmed klapivad. |
+| REF-090 | kinnitatud | ERR 30.01.2023: 10 rongi, 90,7 mln eurot, moderniseerimisfond. ERR 3.11.2026: Tallinna–Tartu liinil sõidavad rongid alates 1.02. |
+| REF-091 | kinnitatud | ERR 28.10.2022 ja 30.11.2022: kai ja torustik valmisid enne valimisi. |
+| REF-092 | kinnitatud | 1110 SE (JDM-i eelnõu, I lugemine). |
+| REF-093 | kinnitatud | ERR 11.04.2026 (CRIST, 50 mln, akud ja diisel, valmib 2028) ja 9.04.2024 vastavad. |
+| REF-094 | kinnitatud | Transpordiameti teehoiukava 2026–2029 (1028 mln eurot), ERR 13.10.2025 ja 10.05.2023. Märkus: roll TOETAJA ei tugine hääletusele. |
+| REF-095 | lahtine | 260 SE andmed on õiged. Laiemat muudatust ei leidnud, KONTROLLIMATU jääb. |
+| REF-096 | kinnitatud | 767 SE: 77:0. HTM-i eelnõu (Eesti 200), seega TOETAJA on õige. |
+| REF-097 | kinnitatud | ERR 12.03.2026. Programmi lk 31 tekst („ei takistaks lõpetamist“) vastab. |
+| REF-098 | lahtine | ERR 21.11.2025 vastab. Osakaalu SKP-st ei leidnud. |
+| REF-099 | lahtine | 830 SE andmed on õiged (71:5). |
+| REF-100 | lahtine | Allikat ei leitud. |
+| REF-101 | lahtine | Allikat ei leitud. |
+| REF-102 | kinnitatud | 338 SE: 54:1, RT 5.04.2024. Programmi sõnastus vastab. |
+| REF-103 | **parandatud** | Roll ROLLI EI SAA TÕENDADA → PEAMINE ALGATAJA. Järjepidevuse hinnang tugineb Reformierakonna ministri juhitud Kultuuriministeeriumi kärpele, sama käsitlus mis REF-051 puhul. ERR 18.12.2024 vastab. |
+| REF-104 | **parandatud** | Roll KAASALGATAJA → PEAMINE ALGATAJA, sest raha eraldas Reformierakonna minister Purga ise. ERR 24.04.2026 vastab. |
+| REF-105 | lahtine | Allikat ei leitud. |
+| REF-106 | lahtine | 950 SE andmed on õiged. Ameti rolli muutust ei tuvastatud. |
+| REF-107 | kinnitatud | 458 SE: 63:0, RT 19.11.2024. |
+| REF-108 | kinnitatud | 922 SE toimik on SOM-25-1140, ministeeriumi juhtis Joller (Reformierakond). PEAMINE ALGATAJA on õige. |
+| REF-109 | **parandatud** | Leidsin 293 SE vastuvõtmise hääletuse 22.11.2023 (API, 58:31:12, Reformierakond 36 poolt). Roll → TOETAJA, järjepidevus → KOOSKÕLAS. |
+| REF-110 | kinnitatud | 1036 SE toimik on SOM-26-0718, eelnõu on III lugemisel. |
+| REF-111 | lahtine | ERR 6.02.2024 ja 17.08.2026 vastavad. Koolitustellimuse arve ei leidnud. |
+| REF-112 | lahtine | Portaali olemasolu ei õnnestunud kinnitada. |
+| REF-113 | lahtine | Allikat ei leitud. |
+| REF-114 | **parandatud** | KONTROLLIMATU → ELLUVIIMISEL. Allikas: vähitõrje tegevuskava vahehindamise lõpparuanne (sm.ee, 2026). |
+| REF-115 | **parandatud** | Roll TOETAJA → PEAMINE ALGATAJA. 779 SE toimik on MKM/25-1046 (minister Keldo). |
+| REF-116 | kinnitatud | 657 SE toimik on KLIM-24-1102 (minister Sutt), hääletus 53:27. PEAMINE ALGATAJA on õige. |
+| REF-117 | **parandatud** | Kokkuvõte: programmi lk 54 järgi omavalitsused *saavad* kavasid koostada, kohustust ei ole. Staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU („Kontrollimata:“). |
+| REF-118 | lahtine | Euroopa Komisjoni andmed aastate 2020–2022 kohta vastavad. Hilisemaid Eesti andmeid ei leidnud. |
+| REF-119 | kinnitatud | ERR 29.05.2026 ja 30.09.2026 vastavad. |
+| REF-120 | lahtine | Inventuuri lõpetamist ei leidnud. |
+| REF-121 | lahtine | Turbapoliitika dokumenti ei leidnud. |
+| REF-122 | lahtine | Väljaostu mahtu ja tingimusi ei leidnud. |
+| REF-123 | lahtine | Rohelise eelarvestamise põhimõtteid ei leidnud. |
+| REF-124 | kinnitatud | Joonised vastavad (1,25 mln eurot, 4,90 € ja 2,20 €). Allika kohta vt (d). |
+| REF-125 | kinnitatud | 748 SE (REM-i eelnõu, minister Eesti 200-st), TOETAJA on õige. |
+| REF-126 | lahtine | Kümne miljoni euro eraldist ei leidnud. |
+| REF-127 | **parandatud** | Toendusmaterjali viga: ERR 2.07.2026 järgi käib 2029–2030 kiiruse tõstmise, mitte ohutussüsteemide vahetuse kohta. Roll KAASALGATAJA → PEAMINE ALGATAJA, sest liinid jättis kavast välja ministri juhitud Kliimaministeerium. |
+| REF-128 | kinnitatud | ERR 7.02.2024 ja 937 SE (69:0) vastavad. |
+| REF-129 | **parandatud** | Lisasin varjendikohustuse kehtestanud 662 SE (hääletus 66:0, Reformierakond 34 poolt). Roll → PEAMINE ALGATAJA, sest 743 SE on KLIM/25-0100 eelnõu. |
+| REF-130 | kinnitatud | ERR 9.04.2024 ja 11.04.2026 vastavad. |
+| REF-131 | kinnitatud | ERR 2.04.2024 ja 13.11.2025 vastavad. |
+| REF-132 | kinnitatud | ERR 5.12.2023 vastab. Laiendamise kohta allikas midagi ei ütle (usaldusväärsus madal, on õigesti märgitud). |
+| REF-133 | kinnitatud | ERR 10.05.2023 ja 13.10.2025 vastavad. Märkus: roll TOETAJA ei tugine hääletusele. |
+| REF-134 | kinnitatud | 741 SE (REM), 57:1. |
+| REF-135 | kinnitatud | 391 SE: 70:0, RT 28.05.2024. |
+| REF-136 | kinnitatud | 668 SE vastab. Vt märkus REF-082 kohta. |
+| REF-137 | kinnitatud, märkusega | Riigikogu ülevaade 346 SE kohta käsitleb XII koosseisu (jõustumine 2013–2014) ega puuduta hindamisperioodi. Kokkuvõte („laiendatakse“) on programmi sõnastusest („arendame edasi“) veidi tugevam, kuid mitte eksitav. |
+| REF-138 | kinnitatud | ERR 30.09.2026 ja 29.05.2026 vastavad. |
+| REF-139 | **parandatud** | KONTROLLIMATU → ELLUVIIMISEL. Allikas: LEADER-i rakendusmäärus nr 29 (RT I, 16.01.2026, 3) ja PRIA seletuskiri. |
+
+**Märkus REF-082 ja REF-136 kohta:** 668 SE toimik RK/21-0915 on Riigikantselei oma, mida juhib peaminister (Reformierakond). Reegli mõtte järgi võiks rolli lugeda PEAMINE ALGATAJA-ks. Riigikantselei ei ole aga ministeerium, seega pole viga kindel ja ma rolli ei muutnud. See on tõlgendusküsimus toimetajale.
+
+### EKRE
+
+| ID | Tulemus | Märkus |
+|---|---|---|
+| EKRE-117 | kinnitatud | 787 SE (KLIM; EKRE 4 vastu, 6 ei hääletanud), 568 SE (EKRE fraktsioon, tagasi lükatud) ja ERR 2.02.2026 (69,6 mln eurot) vastavad. |
+| EKRE-118 | kinnitatud | ERR 12.02.2024, 27.09.2023 ja 4.04.2026 vastavad. |
+| EKRE-119 | kinnitatud | ERR 5.08.2020 ning 650 OE ja 806 OE vastavad. |
+| EKRE-120 | kinnitatud | ERR 12.12.2025 ja 12.01.2026 vastavad. Sõiduaeg on artiklites 3 h 41 min kuni 3 h 47 min, mis ei vaja parandust. |
+| EKRE-121 | kinnitatud, üks allikas avamata | ERR 23.03.2025 kinnitab tõusu 40 eurolt 60 eurole. Tervisekassa lehte ei saanud avada (luba ei saadud), seega jäi kasutamata hüvitise mitteülekandumine minu poolt kontrollimata. |
+| EKRE-122 | lahtine | ERR 8.06.2023 (3282) ja 26.05.2026 (−259) vastavad. TAI tabel ei avanenud, KONTROLLIMATU jääb. 459 SE vastab. |
+| EKRE-123 | kinnitatud | 889 SE vastuvõetud teksti § 27 järgi kehtestab valitsus terviseseisundit kinnitava tõendi nõuded riigipiiril (tõendil on läbipõdemine, test, immuniseerimine või vastunäidustus). 76 SE vastab. |
+| EKRE-124 | kinnitatud | ERR 19.05.2025 ja 5.08.2026 ühendstaapi ei maini. 275 OE vastab. |
+| EKRE-125 | lahtine | Põhimäärus (kaitseväe juhataja 25.01.2024, muudetud 27.11.2024) ei maini elektroonilist võitlust, mis vastab kirjele. |
+| EKRE-126 | lahtine | 668 SE ja 789 SE andmed on õiged. |
+| EKRE-127 | kinnitatud | Kaitseministeeriumi 2026. a ülevaade: FPV-droonid ja ründedroonid on olemas, mehitamata maismaasõidukeid ei mainita. |
+| EKRE-128 | lahtine | Kaitseministeeriumi ülevaade vastab. Eesmärgid on salastatud. |
+| EKRE-129 | kinnitatud | ERR 30.06.2026 ja mil.lv vastavad. Staabi asukohta kumbki ei nimeta. |
+| EKRE-130 | kinnitatud | ERR 14.01.2025, SHAPE 14.01.2025 ja Kaitseministeeriumi ülevaade vastavad. |
+
+### Ühtluskontroll teiste kirjetega (ülesanne 2)
+
+| Otsus | Erakonnad ja hinnangud |
+|---|---|
+| 359 SE (ülekaalukas avalik huvi) | REF-084 nüüd TÄIDETUD. Seotud lubadused ISA-078 ja SDE-139 on samuti TÄIDETUD, seega sidus. |
+| 906 SE | REF-087 nüüd PEAMINE ALGATAJA. **Märkus:** vana kirje REF-015 (sama seadus) on KAASALGATAJA; soovitan toimetajal ühtlustada (ei kuulu minu 6. vooru valimisse). E200-094 ja E200-162 on TOETAJA, mis on õige. |
+| 668 SE | REF-082, REF-129 ja REF-136 on TOETAJA, E200-032, E200-129 ja E200-169 TOETAJA, ISA-055 VASTANE ning EKRE-126 KONTROLLIMATU (EKRE ei osalenud). Sidus. |
+| 662 SE | REF-129 sai hääletuse. **Märkus:** E200-031 ja SDE-099 on mõlemad sama eelnõu kohta PEAMINE ALGATAJA. Toimik SIM-24-1098 avati SDE ministri ajal, eelnõu algatati 2.06.2025 Eesti 200 ministri ajal. Soovitan toimetajal hinnata. |
+| 767 SE | REF-096 on TOETAJA ning E200-123 ja E200-124 PEAMINE ALGATAJA (HTM). Sidus. |
+| 602 UA | REF-089 on PEAMINE ALGATAJA ja ISA-086 TÄIDETUD (teine lubadus, Isamaa ei osalenud). Sidus. |
+| Rohuküla raudtee | EKRE-118, KESK-075, SDE-013, E200-109 ja ISA-082 on kõik TÄHTAEG POLE SAABUNUD. Sidus. |
+| Taastuvenergia tasu | EKRE-117 ja SDE-080 on mõlemad TÄHTAEG POLE SAABUNUD. Sidus. |
+| Tartu–Riia rong | EKRE-120 ja SDE-130 on mõlemad OSALISELT TÄIDETUD. Sidus. |
+| Hambaravihüvitis | EKRE-121, EKRE-031, KESK-031, KESK-032 ja SDE-059 on kõik TÄHTAEG POLE SAABUNUD. Sidus. |
+| 963 SE | REF-081 on KAASALGATAJA (algatajate seas on Reformierakonna fraktsiooni liige), EKRE-059 ei omista eelnõu EKRE-le. Sidus. |
+| Meretuul | REF-085 (TÄITMATA, OSALISELT KOOSKÕLAS) ja REF-014 (TÄITMATA, VASTUOLUS). Mõlemas loobusid Reformierakonna ministrid ametlikult. Erinevus on põhjendatav, mistõttu ma hinnangut ei muutnud: REF-085 lubadus oli tingimuslik (tarbija maksab ainult erakordselt madala hinna korral) ja ERR 20.02.2025 järgi põhines loobumine riigiabiloa aegumisel ning ministeeriumi arvutustel kasu kohta. |
+
+## (b) Lahendatud KONTROLLIMATU kirjed
+
+| ID | Uus hinnang | Esmaallikas |
+|---|---|---|
+| REF-084 | TÄIDETUD, PEAMINE ALGATAJA, KOOSKÕLAS | 359 SE (Riigikogu ja API), lõpphääletus 25.09.2024, RT 10.10.2024 |
+| REF-114 | ELLUVIIMISEL | Eesti vähitõrje tegevuskava 2021–2030 vahehindamise lõpparuanne (Causalis ja Praxis, sm.ee, 2026) |
+| REF-139 | ELLUVIIMISEL | Regionaalministri määrus nr 29, 30.05.2023 (RT I, 16.01.2026, 3) ja Regionaal- ja Põllumajandusministeeriumi seletuskiri (pria.ee). Summat 59 mln eurot ja Kodukandi toetust ei kontrollinud. |
+
+Uus KONTROLLIMATU kirje: REF-117, sest senine hinnang tugines lubaduse valele lugemisele.
+
+Pärast parandusi on „Kontrollimata:“ kirjeid:
+- REF-is 18: algsest 20-st lahendati 3 ja lisandus REF-117;
+- EKRE-l 4: EKRE-122, EKRE-125, EKRE-126 ja EKRE-128.
+
+Kõigi ülejäänud kirjete kohta proovisin leida esmaallika; tulemus on märgitud tabelis (a).
+
+## (c) Lisaülesanded
+
+**REF-058: parandatud.** Programmi lk 43–44 (alaosa „Lastesõbralik elukeskkond“) ei luba muuta lasterikka pere toetuse määra. Programm:
+- lubab toetada peresid vajaduspõhiselt ja väärtustada iga last sõltumata laste arvust;
+- peab põhjendamatuks maksta lasterikka pere toetust saavate perede lastele suuremaid summasid. Lasterikka pere toetust nimetab programm ise heldeks.
+
+Kirje kokkuvõte „toetuse suurust muudetakse, sest määr ei olnud põhjendatud“ moonutas seda.
+
+Parandused:
+- kokkuvõte ja originaalsõnastuse viide;
+- staatus TÄIDETUD → OSALISELT TÄIDETUD. 17 SE vähendas lasterikka pere toetust, kuid kolmanda ja järgmise lapse kõrgem lapsetoetus (100 eurot, esimese ja teise lapse oma 80 eurot) jäi alles (ERR 28.12.2023; 17 SE sissejuhatus API-s);
+- lasterikka pere toetuse arvud (650 → 450) eemaldasin mõõdikuväljadelt ja jätsin toendusmaterjali.
+
+Roll PEAMINE ALGATAJA (toimik SOM-23-0398, minister Riisalo) ja järjepidevus KOOSKÕLAS jäid samaks.
+
+**REF-051: asendusallikat ei leidnud. Viide jäi muutmata ja patši ei ole.**
+
+Mida leidsin:
+- Peegelsaidi dokumendilehe „Originaal“-link viitab ametlikule registrile `adr.rik.ee/kum/dokument/<id>` (Kultuuriministeeriumi avalik dokumendiregister).
+- Registri otsing ei tööta WebFetchiga, sest vorm vajab POST-päringut, ja otsingumootorid ei indekseeri EOK lepingute originaalkirjeid.
+- Kolm WebSearch-päringut andsid tulemuseks ainult peegelsaidi.
+- 2024. a lepingu peegelkoopia sisu: Kultuuriministeerium ja EOK; allkirjastajad kantsler Alliksaar ja EOK peasekretär Sukles; summa 13 567 519 eurot ning viide käskkirjale nr 267 (22.12.2023). Registrinumber ja kuupäev on koopias täitmata mallimärgised. Summa ühtib kirjega.
+- Ka ERR 22.06.2026 artikkel EOK toetuste vaidlusest aastate kogusummasid ei anna.
+
+Soovitus: otsida `adr.rik.ee/kum` registrist pealkirjade „Tegevustoetus 2024_Eesti Olümpiakomitee“ ja „Tegevustoetus 2025- Eesti Olümpiakomitee“ järgi või küsida dokumendid ministeeriumilt. Seni jääb VASTUPIDISELT TEGUTSETUD hinnang tuginema peegelsaidile ja ERR-ile.
+
+## (d) Allikate kvaliteet
+
+| Allikas | Kirje | Hinnang |
+|---|---|---|
+| adr-docs.karlerss.com | REF-051 | Kolmanda osapoole peegelsait. Asendada ei õnnestunud (vt c). |
+| pikk.ee (Põllumajandus-Kaubanduskoja server) | REF-124 | Ettekande autor on ministeeriumi ametnik (agri.ee aadress), seega sisu on esmane, kuid majutaja ei ole. Soovitus: asendada agri.ee või PRIA allikaga. |
+| riigikogu.ee/en sitting review (346 SE) | REF-137 | Esmane, kuid käsitleb XII koosseisu (2013) muudatust. Asjakohasus on väike. |
+| statistika.tai.ee RK01 | EKRE-122 | Esmane, kuid link avab tabeli valikulehe, mitte väärtuse. |
+| tervisekassa.ee | EKRE-121 | Esmane. Mina ei saanud seda avada (luba ei antud). |
+| reform.ee programmi PDF | 10 kirjet | Ainuke viide kümnes KONTROLLIMATU kirjes. Lubatud, sest tulemusallikat ei leitud. |
+
+Muud allikad on esmased või usaldusväärsed:
+- ERR (56 viidet; kõik avasin ja need toetavad väiteid);
+- Riigikogu ja selle API, Riigi Teataja;
+- valitsus.ee, Transpordiamet, kaitseministeerium.ee ja mil.ee;
+- mil.lv, shape.nato.int ning Euroopa Komisjoni ja Euroopa vesinikuvaatluskeskuse lehed.
+
+## (e) Paranduste osakaal ja usaldusväärsus
+
+Kontrollisin 73 kirjet 6. voorust ja 2 lisaülesannet, kokku 75.
+
+**Parandused 6. vooru kirjetes:** 13 kirjet 73-st (17,8%).
+- Reformierakond: 13/59 (22%).
+- EKRE: 0/14.
+
+Lisaülesannetest parandasin REF-058; REF-051 jäi lahtiseks. Patše on kokku 14.
+
+**Paranduste liigid:**
+- **Sisulised hinnangu muutused, 4 kirjet:**
+  - REF-084, REF-114 ja REF-139: KONTROLLIMATU lahendatud;
+  - REF-117: kokkuvõte ja staatus.
+- **Lubaduse sõnastus, 1 kirje:** REF-088 (kokkuvõte).
+- **Faktiviga toendusmaterjalis, 1 kirje:** REF-127 (väärale lõigule omistatud aastad).
+- **Rolli või järjepidevuse parandused, 8 kirjet:** REF-087, REF-089, REF-103, REF-104, REF-109, REF-115, REF-127 ja REF-129.
+  - Peamine põhjus oli, et Reformierakonna ministrite juhitud MKM-i ja KLIM-i eelnõusid ei loetud erakonna algatuseks, kuigi 6. vooru koostaja oli reegli REF-108, REF-110 ja REF-116 puhul õigesti rakendanud.
+  - REF-109 puhul jäi koondandmestikust välja hääletus, mille API kirjeldus on „Hääletus“, mitte „Lõpphääletus“.
+
+**Kokkuvõte tulemuste kaupa (73 kirjet):**
+- Kinnitatud: 39 (REF 29, EKRE 10).
+- Parandatud: 13 (REF 13).
+- Lahtine: 21 (REF 17, EKRE 4).
+
+Lahtised kirjed on KONTROLLIMATU kirjed, mille esmaallikat ka mina ei leidnud. Lisaks on REF-117 nüüd parandatud kujul KONTROLLIMATU.
+
+**Üldhinnang:**
+- 6. vooru andmed on faktide tasandil usaldusväärsed: ühtegi väljamõeldud URL-i, eelnõunumbrit, kuupäeva ega summat ei leidnud ja kõik hääletusandmed klappisid API-ga.
+- Nõrgemad kohad:
+  - rolli määramine (kaheksa kirjet, valdavalt Reformierakonna enda kasuks, kuid alahinnatud suunas);
+  - üksikud kokkuvõtted, mis lubaduse sõnastust tugevdasid (REF-088, REF-117 ja varasem REF-058).
+- KONTROLLIMATU kirjete hulk (REF-is 18) jääb suureks. See on aus märgistus, mitte viga.
+- Vastupidiselt tegutsemise või vastuolu hinnangut 6. vooru kirjetes ei ole. Ühtegi uut ma ei lisanud.
+
+
+---
+
+# Sõltumatu faktikontroll 3, rühm B: 6. vooru kirjed (Keskerakond, Isamaa)
+
+Kontrolli kuupäev on 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.
+
+**Mida kontrolliti:**
+- Keskerakonna 6. vooru kirjed KESK-101 kuni KESK-155 (55 kirjet, `patch/Z_katvus_KESK.json`).
+- Isamaa 6. vooru kirjed ISA-132 kuni ISA-140 (9 kirjet, `patch/Z_katvus_ISA.json`).
+- Lisaküsimus KESK-095 (peegelsaidi viited).
+- Kokku 65 kirjet. Väärtused võeti failist `out/lubadused.json`. KESK-149 puhul kontrolliti toimetaja muudetud väärtust (`patch/Zz_toimetaja2.json`).
+
+**Väljund:**
+- `patch/Zy_faktikontroll3_B.json`: 13 patši. JSON on valideeritud. Kõik väljad kuuluvad `apply_patches.py` ALLOWED-hulka ja kõik staatuse, rolli ja järjepidevuse väärtused on lubatud nimekirjast.
+- Fail järjestub pärast `Z_katvus_*` ja enne `Zz_toimetaja2.json` faili. KESK-149 kirjet see ei puuduta.
+
+**Meetod:**
+- **Programmitekst.** Keskerakonna PDF (keskerakond.ee/files/valimisplatvorm3.pdf) loeti WebFetchiga viie sihitud päringuga, iga kirje punkt eraldi. Isamaa PDF loeti ühe päringuga üheksa punkti kohta.
+- **Hääletused ja eelnõud.**
+  - Kõik viidatud hääletused (27) ja eelnõulehed (41) võrreldi failidega `data/rk_loppaaletused.json` ja `data/rk_eelnoud.json`. Kõik kuupäevad, häälte arvud ja fraktsioonide seisukohad klappisid.
+  - Kolme lisahääletuse fraktsioonide jaotuse arvutasin ise Riigikogu API üksikhäältest: 562 OE, 722 OE ja 1028 SE tagasilükkamine.
+- **Seadusetekstid ja seletuskirjad (Riigikogu API ja Riigi Teataja):**
+  - 426 SE vastuvõetud tekst;
+  - 690 SE ja 1116 SE seletuskirjad;
+  - keskkonnatasude seaduse kehtiv terviktekst (RT I, 12.05.2026, 13);
+  - RT I, 04.07.2017, 7.
+- **Veebiallikad.** WebFetchiga avasin 27 viidatud või leitud URL-i. WebSearchi päringuid tegin 9 lubatud 25-st.
+- **Ühtluskontroll.** Võrdlesin kirjeid teiste erakondade kirjetega, mis viitavad samale eelnõule või hääletusele (skript) või käsitlevad sama teemat (märksõnaotsing).
+
+## (a) Tulemus kirjete kaupa
+
+Tähised:
+- **kinnitatud:** tõendid toetavad hinnangut.
+- **parandatud:** patš on failis Zy.
+- **lahtine:** tulemust ei saanud kontrollida, kirje jääb KONTROLLIMATU.
+
+| ID | Tulemus | Märkus |
+|---|---|---|
+| KESK-101 | parandatud (tekst) | Programmi lk 3 punkt seob õpetaja alammääraga ka treenerite palgad; kokkuvõttest puudusid treenerid. Lisatud tõend ERR 18.12.2024: treeneri tasu on 1400 €, seost ei ole. TÄHTAEG POLE SAABUNUD on sidus SDE-040-ga. |
+| KESK-102 | kinnitatud | Stat.ee numbrid vastavad: ettevõtlussektor 0,99 / 1,06 / 1,18 / 1,17% SKP-st, kogu T&A 2,08%. Täitmine 17,8% on õigesti arvutatud. Sidus REF-088-ga. |
+| KESK-103 | parandatud (tekst), lahtine | Programm (lk 4, korratud lk 32) lubab liikumist igale põhikooli õpilasele, mitte ainult algklassidele. Kokkuvõte ja viide parandatud. KONTROLLIMATU jääb. |
+| KESK-104 | kinnitatud | ELLUVIIMISEL on sidus EKRE-063-ga. REF-009 erineb sõnaselge tähtaja (2025) tõttu. |
+| KESK-105 | kinnitatud | Sidus ISA-046-ga. Kaitseministeeriumi PDF-i ma ise ei avanud: WebFetchi loataotlusele ei vastatud. |
+| KESK-106 | parandatud (tekst), lahtine | Programm (lk 6) lubab tegevustoetuse suurendamist ja võrdset kohtlemist Kaitseväega varustuse ja väljaõppe osas, mitte rahastuse võrdsustamist. KONTROLLIMATU jääb, sidus ISA-048-ga. |
+| KESK-107 | kinnitatud | Kindlat osakaalu kaitse- või teaduskuludest ei ole. Kaitseministeeriumi PDF-i ma ise ei avanud. |
+| KESK-108 | lahtine | KONTROLLIMATU jääb, sidus EKRE-072-ga. |
+| KESK-109 | kinnitatud | ERR 8.07.2026: Kolgi ja Irbe madaliku kaitseala on algatatud, eeskirja eelnõu on olemas. |
+| KESK-110 | kinnitatud | ERR 13.11.2025: EL-i pliipiirang on ettepaneku staadiumis. Märgalade keeld kehtib 15.02.2023, st enne valimisi. |
+| KESK-111 | **parandatud (hinnang)** | TÄHTAEG POLE SAABUNUD → ELLUVIIMISEL. Ühtlustatud ISA-107-ga: sama tulemus, uus arengukava on koostamisel (ERR 21.08.2025). |
+| KESK-112 | kinnitatud | Planeerimisetapp. Allikaid uuesti ei avanud. |
+| KESK-113 | kinnitatud | ERR 18.11.2026: hange on välja kuulutatud, ehitus algab järgmisel aastal. |
+| KESK-114 | kinnitatud | 338 SE kokkuvõte vastab: loometöötasu koos sotsiaalmaksu kaitsetega. Ka 966 OE hääletus vastab. Vt ühtluse märkus SDE-052 kohta. |
+| KESK-115 | **parandatud (hinnang)** | TÄIDETUD → OSALISELT TÄIDETUD. Vastuvõetud 426 SE § 16 järgi on elutähtsa teenuse osutajad vaid kolme toidutööstusvaldkonna (teravili, liha, piim) suurimad ettevõtjad, põllumajandustootjad mitte. Ühtlustatud E200-169-ga. |
+| KESK-116 | kinnitatud | Programm sõnastab punkti planeerimisreeglina, kokkuvõte on piisavalt täpne. |
+| KESK-117 | kinnitatud | ERR 2.04.2026: Omniva müüakse avalikul enampakkumisel, mitte rahvaaktsiatena. |
+| KESK-118 | kinnitatud | ERR 23.10.2026: 12 kohalikku peatust, valmivad 2032. |
+| KESK-119 | kinnitatud | Sidus KESK-072-ga. Programm: „soodustame tasuta liinide korraldamist üle maakondlike piiride“. |
+| KESK-120 | kinnitatud | ERR 30.09.2026: 160 mln eurot nelja aasta jooksul, toetusmäär 30–50% → 20%. |
+| KESK-121 | kinnitatud | Usaldusväärsus madal on põhjendatud. |
+| KESK-122 | kinnitatud | Hääletused 526, 756 ja 987 SE vastavad. ISA-091 erineb põhjendatult, sest sisaldab lipuprogrammi. |
+| KESK-123 | kinnitatud | ERR 26.03.2026: riik loobus uue jäämurdja hankimisest. TÄHTAEG POLE SAABUNUD on reeglitega kooskõlas, sest Keskerakond ise lubadusest ei loobunud. Vt toimetajale jäetud otsus 2. |
+| KESK-124 | kinnitatud | RT I, 04.07.2017, 7 (robotliikur) avatud. ENNE VALIMISI TÄIDETUD on põhjendatud. |
+| KESK-125 | kinnitatud | 428 SE vastab. Sidus E200-062-ga. Programmis on „e-kviitung“ ehk e-tšekk. |
+| KESK-126 | **parandatud (KONTROLLIMATU lahendatud)** | Vt (b). |
+| KESK-127 | kinnitatud | 408 OE: 13/0, Keskerakond 6 poolt. Programm lk 20 vastab. |
+| KESK-128 | kinnitatud | 932 SE vastab. Programmi tingimus (elas Eestis enne 20.08.1991) vastab. |
+| KESK-129 | lahtine | KONTROLLIMATU jääb. 740 SE hääletus vastab (Keskerakond ei osalenud). |
+| KESK-130 | kinnitatud | agri.ee leping 6.01.2026: Regionaal- ja Põllumajandusministeerium ning Eesti Post, 1 511 300 eurot. |
+| KESK-131 | lahtine | Korrakaitseseaduse eelnõudes ei ole KOV-i volitusi laiendavat eelnõu: 774 SE ja 902 SE on muu sisuga, 1111 SE on menetluses. KONTROLLIMATU jääb. |
+| KESK-132 | kinnitatud | 931 SE hääletus vastab (71/6, Keskerakond 4 poolt). ELLUVIIMISEL on piiripealne, sest arvu kasvu ja rahastust ei mõõdetud. |
+| KESK-133 | kinnitatud | 662 SE (EE-ALARM) vastab. Fraktsioon ei hääletanud ühtselt. |
+| KESK-134 | kinnitatud | ERR: 8111 hooldajat, keskmiselt 61,47 eurot. Sidus SDE-072-ga. |
+| KESK-135 | kinnitatud | 421 SE vastab. |
+| KESK-136 | kinnitatud | 561 SE: 16 → 18 aastat, täitmine 40%. |
+| KESK-137 | parandatud (tekst) | Programm (lk 30) räägib erivajadusega inimestest, mitte puudega inimestest. Hinnang jääb. |
+| KESK-138 | lahtine | Sportlaspalga loomist ei leitud: 518 SE ja 824 SE on muu sisuga. KONTROLLIMATU jääb. |
+| KESK-139 | kinnitatud | ERR 3.04.2024 vastab. |
+| KESK-140 | kinnitatud | ERR 9.09.2025: 17,1 mln eurot, tellija Tallinn, valmib 12.2027. |
+| KESK-141 | lahtine | Riigi panust spordipealinna programmi ei leitud. Leitud dokumendid on ainult peegelsaidil. |
+| KESK-142 | kinnitatud | ERR 2.12.2024 vastab. Patsiendikindlustuse seadust XV Riigikogu eelnõude hulgas ei ole, seega võeti see vastu varasemas koosseisus. |
+| KESK-143 | kinnitatud | 749 SE vastab. |
+| KESK-144 | parandatud (tekst, usaldusväärsus) | Programm (lk 34) lubab tegevuskava „2020–2030“ **rakenduskava** ja elluviimise alustamist. Vahehindamine kinnitab rakenduskava olemasolu ja tegevusi alates 2021. Rakenduskava koostamise kuupäeva ei leidnud, seega usaldusväärsus kõrge → keskmine. |
+| KESK-145 | lahtine | KONTROLLIMATU jääb, sidus ISA-099-ga. |
+| KESK-146 | kinnitatud | Sidus E200-016-ga. |
+| KESK-147 | **parandatud (KONTROLLIMATU lahendatud)** | Vt (b). |
+| KESK-148 | parandatud (tekst) | Programm: puhkepäevaks muudetakse „eelnev või järgnev“ tööpäev. Sidus SDE-005-ga: SDE algatas 636 SE, Keskerakonna hääletust selle kohta ei ole. |
+| KESK-149 | kinnitatud (toimetaja väärtus) | 1003 SE: Keskerakond 4 vastu, 2 ei hääletanud. OSALISELT KOOSKÕLAS ja VASTANE on sidus ISA-085-ga (sama seadus, sama hinnang). |
+| KESK-150 | **parandatud (KONTROLLIMATU lahendatud)** | Vt (b). |
+| KESK-151 | kinnitatud | 905 SE vastab. |
+| KESK-152 | lahtine | KONTROLLIMATU jääb. Sundüürnike hüvitamise eelnõud XV Riigikogus ei ole. |
+| KESK-153 | kinnitatud | ERR 19.02.2026 vastab. 305 SE oli seotud usaldusküsimusega, TÕENDAMATA on õige. |
+| KESK-154 | kinnitatud | 696 SE vastab. |
+| KESK-155 | **parandatud (KONTROLLIMATU lahendatud)** | Vt (b). |
+| ISA-132 | kinnitatud | 465 SE (mikrokvalifikatsioon, 5–30 EAP) vastab. Isamaa 5 poolt. |
+| ISA-133 | kinnitatud | 274 OE: Isamaa 6 ei hääletanud, 2 puudus. |
+| ISA-134 | kinnitatud | Kriis.ee: määrus nr 247, erandid. 562 OE ja 722 OE hääletused arvutasin API-st, Isamaa oli mõlemas 5 poolt. 1012 OE: 6 poolt. Märkus: erandid on laiemad kui ainult humanitaarsed (pereliikmed, töö, õpe). |
+| ISA-135 | **parandatud (fakt)** | Algväärtus 8 → 5 mln eurot. 690 SE seletuskirja järgi tõsteti künnis 5 mln-lt 8 mln-le alles 2024. a ja 12 mln-ni 5.06.2026, mis on uue EL-i määruse järgi suurim künnis. TÄIDETUD jääb. |
+| ISA-136 | kinnitatud | 464 SE: Isamaa 5 poolt. 1075 SE on menetluses. |
+| ISA-137 | kinnitatud | Stat.ee 26.05.2026: mehed 54,9 (2021), 57,9 (2022), 55,2 (2025). Täitmine 7,5% on õige. |
+| ISA-138 | kinnitatud | ERR 17.11.2026: ühe hindamise plaan puudutab tööealisi. Laste valdkondadeülest hindamist ei ole. |
+| ISA-139 | kinnitatud | 990 SE: Isamaa 3 poolt, 4 ei hääletanud, seega ei osalenud. |
+| ISA-140 | kinnitatud | ERR 21.08.2025: uue kava siht on 2035. |
+| KESK-095 | lahtine (URL) | Vt (c). |
+
+Programmiteksti kontrolli tulemus: kõigi 64 kirje lubadus leiti programmist. Viies kirjes oli kokkuvõte ebatäpne: KESK-101, -103, -106, -137 ja -144. Lisaks oli KESK-148 sõnastus kitsam kui programmis ning KESK-115 kokkuvõtet täpsustati. Väljamõeldud eelnõunumbreid, kuupäevi, arve ega URL-e ei leitud.
+
+## (b) Lahendatud KONTROLLIMATU-kirjed
+
+Algselt oli 13 KONTROLLIMATU-kirjet: KESK-103, -106, -108, -126, -129, -131, -138, -141, -145, -147, -150, -152 ja -155. Neist lahendasin 4, lahtiseks jäi 9.
+
+- **KESK-126** (keskkonnatasud KOV-idele, põlevkivitasu Ida-Virumaale).
+  - Muudatus: → TÄHTAEG POLE SAABUNUD, roll TOETAJA, järjepidevus KOOSKÕLAS.
+  - Tõend 1: kehtiva keskkonnatasude seaduse (RT I, 12.05.2026, 13) § 55¹ järgi saab kaevandamisala KOV endiselt 0,275 € tonni kohta. KOV-i osa ei ole pärast valimisi suurendatud; § 55¹ ainus hilisem muudatus puudutab riigieelarvesse kantavaid tasusid.
+  - Tõend 2: Keskerakond hääletas 25.11.2026 SDE eelnõu 1028 SE tagasilükkamise vastu (5 vastu, 2 ei hääletanud; API üksikhääled).
+  - Hinnang on E200-115 peegelpilt: E200 hääletas sama hääletusel tagasilükkamise poolt ja sai OSALISELT KOOSKÕLAS.
+- **KESK-147** (harvikhaiguste arengukava).
+  - Muudatus: → TÄHTAEG POLE SAABUNUD.
+  - Tõend: Sotsiaalministeeriumi programm „Inimkeskne tervishoid 2026–2029“ käsitleb harvikhaigusi ainult rahastuse kaudu (toetusprogramm 3,83 mln € 2026). Arengukava see ei nimeta.
+- **KESK-150** (saatkondade võrk).
+  - Muudatus: → OSALISELT TÄIDETUD, roll OTSUSTUSPROTSESSIST KÕRVAL.
+  - Laienemine: ERR 13.11.2025, 28.04.2026 ja 3.08.2026 järgi avati 2026. a viis uut saatkonda (Jerevan, Chișinău, Bakuu, Brasília, Nairobi).
+  - Vastassuunaline samm: 2024. a suletud peakonsulaadid New Yorgis ja San Franciscos (ERR 26.09.2023).
+- **KESK-155** (riiklik vabatahtlike register).
+  - Muudatus: → TÄHTAEG POLE SAABUNUD.
+  - Tõend: 1116 SE seletuskirja järgi eelnõuga uusi andmekogusid ei looda. Registrit loovat eelnõu XV Riigikogus ei ole.
+
+## (c) Lisaküsimus KESK-095
+
+**Lahtine.** Kultuuriministeeriumi dokumendiregistrist esmaallikat ei leidnud.
+- Ministeeriumi registrit (adr.kul.ee) WebFetch ei avanud: robots.txt ei vastanud.
+- Neli WebSearchi päringut andsid samad EOK tegevustoetuse lepingud ainult adr-docs.karlerss.com peegelsaidil.
+- ERR 22.06.2026 ja Rahandusministeeriumi tulemusvaldkonna „Kultuur ja sport“ koond ei esita Team Estonia summasid aastate kaupa.
+
+Viited jäid muutmata ja hinnang samuti (OSALISELT TÄIDETUD, usaldusväärsus madal). Soovitus: küsida lepingud otse ministeeriumilt või asendada viide registri lingiga, kui register on kättesaadav.
+
+## (d) Allikate kvaliteet
+
+| Domeen või URL | Kus | Hinnang |
+|---|---|---|
+| adr-docs.karlerss.com | KESK-095 (3 viidet) | Kolmanda osapoole peegelsait. Ei asendatud, vt (c). |
+| sonajategu.ee | kõik 55 KESK-i kirjet ja KESK-095 | Lubaduste koondaja, kasutusel programmi asukoha viitena. Programmi PDF on igal 6. vooru kirjel juba `allika_url`-is, seega ükski hinnang sellele ei tugine. KESK-095 `allika_url` on ainult sonajategu; soovitus: asendada programmi PDF-iga. |
+| api.riigikogu.ee/api/volumes/drafts?membership=15 | KESK-116, KESK-152 | Üldine päringu-URL, mitte konkreetne tõend. See tõestab ainult puudumist, sobib, kuid on nõrk viide. |
+| reform.ee (koalitsiooniprogramm) | KESK-150 | Valitsusliidu programm erakonna saidil. Sobib valitsuse kavatsuste kohta, soovitavalt valitsus.ee versioon. Kirjes on nüüd lisaks ERR. |
+| kaitseministeerium.ee PDF | KESK-105, KESK-107 | Esmaallikas, kuid mina seda ei avanud (WebFetchi loataotlus aegus). Samad faktid on ISA-046 kirjes. |
+
+Muud viited on esmaallikad või tunnustatud meedia: Riigikogu, Riigi Teataja, stat.ee, agri.ee, sm.ee, tervisekassa.ee, riigikontroll.ee, keskkonnaamet.ee, kriis.ee ja ERR. Sotsiaalmeediat ega anonüümseid lehti ei leidnud.
+
+## (e) Paranduste osakaal ja üldhinnang
+
+| | Kirjeid | Osakaal 65-st |
+|---|---|---|
+| Kontrollitud | 65 | |
+| Tõendatud viga parandatud | 9 (KESK-101, -103, -106, -111, -115, -137, -144, -148, ISA-135) | 13,8% |
+| – neist hinnang muutus | 2 (KESK-111, KESK-115) | 3,1% |
+| – neist fakti või väärtuse viga | 1 (ISA-135) | |
+| – neist tekst või usaldusväärsus | 6 | |
+| KONTROLLIMATU lahendatud | 4 | |
+| Patše kokku | 13 | |
+| Lahtiseks jäänud | 7 KONTROLLIMATU + KESK-095 URL | |
+
+**Üldhinnang:**
+- **Faktiline alus on 6. vooru kirjetes tugev.** Kõik 27 viidatud hääletust ja kõik eelnõuviited vastasid Riigikogu andmetele. Kontrollitud seadusetekstid ja seletuskirjad toetasid kirjeid. Ainus faktiviga oli ISA-135 algväärtus.
+- **Nõrgim koht on kokkuvõtete täpsus.** Mitmes kirjes oli lubaduse ulatus programmi sõnastusest kitsam või erinev: algklassid vs kogu põhikool, puue vs erivajadus, tegevuskava vs rakenduskava, puudusid treenerid. Hinnangut see ei muutnud.
+- **Ühtlus teiste erakondadega vajas kahel juhul parandust.** KESK-115 oli rangemalt täidetuks loetud kui E200-169 ja KESK-111 erines ISA-107-st.
+- **Vastuoluhinnanguid 6. vooru kirjetes ei ole.** KESK-149 osaline vastuolu on sidus ISA-085-ga.
+- **Avaldamiseks sobivus:** kirjed sobivad avaldamiseks pärast Zy-patši rakendamist.
+
+## Toimetajale jäetud otsused (ei ole vead)
+
+1. **KESK-114 ja SDE-052.** Mõlemad käsitlevad vabakutseliste loovisikute sotsiaalseid tagatisi ja viitavad 966 OE-le. KESK-114 arvestab ka 338 SE-d (loometöötasu sotsiaalmaksu kaitsetega) ja on OSALISELT TÄIDETUD. SDE-052 jätab 338 SE arvestamata ja on TÄHTAEG POLE SAABUNUD.
+   - Erinevus on sõnastusega põhjendatav: KESK lubas tagatisi „tugevdada“, SDE lubas luua tervikliku süsteemi koos vanemahüvitisega.
+   - SDE kontrollija võiks siiski 338 SE kirjesse lisada.
+2. **KESK-123.** Valitsus loobus uue jäämurdja hankimisest (ERR 26.03.2026). Lubadus ei ole vaikimisi tähtajaks (märts 2027) saavutatav. BRIEF.md järgi on TÄITMATA lubatud, kui „lubadusest on ametlikult loobutud“. Jätsin TÄHTAEG POLE SAABUNUD, sest loobuja ei olnud erakond ise.
+3. **KESK-144.** Kui rakenduskava koostati pärast 5.03.2023, on õige staatus TÄIDETUD, mitte ENNE VALIMISI TÄIDETUD.
+4. **ISA-134.** Venemaa kodanike sisenemispiirangul on laiemad erandid kui ainult humanitaarsed. Rangema lugemise korral võiks kaaluda staatust OSALISELT TÄIDETUD.
+5. **KESK-149.** Toimetaja põhjendus viitab metoodilise eeskujuna kirjele E200-136, mis käsitleb mandaate. Sisuline võrdluskirje on ISA-085 (sama seadus 1003 SE, sama hinnang). Põhjendusse võiks lisada viite ISA-085-le.
+
+
+---
+
+# Sõltumatu faktikontroll 3, rühm C: Eesti 200 ja SDE 6. vooru kirjed
+
+Kontrolli kuupäev: 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.
+
+**Kontrollitud kirjed (62):**
+- Eesti 200: E200-123 … E200-171 (49 kirjet, `patch/Z_katvus_E200.json`).
+- SDE: SDE-129 … SDE-141 (13 kirjet, `patch/Z_katvus_SDE.json`).
+
+`out/lubadused.json` kirjed on samad mis Z-failides; lahknevusi ei olnud.
+
+**Väljund:** `patch/Zy_faktikontroll3_C.json`
+- Selles on 3 patši, kõik ainult lubatud väljadega.
+- JSON on valideeritud ja iga muudetud `pohjendus` lõpeb märkega „[Faktikontroll 3, 14.12.2026: …]“.
+- Failinimi järjestub pärast `Z_katvus_*` ja enne `Zz_toimetaja2.json`.
+- Skripte (`apply_patches.py` jt) ma ei käivitanud.
+
+**Meetod:**
+- **Programmitekst.**
+  - Eesti 200: kõik 49 kirjet võrdlesin kohaliku täistekstiga `src/E200_rk2023.txt` (eesti200.ee/rk-2023 koopia). Iga lubaduse lause leiti õigest peatükist. Veebilehte ma uuesti ei avanud, sest WebFetchi päring jäi kinnitamata.
+  - SDE: 13 kirjet võrdlesin PDF-iga (sotsid.ee, WebFetch). Leheküljed ja alapeatükid klappisid.
+- **Hääletused.** Kõik 27 viidatud hääletust kontrollisin `data/rk_loppaaletused.json`-ist. Esimese lugemise hääletuse 246 SE kohta arvutasin üksikhäältest API-st. Kõik kuupäevad, koondarvud ning E200 ja SDE fraktsioonide jaotused klappisid.
+- **Eelnõud.**
+  - Kõigi 40 eelnõuviite numbri, algatajad, seisu ja kuupäevad kontrollisin `data/rk_eelnoud.json`-ist. Menetluse kuupäevad (väljakuulutamine, RT-s avaldamine) klappisid.
+  - Vastuvõetud seaduste lõpptekste lugesin Riigikogu API failidest: 767, 426, 668, 684, 824 (ka seletuskiri), 556, 688 (ka seletuskiri), 555, 565, 401, 732, 612, 519 ja 819 SE. Lisaks lugesin 948 SE eelnõu teksti.
+- **Veebiallikad.** WebFetchiga avasin 53 viidatud veebiallikat. Kõik olid olemas ja vastasid sisult, välja arvatud allpool nimetatud kõrvalekalded.
+- **WebSearch:** kasutasin 5 päringut 25 lubatust.
+
+## (a) Tulemus kirjete kaupa
+
+| ID | Tulemus | Märkus |
+|---|---|---|
+| E200-123 | kinnitatud | 767 SE § 1 p 7–8: ülempiir 3% → 1,5% + euribor, laenusaaja maksab kuni 5%. Jõustus 1.09.2026 (§ 3). HTM-i juhtis K. Kallas (E200). Hääletus 77:0, E200 12 poolt. |
+| E200-124 | kinnitatud | 767 SE § 1 p 14–15: tagasimakse kahekordsest neljakordseks õppeajaks, maksimum 20 → 25 aastat. |
+| E200-125 | kinnitatud | ERR 19.12.2024 arvud klapivad. Arvutus 406/702 × 1,84 ≈ 1,06% SKP-st on õige. |
+| E200-126 | kinnitatud, märkus | ERR-i allikad klapivad. Märkus toimetajale (vt (e) toimetaja otsused, p 1). |
+| E200-127 | kinnitatud | ERR 3.01.2023 ja 27.02.2024 klapivad. Madal usaldusväärsus on põhjendatud. |
+| E200-128 | kinnitatud | 565 SE sisu ja hääletus (62:0, E200 11 poolt) klapivad. Seadus jõustus avaldamisele järgneval päeval. |
+| E200-129 | kinnitatud | 426 SE: HOS § 36 lg 2¹ p 1–2 ja ERR-i seaduse § 5 lg 4 klapivad. Jõustus 18.10.2024. 668 SE § 81 lg 3 p 4–5 klapib. Väike märkus: 668 SE „jõustub 1.10.2026“ on tegelikult juba jõustunud. |
+| E200-130 | kinnitatud | 338 SE (algataja kultuurikomisjon) ja hääletus 54:1. Nordecon, nurgakivi 21.11.2025, valmimiseni „peaaegu kaks aastat“. |
+| E200-131 | kinnitatud | 585 SE ülempiiri ei sisalda. 752 SE kokkuvõttes on kampaaniakulude ülempiir 1 000 000 €, eelnõu on II lugemisel. Ühtne SDE-127-ga. |
+| E200-132 | kinnitatud | 585 SE. Registris sellist eelnõud ei ole. |
+| E200-133 | kinnitatud | 684 SE § 15 lg 3: esitamine algab 12. ja lõpeb 9. päeval; erakorralistel valimistel 4.–2. päev. E200 on kaasalgataja, OSALISELT KOOSKÕLAS on põhjendatud. |
+| E200-134 | kinnitatud | 688 SE lõpptekstis noortevolikogusid ei käsitleta. Rahvaküsitluse 10% klapib. |
+| E200-135 | kinnitatud | 552 SE (EKRE, tagasi lükatud) ja 978 SE (I lugemine) klapivad. |
+| E200-136 | kinnitatud | 246 SE tagasilükkamine 6.03.2024: 46:10, E200 10 poolt, 2 ei hääletanud, 2 puudus (API üksikhääled). Ühtne KESK-149-ga (Zz-patš). |
+| E200-137 | kinnitatud | ERR: 192,82 / 90,79 / 87,27 / 80,39 €/MWh (ERR-i tekstis 80,38) ja 2026. a u 85 €/MWh. Täitmise protsent 84,6 on õige. |
+| E200-138 | kinnitatud | 556 SE § 87¹ lg 6 (95%, 38 000 €/MVA) ja § 111³ lg 16 (17.03.2023) klapivad. Ühtne REF-019-ga (OSALISELT TÄIDETUD). |
+| E200-139 | **parandatud (tekst)** | Vt (e). Kirjes oli väide, et ülevaade ei täpsusta elektri hinna leevenduse aega. See oli vale: ülevaate järgi oli see 2021–2023. Lisatud ERR 7.08.2026. Staatus jääb. |
+| E200-140 | kinnitatud | ERR 30.07.2025 ja 18.08.2026 klapivad. |
+| E200-141 | kinnitatud | fin.ee 31.10.2025: määrused nr 35 ja nr 6, 21 hanget, 52%. Süsiniku jalajälje kriteeriumi ei ole. |
+| E200-142 | kinnitatud | 824 SE § 5 lg 1. Seletuskirja järgi juhtis minister komisjoni ka enne, koosseisu ametnike osas seadus ei muutnud. TÕENDAMATA on põhjendatud. |
+| E200-143 | kinnitatud | ERR News 31.10.2022 (URL-i lõpp „research-education“, kuid artikkel on õige) klapib. |
+| E200-144 | kinnitatud, allika märkus | Viidatud on ainult API üldaadress (vt (d)). |
+| E200-145 | kinnitatud | ERR 3.10.2022 ja 5.11.2023 (riik toetas 2,25 mln €) klapivad. |
+| E200-146 | kinnitatud | EMTA: 33%, 0,8/1,6%, kuumäär 886 € (2026) ja 946 € (2027). |
+| E200-147 | kinnitatud | 657 SE ja hääletus 53:27 (E200 12 poolt). |
+| E200-148 | kinnitatud | 401 SE § 15¹ (perearstiabi, ämmaemandus, füsioteraapia, õendusabi) ja ERR 5.05.2025 (230/125) klapivad. |
+| E200-149 | kinnitatud | 1123 SE (E200 ja REF, 10.12.2026, menetluses). |
+| E200-150 | kinnitatud | 999 SE sissejuhatus (koordinatsiooniteenus 1.05.2028) ja ERR 12.07.2025 (200–250 terviseteejuhti, 1/5 perearsti kohta) klapivad. |
+| E200-151 | kinnitatud | 998 SE ja ERR 13.08.2026 (Tervisekassa alates 1.10.2027) klapivad. |
+| E200-152 | kinnitatud | 999 SE: TERVIK 1.11.2027, kogukulu u 64 mln €. ERR nimetab 14,7 mln „välisabiks“, mitte otse EL-i toetuseks (väike sõnastuserinevus). |
+| E200-153 | kinnitatud | 732 SE § 130¹²: lühiajaline, päevane kaugtõlge. Jõustus 1.01.2026. |
+| E200-154 | kinnitatud | 1070 SE ja 500 SE (hääletus 63:4) klapivad. |
+| E200-155 | kinnitatud | ERR 5.05.2025 ja 922 SE klapivad. |
+| E200-156 | kinnitatud | 948 SE tekst ei laienda diskrimineerimiskeelu aluseid. Ühtne SDE-115-ga: SDE lubadus hõlmab ka voliniku volitusi, seepärast on seal ELLUVIIMISEL. |
+| E200-157 | kinnitatud | 585 SE. |
+| E200-158 | kinnitatud | 688 SE: rahvaküsitlus 10% ja § 31¹ klapivad. Hea tava kohustust tekstis ei ole. |
+| E200-159 | kinnitatud | 688 SE § 2 lg 3 klapib sõna-sõnalt sisuga. |
+| E200-160 | kinnitatud, märkus | 688 SE § 47 lg 1 klapib. Märkus toimetajale (vt (e) toimetaja otsused, p 2). |
+| E200-161 | kinnitatud | Eurostat (3.11.2025): 1 NUTS 2 ja 5 NUTS 3 piirkonda. ERR-i arvamuslugu 30.07.2024. |
+| E200-162 | kinnitatud | 683 SE (eriplaneeringu menetlus 4 a, detailplaneeringu 2,2 a, kehtivus 10 a) ja 906 SE hääletus klapivad. |
+| E200-163 | kinnitatud | 555 SE sissejuhatus (1000 MW, 34 mln € aastas, põlevkivijaamad) klapib. Hange on tehnoloogianeutraalne. |
+| E200-164 | kinnitatud | ERR 19.12.2023 (40%/70%, 10 + 15 mln) ja 11.02.2026 (kuni 80%, 50%, u 30 maja) klapivad. |
+| E200-165 | kinnitatud | ERR 24.08.2023 ja 27.11.2025 klapivad. |
+| E200-166 | kinnitatud | Riigikontroll 13.10.2025: siduvaid norme ei ole, ettepanek oli 1–2 väljumist. |
+| E200-167 | kinnitatud | Riigikontrolli tabel: Hiiumaa 63/69 = 91%, Põhja-Eesti 5% (12/235). |
+| E200-168 | kinnitatud | ERR 20.11.2024 (Svet, 9 huvilist, 27 mln) ja 16.07.2026 klapivad. |
+| E200-169 | kinnitatud, ühtluse märkus | 426 SE toiduseaduse 7¹. ptk hõlmab töötlejaid (teravili, liha, piim), mitte primaartootjaid. Vt ühtlus KESK-115-ga allpool. |
+| E200-170 | kinnitatud, allika märkus | Viidatud on API üldaadress (vt (d)). |
+| E200-171 | kinnitatud | 612 SE (Keskkonnaamet, § 20 omandamine; jõustus 1.09.2026) ja 1121 SE (algataja keskkonnakomisjon) klapivad. |
+| SDE-129 | kinnitatud | 147 SE (usaldusküsimus; 59:35, SDE 9 poolt) ja 512 SE (SDE 6 poolt) klapivad. Hinnang ja roll on samad mis FK2-s kinnitatud SDE-015 ja E200-042 puhul („sama otsus, sama hinnang“). |
+| SDE-130 | kinnitatud | ERR 16.09.2024, 12.12.2025 ja 5.01.2026 klapivad. Ühtne EKRE-120-ga. |
+| SDE-131 | kinnitatud | EMTA kaugtöö leht (5.11.2025): maksuvaba hüvitis ainult kuludokumendi alusel. |
+| SDE-132 | **parandatud (fakt)** | Baasmäär ja tegelik_vaartus 410 → 443 € (vt (e)). Hinnang jääb. |
+| SDE-133 | kinnitatud, allika märkus | themayor.eu (vt (d)). Esmaallikat ei leidnud. |
+| SDE-134 | **lahtine** | KONTROLLIMATU jääb (vt (b)). |
+| SDE-135 | kinnitatud | ERR 24.03.2023, 5.06.2025 ja 15.06.2026 klapivad. 814 SE kohustust ei sisalda. |
+| SDE-136 | **parandatud (tekst)** | Programmis on „mitmekesisemaks ja pädevamaks“, kokkuvõttest puudus teine pool. Tõendusse lisatud 819 SE asjatundjaid puudutavad sätted. TÄIDETUD jääb. |
+| SDE-137 | kinnitatud | sm.ee visioonidokument (6 maakonda, 1,9/1,9/1,7 mln) klapib. „Seaduspakett 2025. a oktoobriks“ on dokumendis ettevalmistuse tähtaeg, mitte vastuvõtmise tähtaeg (väike sõnastuserinevus). |
+| SDE-138 | kinnitatud | ERR 20.07.2022: ainult tuulepargid, jõustus 1.07.2023. 541 SE hääletusel SDE: 6 ei hääletanud, 3 puudus. Programm ise nimetab tuulikutasu näitena. |
+| SDE-139 | kinnitatud | 308 SE (SDE 7 poolt) ja 359 SE (SDE 6 poolt) klapivad. Ühtne ISA-078-ga (TÄIDETUD). |
+| SDE-140 | kinnitatud | ERR 8.01.2026 ja ENMAK 2035 kokkuvõte (juhitav võimsus 1000 → 2000 MW, tuumaenergia võimalus avatud) klapivad. |
+| SDE-141 | kinnitatud | ERR 15.01.2024 (19 mln €, rektor nimetab siseministri tööd), 20.06.2026 (515 lõpetajat, +68) ja 30.08.2026 (440 = 276 + 164) klapivad. Siseminister oli sel ajal Läänemets (SDE). |
+
+## (b) KONTROLLIMATU kirjed
+
+Rühmas oli üks „Kontrollimata:“ kirje.
+
+- **SDE-134 (filmirežissööri- ja heliloojapalk): lahendamata.**
+  - Kolm sihitud otsingut ei andnud allikat, mis näitaks, et sellised loomepalgad on kehtestatud või neist on loobutud.
+  - Leitud allikad räägivad kunstniku- ja kirjanikupalgast, noorte loojate 10 000-eurosest stipendiumist ja kultuuritöötajate miinimumpalgast.
+  - Registris sellist eelnõud ei ole.
+  - Kirje jääb KONTROLLIMATU ja eesliide „Kontrollimata:“ jääb alles.
+
+## (c) Lisaülesanded
+
+Minu rühmale lisaülesandeid ei antud (REF-058, REF-051 ja KESK-095 kuuluvad teistele rühmadele).
+
+**Ühtlus teiste erakondadega (ülesanne 2).** Võrdlesin kõiki kirjeid, mis viitavad samale eelnõule. Ühtsed on:
+- 767 SE: ISA-027, REF-096, SDE-044;
+- 585 ja 752 SE: SDE-127, SDE-124;
+- 948 SE: SDE-115;
+- 556 SE: REF-019;
+- 308, 359 ja 541 SE: ISA-078, SDE-078;
+- 819 SE: E200-070;
+- 246 SE: KESK-149;
+- 147 ja 512 SE: SDE-015, E200-042.
+
+**Ebaühtlus (väljaspool minu erakondi, patšimata):** 426 SE puhul on KESK-115 („suuremad põllumajandus- ja toiduettevõtted määratakse elutähtsa teenuse osutajateks“) TÄIDETUD, aga E200-169 (sama sisu) OSALISELT TÄIDETUD.
+- Seaduse tekst toetab E200-169 hinnangut. Toiduseaduse § 46² lg 3 hõlmab ainult teravilja-, pagari- ja makarontoodete tootmist ning liha ja piima käitlemist. Põllumajanduslikud primaartootjad ei ole hõlmatud.
+- Soovitus: KESK-i rühm või toimetaja vaataks KESK-115 üle (OSALISELT TÄIDETUD).
+- REF-070 („toiduga varustamine määratletakse elutähtsa teenusena“) on teistsuguse sisuga ja jääb TÄIDETUD.
+
+## (d) Allikate kvaliteet
+
+| URL või domeen | Kirje | Hinnang |
+|---|---|---|
+| themayor.eu | SDE-133 | Euroopa omavalitsusuudiste portaal, täiendav allikas (3. tase). Tallinna esmaallikat (linna otsus või teade) ühe otsinguga ei leidnud. Jäetud alles märkusega, usaldusväärsus on juba madal. |
+| `https://api.riigikogu.ee/api/volumes/drafts` (ilma ID-ta) | E200-144, E200-170 | Esmase allika üldaadress, mitte konkreetne dokument. Väide „registris sellist eelnõud ei ole“ on kontrollitav ainult `data/rk_eelnoud.json` kaudu. Soovitus: lisada viide registri koondfailile või jätta üldaadress välja. Hinnangut see ei mõjuta. |
+| news.err.ee/1608772486/research-education ja news.err.ee/1608739459/sports | E200-143, SDE-134 | URL-i lõpp ei vasta pealkirjale, kuid ERR-i artikli ID avab õige artikli (kontrollitud). Probleemi ei ole. |
+| saaremaavald.ee, valga.ee | SDE-137 | Omavalitsuste ametijuhendid. Esmaallikad, sobivad. |
+| eesti200.ee/rk-2023 | kõik E200 kirjed | Programmi esmaallikas. Tekst on kontrollitud kohaliku koopia põhjal. |
+
+Teisi peegelsaite, Vikipeediat, sotsiaalmeediat ega sonajategu.ee viiteid neis 62 kirjes ei ole. Väljamõeldud URL-e, eelnõunumbreid, kuupäevi ega arve ei leidnud.
+
+## (e) Paranduste osakaal ja üldhinnang
+
+**Parandused:**
+
+- **SDE-132 (fakt).**
+  - Kirjes oli baasmääras töötuskindlustushüvitis 2026. aastal 410 €.
+  - Vastuvõetud 519 SE § 9¹ järgi on see 50% eelmise aasta 1. juuli alammäärast, ehk 886 € alusel 443 € 30 päeva kohta.
+  - Kirjes juba viidatud teabepäeva materjal (9.12.2025) nimetab samuti 443 €. 410 € oli eelnõu näide 2024. a alammäära põhjal.
+  - Sama viga parandati 2. faktikontrollis kirjes KESK-045.
+  - Hinnang OSALISELT TÄIDETUD jääb (443 € > 362 €).
+- **E200-139 (tekst ja tõendus).**
+  - Põhjenduse väide „elektri hinna leevenduse aega ülevaade ei täpsusta“ oli vale. ERR 6.03.2026 järgi oli see 2021–2022 ja 2022–2023, s.t valdavalt enne analüüsiperioodi.
+  - Lisatud ERR 7.08.2026: seadus nõuab kvooditulu kasutamist kliima- ja energiaprojektideks, loetletud valdkonnad katavad u 79% tulust.
+  - OSALISELT TÄIDETUD jääb, sest kogu tulu jaotust ei ole avaldatud. Usaldusväärsus jääb madalaks.
+- **SDE-136 (lubaduse kokkuvõte ja tõendus).**
+  - Kokkuvõttest puudus programmi sõna „pädevamaks“.
+  - Tõendus kirjeldas ainult soolise esindatuse nõuet. Vastuvõetud 819 SE järgi on asjatundjaid ühe võrra rohkem kui fraktsioone, nad valitakse avalikul konkursil ja nad ei tohi olla erakonna juhtorgani liikmed.
+  - TÄIDETUD jääb ja on nüüd paremini põhjendatud.
+
+**Osakaal:**
+
+| Näitaja | Kirjeid | Osakaal |
+|---|---|---|
+| Kontrollitud | 62 | 100% |
+| Parandatud (fakt või tekst) | 3 | 4,8% |
+| Muudetud staatus, järjepidevus või roll | 0 | 0% |
+| Lahtine | 1 (SDE-134) | 1,6% |
+
+Erakonniti: E200 1/49 (2%), SDE 2/13 (15%).
+
+**Üldhinnang:**
+
+- **Faktiline alus on väga tugev.**
+  - Kõik 27 hääletust ja kõik eelnõuviited vastasid Riigikogu andmetele.
+  - 14 seaduse lõpptekstis olid viidatud paragrahvid ja jõustumiskuupäevad õiged.
+  - Kõik avatud veebiallikad toetasid väidet; kõrvalekalded on üksikud arvud ja ajamärked, mis on eespool parandatud või märgitud.
+- **Hinnangud on konservatiivsed ja sidusad.**
+  - Ainus VASTUPIDISELT/VASTUOLUS kirje (SDE-129) järgib FK2-s kinnitatud SDE-015 ja E200-042 loogikat.
+  - Neli OSALISELT KOOSKÕLAS kirjet järgivad FK2 reeglit (osaline vastuolu või põhjendatud hääl).
+- **Nõrgim koht** on TÕENDAMATA kasutamine juhtudel, kus erakonna enda minister muutis just lubadust puudutavat sätet, kuid lubatut ei teinud (E200-160, osaliselt E200-142). See on tõlgendusküsimus, mitte viga.
+- **Avaldamiseks sobivus:** need 62 kirjet sobivad pärast Zy-patši rakendamist avaldamiseks.
+
+**Toimetaja otsused (ei ole vead):**
+
+1. **E200-126.**
+   - Allikad näitavad, et Ühendkuningriigi 4. brigaad on määratud Eesti kaitseks, kuid seda hoitakse Ühendkuningriigis. Eestis paiknev lahingugrupp on olnud siin 2017. aastast ja kasvab 2027. aastal.
+   - Seega sobiks staatuse definitsioonidega paremini ELLUVIIMISEL kui OSALISELT TÄIDETUD (sarnane ISA-046 ja KESK-105 hinnanguga).
+   - Jätsin hinnangu muutmata, sest viga ei ole üheselt tõendatud.
+2. **E200-160.**
+   - Eesti 200 ministri juhitud ministeerium sõnastas 688 SE-ga uuesti just KOKS § 47 lõike 1. Seletuskirja järgi jäeti volikoguväliste liikmete reeglid teadlikult kehtestamata (KOV-i enesekorraldus).
+   - See on erakonna enda dokumenteeritud otsus mitte teha lubatut. Rangema lugemise korral oleks hinnang OSALISELT KOOSKÕLAS, mitte TÕENDAMATA.
+3. **KESK-115 ja E200-169** ühtlustamine, vt (c).
+4. **Väikesed ajavormid.** Kirjetes E200-129 ja E200-169 („668 SE jõustub 1.10.2026“) ning E200-171 („jõustub 1.09.2026“) on seadused 14.12.2026 seisuga juba jõustunud. Neid ma ei patšinud.
+
+
+---
+
 # Sõltumatu faktikontroll 2: kontroll enne avaldamist
 
 Kontrolli kuupäev on 12.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.

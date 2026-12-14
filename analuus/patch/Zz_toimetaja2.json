@@ -5,7 +5,44 @@
    "id": "KESK-149",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "pohjendus": "Platvormitöö õigusraamistik on loodud (1003 SE), kuid lubatud kindlustuste tagamist seadus ei sisalda. Keskerakond hääletas seaduse vastu; põhjendust ei leitud. Kuna seadus täidab lubadust vaid osaliselt, ei ole vastuhääl lubadusega otseses vastuolus. Hinnatud samamoodi nagu E200-136 ja faktikontrolli teises voorus leevendatud osalised vastuolud: OSALISELT KOOSKÕLAS, roll VASTANE."
+   "pohjendus": "Platvormitöö õigusraamistik on loodud (1003 SE), kuid lubatud kindlustuste tagamist seadus ei sisalda. Keskerakond hääletas seaduse vastu; põhjendust ei leitud. Kuna seadus täidab lubadust vaid osaliselt, ei ole vastuhääl lubadusega otseses vastuolus. Hinnatud samamoodi nagu ISA-085 (sama seadus 1003 SE, sama hinnang) ja E200-136 ja faktikontrolli teises voorus leevendatud osalised vastuolud: OSALISELT KOOSKÕLAS, roll VASTANE."
+  },
+  {
+   "id": "E200-126",
+   "staatus": "ELLUVIIMISEL",
+   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 eraldi tegevust ei tuvastatud. [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105]"
+  },
+  {
+   "id": "E200-160",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "pohjendus": "Lubatud 50% ekspertide nõuet ei ole seadusesse viidud, kuigi Eesti 200 ministri ministeerium muutis just seda sätet; vaikimisi tähtaeg ei ole möödas. [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS: Eesti 200 ministri juhitud ministeerium muutis 688 SE-ga just seda sätet ja jättis seletuskirja järgi volikoguväliste liikmete reeglid teadlikult kehtestamata (KOV-i enesekorraldus); põhjendatud otsus on teise faktikontrolli reegli järgi osaliselt kooskõlas]"
+  },
+  {
+   "id": "REF-015",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "pohjendus": "Seadusemuudatused on vastu võetud ja jõustumas, kuid kahe aasta piiri tegelik saavutamine (asukohavalikust ehitusloani) ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud taastuvenergia ja suurprojektide menetluse kiirendamise seaduste hääletused; hinnang muutmata, usaldusväärsus tõstetud] [Toimetaja, 14.12.2026: roll KAASALGATAJA → PEAMINE ALGATAJA: menetluse kiirendamise eelnõud (sh 906 SE) valmistasid ette Reformierakonna ministrite juhitud ministeeriumid; ühtlustatud kirjega REF-087]"
+  },
+  {
+   "id": "REF-082",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "pohjendus": "Varude loomise kohustus on seadusesse kirjutatud ja seadus on avaldatud, kuid varude tegelikku mahtu riigis, omavalitsustes ja kodudes ei kontrollitud. Reformierakonna fraktsioon hääletas seaduse poolt. [Toimetaja, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA: 668 SE valmistasid ette Riigikantselei ja Reformierakonna ministri juhitud Kaitseministeerium koos Justiits- ja Digiministeeriumiga (Riigikogu eelnõu toimik 1-1/15-668)]"
+  },
+  {
+   "id": "REF-136",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "pohjendus": "Ülesannete jaotus on seadusesse kirjutatud ja omavalitsuste roll täpsustatud; Päästeameti peavastutuse sätet ei kontrollitud ning ressursid on vähenenud. [Toimetaja, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA: 668 SE valmistasid ette Riigikantselei ja Reformierakonna ministri juhitud Kaitseministeerium koos Justiits- ja Digiministeeriumiga (Riigikogu eelnõu toimik 1-1/15-668)]"
+  },
+  {
+   "id": "E200-129",
+   "toendusmaterjal": "Valitsuse eelnõu 426 SE (hädaolukorra seaduse muutmine, CER-direktiivi ülevõtmine; algatatud 6.05.2024, Siseministeerium, minister SDE-st) lisas hädaolukorra seaduse § 36 lõikesse 2¹ elutähtsate teenustena avalik-õigusliku meediateenuse toimimise ja selleks vajaliku ringhäälinguvõrgu teenuse ning sätestas ERR-i seaduse § 5 lõikes 4, et Rahvusringhääling on elutähtsa teenuse osutaja. Riigikogu võttis seaduse vastu 25.09.2024 (63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt), seadus jõustus 18.10.2024. Kriisiolukorra ja riigikaitse seadus (668 SE, vastu võetud 2.06.2026, jõustus 1.10.2026) säilitab mõlemad teenused elutähtsate teenuste loetelus (§ 81 lg 3 p 4–5)."
+  },
+  {
+   "id": "E200-169",
+   "toendusmaterjal": "Hädaolukorra seaduse muudatus 426 SE (Siseministeerium; vastu võetud 25.09.2024, 63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt; jõustus 18.10.2024) lisas elutähtsate teenuste hulka toiduga varustamise, mille toimepidevust korraldab Regionaal- ja Põllumajandusministeerium; toiduseaduse uue peatüki järgi määratakse elutähtsa teenuse osutajaks teravilja-, pagari- või makarontoodete tootmise, liha käitlemise ja piima käitlemise valdkonnas suurima müügituluga ettevõtja. Kriisiolukorra ja riigikaitse seadus (668 SE, jõustus 1.10.2026) säilitab toiduga varustamise elutähtsa teenusena."
+  },
+  {
+   "id": "E200-171",
+   "toendusmaterjal": "Looduskaitseseaduse muudatus 612 SE (Kliimaministeerium; vastu võetud 17.06.2026, 48 poolt, 7 vastu; Eesti 200 fraktsioonist 11 poolt; jõustus 1.09.2026) vähendab looduskaitse halduskoormust (nt kaitse alla võtmise ettepanekut saab teha ainult Keskkonnaamet, muudetakse kinnisasja riigipoolse omandamise tingimusi); vabatahtliku looduskaitse lepingulist korda vastuvõetud tekst ei sisalda. Looduskaitseseaduse järgmine muudatus 1121 SE algatati 10.12.2026 ja on menetluses. Muid sellesisulisi eelnõusid registris ei ole."
   }
  ]
 }

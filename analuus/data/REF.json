@@ -535,7 +535,7 @@
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "KAASALGATAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "Riigikogu võttis 20.05.2026 vastu planeerimisseaduse muudatused (51:7:1): kohaliku omavalitsuse eriplaneering kaotatakse ja nt tuulepargid planeeritakse detailplaneeringuga (ERR-i andmetel keskmiselt ~2,2 aastat eriplaneeringu ~4 aasta asemel); menetlustähtaegade järelevalve Maa- ja Ruumiametile; jõustumine 2026. a II poolel. Asukohavalikust ehitusloani kuluva aja statistikat ei leitud. Riigikogu lõpphääletused (API): 308 SE lõpphääletus 28.05.2024: 55 poolt, 18 vastu, 28 erapooletut; Reformierakonna fraktsioon 31 poolt, 4 puudus, 2 ei hääletanud (seisukoht: poolt); 359 SE lõpphääletus 25.09.2024: 53 poolt, 22 vastu, 26 erapooletut; Reformierakonna fraktsioon 32 poolt, 3 puudus, 2 ei hääletanud (seisukoht: poolt); 541 SE lõpphääletus 18.06.2025: 46 poolt, 12 vastu, 43 erapooletut; Reformierakonna fraktsioon 31 poolt, 3 ei hääletanud, 3 puudus (seisukoht: poolt); 906 SE lõpphääletus 25.11.2026: 58 poolt, 8 vastu, 34 erapooletut; Reformierakonna fraktsioon 34 poolt, 2 puudus (seisukoht: poolt). Kiirendamise seadused: 308 SE (meretuulepargi ühendluba, Kliimaministeerium), 359 SE (ülekaaluka avaliku huviga taastuvenergia projektide kiirendatud menetlus, Kliimaministeerium), 541 SE (riigi eriplaneeringu muudatused), 906 SE (strateegiliste investeeringute ekspressrada, välja kuulutatud 7.12.2026). Reformierakonna fraktsioon hääletas kõigi poolt.",
@@ -550,7 +550,7 @@
     "https://api.riigikogu.ee/api/votings/a5e69a83-657e-49f5-9be9-1303573ea810",
     "https://api.riigikogu.ee/api/votings/62e6f71a-262b-47ff-8753-f129104566b7"
    ],
-   "pohjendus": "Seadusemuudatused on vastu võetud ja jõustumas, kuid kahe aasta piiri tegelik saavutamine (asukohavalikust ehitusloani) ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud taastuvenergia ja suurprojektide menetluse kiirendamise seaduste hääletused; hinnang muutmata, usaldusväärsus tõstetud]",
+   "pohjendus": "Seadusemuudatused on vastu võetud ja jõustumas, kuid kahe aasta piiri tegelik saavutamine (asukohavalikust ehitusloani) ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud taastuvenergia ja suurprojektide menetluse kiirendamise seaduste hääletused; hinnang muutmata, usaldusväärsus tõstetud] [Toimetaja, 14.12.2026: roll KAASALGATAJA → PEAMINE ALGATAJA: menetluse kiirendamise eelnõud (sh 906 SE) valmistasid ette Reformierakonna ministrite juhitud ministeeriumid; ühtlustatud kirjega REF-087]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
@@ -1969,32 +1969,33 @@
    "tyyp": "programm",
    "valdkond": "Peretoetused ja sündimus",
    "alamvaldkond": "Lasterikka pere toetus",
-   "originaalsonastus_viide": "Ptk 'Sotsiaalpoliitika ja tervishoid'; alaosa laste ja perede kohta, lk 44",
-   "kokkuvote": "Lasterikka pere toetuse suurust muudetakse, sest programmi hinnangul ei olnud 2022. a lõpus kehtestatud määr põhjendatud.",
+   "originaalsonastus_viide": "Ptk 'Sotsiaalpoliitika ja tervishoid'; alaosa 'Lastesõbralik elukeskkond', lk 43–44 (lasterikka pere toetust ja lastetoetusi käsitlev lõik)",
+   "kokkuvote": "Peresid toetatakse eelkõige vajaduspõhiselt ja iga last väärtustatakse sõltumata laste arvust peres; programmi hinnangul ei ole põhjendatud maksta lasterikka pere toetust saavate perede lastele suuremaid toetussummasid.",
    "allika_url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
    "peatykk": "Ptk 'Sotsiaalpoliitika ja tervishoid'",
    "lubaduse_kuupaev": "2023-01",
-   "algvaartus": 650,
+   "algvaartus": null,
    "sihtvaartus": null,
-   "mootuhik": "eurot kuus (3–6 last)",
+   "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": 450,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": null,
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu võttis 14.06.2023 usaldushääletusega seotult vastu seaduse (56 poolt, 37 vastu): 3–6 lapsega pere toetus langes 650 eurolt 450 eurole ja 7+ lapsega pere toetus 850 eurolt 650 eurole alates 1.01.2024. Riigikogu lõpphääletused (API): 17 SE lõpphääletus 14.06.2023: 56 poolt, 37 vastu, 8 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega.",
+   "toendusmaterjal": "Riigikogu võttis 14.06.2023 usaldushääletusega seotult vastu seaduse (56 poolt, 37 vastu): 3–6 lapsega pere toetus langes 650 eurolt 450 eurole ja 7+ lapsega pere toetus 850 eurolt 650 eurole alates 1.01.2024. Riigikogu lõpphääletused (API): 17 SE lõpphääletus 14.06.2023: 56 poolt, 37 vastu, 8 erapooletut; Reformierakonna fraktsioon 35 poolt, 2 puudus (seisukoht: poolt); eelnõu oli seotud valitsuse usaldusküsimusega. 17 SE eelnõu valmistas ette Sotsiaalministeerium (toimik SOM-23-0398; perehüvitiste eest vastutas sotsiaalkaitseminister Signe Riisalo, Reformierakond). Eelnõu muutis elatisabi, lasterikka pere toetuse määrasid, toetuse sujuva lõppemise korda ja indekseerimist, kuid mitte lapsetoetuse määra. ERR-i 28.12.2023 ülevaate järgi jäi 2024. aastal esimese ja teise lapse lapsetoetus 80 eurole ning kolmanda ja iga järgmise lapse lapsetoetus 100 eurole kuus.",
    "allikate_urlid": [
     "https://www.err.ee/1609007294/riigikogu-vottis-vastu-perehuvitisi-vahendava-seaduse",
     "https://www.err.ee/1608951076/sotsiaalminister-alustas-lasterikaste-perede-toetuse-karpimisega",
     "https://api.riigikogu.ee/api/volumes/drafts/19b5c317-2cd1-47d2-a40b-633f2c3f8c13",
-    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749"
+    "https://api.riigikogu.ee/api/votings/39a24b43-4a60-4583-bbad-10aa41e32749",
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused"
    ],
-   "pohjendus": "Programmis kirjeldatud muudatus viidi ellu. Märkus: 2022. a detsembris hääletas erakond toetuste tõusu poolt. [Hääletusandmed 12.12.2026: lisatud 17 SE nimeline hääletus ja usaldusküsimuse märge; hinnang muutmata]",
-   "usaldusvaarsus": "kõrge",
+   "pohjendus": "Programm ei luba otsesõnu muuta lasterikka pere toetuse määra. Lubadus on toetada peresid vajaduspõhiselt ega pidada põhjendatuks, et lasterikka pere toetust saavate perede lapsed saavad suuremaid toetussummasid. Reformierakonna ministri eelnõu 17 SE vähendas lasterikka pere toetust (3–6 last 650 → 450 eurot, 7 ja enam last 850 → 650 eurot alates 1.01.2024), mis vähendas suurte perede lisatoetust. Kolmanda ja järgmise lapse kõrgem lapsetoetus (100 eurot, esimesel ja teisel lapsel 80 eurot) jäi aga alles, seega on lubadus täidetud osaliselt. Märkus: 2022. a detsembris hääletas erakond toetuste tõusu poolt. [Faktikontroll 3, 14.12.2026: kokkuvõte ja originaalsõnastuse viide parandatud programmi lk 43–44 teksti järgi (programm ei luba lasterikka pere toetuse määra muuta, vaid peab põhjendamatuks lasterikaste perede laste suuremaid toetussummasid); staatus TÄIDETUD → OSALISELT TÄIDETUD, sest kolmanda ja järgmise lapse kõrgem lapsetoetus jäi alles; lasterikka pere toetuse arvväärtused eemaldatud mõõdikuväljadelt, sest need ei ole lubaduse mõõdik]",
+   "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
   {
@@ -2917,7 +2918,7 @@
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "Kriisiolukorra ja riigikaitse seadus (668 SE, valitsuse eelnõu) võeti vastu 2.06.2026 (64 poolt, 14 vastu; Reformierakonna fraktsioon poolt), kuulutati välja 16.06.2026 ja avaldati Riigi Teatajas 30.06.2026. Seadus koondab riigikaitseseaduse, erakorralise seisukorra seaduse ja hädaolukorra seaduse ning kohustab püsiva kriisiülesandega asutusi tagama oma toimepidevuse, sh kriisiks vajalikud vahendid ja varud; omavalitsustele pannakse kriisis kohustused (elutähtsad teenused, evakuatsioonikohad, toidu ja joogivee võimaldamine evakueeritutele).",
@@ -2925,9 +2926,9 @@
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9",
     "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e"
    ],
-   "pohjendus": "Varude loomise kohustus on seadusesse kirjutatud ja seadus on avaldatud, kuid varude tegelikku mahtu riigis, omavalitsustes ja kodudes ei kontrollitud. Reformierakonna fraktsioon hääletas seaduse poolt.",
+   "pohjendus": "Varude loomise kohustus on seadusesse kirjutatud ja seadus on avaldatud, kuid varude tegelikku mahtu riigis, omavalitsustes ja kodudes ei kontrollitud. Reformierakonna fraktsioon hääletas seaduse poolt. [Toimetaja, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA: 668 SE valmistasid ette Riigikantselei ja Reformierakonna ministri juhitud Kaitseministeerium koos Justiits- ja Digiministeeriumiga (Riigikogu eelnõu toimik 1-1/15-668)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-083",
@@ -2977,21 +2978,24 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "EL-i taastuvenergia direktiivi muudatused võeti üle seadusega 697 SE (valitsuse eelnõu, vastu võetud 25.02.2026, 50 poolt, 25 vastu; Reformierakonna fraktsioon poolt; RT 18.03.2026). Eelnõu kokkuvõtte järgi lihtsustatakse loamenetlusi; kas seadus sätestab taastuvenergiajaamade ülekaaluka avaliku huvi eelduse, ei õnnestunud kontrollida (eelnõu lehel seda ei mainita, seaduse teksti ei avatud).",
+   "toendusmaterjal": "Energiamajanduse korralduse seaduse, elektrituruseaduse ning keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse muutmise seadus 359 SE (valitsuse eelnõu, algatatud 15.01.2024; ettevalmistaja Kliimaministeerium, kliimaminister Kristen Michal, Reformierakond) sätestab EL-i määrusest tuleneva võimaluse käsitleda taastuvenergia projekte (riikliku energia- ja kliimakava 2030 energiaallikad, nt tuule- ja päikeseenergia, soojuspumbad, biometaan) ülekaaluka avaliku huviga projektidena; see võimaldab planeerimisel ja tegevusloamenetluses teha erandeid looduse-, linnu- ja veepoliitika raamdirektiivist väljaspool Natura 2000 alasid. Lõpphääletus 25.09.2024: 53 poolt, 22 vastu; Reformierakonna fraktsioon 32 poolt, 2 ei hääletanud, 3 puudus. Seadus avaldati Riigi Teatajas 10.10.2024. Hiljem võeti vastu taastuvenergia direktiivi muudatuste ülevõtmise seadus 697 SE (25.02.2026, 50 poolt, 25 vastu; Reformierakonna fraktsioon poolt; RT 18.03.2026).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3ce1abd6-78b0-49cf-bcaf-e1f7257485a9",
-    "https://api.riigikogu.ee/api/votings/9709f981-ae0e-4a8b-9a7a-a89cca85b5b8"
+    "https://api.riigikogu.ee/api/votings/9709f981-ae0e-4a8b-9a7a-a89cca85b5b8",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b67f3e5e-0f29-46b9-84a0-5e7b4e0cbd1d",
+    "https://api.riigikogu.ee/api/volumes/drafts/b67f3e5e-0f29-46b9-84a0-5e7b4e0cbd1d",
+    "https://api.riigikogu.ee/api/votings/edecf1a3-84cd-44bb-90c0-93f2c5d082e5"
    ],
-   "pohjendus": "Kontrollimata: ülekaaluka avaliku huvi sätte olemasolu kehtivas õiguses jäi kinnitamata; seotud direktiivi ülevõtmise seadus on vastu võetud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Taastuvenergia projektid on seadusega (359 SE) määratud ülekaaluka avaliku huviga projektideks. Eelnõu valmistas ette Reformierakonna ministri juhitud Kliimaministeerium ja fraktsioon hääletas poolt. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → TÄIDETUD; leitud esmaallikas 359 SE (ülekaaluka avaliku huvi säte, RT 10.10.2024); roll ROLLI EI SAA TÕENDADA → PEAMINE ALGATAJA, järjepidevus TÕENDAMATA → KOOSKÕLAS]",
+   "usaldusvaarsus": "kõrge",
+   "kontrollivoor": 2
   },
   {
    "id": "REF-085",
@@ -3073,21 +3077,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Planeerimisseaduse muutmise seadus 906 SE (strateegiliste investeeringute ekspressrada; valitsuse eelnõu) võeti vastu 25.11.2026 (58 poolt, 8 vastu; Reformierakonna fraktsioon poolt) ja kuulutati välja 7.12.2026. Seadus loob strateegiliselt oluliste investeeringute (sh energiajulgeolek ja kliimaeesmärgid) staatuse kriteeriumid ja kiirendatud menetluse ning lihtsustab riigi eriplaneeringut.",
+   "toendusmaterjal": "Planeerimisseaduse muutmise seadus 906 SE (strateegiliste investeeringute ekspressrada; valitsuse eelnõu) võeti vastu 25.11.2026 (58 poolt, 8 vastu; Reformierakonna fraktsioon poolt) ja kuulutati välja 7.12.2026. Seadus loob strateegiliselt oluliste investeeringute (sh energiajulgeolek ja kliimaeesmärgid) staatuse kriteeriumid ja kiirendatud menetluse ning lihtsustab riigi eriplaneeringut. Eelnõu toimik MKM/26-0394: ettevalmistaja Majandus- ja Kommunikatsiooniministeerium, mida eelnõu algatamise ajal (7.05.2026) juhtis majandus- ja tööstusminister Erkki Keldo (Reformierakond).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f8d5e3f-bf9a-4615-86a1-b86f1779aba0",
-    "https://api.riigikogu.ee/api/votings/62e6f71a-262b-47ff-8753-f129104566b7"
+    "https://api.riigikogu.ee/api/votings/62e6f71a-262b-47ff-8753-f129104566b7",
+    "https://api.riigikogu.ee/api/volumes/drafts/1f8d5e3f-bf9a-4615-86a1-b86f1779aba0"
    ],
-   "pohjendus": "Kiirendatud menetlus on seadusega loodud, kuid see ei piirdu energeetikaga ega ole eraldi energiaprojektide nimekiri; nimekirja koostamist ei kontrollitud.",
+   "pohjendus": "Kiirendatud menetlus on seadusega loodud, kuid see ei piirdu energeetikaga ega ole eraldi energiaprojektide nimekiri; nimekirja koostamist ei kontrollitud. Eelnõu valmistas ette Reformierakonna ministri juhitud ministeerium. [Faktikontroll 3, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA (Reformierakonna ministri juhitud MKM-i eelnõu, toimik MKM/26-0394)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-088",
@@ -3096,7 +3101,7 @@
    "valdkond": "Majandus ja ettevõtlus",
    "alamvaldkond": "Erasektori teadus- ja arendustegevus",
    "originaalsonastus_viide": "Ptk 'Majandus ja rahandus'; alaosa 'Innovatsioon', lk 21",
-   "kokkuvote": "Ettevõtete teadus- ja arendustegevuse kulud tõusevad 2%-ni SKP-st.",
+   "kokkuvote": "Riik innustab ettevõtjaid suurendama teadus- ja arendustegevuse kulusid vähemalt 2%-ni SKP-st.",
    "allika_url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
    "peatykk": "Ptk 'Majandus ja rahandus'",
    "lubaduse_kuupaev": "2023-01",
@@ -3105,7 +3110,7 @@
    "mootuhik": "% SKP-st",
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": 1.07,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -3117,9 +3122,9 @@
     "https://www.err.ee/1609555495/eesti-teadus-ja-arendustegevuse-kulutused-kasvasid-rekordtasemele",
     "https://www.err.ee/1609557667/eesti-ettevotted-kulutavad-arendustegevusele-raha-rohkem-kui-kunagi-varem"
    ],
-   "pohjendus": "Siht ei ole saavutatud (2023: u 1,07% SKP-st), tähtaega programm ei andnud; ettevõtete T&A kulud olid rekordtasemel. Hilisemaid aastaid ei kontrollitud.",
+   "pohjendus": "Siht ei ole saavutatud (2023: u 1,07% SKP-st), tähtaega programm ei andnud; ettevõtete T&A kulud olid rekordtasemel. Hilisemaid aastaid ei kontrollitud. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi teksti järgi: programm lubab riigil ettevõtjaid 2% tasemele innustada, mitte tagada ettevõtete kulude tõusu; hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-089",
@@ -3137,21 +3142,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Töölepingu seaduse jt muutmise seadus 602 UA (valitsuse eelnõu) loob paindliku tööaja kokkuleppe: töötaja võib teha lisatunde kuni täistööajani, tunnitasu vähemalt 1,2-kordne alammäär, tööaeg vähemalt 10 tundi 7 päeva jooksul. Riigikogu võttis seaduse uuesti arutamisel vastu 28.01.2026 (44 poolt, 23 vastu; Reformierakonna fraktsioon poolt); avaldatud RT-s 3.02.2026.",
+   "toendusmaterjal": "Töölepingu seaduse jt muutmise seadus 602 UA (valitsuse eelnõu) loob paindliku tööaja kokkuleppe: töötaja võib teha lisatunde kuni täistööajani, tunnitasu vähemalt 1,2-kordne alammäär, tööaeg vähemalt 10 tundi 7 päeva jooksul. Riigikogu võttis seaduse uuesti arutamisel vastu 28.01.2026 (44 poolt, 23 vastu; Reformierakonna fraktsioon poolt); avaldatud RT-s 3.02.2026. Eelnõu toimik MKM/24-0575: ettevalmistaja Majandus- ja Kommunikatsiooniministeerium, mida eelnõu algatamise ajal (24.03.2025) juhtis Erkki Keldo (Reformierakond).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f7b3205a-609d-4412-a3e7-a89571c30c63",
-    "https://api.riigikogu.ee/api/votings/676a581d-c356-4e48-bb2c-39484105dfff"
+    "https://api.riigikogu.ee/api/votings/676a581d-c356-4e48-bb2c-39484105dfff",
+    "https://api.riigikogu.ee/api/volumes/drafts/f7b3205a-609d-4412-a3e7-a89571c30c63"
    ],
-   "pohjendus": "Paindliku tööaja vorm seadustati; kaugtöö ja töö jagamise maksulise võrdsustamise kohta muudatusi ei leitud, seega osaliselt täidetud.",
+   "pohjendus": "Paindliku tööaja vorm seadustati; kaugtöö ja töö jagamise maksulise võrdsustamise kohta muudatusi ei leitud, seega osaliselt täidetud. Eelnõu valmistas ette Reformierakonna ministri juhitud ministeerium. [Faktikontroll 3, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA (Reformierakonna ministri juhitud MKM-i eelnõu, toimik MKM/24-0575)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-090",
@@ -3583,20 +3589,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄHTAEG POLE SAABUNUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "ERR 18.12.2024: kvalifitseeritud treeneri arvestuslik brutopalk on 1400 eurot; 2024. a kattis riik pool, 2025. a 45%. Kultuuriministeeriumi (minister Heidy Purga, Reformierakond) treenerite toetus oli 2024. a u 12,3 mln ja 2025. a u 11,8 mln eurot (u 4% vähem).",
    "allikate_urlid": [
     "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat"
    ],
-   "pohjendus": "Treenerite palga ühtlustamist kultuuritöötajatega ei tuvastatud; 2025. a vähendati Reformierakonna juhitud ministeeriumi treenerite toetust, mis liigub sihist eemale. Lõplik tähtaeg (2027) pole saabunud.",
+   "pohjendus": "Treenerite palga ühtlustamist kultuuritöötajatega ei tuvastatud; 2025. a vähendati Reformierakonna juhitud ministeeriumi treenerite toetust, mis liigub sihist eemale. Lõplik tähtaeg (2027) pole saabunud. [Faktikontroll 3, 14.12.2026: roll ROLLI EI SAA TÕENDADA → PEAMINE ALGATAJA, sest järjepidevuse hinnang tugineb Reformierakonna ministri juhitud Kultuuriministeeriumi toetuse vähendamisele (sama käsitlus mis REF-051)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-104",
@@ -3614,20 +3620,20 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "KAASALGATAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "Kultuuriranitsa meede kestab. ERR 24.04.2026: kultuuriminister Heidy Purga (Reformierakond) eraldas 2026. aastaks ühekordselt 500 000 eurot, et üle 54 000 õpilase (u 30% õpilastest) saaks tasuta õppekäigu riigi kultuuriasutustesse; transpordikulusid saab katta kultuuriranitsa või omavalitsuse kaudu.",
    "allikate_urlid": [
     "https://www.err.ee/1610005720/purga-leidis-pool-miljonit-laste-oppekaikudeks-kultuuriasutustesse"
    ],
-   "pohjendus": "Meede jätkub ja seda täiendati 2026; kas iga põhikooliõpilane saab kultuurielamuse, ei ole tõendatud.",
+   "pohjendus": "Meede jätkub ja seda täiendati 2026; kas iga põhikooliõpilane saab kultuurielamuse, ei ole tõendatud. [Faktikontroll 3, 14.12.2026: roll KAASALGATAJA → PEAMINE ALGATAJA, sest lisaraha eraldas Reformierakonna kultuuriminister ise]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-105",
@@ -3771,20 +3777,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "ROLLI EI SAA TÕENDADA",
-   "jarjepidevus": "TÕENDAMATA",
+   "erakonna_roll": "TOETAJA",
+   "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Ravimiseaduse ja tervishoiuteenuste korraldamise seaduse muutmise seadus 293 SE (lähtetoetused; valitsuse eelnõu, algatatud 25.09.2023) lubab lähtetoetust taotleda ka õdedel ja annab menetluse Terviseametile; seadus kuulutati välja 8.12.2023 ja avaldati RT-s 15.12.2023. Eelnõu ajal juhtis tervisevaldkonda SDE minister.",
+   "toendusmaterjal": "Ravimiseaduse ja tervishoiuteenuste korraldamise seaduse muutmise seadus 293 SE (lähtetoetused; valitsuse eelnõu, algatatud 25.09.2023) lubab lähtetoetust taotleda ka õdedel ja annab menetluse Terviseametile; seadus kuulutati välja 8.12.2023 ja avaldati RT-s 15.12.2023. Eelnõu ajal juhtis tervisevaldkonda SDE minister. Riigikogu võttis eelnõu vastu teise lugemise järel 22.11.2023: hääletus 58 poolt, 31 vastu, 12 erapooletut; Reformierakonna fraktsioon 36 poolt, 1 puudus (Riigikogu API; hääletus on märgitud 'Hääletus', mitte 'Lõpphääletus', mistõttu see puudus koondandmestikust).",
    "allikate_urlid": [
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e3f2f31b-ee76-4802-8251-87b0cd0dd75d"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e3f2f31b-ee76-4802-8251-87b0cd0dd75d",
+    "https://api.riigikogu.ee/api/votings/ebde0c13-b4dc-41d1-99a6-cd301e81a39b"
    ],
-   "pohjendus": "Õdede lähtetoetus on seaduses olemas. Lõpphääletuse andmeid andmestikus ei olnud, seega Reformierakonna rolli ei tuvastatud.",
+   "pohjendus": "Õdede lähtetoetus on seaduses olemas. Eelnõu valmistas ette SDE ministri juhitud tervisevaldkond; Reformierakonna fraktsioon hääletas eelnõu vastuvõtmise poolt. [Faktikontroll 3, 14.12.2026: leitud 293 SE vastuvõtmise hääletus 22.11.2023 (API); roll ROLLI EI SAA TÕENDADA → TOETAJA, järjepidevus TÕENDAMATA → KOOSKÕLAS]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-110",
@@ -3927,20 +3934,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Vähitõrje tegevuskava rakendamise ja tulemusnäitajate kohta selles auditivoorus allikat ei avatud.",
+   "toendusmaterjal": "Eesti vähitõrje tegevuskava 2021–2030 vahehindamise lõpparuanne (koostajad Causalis OÜ ja SA Mõttekoda Praxis, jaanuar–märts 2026; avaldatud Sotsiaalministeeriumi veebilehel) leiab, et tegevuskava rakendamine käib, kuid on ebaühtlane; peamised probleemid on juhtimine ja vastutuse selgus, andmed, rahastus, personal ja raviteekonnad. Vähisuremus vähenes aastatel 2011–2022; 2023. a diagnoositi 9843 uut vähijuhtu. Mitu ennetuse sihttaset (nt täiskasvanute ülekaal, alkoholi tarbimine, HPV-vaktsineerimise hõlmatus) ei ole saavutatud. Aruande järgi ei sisalda see tulemusindikaatorite põhjalikku analüüsi.",
    "allikate_urlid": [
+    "https://www.sm.ee/sites/default/files/documents/2026-04/Eesti%20V%C3%A4hit%C3%B5rje%20tegevuskava%202021%E2%80%932030%20vahehindamine_L%C3%95PPRAPORT_0.pdf",
     "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf"
    ],
-   "pohjendus": "Kontrollimata: tegevuskava rakendamist ega haigestumuse ja suremuse muutust ei kontrollitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Tegevuskava on rakendamisel, kuid haigestumuse ja suremuse vähendamise lõpptulemust ei saa veel hinnata ja osa ennetussihte jääb saavutamata. Tervisevaldkonda juhtis kuni 2025. a märtsini SDE minister, seejärel Reformierakonna sotsiaalminister; erakonna eraldi panust ei tuvastatud. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL; leitud tegevuskava vahehindamise lõpparuanne (Sotsiaalministeerium, 2026)]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   },
   {
    "id": "REF-115",
@@ -3958,21 +3966,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Tarbijakaitseseaduse ja lõhkematerjaliseaduse muutmise seadus 779 SE (valitsuse eelnõu; EL-i direktiivi ülevõtmine) lisab keelatud kauplemisvõtete loetellu eksitavad keskkonnaväited (rohepesu), läbipaistmatud kestlikkusmärgised ja enneaegse vananemisega seotud tavad. Vastu võetud 17.06.2026 (65 poolt, 1 vastu; Reformierakonna fraktsioon poolt); RT 3.07.2026.",
+   "toendusmaterjal": "Tarbijakaitseseaduse ja lõhkematerjaliseaduse muutmise seadus 779 SE (valitsuse eelnõu; EL-i direktiivi ülevõtmine) lisab keelatud kauplemisvõtete loetellu eksitavad keskkonnaväited (rohepesu), läbipaistmatud kestlikkusmärgised ja enneaegse vananemisega seotud tavad. Vastu võetud 17.06.2026 (65 poolt, 1 vastu; Reformierakonna fraktsioon poolt); RT 3.07.2026. Eelnõu toimik MKM/25-1046: ettevalmistaja Majandus- ja Kommunikatsiooniministeerium, mida eelnõu algatamise ajal (15.12.2025) juhtis Erkki Keldo (Reformierakond).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/764c73b4-2361-40e9-9785-2f640c716336",
-    "https://api.riigikogu.ee/api/votings/08b8509b-35a2-45d4-808d-32f4fe73c7cf"
+    "https://api.riigikogu.ee/api/votings/08b8509b-35a2-45d4-808d-32f4fe73c7cf",
+    "https://api.riigikogu.ee/api/volumes/drafts/764c73b4-2361-40e9-9785-2f640c716336"
    ],
-   "pohjendus": "Rohepesu keeld ja märgiste nõuded on seadusesse kirjutatud (reklaamiseaduse asemel tarbijakaitseseadusesse, EL-i direktiivi alusel). Reformierakonna fraktsioon hääletas poolt.",
+   "pohjendus": "Rohepesu keeld ja märgiste nõuded on seadusesse kirjutatud (reklaamiseaduse asemel tarbijakaitseseadusesse, EL-i direktiivi alusel). Eelnõu valmistas ette Reformierakonna ministri juhitud ministeerium ja fraktsioon hääletas poolt. [Faktikontroll 3, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA (Reformierakonna ministri juhitud MKM-i eelnõu, toimik MKM/25-1046)]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-116",
@@ -4013,7 +4022,7 @@
    "valdkond": "Keskkond ja kliimapoliitika",
    "alamvaldkond": "Omavalitsuste kliimakavad",
    "originaalsonastus_viide": "Ptk 'Kestlik Eesti'; alaosa 'Ruumiplaneerimine ja eluasemepoliitika', lk 54",
-   "kokkuvote": "Omavalitsustele pannakse kohustus koostada kliima- ja elukeskkonnakavad.",
+   "kokkuvote": "Riigi elukeskkonna arengukava alusel saavad omavalitsused koostada oma pikaajalised kliima- ja elukeskkonnakavad.",
    "allika_url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
    "peatykk": "Ptk 'Kestlik Eesti'",
    "lubaduse_kuupaev": "2023-01",
@@ -4022,21 +4031,21 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "TÄHTAEG POLE SAABUNUD",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "KONTROLLIMATU",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Kliimakindla majanduse seaduse eelnõu 928 SE (valitsuse eelnõu, algatatud 21.05.2026) on 12.12.2026 seisuga teisel lugemisel. ERR 10.07.2026: keskkonnakomisjoni muudatusettepanekud paneksid heitkoguste vähendamise kohustused vaid riigisektorile; omavalitsuste kavade kohustust artikkel ei maini.",
+   "toendusmaterjal": "Kliimakindla majanduse seaduse eelnõu 928 SE (valitsuse eelnõu, algatatud 21.05.2026) on 12.12.2026 seisuga teisel lugemisel. ERR 10.07.2026: keskkonnakomisjoni muudatusettepanekud paneksid heitkoguste vähendamise kohustused vaid riigisektorile; omavalitsuste kavade kohustust artikkel ei maini. Programmi lk 54 tekst sõnastab kavade koostamise omavalitsuste võimalusena ('saavad koostada'), mitte kohustusena; riigi elukeskkonna arengukava olemasolu ei kontrollitud. Kliimakindla majanduse seaduse eelnõu 928 SE valmistas ette Kliimaministeerium (toimik KLIM/24-0805).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7e58c8fd-5d85-4fd7-a05c-ff856fbfdafe",
     "https://www.err.ee/1610074570/kliimaseaduse-ettepanekute-voor-labi-kohustused-tuleks-ainult-riigile"
    ],
-   "pohjendus": "Omavalitsustele kliimakavade kohustust kehtivas õiguses ei tuvastatud ja menetluses olev eelnõu seda ilmselt ei sisalda; tähtaeg (2027) pole saabunud.",
+   "pohjendus": "Kontrollimata: programm ei luba omavalitsustele kohustust, vaid võimalust koostada kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Riigi elukeskkonna arengukava olemasolu ega omavalitsuste kavade koostamist ei kontrollitud; menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel]",
    "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-118",
@@ -4336,22 +4345,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "KAASALGATAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": "väliste asjaolude muutumine",
-   "toendusmaterjal": "ERR 29.12.2023: Kliimaministeerium (minister Kristen Michal, Reformierakond) teatas, et Tartu–Valga ja Tartu–Koidula liini ehitushindade kasvu ja väikese reisijate arvu tõttu vähemalt praegu ei elektrifitseerita; Tallinn–Narva ja Tallinn–Tartu jäävad kavva, Haapsalu–Rohuküla raudtee teine etapp jäeti kavast välja. ERR 2.07.2026: Tapa–Tartu elektrifitseerimine on hiljaks jäänud, töövõtja lubab lõpetada 2026. a lõpuks ja rongid peaksid sõitma 2027. a alguses; Tapa–Narva ja Tartu–Valga ohutussüsteemide vahetus on oodata 2029–2030.",
+   "toendusmaterjal": "ERR 29.12.2023: Kliimaministeerium (minister Kristen Michal, Reformierakond) teatas, et Tartu–Valga ja Tartu–Koidula liini ehitushindade kasvu ja väikese reisijate arvu tõttu vähemalt praegu ei elektrifitseerita; Tallinn–Narva ja Tallinn–Tartu jäävad kavva, Haapsalu–Rohuküla raudtee teine etapp jäeti kavast välja. ERR 2.07.2026: Tapa–Tartu elektrifitseerimine on hiljaks jäänud, töövõtja lubab lõpetada 2026. a lõpuks ja rongid peaksid sõitma 2027. a alguses; ohutussüsteemide vahetus jätkub Tapa–Narva ja Tartu–Valga lõigul ning kiiruse tõstmine neil lõikudel 160 km/h-ni jääb Eesti Raudtee hinnangul aastatesse 2029–2030.",
    "allikate_urlid": [
     "https://www.err.ee/1609206916/eesti-raudtee-elektrifitseerimisega-tartust-edasi-ei-lahe",
     "https://www.err.ee/1610068099/tapa-tartu-raudtee-elektrifitseerimine-venib",
     "https://www.err.ee/1610184352/uued-elektrirongid-saavad-hakata-soitma-veebruarist"
    ],
-   "pohjendus": "Tallinna–Tartu elektrifitseerimine on lõpusirgel, Narva suund kavas, kuid osa lubatud liine jäeti Reformierakonna ministri juhitud ministeeriumi otsusel kavast välja.",
+   "pohjendus": "Tallinna–Tartu elektrifitseerimine on lõpusirgel, Narva suund kavas, kuid osa lubatud liine jäeti Reformierakonna ministri juhitud ministeeriumi otsusel kavast välja. [Faktikontroll 3, 14.12.2026: toendusmaterjalis parandatud ERR 2.07.2026 viite sisu (2029–2030 käib kiiruse tõstmise, mitte ohutussüsteemide vahetuse kohta); roll KAASALGATAJA → PEAMINE ALGATAJA, sest liinide kavast väljajätmise otsustas Reformierakonna ministri juhitud Kliimaministeerium]",
    "usaldusvaarsus": "kõrge",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-128",
@@ -4402,23 +4411,25 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Ehitusseadustiku muutmise seadus 743 SE (valitsuse eelnõu) lihtsustab varjendite rajamist; vastu võetud 17.06.2026 (66 poolt, 3 vastu; Reformierakonna fraktsioon poolt), RT 11.07.2026. Päästeameti peadirektor (ERR 27.01.2026): seadus nõuab teatud suurusest hoonetesse varjendit alates 2026. a suvest; maa-aluseid avalikke varjendeid riik ei kavanda; elanikkonnakaitse rahastus on pärast ühekordset 51 mln eurot vähenenud. Kriisiolukorra ja riigikaitse seadus (668 SE, RT 30.06.2026) määrab omavalitsuste kriisiülesanded.",
+   "toendusmaterjal": "Ehitusseadustiku muutmise seadus 743 SE (valitsuse eelnõu) lihtsustab varjendite rajamist; vastu võetud 17.06.2026 (66 poolt, 3 vastu; Reformierakonna fraktsioon poolt), RT 11.07.2026. Päästeameti peadirektor (ERR 27.01.2026): seadus nõuab teatud suurusest hoonetesse varjendit alates 2026. a suvest; maa-aluseid avalikke varjendeid riik ei kavanda; elanikkonnakaitse rahastus on pärast ühekordset 51 mln eurot vähenenud. Kriisiolukorra ja riigikaitse seadus (668 SE, RT 30.06.2026) määrab omavalitsuste kriisiülesanded. Varjendi rajamise kohustuse suurematele uutele hoonetele kehtestas hädaolukorra seaduse ja teiste seaduste muutmise seadus 662 SE (valitsuse eelnõu, algatatud 2.06.2025, toimik SIM-24-1098, Siseministeerium; eelnõu algteksti järgi avalik varjend alates 1.07.2026 vähemalt 10 000 m² hoonetes ja mitteavalik varjend suurematesse hoonetesse; lõplikke pindalapiire ei kontrollitud), vastu võetud 24.09.2025 (66 poolt, 0 vastu; Reformierakonna fraktsioon 34 poolt, 3 puudus), RT 2.10.2025. 743 SE valmistas ette Kliimaministeerium (toimik KLIM/25-0100), mida juhtisid Reformierakonna ministrid.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/87821638-de39-45f9-8619-2f3b05a14aa3",
     "https://api.riigikogu.ee/api/votings/6715fa72-88b1-4bf8-9992-6b50c31f434c",
     "https://www.err.ee/1609923767/paasteameti-peadirektor-elanikkonnakaitse-arengusse-on-raha-aina-vahem-laekunud",
-    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9"
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6ee13b43-f1c7-44ab-a3ee-abb51efa8134",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850"
    ],
-   "pohjendus": "Varjendite õiguslik raam ja omavalitsuste kriisiülesanded on loodud, kuid omavalitsuste varjendite rahalist toetust ei tuvastatud ja elanikkonnakaitse rahastus on vähenenud.",
+   "pohjendus": "Varjendite õiguslik raam ja omavalitsuste kriisiülesanded on loodud, kuid omavalitsuste varjendite rahalist toetust ei tuvastatud ja elanikkonnakaitse rahastus on vähenenud. Varjendite rajamist lihtsustava 743 SE valmistas ette Reformierakonna ministrite juhitud Kliimaministeerium; varjendikohustuse seaduse 662 SE poolt hääletas ka Reformierakonna fraktsioon. [Faktikontroll 3, 14.12.2026: lisatud varjendikohustuse kehtestanud 662 SE ja selle hääletus; roll TOETAJA → PEAMINE ALGATAJA (743 SE on Reformierakonna ministrite juhitud Kliimaministeeriumi eelnõu)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-130",
@@ -4631,7 +4642,7 @@
    "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
-   "erakonna_roll": "TOETAJA",
+   "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "Kriisiolukorra ja riigikaitse seadus 668 SE (valitsuse eelnõu) koondab kriisiõiguse, määrab püsiva kriisiülesandega asutuste ja omavalitsuste ülesanded (elutähtsad teenused, evakuatsioon, toidu ja vee võimaldamine) ning ühtse kriisiplaneerimise; vastu võetud 2.06.2026 (64 poolt, 14 vastu; Reformierakonna fraktsioon poolt), RT 30.06.2026. Päästeameti peadirektori sõnul (ERR 27.01.2026) on elanikkonnakaitse rahastus pärast ühekordset 51 mln eurot vähenenud.",
@@ -4640,9 +4651,9 @@
     "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e",
     "https://www.err.ee/1609923767/paasteameti-peadirektor-elanikkonnakaitse-arengusse-on-raha-aina-vahem-laekunud"
    ],
-   "pohjendus": "Ülesannete jaotus on seadusesse kirjutatud ja omavalitsuste roll täpsustatud; Päästeameti peavastutuse sätet ei kontrollitud ning ressursid on vähenenud.",
+   "pohjendus": "Ülesannete jaotus on seadusesse kirjutatud ja omavalitsuste roll täpsustatud; Päästeameti peavastutuse sätet ei kontrollitud ning ressursid on vähenenud. [Toimetaja, 14.12.2026: roll TOETAJA → PEAMINE ALGATAJA: 668 SE valmistasid ette Riigikantselei ja Reformierakonna ministri juhitud Kaitseministeerium koos Justiits- ja Digiministeeriumiga (Riigikogu eelnõu toimik 1-1/15-668)]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "REF-137",
@@ -4724,20 +4735,22 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "KONTROLLIMATU",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Selle auditivooru otsingutes ei avatud allikat Leader-meetme 2023–2027 eelarve täitmise ega Kodukandi toetuse kohta.",
+   "toendusmaterjal": "LEADER-meedet (ÜPP strateegiakava 2023–2027 sekkumine 8.4 'LEADER – kogukonna juhitud kohalik areng') rakendatakse regionaalministri 30.05.2023 määruse nr 29 'LEADERi kohaliku arengu strateegia 2023–2027 rakendamine' alusel (RT I, 31.05.2023, 9; muudetud 2023–2026, viimane terviktekst RT I, 16.01.2026, 3). Regionaal- ja Põllumajandusministeeriumi 2024. a seletuskirja järgi on Eestis 26 kohalikku tegevusrühma, kes kavandasid uue perioodi projektitoetuse taotlusvoorude avamist 2024. a sügisel. Meetme kogueelarvet (59 mln eurot) ega Kodukandi külaliikumise toetust ei kontrollitud.",
    "allikate_urlid": [
+    "https://www.riigiteataja.ee/akt/116012026003",
+    "https://www.pria.ee/sites/default/files/2024-09/seletuskiri-leaderi-kohaliku-arengu-strateegia-2023-2027-rakendamine-31.08.2024_1.pdf",
     "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf"
    ],
-   "pohjendus": "Kontrollimata: Leader-meetme eelarvet ja väljamakseid ei kontrollitud.",
-   "usaldusvaarsus": "madal",
-   "kontrollivoor": 5
+   "pohjendus": "Leader-meede on käigus ja selle tingimusi on perioodi jooksul ajakohastatud; lubatud summa ja Kodukandi toetus jäid kontrollimata. Määruse andis välja SDE regionaalminister ning meetme eest vastutav ministeerium on olnud SDE ja Eesti 200 juhtida; Reformierakonna eraldi panust ei tuvastatud. [Faktikontroll 3, 14.12.2026: KONTROLLIMATU → ELLUVIIMISEL; leitud rakendusmäärus Riigi Teatajas]",
+   "usaldusvaarsus": "keskmine",
+   "kontrollivoor": 2
   }
  ],
  "markused": "1) Veebiotsingu limiit sai uurimise lõpus täis, mistõttu osa lubadusi (Ämari lennurada, sõjameditsiini keskus, Kaitseliidu suurus, tegevväelaste palk, rahvapension, EOK rahastus, erimärgistatud diisel, õigusaktide revisjon jt) on märgitud KONTROLLIMATU. 2) Kliimakindla majanduse seaduse, tuumaenergia seaduse, kohtureformi, teise samba muudatuste ja ühinemistoetuse eelnõude lõppseisu 2026. a sügisel ei õnnestunud kontrollida; viimane kinnitatud seis on kirjes. 3) Õpetajate palga suhe Eesti keskmisesse palka ja tegevväelaste palga suhe on arvuliselt kontrollimata. 4) Eelnõude numbrid on kirjas ainult seal, kus allikas neid nimetas (364 SE, 536 SE). 5) Kampaaniakirje REF-K01 (Kallase 26.10.2022 ütlus maksude kohta) ulatus on vaieldav ja algset stenogrammi ei avatud; staatus jäeti KONTROLLIMATU. 6) Kontekstiväide SDE lahkumisest koalitsioonist 2025. a kevadel on kooskõlas kasutatud allikatega (2025. a mai koalitsioonilepe Reformierakonna ja Eesti 200 vahel), kuid eraldi ei kontrollitud. 7) Mõne kirje tõendus tugineb ERR-i uudise pealkirjale (artiklit ei avatud); need on märgitud madala usaldusväärsusega."

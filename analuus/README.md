@@ -4,11 +4,11 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 
 | Kaust või fail | Sisu |
 |---|---|
-| `BRIEF.md` … `BRIEF6.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine). |
+| `BRIEF.md` … `BRIEF7.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine, 7. voor uute kirjete kontroll). |
 | `HANDOFF.md` | Töö seis, tehtud sammud, lahtised küsimused ja piirangud. |
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
 | `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
-| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zz toimetaja. |
+| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja. |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
 

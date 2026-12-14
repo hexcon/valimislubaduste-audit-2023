@@ -4639,7 +4639,7 @@
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
    "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "OSALISELT TÄIDETUD",
+   "staatus": "ELLUVIIMISEL",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
@@ -4650,10 +4650,10 @@
     "https://www.err.ee/1609494649/uhendkuningriik-pani-paika-eesti-kaitseks-maaratud-brigaadi",
     "https://news.err.ee/1610079607/uk-to-deploy-more-soldiers-and-preposition-ammunition-in-estonia"
    ],
-   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 eraldi tegevust ei tuvastatud.",
+   "pohjendus": "Eesti kaitseks on brigaad määratud ning liitlaste kohalolek ja eelpaigutus suurenevad, kuid brigaad ei paikne Eestis alaliselt; tulemus on osaline. Kaitseministeeriumi juhtis Reformierakond; Eesti 200 eraldi tegevust ei tuvastatud. [Toimetaja, 14.12.2026: staatus OSALISELT TÄIDETUD → ELLUVIIMISEL: brigaad on määratud Eesti kaitseks, kuid paikneb Ühendkuningriigis; hinnatud samamoodi nagu ISA-046 ja KESK-105]",
    "usaldusvaarsus": "keskmine",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "E200-127",
@@ -4745,7 +4745,7 @@
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsuse eelnõu 426 SE (hädaolukorra seaduse muutmine, CER-direktiivi ülevõtmine; algatatud 6.05.2024, Siseministeerium, minister SDE-st) lisas hädaolukorra seaduse § 36 lõikesse 2¹ elutähtsate teenustena avalik-õigusliku meediateenuse toimimise ja selleks vajaliku ringhäälinguvõrgu teenuse ning sätestas ERR-i seaduse § 5 lõikes 4, et Rahvusringhääling on elutähtsa teenuse osutaja. Riigikogu võttis seaduse vastu 25.09.2024 (63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt), seadus jõustus 18.10.2024. Kriisiolukorra ja riigikaitse seadus (668 SE, vastu võetud 2.06.2026, jõustub 1.10.2026) säilitab mõlemad teenused elutähtsate teenuste loetelus (§ 81 lg 3 p 4–5).",
+   "toendusmaterjal": "Valitsuse eelnõu 426 SE (hädaolukorra seaduse muutmine, CER-direktiivi ülevõtmine; algatatud 6.05.2024, Siseministeerium, minister SDE-st) lisas hädaolukorra seaduse § 36 lõikesse 2¹ elutähtsate teenustena avalik-õigusliku meediateenuse toimimise ja selleks vajaliku ringhäälinguvõrgu teenuse ning sätestas ERR-i seaduse § 5 lõikes 4, et Rahvusringhääling on elutähtsa teenuse osutaja. Riigikogu võttis seaduse vastu 25.09.2024 (63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt), seadus jõustus 18.10.2024. Kriisiolukorra ja riigikaitse seadus (668 SE, vastu võetud 2.06.2026, jõustus 1.10.2026) säilitab mõlemad teenused elutähtsate teenuste loetelus (§ 81 lg 3 p 4–5).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/57e67d9e-ba15-412e-8b25-cda84efca58a",
     "https://api.riigikogu.ee/api/votings/61419b52-aaae-4045-a4f2-859e02e3bb1c",
@@ -4755,7 +4755,7 @@
    "pohjendus": "Avalik-õiguslik meediateenus ja selle ringhäälinguvõrk on seaduse järgi elutähtsad teenused alates 18.10.2024. Eelnõu ei koostanud Eesti 200 minister, kuid fraktsioon hääletas poolt.",
    "usaldusvaarsus": "kõrge",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "E200-130",
@@ -5087,14 +5087,15 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "ERR-i ülevaade 6.03.2026 (Kliimaministeeriumi andmed) heitkogustega kauplemise tulu kasutamisest: avalike hoonete energiatõhusus (118,5 mln ja 271,2 mln eurot), Rail Balticu ehitus (584,8 mln) ja veerem (50 mln), raudtee elektrifitseerimine ja depood (103 mln), elektrirongid (56,2 mln), Kirde-Eesti tuuleenergia radarid (37 mln), aga ka elektri hinna leevendus (78,6 mln eurot). Ministeeriumi järgi planeeritakse 2021–2029 kulutused riigi eelarvestrateegia alusel elukeskkonna ja vähem saastava tehnoloogia investeeringuteks; ülevaates ei ole kõigi tulude jaotust protsentides.",
+   "toendusmaterjal": "ERR-i ülevaade 6.03.2026 (Kliimaministeeriumi andmed) heitkogustega kauplemise tulu kasutamisest: avaliku sektori hoonete energiatõhusus (2013–2020 118,5 mln eurot; 2021–2029 eelarve 271,2 mln eurot), Rail Balticu ehitus (584,8 mln) ja veerem (50 mln), raudtee elektrifitseerimine ja depood (103 mln), elektrirongid (56,2 mln), Kirde-Eesti tuuleenergiat võimaldavad radarid (37 mln), aga ka elektri hinna tõusu leevendus (78,6 mln eurot, sellest 16 mln 2021–2022 ja 62,5 mln 2022–2023). Ülevaate järgi planeeritakse 2021–2029 kulutused riigi eelarvestrateegia alusel ja paljud kulutused on alles ees; kõigi tulude jaotust protsentides ei esitata. ERR 7.08.2026: Eesti teenis 2025. a kvoodimüügist 256,5 mln eurot (alates 2013. aastast üle 2,3 mld eurot); tulu tuleb seaduse järgi kasutada kliima- ja energiaprojektideks; artiklis loetletud valdkonnad (transport ja liikuvus u 1 mld, hoonete energiatõhusus 446 mln, taastuvenergia ja energiatõhusus 175 mln, seire ja teadus u 164 mln, kliimaga kohanemine ja looduskaitse 37 mln eurot) katavad kokku u 1,82 mld eurot (arvutatud), ülejäänu jaotust artikkel ei esita.",
    "allikate_urlid": [
-    "https://www.err.ee/1609958633/ulevaade-milleks-kulub-heitkogustega-kauplemisest-saadud-kaks-miljardit"
+    "https://www.err.ee/1609958633/ulevaade-milleks-kulub-heitkogustega-kauplemisest-saadud-kaks-miljardit",
+    "https://www.err.ee/1610104738/eesti-teenis-susinikukvoodi-muugist-mullu-256-5-miljonit-eurot"
    ],
-   "pohjendus": "Suurem osa kvooditulust kasutatakse kliimaga seotud investeeringuteks, kuid osa (nt elektri hinna leevendus) ei ole kliimameede, seega „kogu tulu“ eesmärk ei ole täidetud. Elektri hinna leevenduse aega ülevaade ei täpsusta.",
+   "pohjendus": "Teadaolevalt kasutatakse kvooditulu valdavalt kliima- ja energiaprojektideks ning seadus seda nõuab, kuid kogu tulu jaotust ei ole avaldatud (artiklis loetletud valdkonnad katavad u 79% kogutulust), seega ei saa kinnitada, et kogu tulu on suunatud lubatud projektidesse; tulemus on osaline. Ainus tuvastatud mitte-kliimameede (elektri hinna leevendus) kuulub aastatesse 2021–2023, s.t valdavalt enne analüüsiperioodi. [Faktikontroll 3, 14.12.2026: parandatud väide, nagu ei täpsustaks ülevaade elektri hinna leevenduse aega (ERR 6.03.2026 järgi 2021–2022 ja 2022–2023); täpsustatud hoonete summade perioodid; lisatud ERR 7.08.2026; staatus muutmata]",
    "usaldusvaarsus": "madal",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "E200-140",
@@ -5786,17 +5787,17 @@
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PASSIIVNE OSALEJA",
-   "jarjepidevus": "TÕENDAMATA",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
    "vastuolu_liik": null,
    "toendusmaterjal": "KOKS-i muudatus 688 SE (Eesti 200 ministri juhitud Regionaal- ja Põllumajandusministeeriumi eelnõu, vastu võetud 21.01.2026) sõnastas § 47 lõike 1 uuesti: komisjonide esimehed ja aseesimehed valitakse volikogu liikmete hulgast, teised liikmed kinnitab volikogu esimehe esildise alusel erakondade ja valimisliitude ettepanekuid arvestades; ekspertide või huvirühmade kvooti ei kehtestatud.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3011a1fa-2760-4ae2-90ef-57f68128bff8",
     "https://api.riigikogu.ee/api/volumes/drafts/3011a1fa-2760-4ae2-90ef-57f68128bff8"
    ],
-   "pohjendus": "Lubatud 50% ekspertide nõuet ei ole seadusesse viidud, kuigi Eesti 200 ministri ministeerium muutis just seda sätet; vaikimisi tähtaeg ei ole möödas.",
+   "pohjendus": "Lubatud 50% ekspertide nõuet ei ole seadusesse viidud, kuigi Eesti 200 ministri ministeerium muutis just seda sätet; vaikimisi tähtaeg ei ole möödas. [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS: Eesti 200 ministri juhitud ministeerium muutis 688 SE-ga just seda sätet ja jättis seletuskirja järgi volikoguväliste liikmete reeglid teadlikult kehtestamata (KOV-i enesekorraldus); põhjendatud otsus on teise faktikontrolli reegli järgi osaliselt kooskõlas]",
    "usaldusvaarsus": "keskmine",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "E200-161",
@@ -6087,7 +6088,7 @@
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Hädaolukorra seaduse muudatus 426 SE (Siseministeerium; vastu võetud 25.09.2024, 63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt; jõustus 18.10.2024) lisas elutähtsate teenuste hulka toiduga varustamise, mille toimepidevust korraldab Regionaal- ja Põllumajandusministeerium; toiduseaduse uue peatüki järgi määratakse elutähtsa teenuse osutajaks teravilja-, pagari- või makarontoodete tootmise, liha käitlemise ja piima käitlemise valdkonnas suurima müügituluga ettevõtja. Kriisiolukorra ja riigikaitse seadus (668 SE, jõustub 1.10.2026) säilitab toiduga varustamise elutähtsa teenusena.",
+   "toendusmaterjal": "Hädaolukorra seaduse muudatus 426 SE (Siseministeerium; vastu võetud 25.09.2024, 63 poolt, 10 vastu; Eesti 200 fraktsioonist 9 poolt; jõustus 18.10.2024) lisas elutähtsate teenuste hulka toiduga varustamise, mille toimepidevust korraldab Regionaal- ja Põllumajandusministeerium; toiduseaduse uue peatüki järgi määratakse elutähtsa teenuse osutajaks teravilja-, pagari- või makarontoodete tootmise, liha käitlemise ja piima käitlemise valdkonnas suurima müügituluga ettevõtja. Kriisiolukorra ja riigikaitse seadus (668 SE, jõustus 1.10.2026) säilitab toiduga varustamise elutähtsa teenusena.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/57e67d9e-ba15-412e-8b25-cda84efca58a",
     "https://api.riigikogu.ee/api/volumes/drafts/57e67d9e-ba15-412e-8b25-cda84efca58a",
@@ -6097,7 +6098,7 @@
    "pohjendus": "Suuremad toidutööstused on elutähtsa teenuse osutajad, kuid põllumajandustootjaid (primaartootmist) see ei hõlma; tulemus on osaline. Eesti 200 hääletas poolt.",
    "usaldusvaarsus": "kõrge",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   },
   {
    "id": "E200-170",
@@ -6155,7 +6156,7 @@
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Looduskaitseseaduse muudatus 612 SE (Kliimaministeerium; vastu võetud 17.06.2026, 48 poolt, 7 vastu; Eesti 200 fraktsioonist 11 poolt; jõustub 1.09.2026) vähendab looduskaitse halduskoormust (nt kaitse alla võtmise ettepanekut saab teha ainult Keskkonnaamet, muudetakse kinnisasja riigipoolse omandamise tingimusi); vabatahtliku looduskaitse lepingulist korda vastuvõetud tekst ei sisalda. Looduskaitseseaduse järgmine muudatus 1121 SE algatati 10.12.2026 ja on menetluses. Muid sellesisulisi eelnõusid registris ei ole.",
+   "toendusmaterjal": "Looduskaitseseaduse muudatus 612 SE (Kliimaministeerium; vastu võetud 17.06.2026, 48 poolt, 7 vastu; Eesti 200 fraktsioonist 11 poolt; jõustus 1.09.2026) vähendab looduskaitse halduskoormust (nt kaitse alla võtmise ettepanekut saab teha ainult Keskkonnaamet, muudetakse kinnisasja riigipoolse omandamise tingimusi); vabatahtliku looduskaitse lepingulist korda vastuvõetud tekst ei sisalda. Looduskaitseseaduse järgmine muudatus 1121 SE algatati 10.12.2026 ja on menetluses. Muid sellesisulisi eelnõusid registris ei ole.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8eed247b-9a67-4fe2-851e-aa950aec0515",
     "https://api.riigikogu.ee/api/votings/12a0c315-8fca-4081-bea6-4d2d350e6f95",
@@ -6164,7 +6165,7 @@
    "pohjendus": "Vabatahtliku loodushoiu seaduslikku korda ei ole loodud; vaikimisi tähtaeg ei ole möödas. Eesti 200 eraldi tegevust ei tuvastatud.",
    "usaldusvaarsus": "keskmine",
    "prefiks": "E200",
-   "kontrollivoor": 5
+   "kontrollivoor": 2
   }
  ],
  "markused": "Valitsusosalus (kontrollitud): Eesti 200 on valitsuses alates 17.04.2023 (Kaja Kallase III valitsus: välisminister Margus Tsahkna, haridus- ja teadusminister Kristina Kallas, majandus- ja IT-minister Tiit Riisalo; Riigikogu esimees Lauri Hussar), jätkas Kristen Michali valitsuses alates 23.07.2024 (Tsahkna, Kallas, justiits- ja digiminister Liisa Pakosta) ning pärast SDE väljaarvamist 10.–11.03.2025 kahe erakonna koalitsioonis (lisandusid siseminister Igor Taro ja regionaalminister Hendrik Johannes Terras 25.03.2025). NB: ülesandepüstituses eeldatud majandusministri koht ei ole alates 2024. a juulist Eesti 200 käes (Erkki Keldo on Reformierakonnast). 12.12.2026 otsustas erakonna volikogu 2027. a Riigikogu valimistel mitte osaleda; erakond jääb valitsusse kevadeni. Andmelüngad: (1) programmi algteksti ei saanud avada, kasutati teisest allikat; (2) veebiotsingu ühine limiit sai töö keskel otsa, mistõttu ligi pooled kirjed on staatusega KONTROLLIMATU või madala usaldusväärsusega – need tuleks üle kontrollida; (3) Riigi Teataja lehed ei avanenud (JavaScript), seega kehtivaid määrasid (KM-kohuslase piir, lapsetoetus 2025–2026, spordikulu maksuvaba piir) ei kontrollitud seadusetekstist; (4) Riigikogu hääletuste erakondlik jaotus on teada ainult abieluvõrdsuse puhul, muudel juhtudel on teada koguhäälte arv ja see, et seadus võeti vastu koalitsiooni häältega; (5) eelnõude numbrid on kirjas ainult siis, kui allikas need esitas (147 SE, 364 SE, 419 SE, 447 SE, 512 SE, 928 SE); (6) eestikeelsele õppele ülemineku seaduse vastuvõtmise kuupäev ja 2024. a käivitumise üksikasjad jäid algallikast kinnitamata; (7) katuserahade lõpetamine on kinnitatud koalitsiooniotsuse, mitte eelarveridade tasemel."

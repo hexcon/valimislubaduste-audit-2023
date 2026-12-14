@@ -1,6 +1,6 @@
 # HANDOFF: Eesti erakondade 2023. a valimislubaduste audit
 
-Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kausta `analuus/` suhtes; väljundid tekivad kausta `out/`.
+Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kausta `analuus/` suhtes; väljundid tekivad kausta `out/`.
 
 ## Tehtud
 
@@ -51,16 +51,35 @@ Seis: 12.12.2026 õhtu (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelise
 - `apply_patches.py` toetab nüüd uusi kirjeid ja katvuse plokki; lubatud parandusväljadele lisati `kokkuvote`, `originaalsonastus_viide`, `peatykk` (E200-112 parandus: üürimaja ainult Ida-Virumaa omavalitsustes).
 - Toimetaja ühtlustus `patch/Zz_toimetaja2.json`: KESK-149 VASTUOLUS → OSALISELT KOOSKÕLAS (nagu E200-136). NB: failinimi `Zz_` järjestub pärast `Z_`; `ZZ_` järjestuks enne.
 - SDE-129 (lamellrehvide käibemaks) lisati top20.py SC sõnastikku sama skooriga kui SDE-015.
-- Parandusfailide järjekord: A–E, U, V, W, X, Y (5. voor), Z_katvus (6. voor), Zz (toimetaja).
+- Parandusfailide järjekord: A–E, U, V, W, X, Y (5. voor), Z_katvus (6. voor), Zy (7. voor), Zz (toimetaja).
 - Pärast 6. vooru (ainult programmilubadused, 876): kontrollimata 118, ebamääraseid 53, tõendamata järjepidevusega 467. Vastuolude loendis on 23 kirjet (järjepidevus VASTUOLUS, sh kampaanialubadused); staatusega VASTUPIDISELT TEGUTSETUD on 16 programmilubadust.
 
-## Toimetaja otsused 5. voorust (jäetud agendi vaikevalikuks)
+## Seitsmes voor: uute kirjete kontroll (14.12.2026)
+
+- `BRIEF7.md` järgi kontrollisid kolm sõltumatut agenti kõik 199 kuuenda vooru kirjet: `patch/Zy_faktikontroll3_{A,B,C}.json`, aruanded `qa/faktikontroll3_{A,B,C}.md` (A = REF ja EKRE, B = KESK ja ISA, C = E200 ja SDE).
+- Parandati 29 kirjet (REF 13, EKRE 0, KESK 12, ISA 1, E200 1, SDE 2), staatus muutus kümnel, 7 kontrollimatut kirjet said hinnangu. Kõik viidatud hääletused ja eelnõud vastasid Riigikogu andmetele; väljamõeldud allikaid ei leitud.
+- Lisaks: REF-058 TÄIDETUD → OSALISELT TÄIDETUD (programm ei luba suurpere toetuse määra muuta).
+- Toimetaja ühtlustused (`patch/Zz_toimetaja2.json`): E200-126 → ELLUVIIMISEL (nagu ISA-046, KESK-105); E200-160 järjepidevus → OSALISELT KOOSKÕLAS (põhjendatud otsus mitte teha); REF-015 roll → PEAMINE ALGATAJA (nagu REF-087, 906 SE); REF-082 ja REF-136 roll → PEAMINE ALGATAJA (668 SE valmistasid ette Riigikantselei ja Kaitseministeerium); KESK-149 põhjendusse viide ISA-085-le; E200-129, -169, -171 ajavorm.
+- Pärast 7. vooru (programmilubadused, 876): kontrollimata 112, ebamääraseid 53, tõendamata järjepidevusega 463.
+
+## Toimetaja otsused, mis jäeti agendi vaikevalikuks
+
+7. voorust:
+- KESK-114 (OSALISELT TÄIDETUD) ja SDE-052 (TÄHTAEG POLE SAABUNUD) erinevad sõnastuse tõttu põhjendatult; SDE-052 võiks 338 SE ära mainida.
+- KESK-123 jääb TÄHTAEG POLE SAABUNUD: jäämurdja hankest loobus valitsus, mitte erakond.
+- KESK-144: kui rakenduskava koostati pärast 5.03.2023, on õige TÄIDETUD (praegu ENNE VALIMISI TÄIDETUD); kuupäev kontrollimata.
+- ISA-134: sisenemispiirangu erandid on laiemad kui humanitaarsed; rangemalt OSALISELT TÄIDETUD.
+- SDE-099 ja E200-031 on mõlemad PEAMINE ALGATAJA: E200 ministeerium valmistas ette 662 SE, SDE algatas varjendikohustuse eelnõu 635 SE.
+- KESK-095, REF-051: Kultuuriministeeriumi register (adr.rik.ee/kum) ei võimalda otsingut; peegelsaidi viited jäävad, märgitud.
+- KESK-105, KESK-107: Kaitseministeeriumi PDF jäi avamata (luba aegus).
+
+5. voorust:
 
 1. E200-118: fraktsiooniliikme komisjonihääl ei ole fraktsiooni tegu, järjepidevus TÕENDAMATA. Teise lugemise korral VASTUOLUS.
 2. SDE-043 jääb VASTUPIDISELT (lubadus kõigil astmetel, SDE allkiri ja poolthääl).
 3. REF-031 jääb VASTUPIDISELT (509 SE seletuskiri tunnistab kuuekuulise reegli rikkumist).
 4. REF-051 ja KESK-095 tuginevad peegelsaidi lepingutele; leia asendus Kultuuriministeeriumi dokumendiregistrist.
-5. REF-058 kokkuvõtet tuleks võrrelda programmi lk 43 algtekstiga (6. vooru agent nägi ainult parafraasi).
+5. REF-058 parandati 7. voorus.
 
 ## Uuendamine tulevikus
 
@@ -89,5 +108,5 @@ Esimese faktikontrolli lahtised küsimused (REF-009, E200-052, KESK-069, REF-050
 - Riigi Teataja ja api.riigikogu.ee on alates 12.12.2026 õhtust shellist kättesaadavad (domeenid lubatud). Hääletusandmed sisaldavad ainult lõpphääletusi.
 - KESK ja osaliselt E200, EKRE lubadused eraldati esimeses voorus Sõna ja Tegu registri kaudu; 6. voorus kontrolliti katvust algteksti vastu.
 - 6. voorus loeti PDF-e WebFetchi kokkuvõtete kaudu, mitte sõna-sõnalt; leheküljenumbrid võivad olla ühe võrra nihkes.
-- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast kuut vooru on kontrollimata 118 ja ebamääraseid 53 programmilubadust; 467 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
-- Esimene faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru; teine (`qa/faktikontroll2.md`) pärast neljandat vooru. 6. vooru uusi kirjeid ei ole sõltumatult kontrollitud.
+- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast seitset vooru on kontrollimata 112 ja ebamääraseid 53 programmilubadust; 463 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
+- Esimene faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru; teine (`qa/faktikontroll2.md`) pärast neljandat vooru. Kolmas (`qa/faktikontroll3_*.md`) kontrollis 6. vooru kõiki uusi kirjeid.

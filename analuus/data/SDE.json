@@ -4639,7 +4639,7 @@
    "sihtvaartus": null,
    "mootuhik": "eurot kuus",
    "tahtaeg": "2027-03 (vaikimisi)",
-   "tegelik_vaartus": 410,
+   "tegelik_vaartus": 443,
    "viimase_kontrolli_kuupaev": "2026-12-12",
    "taitmise_protsent": null,
    "hilinemine": null,
@@ -4653,16 +4653,16 @@
    "staatus": "OSALISELT TÄIDETUD",
    "erakonna_roll": "VASTANE",
    "jarjepidevus": "OSALISELT KOOSKÕLAS",
-   "toendusmaterjal": "Töötuskindlustuse seaduse muudatus 519 SE (valitsuse eelnõu, algatatud 7.10.2024 SDE valitsusperioodil; vastutav majandus- ja kommunikatsiooniministeerium, mida SDE ei juhtinud) kaotas töötutoetuse ja asendas selle baasmääras töötuskindlustushüvitisega: ERR 26.09.2024 järgi oli töötutoetus 362 eurot ja uus baasmäär 410 eurot alates 1.01.2026; eelnõu järgi makstakse seda kuni 180 päeva neile, kes on 36 kuu jooksul töötanud vähemalt 8 kuud, teised suunatakse toimetulekutoetusele. Lõpphääletusel 14.05.2025 (49 poolt, 28 vastu; SDE opositsiooniperiood) oli SDE fraktsioon vastu (8 vastu, 1 ei hääletanud); SDE-007 kirje järgi põhjendas T. Kiik vastuseisu riskidega neile senistele töötutoetuse saajatele, kes baasmäärale ei kvalifitseeru.",
+   "toendusmaterjal": "Töötuskindlustuse seaduse muudatus 519 SE (valitsuse eelnõu, algatatud 7.10.2024 SDE valitsusperioodil; vastutav Majandus- ja Kommunikatsiooniministeerium, mida SDE ei juhtinud) kaotas alates 1.01.2026 töötutoetuse ja asendas selle baasmääras töötuskindlustushüvitisega. Vastuvõetud seaduse § 9¹ järgi on baasmääras hüvitise päevamäär 50% eelmise kalendriaasta 1. juulil kehtinud kuu töötasu alammäärast jagatuna 30-ga; 2026. aastal on see 886 euro alusel 443 eurot 30 päeva kohta (Majandus- ja Kommunikatsiooniministeeriumi teabepäeva materjal 9.12.2025). ERR-i 26.09.2024 järgi oli töötutoetus 362 eurot ja eelnõu näitearvutuses oli baasmäär 410 eurot (2024. a alammäära 820 eurot alusel). Hüvitist makstakse kuni 180 päeva neile, kes on 36 kuu jooksul töötanud vähemalt 8 kuud; teised võivad taotleda toimetulekutoetust. Lõpphääletusel 14.05.2025 (49 poolt, 28 vastu; SDE opositsiooniperiood) oli SDE fraktsioon vastu (8 vastu, 1 ei hääletanud); SDE-007 kirje järgi põhjendas T. Kiik vastuseisu riskidega neile senistele töötutoetuse saajatele, kes baasmääras hüvitisele ei kvalifitseeru.",
    "allikate_urlid": [
     "https://www.err.ee/1609471729/riik-tahab-uue-tootuskindlustuse-seadusega-tootuid-kiiremini-toole-nugida",
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d4dec775-dfa7-4347-91c5-cb1b101ff024",
     "https://api.riigikogu.ee/api/votings/15ee5565-f0f4-4144-91e1-1174aed846e3",
     "https://www.sm.ee/sites/default/files/documents/2025-12/Infop%C3%A4ev%20sotsiaalhoolekande%20seaduse%20muudatustest%20toimetulekutoetuse%20vaatest%209.12.2025.pdf"
    ],
-   "pohjendus": "Alates 1.01.2026 on töötu baasmääras hüvitis (410 eurot) suurem kui varasem töötutoetus (362 eurot), kuid osa senistest saajatest kaotas õiguse sellele, seega on lubatud tulemus saavutatud osaliselt. SDE hääletas opositsioonis seaduse vastu, põhjendades seda just nõrgemas olukorras inimeste kaitsega, mistõttu järjepidevus on osaline (vastuseis ei olnud hüvitise suurendamise vastu). Hinnang on kooskõlas kirjetega SDE-007 ja KESK-045.",
+   "pohjendus": "Alates 1.01.2026 on töötu baasmääras hüvitis (2026. a 443 eurot 30 päeva kohta) suurem kui varasem töötutoetus (2024. a 362 eurot), kuid osa senistest saajatest kaotas õiguse sellele, seega on lubatud tulemus saavutatud osaliselt. SDE hääletas opositsioonis seaduse vastu, põhjendades seda just nõrgemas olukorras inimeste kaitsega, mistõttu järjepidevus on osaline (vastuseis ei olnud hüvitise suurendamise vastu). Hinnang on kooskõlas kirjetega SDE-007 ja KESK-045. [Faktikontroll 3, 14.12.2026: baasmäär 410 → 443 eurot ja tegelik_vaartus 410 → 443 (seaduse § 9¹ ning kirjes juba viidatud 9.12.2025 teabepäeva materjal; 410 eurot oli eelnõu näide 2024. a alammäära alusel, sama viga parandati 2. faktikontrollis KESK-045-s); hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "SDE"
   },
   {
@@ -4784,20 +4784,20 @@
    "valdkond": "Kultuur ja sport",
    "alamvaldkond": "Rahvusringhäälingu nõukogu",
    "originaalsonastus_viide": "Ptk 4.1 (lk 12), meedia sõltumatuse ja ERR-i nõukogu punkt",
-   "kokkuvote": "Eesti Rahvusringhäälingu nõukogu koosseis muudetakse mitmekesisemaks.",
+   "kokkuvote": "Eesti Rahvusringhäälingu nõukogu koosseis muudetakse mitmekesisemaks ja pädevamaks.",
    "peatykk": "lk 12 / ptk 4.1",
    "staatus": "TÄIDETUD",
    "erakonna_roll": "PEAMINE ALGATAJA",
    "jarjepidevus": "KOOSKÕLAS",
-   "toendusmaterjal": "SDE fraktsioon algatas opositsiooniperioodil 10.02.2026 koos SDE-sse kuuluvate fraktsioonitute saadikutega (Aab, Karuse, Kiik, Hanimägi, Izmailova) Eesti Rahvusringhäälingu seaduse muutmise eelnõu 819 SE, mille eesmärk on tagada soolise võrdõiguslikkuse põhimõte ERR-i nõukogus ja vältida ühest soost koosnevat nõukogu. Riigikogu võttis eelnõu vastu 17.06.2026 (60 poolt, 25 vastu; SDE fraktsioon poolt: 8 poolt, 1 puudus); seadus kuulutati välja 2.07.2026 ja avaldati Riigi Teatajas 11.07.2026.",
+   "toendusmaterjal": "SDE fraktsioon algatas opositsiooniperioodil 10.02.2026 koos SDE-sse kuuluvate fraktsioonitute saadikutega (Aab, Karuse, Kiik, Hanimägi, Izmailova) Eesti Rahvusringhäälingu seaduse muutmise eelnõu 819 SE, mille eesmärk on tagada soolise võrdõiguslikkuse põhimõte ERR-i nõukogus ja vältida ühest soost koosnevat nõukogu. Riigikogu võttis eelnõu vastu 17.06.2026 (60 poolt, 25 vastu; SDE fraktsioon poolt: 8 poolt, 1 puudus); seadus kuulutati välja 2.07.2026 ja avaldati Riigi Teatajas 11.07.2026. Vastuvõetud seaduse lõppteksti järgi on nõukogus asjatundjatest liikmeid ühe võrra rohkem kui Riigikogus esindatud fraktsioone (§ 14 lg 1 p 2), asjatundjad valitakse Riigikogu kultuurikomisjoni avalikul konkursil (§ 14 lg 1¹), nõukogus peavad olema esindatud mõlemad sugupooled (§ 14 lg 3) ning asjatundjaliige ei tohi olla erakonna juhtorgani liige (§ 15 lg 1 p 7). Asjatundjate lisamine tehti menetluse käigus (vt E200-070).",
    "allikate_urlid": [
     "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/39f1ce10-cf93-48dc-aa17-80fc3ba2d63a",
     "https://api.riigikogu.ee/api/volumes/drafts/39f1ce10-cf93-48dc-aa17-80fc3ba2d63a",
     "https://api.riigikogu.ee/api/votings/6ef9f8b4-fd00-48d5-b331-4da85da40e0e"
    ],
-   "pohjendus": "SDE eelnõu kohaselt peab ERR-i nõukogus olema mõlemast soost liikmeid; seadus on vastu võetud ja välja kuulutatud. Programm ei täpsustanud mitmekesisuse tunnust, seega hinnatakse soolise mitmekesisuse nõuet lubaduse täitmiseks; usaldusväärsus keskmine, sest muid mitmekesisuse mõõtmeid see ei hõlma.",
+   "pohjendus": "SDE algatatud seadus nõuab ERR-i nõukogus mõlema soo esindatust ning teeb avalikul konkursil valitavate asjatundjate arvu fraktsioonide esindajate arvust suuremaks; seadus on vastu võetud ja välja kuulutatud. Programm ei täpsustanud mitmekesisuse ega pädevuse mõõdikut, seega hinnatakse neid muudatusi lubaduse täitmiseks; usaldusväärsus keskmine. [Faktikontroll 3, 14.12.2026: kokkuvõttesse lisatud programmis olev „pädevamaks“ (ptk 4.1, lk 12); tõendusse lisatud vastuvõetud teksti asjatundjaid puudutavad sätted (seni oli kirjeldatud ainult soolist nõuet); hinnang muutmata]",
    "usaldusvaarsus": "keskmine",
-   "kontrollivoor": 5,
+   "kontrollivoor": 2,
    "prefiks": "SDE"
   },
   {
