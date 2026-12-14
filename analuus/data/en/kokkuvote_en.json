@@ -1,0 +1,3658 @@
+{
+ "REF-001": {
+  "et": "Kaitsekulud hoitakse vähemalt 3% tasemel SKP-st.",
+  "en": "Keep defence spending at no less than 3% of GDP."
+ },
+ "REF-002": {
+  "et": "Tegevväelaste keskmine palk on vähemalt 30% üle Eesti keskmise palga.",
+  "en": "Set the average salary of active-duty military personnel at least 30% above the Estonian average salary."
+ },
+ "REF-003": {
+  "et": "Reservväelasele makstakse õppekogunemisel tegevväelasega võrdset tasu.",
+  "en": "Pay reservists at training exercises the same as active-duty personnel."
+ },
+ "REF-004": {
+  "et": "Avatakse arutelu laiema riigikaitseteenistuse loomise üle.",
+  "en": "Open a discussion on creating a broader national defence service."
+ },
+ "REF-005": {
+  "et": "Ukrainat abistatakse sõjaliselt ja majanduslikult.",
+  "en": "Help Ukraine militarily and economically."
+ },
+ "REF-006": {
+  "et": "Ämari lennubaasi lennurada renoveeritakse.",
+  "en": "Renovate the runway of Ämari air base."
+ },
+ "REF-007": {
+  "et": "Tartusse luuakse rahvusvaheline sõja- ja katastroofimeditsiini keskus.",
+  "en": "Establish an international centre for military and disaster medicine in Tartu."
+ },
+ "REF-008": {
+  "et": "Kaitseliidu maakaitse isikkoosseis kasvatatakse 20 000 inimeseni.",
+  "en": "Increase the personnel of the Kaitseliit (Defence League) territorial defence to 20,000 people."
+ },
+ "REF-009": {
+  "et": "Keskmaa õhutõrje võime luuakse hiljemalt 2025. aastaks.",
+  "en": "Create a medium-range air defence capability by 2025 at the latest."
+ },
+ "REF-010": {
+  "et": "2. jalaväebrigaad soomustatakse.",
+  "en": "Equip the 2nd Infantry Brigade with armoured vehicles."
+ },
+ "REF-011": {
+  "et": "Mõlemasse jalaväebrigaadi luuakse liikursuurtükipataljon.",
+  "en": "Create a self-propelled artillery battalion in both infantry brigades."
+ },
+ "REF-012": {
+  "et": "Riigikaitseõpetus muudetakse üldhariduskoolis kohustuslikuks õppeaineks.",
+  "en": "Make national defence education a compulsory subject in general education schools."
+ },
+ "REF-013": {
+  "et": "Arenguabi maht tõstetakse 2030. aastaks 0,33%-ni rahvuslikust kogutulust.",
+  "en": "Raise development aid to 0.33% of gross national income by 2030."
+ },
+ "REF-014": {
+  "et": "2030. aastaks rajatakse taastuvenergia tootmis- ja salvestusvõimsus, mis katab Eesti aastase elektritarbimise.",
+  "en": "Build, by 2030, renewable energy generation and storage capacity that covers Estonia's annual electricity consumption."
+ },
+ "REF-015": {
+  "et": "Oluliste energiaprojektide menetlus asukohavalikust ehitusloani kestab kõige rohkem kaks aastat.",
+  "en": "Limit the procedure for important energy projects, from site selection to building permit, to at most two years."
+ },
+ "REF-016": {
+  "et": "Meretuuleparkidele kehtestatakse üks ühendluba.",
+  "en": "Introduce a single connection permit for offshore wind farms."
+ },
+ "REF-017": {
+  "et": "2023. aastal koostatakse detailne energiaplaan aastani 2030 visiooniga aastani 2050.",
+  "en": "Draw up a detailed energy plan to 2030, with a vision to 2050, in 2023."
+ },
+ "REF-018": {
+  "et": "2023. aasta jooksul luuakse kliimaseadus, mis seotakse energiaplaaniga.",
+  "en": "Create a climate law in the course of 2023 and link it to the energy plan."
+ },
+ "REF-019": {
+  "et": "Võrk vabastatakse fantoomliitumistest tagatisraha ja võrgu mittekasutamise tasu abil.",
+  "en": "Free up the grid from phantom connections by means of a security deposit and a fee for not using the grid."
+ },
+ "REF-020": {
+  "et": "Jaotusvõrk (Elektrilevi) eraldatakse Eesti Energia kontsernist.",
+  "en": "Separate the distribution network (Elektrilevi) from the Eesti Energia group."
+ },
+ "REF-021": {
+  "et": "Rajatakse Estlink-3 elektriühendus Soomega.",
+  "en": "Build the Estlink-3 power link with Finland."
+ },
+ "REF-022": {
+  "et": "Tuumaenergia kasutuselevõtu üle otsustatakse pärast töörühma lõppraportit.",
+  "en": "Decide on introducing nuclear energy after the working group's final report."
+ },
+ "REF-023": {
+  "et": "Pärast otsust luuakse tuumaenergeetika õiguskeskkond ja pädevused.",
+  "en": "After the decision, create the legal framework and competences for nuclear energy."
+ },
+ "REF-024": {
+  "et": "Riigieelarve viiakse tasakaalu nelja aastaga (programmis seotud tugevama majanduskasvuga).",
+  "en": "Balance the state budget within four years (linked in the programme to stronger economic growth)."
+ },
+ "REF-025": {
+  "et": "Eelarvetulusid kasvatatakse üldist maksukoormust tõstmata, sealhulgas vara maksustamisel.",
+  "en": "Increase budget revenue without raising the overall tax burden, including in the taxation of property."
+ },
+ "REF-026": {
+  "et": "Riigivõlg hoitakse võimalikult madal ja laenatakse vaid majandustsükli mõõna ning kriisikulude katteks.",
+  "en": "Keep public debt as low as possible and borrow only to cover economic downturns and crisis costs."
+ },
+ "REF-027": {
+  "et": "Eraisikute tulumaksu nn maksuküür kaotatakse.",
+  "en": "Abolish the so-called tax hump in personal income tax."
+ },
+ "REF-028": {
+  "et": "Maksuvaba tulu tõstetakse kõigile 700 eurole kuus.",
+  "en": "Raise the tax-free allowance to €700 a month for everyone."
+ },
+ "REF-029": {
+  "et": "Taastatakse abikaasade ja kooselupartnerite ühine tuludeklaratsioon.",
+  "en": "Restore the joint income tax return for spouses and registered cohabiting partners."
+ },
+ "REF-030": {
+  "et": "Töö ja investeeringute maksustamise asemel eelistatakse tarbimise ja kahjulike mõjude maksustamist.",
+  "en": "Prefer taxing consumption and harmful effects over taxing labour and investment."
+ },
+ "REF-031": {
+  "et": "Maksumuudatused jõustuvad vähemalt kuuekuulise etteteatamisega.",
+  "en": "Bring tax changes into force with at least six months' advance notice."
+ },
+ "REF-032": {
+  "et": "Omavalitsustele antakse suurem otsustusõigus maamaksu määrade ja erandite üle.",
+  "en": "Give local governments more say over land tax rates and exemptions."
+ },
+ "REF-033": {
+  "et": "Riigi osalusega äriühingute erastamist jätkatakse.",
+  "en": "Continue privatising state-owned companies."
+ },
+ "REF-034": {
+  "et": "Riik rahastab teadus- ja arendustegevust vähemalt 1% ulatuses SKP-st.",
+  "en": "Have the state fund research and development at no less than 1% of GDP."
+ },
+ "REF-035": {
+  "et": "Järgmistel valimistel saab turvaliselt e-hääletada ka nutiseadmest.",
+  "en": "Allow safe e-voting from smart devices as well at the next elections."
+ },
+ "REF-036": {
+  "et": "Kiire internetiühendus jõuab kõigi soovijateni hiljemalt 2030. aastaks.",
+  "en": "Bring fast internet to everyone who wants it by 2030 at the latest."
+ },
+ "REF-037": {
+  "et": "Tallinn–Tartu, Tallinn–Pärnu–Ikla ja Tallinn–Narva põhimaanteed ehitatakse 2+2 sõidurajaga teedeks.",
+  "en": "Build the Tallinn–Tartu, Tallinn–Pärnu–Ikla and Tallinn–Narva main roads as 2+2 lane roads."
+ },
+ "REF-038": {
+  "et": "Rail Baltica ehitatakse välja prioriteetse projektina.",
+  "en": "Build Rail Baltica as a priority project."
+ },
+ "REF-039": {
+  "et": "Tartu ja Riia vahel avatakse rongiühendus 2024. aastal.",
+  "en": "Open a train connection between Tartu and Riga in 2024."
+ },
+ "REF-040": {
+  "et": "Jätkatakse nullbürokraatia projekti ja vähendatakse ettevõtete halduskoormust.",
+  "en": "Continue the zero-bureaucracy project and reduce the administrative burden on businesses."
+ },
+ "REF-041": {
+  "et": "Kogumispensionid muudetakse paindlikumaks ja vabatahtlikku kogumist soodustatakse.",
+  "en": "Make funded pensions more flexible and encourage voluntary saving."
+ },
+ "REF-042": {
+  "et": "Alusharidus on alates 2024. aastast eestikeelne.",
+  "en": "Provide pre-school education in Estonian from 2024."
+ },
+ "REF-043": {
+  "et": "Üldharidus on alates 2030. aastast eestikeelne.",
+  "en": "Provide general education in Estonian from 2030."
+ },
+ "REF-044": {
+  "et": "Õpetaja keskmine palk on vähemalt 120% Eesti keskmisest palgast.",
+  "en": "Set teachers' average salary at no less than 120% of the Estonian average salary."
+ },
+ "REF-045": {
+  "et": "Luuakse õpetajate karjäärimudel, mis tagab samas koolis vähemalt 25% palgaerinevuse.",
+  "en": "Create a career model for teachers that ensures a pay difference of at least 25% within the same school."
+ },
+ "REF-046": {
+  "et": "Hariduse osapooled lepivad kokku hariduseelarvete ja õpetajate tasustamise põhialustes.",
+  "en": "Have the parties in education agree on the principles of education budgets and teachers' pay."
+ },
+ "REF-047": {
+  "et": "Kooliharidus algab kuuendast eluaastast ettevalmistusaastaga.",
+  "en": "Start school education from age six with a preparatory year."
+ },
+ "REF-048": {
+  "et": "Kõrghariduse riigieelarvelist toetust suurendatakse 2023–2027 vähemalt 15% võrra.",
+  "en": "Increase state budget support for higher education by at least 15% in 2023–2027."
+ },
+ "REF-049": {
+  "et": "Esimene kõrgharidus jääb õppijale tasuta.",
+  "en": "Keep the first higher education degree free of charge for students."
+ },
+ "REF-050": {
+  "et": "Lasteaia kohatasu kaotatakse järk-järgult.",
+  "en": "Gradually abolish kindergarten fees."
+ },
+ "REF-051": {
+  "et": "Eesti Olümpiakomitee riigieelarvelist rahastust suurendatakse 2024. aastast vähemalt 2 mln euro võrra.",
+  "en": "Increase state budget funding for the Eesti Olümpiakomitee (Estonian Olympic Committee) by at least €2 million from 2024."
+ },
+ "REF-052": {
+  "et": "Lahendatakse Rahvusooper Estonia ja rahvusballeti tänapäevased töötingimused.",
+  "en": "Resolve modern working conditions for the Rahvusooper Estonia (Estonian National Opera) and the national ballet."
+ },
+ "REF-053": {
+  "et": "Keskmine pension hoitakse tulumaksuvaba.",
+  "en": "Keep the average pension free of income tax."
+ },
+ "REF-054": {
+  "et": "Keskmine pension on 1. jaanuariks 2027 vähemalt 1000 eurot kuus (kasv nelja aastaga 400 eurot).",
+  "en": "Bring the average pension to at least €1,000 a month by 1 January 2027 (an increase of €400 over four years)."
+ },
+ "REF-055": {
+  "et": "Rahvapension tõstetakse Euroopa sotsiaalharta miinimumpensioni tasemele.",
+  "en": "Raise the national pension to the minimum pension level of the European Social Charter."
+ },
+ "REF-056": {
+  "et": "80-aastaste ja vanemate üksi elavate pensionäride ühekordne toetus muudetakse igakuiseks pensionilisaks.",
+  "en": "Turn the one-off allowance for pensioners aged 80 and over who live alone into a monthly pension supplement."
+ },
+ "REF-057": {
+  "et": "Hooldereform viiakse ellu ja koduteenuseid laiendatakse.",
+  "en": "Implement the care reform and expand home services."
+ },
+ "REF-058": {
+  "et": "Peresid toetatakse eelkõige vajaduspõhiselt ja iga last väärtustatakse sõltumata laste arvust peres; programmi hinnangul ei ole põhjendatud maksta lasterikka pere toetust saavate perede lastele suuremaid toetussummasid.",
+  "en": "Support families primarily on a needs basis and value every child regardless of the number of children in the family; in the programme's view, paying larger amounts to the children of families receiving the large-family allowance is not justified."
+ },
+ "REF-059": {
+  "et": "Üksikvanemate toetamise põhimõtted ajakohastatakse.",
+  "en": "Update the principles of support for single parents."
+ },
+ "REF-060": {
+  "et": "Kooseluseadus rakendatakse ja samasoolistele paaridele tagatakse samad avalikud teenused.",
+  "en": "Implement the Kooseluseadus (Registered Partnership Act) and guarantee same-sex couples the same public services."
+ },
+ "REF-061": {
+  "et": "Võetakse kasutusele patsienditestament.",
+  "en": "Introduce the patient's living will."
+ },
+ "REF-062": {
+  "et": "Riigihalduse ministri asemel seatakse ametisse rohereformi eest vastutav minister.",
+  "en": "Appoint a minister responsible for the green reform in place of the minister of public administration."
+ },
+ "REF-063": {
+  "et": "Luuakse sidus kaitsealade võrgustik, mis katab 30% maismaast ja 30% merest.",
+  "en": "Create a coherent network of protected areas covering 30% of land and 30% of sea."
+ },
+ "REF-064": {
+  "et": "Väikese väina tamm avatakse.",
+  "en": "Open the Väike väin (Small Strait) causeway."
+ },
+ "REF-065": {
+  "et": "Koostatakse metsanduse arengukava aastani 2050 ja raiutakse alla juurdekasvu.",
+  "en": "Draw up a forestry development plan to 2050 and fell less than the annual growth."
+ },
+ "REF-066": {
+  "et": "Maa-amet ja ruumilise planeerimise üksused liidetakse Maa- ja ruumiametiks.",
+  "en": "Merge the Maa-amet (Land Board) and the spatial planning units into a Land and Spatial Planning Board."
+ },
+ "REF-067": {
+  "et": "Pakendijäätmete kogumine reformitakse nii, et see toimuks peamiselt tekkekohas, ja jäätmevedu korraldatakse ühtsetel alustel.",
+  "en": "Reform packaging waste collection so that it takes place mainly where the waste arises, and organise waste transport on uniform principles."
+ },
+ "REF-068": {
+  "et": "Venemaa ja teiste terrorismi toetavate riikide kodanikel piiratakse põllumaa ostu ja rentimist.",
+  "en": "Restrict the purchase and rental of agricultural land by citizens of Russia and other states that support terrorism."
+ },
+ "REF-069": {
+  "et": "Põllumajanduses ja kalanduses kasutatava diislikütuse aktsiis hoitakse kuni 2027. aastani EL-i miinimumtasemel.",
+  "en": "Keep excise duty on diesel fuel used in agriculture and fisheries at the EU minimum level until 2027."
+ },
+ "REF-070": {
+  "et": "Toiduga varustamine määratletakse elutähtsa teenusena.",
+  "en": "Define food supply as a vital service."
+ },
+ "REF-071": {
+  "et": "Omavalitsuste vabatahtliku ühinemise toetused taastatakse.",
+  "en": "Restore grants for the voluntary merger of local governments."
+ },
+ "REF-072": {
+  "et": "Töötatakse välja uus kohaliku omavalitsuse korralduse seadus.",
+  "en": "Develop a new Local Government Organisation Act."
+ },
+ "REF-073": {
+  "et": "Eestis moodustatakse viis regiooni koos regionaalsete nõukogudega.",
+  "en": "Form five regions in Estonia with regional councils."
+ },
+ "REF-074": {
+  "et": "Venemaa ja teiste terrorismi toetavate riikide kodanike valimisõigus kohalikel valimistel peatatakse.",
+  "en": "Suspend the right of citizens of Russia and other states that support terrorism to vote in local elections."
+ },
+ "REF-075": {
+  "et": "Luuakse lobistide register ja avalik andmebaas.",
+  "en": "Create a register of lobbyists and a public database."
+ },
+ "REF-076": {
+  "et": "Erakondade rahastamine muudetakse läbipaistvamaks ja järelevalvet tugevdatakse.",
+  "en": "Make party financing more transparent and strengthen supervision."
+ },
+ "REF-077": {
+  "et": "Kohtud koondatakse ja menetlusaeg lühendatakse umbes 100 päevale.",
+  "en": "Consolidate the courts and shorten proceedings to about 100 days."
+ },
+ "REF-078": {
+  "et": "Vaenu õhutamine muudetakse karistatavaks ka juhul, kui tagajärge ei ole saabunud.",
+  "en": "Make incitement to hatred punishable even when no consequence has occurred."
+ },
+ "REF-079": {
+  "et": "Kehtiv õigus vaadatakse üle ja 2024. aastal esitatakse ettepanek aegunud õigusaktide tühistamiseks.",
+  "en": "Review existing law and, in 2024, submit a proposal to repeal outdated legal acts."
+ },
+ "REF-080": {
+  "et": "Siseturvalisuse rakenduslik õppekeskus koondatakse 2024. aastal Väike-Maarjasse.",
+  "en": "Concentrate the Sisekaitseakadeemia (Estonian Academy of Security Sciences) applied training centre in Väike-Maarja in 2024."
+ },
+ "REF-K01": {
+  "et": "Peaminister Kaja Kallas ütles 2022. a oktoobris Riigikogus, et maksud ei tõuse.",
+  "en": "Prime Minister Kaja Kallas said in the Riigikogu (parliament) in October 2022 that taxes will not rise."
+ },
+ "REF-K02": {
+  "et": "Kaja Kallas teatas, et erakond läheb valimistele ettepanekuga kaotada maksuküür ja tõsta maksuvaba tulu 700 eurole (hinnanguline eelarvemõju 340 mln eurot).",
+  "en": "Kaja Kallas announced that the party is going into the elections with a proposal to abolish the tax hump and raise the tax-free allowance to €700 (estimated budget impact €340 million)."
+ },
+ "REF-K03": {
+  "et": "Aseesimees Jürgen Ligi ütles, et Reformierakond ei ole nõus maksude tõstmisega ning eelistab maksukoormuse ohjeldamist.",
+  "en": "Deputy chairman Jürgen Ligi said that Reformierakond does not agree to raising taxes and prefers keeping the tax burden in check."
+ },
+ "REF-K04": {
+  "et": "Kaja Kallas ütles valimisdebatis, et laenata võib investeeringuteks, mitte püsikulude katteks; maksutõusudest ta ei rääkinud.",
+  "en": "Kaja Kallas said in an election debate that borrowing is acceptable for investment but not to cover recurring costs; she did not speak about tax increases."
+ },
+ "REF-081": {
+  "et": "Julgeolekuasutuste seadust ajakohastatakse ja julgeolekuasutuste võimekust kasvatatakse kiiresti.",
+  "en": "Update the Security Authorities Act and rapidly increase the capability of the security authorities."
+ },
+ "REF-082": {
+  "et": "Riigile, omavalitsustele ja inimestele luuakse hädaolukorra varud.",
+  "en": "Create emergency reserves for the state, local governments and people."
+ },
+ "REF-083": {
+  "et": "Liitlasväed jäävad Eestisse seni, kuni Venemaa oht püsib.",
+  "en": "Keep allied forces in Estonia for as long as the Russian threat persists."
+ },
+ "REF-084": {
+  "et": "Taastuvenergia projektid määratakse ülekaaluka avaliku huvi objektideks.",
+  "en": "Designate renewable energy projects as being of overriding public interest."
+ },
+ "REF-085": {
+  "et": "Meretuuleparke rajatakse vähempakkumistega, kus tarbija maksab toetust vaid erakordselt madala hinna korral.",
+  "en": "Build offshore wind farms through reverse auctions in which the consumer pays support only if the price is exceptionally low."
+ },
+ "REF-086": {
+  "et": "Kinnitatakse Eesti vesinikustrateegia ja liitutakse Euroopa vesinikuoruga.",
+  "en": "Approve an Estonian hydrogen strategy and join the European hydrogen valley."
+ },
+ "REF-087": {
+  "et": "Riiklikult tähtsatele energiaprojektidele luuakse eraldi nimekiri ja kiire menetluse 'roheline koridor'.",
+  "en": "Create a separate list of nationally important energy projects and a fast-track 'green corridor' procedure for them."
+ },
+ "REF-088": {
+  "et": "Riik innustab ettevõtjaid suurendama teadus- ja arendustegevuse kulusid vähemalt 2%-ni SKP-st.",
+  "en": "Encourage businesses to increase research and development spending to at least 2% of GDP."
+ },
+ "REF-089": {
+  "et": "Paindlikud töövormid (kaugtöö, töö jagamine jm) tehakse võimalikuks ilma maksulise ja muu diskrimineerimiseta.",
+  "en": "Make flexible forms of work (remote work, job sharing, etc.) possible without tax or other discrimination."
+ },
+ "REF-090": {
+  "et": "Raudteele soetatakse uued elektrirongid.",
+  "en": "Buy new electric trains for the railway."
+ },
+ "REF-091": {
+  "et": "Tagatakse veeldatud maagaasi (LNG) impordivõimekus.",
+  "en": "Ensure the capacity to import liquefied natural gas (LNG)."
+ },
+ "REF-092": {
+  "et": "Luuakse õiguslik ja tehniline alus avaliku sektori andmete masinloetavaks ja anonüümitud kujul kättesaadavaks tegemiseks.",
+  "en": "Create the legal and technical basis for making public sector data available in machine-readable and anonymised form."
+ },
+ "REF-093": {
+  "et": "Eluea lõppu jõudvad parvlaevad asendatakse süsinikuheiteta laevadega.",
+  "en": "Replace ferries reaching the end of their service life with zero-emission vessels."
+ },
+ "REF-094": {
+  "et": "Teehoiukava vaadatakse 2023. aastal üle ja teehoiule määratakse eelarvestrateegias pikaajaline realistlik rahastus nelja aasta kaupa.",
+  "en": "Review the road maintenance plan in 2023 and set long-term, realistic funding for road maintenance in the budget strategy in four-year periods."
+ },
+ "REF-095": {
+  "et": "Tööandja saab suuremas ulatuses arvata töötajate tervisekulusid ettevõtluskuluks, eriti tööga seotud riskide ennetamisel.",
+  "en": "Allow employers to deduct employees' health costs as business expenses to a greater extent, especially for preventing work-related risks."
+ },
+ "REF-096": {
+  "et": "Õppelaenu, stipendiume ja vajaduspõhiseid toetusi reformitakse, et üliõpilased saaksid keskenduda õpingutele.",
+  "en": "Reform study loans, scholarships and needs-based grants so that students can focus on their studies."
+ },
+ "REF-097": {
+  "et": "Eksameid ja hindamist muudetakse nii, et need ei takistaks põhikooli lõpetamist.",
+  "en": "Change exams and assessment so that they do not prevent completion of basic school."
+ },
+ "REF-098": {
+  "et": "Erarahastuse soodustamise abil jõuab kõrghariduse rahastus 1,5%-ni SKP-st.",
+  "en": "Bring higher education funding to 1.5% of GDP by encouraging private funding."
+ },
+ "REF-099": {
+  "et": "Lävend seatakse järgmisele haridustasemele astumisel, mitte eelmise taseme lõpus.",
+  "en": "Set the admission threshold on entry to the next level of education, not at the end of the previous level."
+ },
+ "REF-100": {
+  "et": "Eestikeelsele õppele ülemineku piirkondades leevendatakse õpetajate puudust regionaalselt eristatud palga ja alustamistoetustega.",
+  "en": "Ease the teacher shortage in regions transitioning to Estonian-language education through regionally differentiated pay and start-up grants."
+ },
+ "REF-101": {
+  "et": "Koolid peavad pakkuma teise võõrkeelena valikut vähemalt kahe keele vahel.",
+  "en": "Require schools to offer a choice of at least two languages as the second foreign language."
+ },
+ "REF-102": {
+  "et": "Kultuurkapitali nõukogu ei pea kultuuriehitiste rahastamisel jäigalt järgima Riigikogu kinnitatud järjekorda.",
+  "en": "Free the council of the Kultuurkapital (Cultural Endowment of Estonia) from having to rigidly follow the order approved by the Riigikogu (parliament) when funding cultural buildings."
+ },
+ "REF-103": {
+  "et": "Treenerite palgapõhimõtted ja -tingimused viiakse kooskõlla kultuuritöötajate omadega.",
+  "en": "Bring coaches' pay principles and conditions in line with those of cultural workers."
+ },
+ "REF-104": {
+  "et": "Kultuuriranitsat arendatakse nii, et iga põhikooliõpilane saab õppekava osana kultuurielamuse.",
+  "en": "Develop the Kultuuriranits (Culture Backpack) programme so that every basic school pupil gets a cultural experience as part of the curriculum."
+ },
+ "REF-105": {
+  "et": "Riikliku tähtsusega spordirajatistele luuakse üleriigiline rahastussüsteem alkoholi- ja tubakaaktsiisi ning hasartmängumaksu tulust kultuurkapitali kaudu.",
+  "en": "Create a nationwide funding system for sports facilities of national importance from alcohol and tobacco excise and gambling tax revenue via the Kultuurkapital (Cultural Endowment of Estonia)."
+ },
+ "REF-106": {
+  "et": "Muinsuskaitseamet muudetakse inimesi nõustavaks ja aitavaks asutuseks, säilitades piisava järelevalve.",
+  "en": "Turn the Muinsuskaitseamet (National Heritage Board) into an agency that advises and helps people, while maintaining sufficient supervision."
+ },
+ "REF-107": {
+  "et": "Tervishoius tagatakse kriisivalmidus harjutatud plaanide, koolituste ning seadmete ja ravimite varudega.",
+  "en": "Ensure crisis preparedness in health care through rehearsed plans, training, and reserves of equipment and medicines."
+ },
+ "REF-108": {
+  "et": "Eriarsti juurde suunatakse kvaliteetse e-konsultatsiooni ja triaaži kaudu.",
+  "en": "Refer patients to specialist doctors through high-quality e-consultation and triage."
+ },
+ "REF-109": {
+  "et": "Vähem populaarsetesse piirkondadesse tööle minevad õed saavad ühekordse lähtetoetuse.",
+  "en": "Give nurses who go to work in less popular regions a one-off start-up grant."
+ },
+ "REF-110": {
+  "et": "Tööealiste puuetega inimeste mitmest allikast tulev toetus ajakohastatakse ja korrastatakse.",
+  "en": "Update and streamline the support that working-age people with disabilities receive from several sources."
+ },
+ "REF-111": {
+  "et": "Suurendatakse õdede ja puudu olevate erialaspetsialistide koolitustellimust ning tõstetakse õppekoha maksumust.",
+  "en": "Increase state-commissioned training places for nurses and specialists in short supply, and raise the cost per study place."
+ },
+ "REF-112": {
+  "et": "Luuakse veebiportaal, mis näitab inimese kõigi kolme pensionisamba kogumeid reaalajas.",
+  "en": "Create a web portal that shows a person's savings in all three pension pillars in real time."
+ },
+ "REF-113": {
+  "et": "Palliatiivne ravi ja hospiitsiteenus tehakse kättesaadavaks üle Eesti.",
+  "en": "Make palliative care and hospice services available throughout Estonia."
+ },
+ "REF-114": {
+  "et": "Rakendatakse Eesti vähitõrje tegevuskava, et vähendada haigestumust ja suremust.",
+  "en": "Implement the Estonian cancer control action plan to reduce incidence and mortality."
+ },
+ "REF-115": {
+  "et": "Rohepesu vastu muudetakse seadusi ja keskkonnaväidetelt nõutakse teaduslikku tõendamist; ökomärgiste süsteemi ajakohastatakse.",
+  "en": "Change laws to counter greenwashing and require scientific proof for environmental claims; update the eco-label system."
+ },
+ "REF-116": {
+  "et": "Tootjavastutust tugevdatakse: kõik turule lastud pakendid tuleb kokku koguda ja ringlusse võtta ning müügipakendile seatakse eraldi ringlussevõtu siht.",
+  "en": "Strengthen producer responsibility: all packaging placed on the market must be collected and recycled, and set a separate recycling target for sales packaging."
+ },
+ "REF-117": {
+  "et": "Riigi elukeskkonna arengukava alusel saavad omavalitsused koostada oma pikaajalised kliima- ja elukeskkonnakavad.",
+  "en": "Enable local governments to draw up their own long-term climate and living environment plans based on the national living environment development plan."
+ },
+ "REF-118": {
+  "et": "Toidujäätmeid vähendatakse kolme aastaga kolmandiku võrra.",
+  "en": "Reduce food waste by a third within three years."
+ },
+ "REF-119": {
+  "et": "Renoveerimismahtu suurendatakse viis korda, et kogu hoonefond oleks 2050. aastaks renoveeritud.",
+  "en": "Increase the volume of renovation fivefold so that the entire building stock is renovated by 2050."
+ },
+ "REF-120": {
+  "et": "Riigi- ja erametsade vääriselupaikade inventuur viiakse lõpuni.",
+  "en": "Complete the inventory of woodland key habitats in state and private forests."
+ },
+ "REF-121": {
+  "et": "Kaardistatakse turbavarude kasutus aastani 2050 ja koostatakse koos teadlaste ja erasektoriga turbapoliitika.",
+  "en": "Map the use of peat reserves up to 2050 and draw up a peat policy together with scientists and the private sector."
+ },
+ "REF-122": {
+  "et": "Riik ostab väärtusliku loodusmaa eraomanikelt välja õiglase ja kohese hüvitisega.",
+  "en": "Have the state buy valuable natural land from private owners with fair and immediate compensation."
+ },
+ "REF-123": {
+  "et": "Kehtestatakse rohelise eelarvestamise põhimõtted, et iga kuluartikkel toetaks rohelist eesmärki.",
+  "en": "Introduce green budgeting principles so that every expenditure item supports a green goal."
+ },
+ "REF-124": {
+  "et": "Mahemärgiga toitlustusele koolides ja lasteaedades eraldatakse vähemalt 1,2 mln eurot aastas.",
+  "en": "Allocate at least €1.2 million a year to organic-labelled catering in schools and kindergartens."
+ },
+ "REF-125": {
+  "et": "Riigi põllumaa omandamise ja jaotamise kord vaadatakse üle, et maa jõuaks sihtrühmani (sh põlvkonnavahetus).",
+  "en": "Review the rules for acquiring and allocating state agricultural land so that the land reaches the target group (including for generational renewal)."
+ },
+ "REF-126": {
+  "et": "2023. aastal lisatakse 10 mln eurot sihitud riiklikuks toetuseks toidujulgeoleku ja põllumajanduse konkurentsivõime jaoks.",
+  "en": "Add €10 million in 2023 as targeted state support for food security and agricultural competitiveness."
+ },
+ "REF-127": {
+  "et": "Elektrifitseeritakse raudteed ja uuendatakse rööpaid liinidel Tallinn–Tartu–Koidula, Tartu–Valga, Tapa–Narva ja Tallinn–Rohuküla, et rongid sõidaksid kiiremini ja tihedamini.",
+  "en": "Electrify the railways and renew the tracks on the Tallinn–Tartu–Koidula, Tartu–Valga, Tapa–Narva and Tallinn–Rohuküla lines so that trains run faster and more often."
+ },
+ "REF-128": {
+  "et": "Omavalitsusi motiveeritakse tõstma lasteaiaõpetajate palk järk-järgult kooliõpetajate tasemele.",
+  "en": "Motivate local governments to gradually raise kindergarten teachers' pay to the level of school teachers."
+ },
+ "REF-129": {
+  "et": "Omavalitsusi aidatakse kriisi- ja sõjaaja plaanide koostamisel ning toetatakse varjendite rajamist.",
+  "en": "Help local governments draw up crisis and wartime plans, and support the construction of shelters."
+ },
+ "REF-130": {
+  "et": "Suursaarte liinidele lisatakse vajaduspõhiseks ja hooajaliseks teenuseks viies parvlaev.",
+  "en": "Add a fifth ferry to the routes to the large islands as a needs-based and seasonal service."
+ },
+ "REF-131": {
+  "et": "Arendatakse rahvusvahelisi lennuühendusi Tartu, Pärnu ja Kuressaare lennujaama kaudu.",
+  "en": "Develop international flight connections via Tartu, Pärnu and Kuressaare airports."
+ },
+ "REF-132": {
+  "et": "Maaelu Edendamise Sihtasutuse kaaslaenu pilootprojekt laiendatakse kõikidesse piirkondadesse ja maale kodu rajavatele peredele pakutakse kaaslaenu ja käendusi.",
+  "en": "Extend the Maaelu Edendamise Sihtasutus (Rural Development Foundation) co-loan pilot project to all regions, and offer co-loans and guarantees to families setting up a home in the countryside."
+ },
+ "REF-133": {
+  "et": "Jätkatakse asulatevaheliste teede mustkatte alla viimist ja enim kasutatud kruusateed muudetakse järk-järgult tolmuvabaks.",
+  "en": "Continue paving roads between settlements and gradually make the most-used gravel roads dust-free."
+ },
+ "REF-134": {
+  "et": "Suurendatakse omavalitsuste finantsautonoomiat ja paindlikkust kohalike maksude kehtestamisel.",
+  "en": "Increase local governments' financial autonomy and flexibility in setting local taxes."
+ },
+ "REF-135": {
+  "et": "Põhiseaduslike institutsioonide eelarved otsustab valitsuse asemel Riigikogu, et tagada nende sõltumatus.",
+  "en": "Have the Riigikogu (parliament), instead of the government, decide the budgets of constitutional institutions in order to ensure their independence."
+ },
+ "REF-136": {
+  "et": "Elanikkonnakaitsele antakse selge sisu ja ressursid, ülesannete jaotus sätestatakse seaduses, peavastutus on Päästeametil ja omavalitsuste rolli tugevdatakse.",
+  "en": "Give civil protection clear content and resources, set out the division of tasks in law, give the Päästeamet (Rescue Board) primary responsibility and strengthen the role of local governments."
+ },
+ "REF-137": {
+  "et": "Põhjamaade eeskujul laiendatakse riigi õigusabi, et vähekindlustatud inimesed saaksid kvaliteetset õigusabi.",
+  "en": "Expand state legal aid, following the Nordic example, so that people with low incomes can get high-quality legal aid."
+ },
+ "REF-138": {
+  "et": "Korterelamute ja eramute tervikrenoveerimise toetuste järjepidevus, jätkusuutlikkus ja piisavus tagatakse.",
+  "en": "Ensure the continuity, sustainability and adequacy of grants for the comprehensive renovation of apartment buildings and private houses."
+ },
+ "REF-139": {
+  "et": "Toetatakse Leader-programmi (59 mln eurot) ja Kodukandi külaliikumist.",
+  "en": "Support the Leader programme (€59 million) and the Kodukant village movement."
+ },
+ "EKRE-001": {
+  "et": "Kooseluseadus tunnistatakse kehtetuks.",
+  "en": "Repeal the Kooseluseadus (Registered Partnership Act)."
+ },
+ "EKRE-002": {
+  "et": "Kõrgete riigiametnike valimise kord korrastatakse nii, et valikukriteeriumid on selged ja konkurss tegelik.",
+  "en": "Reform the procedure for selecting senior state officials so that the selection criteria are clear and the competition is genuine."
+ },
+ "EKRE-003": {
+  "et": "Erakond seisab vastu sõna-, usu- ja südametunnistusvabaduse piiramisele, sh vihakõne mõiste laiendamisele.",
+  "en": "Oppose restrictions on freedom of speech, religion and conscience, including expanding the concept of hate speech."
+ },
+ "EKRE-004": {
+  "et": "Tellitakse sõltumatu e-valimiste audit ja selle põhjal otsustatakse, kas e-hääletamist jätkata.",
+  "en": "Commission an independent audit of e-elections and decide on that basis whether to continue e-voting."
+ },
+ "EKRE-005": {
+  "et": "President valitakse otse rahva poolt.",
+  "en": "Have the president elected directly by the people."
+ },
+ "EKRE-006": {
+  "et": "Kodanikele antakse õigus algatada rahvaalgatuse korras siduvaid seaduseelnõusid ja rahvahääletusi.",
+  "en": "Give citizens the right to initiate binding bills and referendums through popular initiative."
+ },
+ "EKRE-007": {
+  "et": "Kaitstakse riiklikku suveräänsust ja ollakse vastu ELi institutsioonidele lisavõimu andmisele, sh vetoõiguse kaotamisele.",
+  "en": "Protect national sovereignty and oppose giving EU institutions additional powers, including abolishing the right of veto."
+ },
+ "EKRE-008": {
+  "et": "NSV Liidu ja selle õigusjärglase aegumatud kuriteod viiakse kohtu ette.",
+  "en": "Bring to justice the crimes not subject to a statute of limitations committed by the USSR and its legal successor."
+ },
+ "EKRE-009": {
+  "et": "Vaktsineerimisnõude tõttu töö kaotanud inimeste õigused taastatakse ja kahju hüvitatakse.",
+  "en": "Restore the rights of people who lost their jobs because of vaccination requirements and compensate them for the damage."
+ },
+ "EKRE-010": {
+  "et": "Otsene ja kaudne sundvaktsineerimine keelatakse.",
+  "en": "Ban direct and indirect compulsory vaccination."
+ },
+ "EKRE-011": {
+  "et": "Luuakse tsiviilkohtusüsteemil põhinev sõjaaja (riigikaitse)kohtute süsteem.",
+  "en": "Create a system of wartime (national defence) courts based on the civil court system."
+ },
+ "EKRE-012": {
+  "et": "Lõpetatakse riigiasutuste tegevuse põhjendamatu salastamine.",
+  "en": "End unjustified classification of the activities of state agencies."
+ },
+ "EKRE-013": {
+  "et": "Riigile kahju tekitanud ametnikud võetakse vastutusele.",
+  "en": "Hold accountable officials who have caused damage to the state."
+ },
+ "EKRE-014": {
+  "et": "Rahapesujuhtumite uurimine algatatakse uuesti.",
+  "en": "Reopen investigations into money laundering cases."
+ },
+ "EKRE-015": {
+  "et": "Laste vastu suunatud seksuaalkuritegusid menetletakse eelisjärjekorras ja karistused on ranged.",
+  "en": "Process sexual crimes against children as a priority and impose strict penalties."
+ },
+ "EKRE-016": {
+  "et": "Vähekindlustatutele tagatakse õigusabi kättesaadavus.",
+  "en": "Ensure access to legal aid for people with low incomes."
+ },
+ "EKRE-017": {
+  "et": "Riigilõive langetatakse.",
+  "en": "Lower state fees."
+ },
+ "EKRE-018": {
+  "et": "Kohtumenetluse tähtaegu lühendatakse ja kokkuleppemenetluste osakaalu vähendatakse.",
+  "en": "Shorten court procedure time limits and reduce the share of plea-bargaining procedures."
+ },
+ "EKRE-019": {
+  "et": "Õigus- ja julgeolekuasutuste tegevuse põhiseaduslikkuse üle seatakse sisse sisuline parlamentaarne järelevalve.",
+  "en": "Introduce substantive parliamentary oversight of the constitutionality of the activities of legal and security agencies."
+ },
+ "EKRE-020": {
+  "et": "Kaitstakse põhiseaduse ülimuslikkust.",
+  "en": "Protect the supremacy of the constitution."
+ },
+ "EKRE-021": {
+  "et": "Lõpetatakse nõue puuet korduvate taotlustega uuesti tõendada.",
+  "en": "End the requirement to prove a disability again through repeated applications."
+ },
+ "EKRE-022": {
+  "et": "Puuduva töövõimega inimese toetus tõstetakse vähemalt miinimumpalga tasemele.",
+  "en": "Raise the allowance for people with no capacity for work to at least the level of the minimum wage."
+ },
+ "EKRE-023": {
+  "et": "Sügava puudega inimese hooldaja toetus tõstetakse vähemalt miinimumpalga tasemele.",
+  "en": "Raise the allowance for carers of people with a profound disability to at least the level of the minimum wage."
+ },
+ "EKRE-024": {
+  "et": "Tervise edendamisega seotud kulud vabastatakse erisoodustusmaksust.",
+  "en": "Exempt health promotion costs from fringe benefit tax."
+ },
+ "EKRE-025": {
+  "et": "Haiglates, kus sünnitusosakond on suletud, tagatakse ööpäevaringne ämmaemanda valve; ämmaemandateenust laiendatakse perearstikeskustes.",
+  "en": "Ensure a 24-hour on-call midwife in hospitals where the maternity ward has been closed; expand midwifery services in family doctor centres."
+ },
+ "EKRE-026": {
+  "et": "Haigekassa lepingutes viiakse raviteenuste hinnad vastavusse tegelike kuludega.",
+  "en": "Bring the prices of treatment services in Haigekassa (Health Insurance Fund) contracts in line with actual costs."
+ },
+ "EKRE-027": {
+  "et": "Tervishoiu- ja sotsiaalvaldkonna riiklike õppekohtade arvu suurendatakse oluliselt.",
+  "en": "Significantly increase the number of state-funded study places in health care and social welfare."
+ },
+ "EKRE-028": {
+  "et": "Uimastisõltlastele luuakse võõrutuskeskused koos tööteraapia ja nõustamisega.",
+  "en": "Create rehabilitation centres for drug addicts with work therapy and counselling."
+ },
+ "EKRE-029": {
+  "et": "Tervisekeskustes tagatakse valveajad ja igas omavalitsuses valveapteek.",
+  "en": "Ensure on-call hours in health centres and a duty pharmacy in every local government."
+ },
+ "EKRE-030": {
+  "et": "Meditsiinilise näidustuseta abortide rahastamine riiklikust ravikindlustusest lõpetatakse.",
+  "en": "Stop funding abortions without medical indication from national health insurance."
+ },
+ "EKRE-031": {
+  "et": "Ravikindlustatud saavad kord aastas tasuta baashambaravi.",
+  "en": "Give insured persons free basic dental care once a year."
+ },
+ "EKRE-032": {
+  "et": "Perearstisüsteemi suunatakse lisaraha ja vähendatakse erakorralise meditsiini koormust.",
+  "en": "Direct additional money to the family doctor system and reduce the burden on emergency medicine."
+ },
+ "EKRE-033": {
+  "et": "Tagatakse lühikesed ravijärjekorrad ja kvaliteetne arstiabi ka väiksemates haiglates ja tervisekeskustes.",
+  "en": "Ensure short waiting lists and high-quality medical care in smaller hospitals and health centres as well."
+ },
+ "EKRE-034": {
+  "et": "Perekonna (ema ja isa) mõistet õigusaktides ei muudeta.",
+  "en": "Leave the concept of family (mother and father) in legislation unchanged."
+ },
+ "EKRE-035": {
+  "et": "Põhikoolis ja gümnaasiumis viiakse sisse eesti kultuuriloo kursus ja taastatakse eesti kirjanduse kursus.",
+  "en": "Introduce a course on Estonian cultural history and restore the Estonian literature course in basic and upper secondary school."
+ },
+ "EKRE-036": {
+  "et": "Rahvusteadusi ning eesti algupärast kirjandust, kunsti ja muusikat toetatakse senisest rohkem.",
+  "en": "Support national sciences and original Estonian literature, art and music more than before."
+ },
+ "EKRE-037": {
+  "et": "Avalik ruum muudetakse eestikeelseks ja eesti keele staatust tõstetakse.",
+  "en": "Make public space Estonian-language and raise the status of the Estonian language."
+ },
+ "EKRE-038": {
+  "et": "ELi õigusaktide valimatule ülevõtmisele ollakse vastu; põhiseaduse aluspõhimõtteid riivavad aktid lükatakse tagasi.",
+  "en": "Oppose the indiscriminate transposition of EU legislation; reject acts that infringe the fundamental principles of the constitution."
+ },
+ "EKRE-039": {
+  "et": "Koolid viiakse üle eestikeelsele õppele.",
+  "en": "Move schools to Estonian-language education."
+ },
+ "EKRE-040": {
+  "et": "Ülikoolid viiakse üle eestikeelsele õppele ning rahastus- ja hindamissüsteem muudetakse Eesti-keskseks.",
+  "en": "Move universities to Estonian-language education and make the funding and evaluation system Estonia-centred."
+ },
+ "EKRE-041": {
+  "et": "Pere- ja sotsiaaltoetusi makstakse ainult Eesti ja ELi kodanikele ning pikaajalise elamisloaga kolmandate riikide kodanikele.",
+  "en": "Pay family and social benefits only to Estonian and EU citizens and to third-country nationals with a long-term residence permit."
+ },
+ "EKRE-042": {
+  "et": "Sisserände piirarv on 0,1% püsielanikkonnast ja seda rakendatakse tegelikult.",
+  "en": "Set the immigration quota at 0.1% of the permanent population and actually enforce it."
+ },
+ "EKRE-043": {
+  "et": "Välismaalaste seadusest eemaldatakse piirarvu erandid, mis kehtivad muudele rändekategooriatele.",
+  "en": "Remove from the Aliens Act the exemptions from the quota that apply to other migration categories."
+ },
+ "EKRE-044": {
+  "et": "Piirarvuvälist töörännet lubatakse ainult töötajale, kelle palk on vähemalt kaks Eesti keskmist.",
+  "en": "Allow labour migration outside the quota only for workers whose salary is at least twice the Estonian average."
+ },
+ "EKRE-045": {
+  "et": "Eestisse naasta soovivaid eestlasi abistatakse tagasipöördumisel.",
+  "en": "Help Estonians who wish to return to Estonia with their return."
+ },
+ "EKRE-046": {
+  "et": "Luuakse tagasirändeagentuur ja korraldatakse tagasirändekampaania.",
+  "en": "Create a return migration agency and run a return migration campaign."
+ },
+ "EKRE-047": {
+  "et": "Odava välistööjõu sissetoomine lõpetatakse.",
+  "en": "Stop bringing in cheap foreign labour."
+ },
+ "EKRE-048": {
+  "et": "Õppelaen kustutatakse poole ulatuses, kui peres on üks laps, ja täielikult, kui lapsi on kaks või rohkem.",
+  "en": "Write off half of the study loan if the family has one child, and all of it if there are two or more children."
+ },
+ "EKRE-049": {
+  "et": "Noortele peredele luuakse soodne kodulaen, millest iga uue lapse sünnil kustutatakse neljandik.",
+  "en": "Create a favourable home loan for young families, with a quarter written off at the birth of each new child."
+ },
+ "EKRE-050": {
+  "et": "Tööl käiva lapsevanema tulumaksumäär väheneb iga alaealise lapse kohta 5 protsendipunkti (mõlemal vanemal).",
+  "en": "Reduce a working parent's income tax rate by 5 percentage points for each minor child (for both parents)."
+ },
+ "EKRE-051": {
+  "et": "Pensioni suurus seotakse selgemalt üles kasvatatud laste arvuga (suuremad lastekasvatamise pensionilisad).",
+  "en": "Link the size of the pension more clearly to the number of children raised (larger child-rearing pension supplements)."
+ },
+ "EKRE-052": {
+  "et": "Lasteaia kohatasu vähendatakse.",
+  "en": "Reduce kindergarten fees."
+ },
+ "EKRE-053": {
+  "et": "Peretoetusi tõstetakse.",
+  "en": "Raise family benefits."
+ },
+ "EKRE-054": {
+  "et": "Vanemahüvitist tõstetakse.",
+  "en": "Raise parental benefit."
+ },
+ "EKRE-055": {
+  "et": "Tagatakse toidujulgeolek ja põhitoiduainetega isevarustatus koos kriisivarudega.",
+  "en": "Ensure food security and self-sufficiency in staple foods, together with crisis reserves."
+ },
+ "EKRE-056": {
+  "et": "Eesti peatab osaluse jalaväemiine keelavas Ottawa konventsioonis või lahkub sellest.",
+  "en": "Suspend Estonia's participation in the Ottawa Convention banning anti-personnel mines, or withdraw from it."
+ },
+ "EKRE-057": {
+  "et": "Kaitseväes ja Kaitseliidus arendatakse miinisõja pidamise võimet.",
+  "en": "Develop mine warfare capability in the Defence Forces and the Kaitseliit (Defence League)."
+ },
+ "EKRE-058": {
+  "et": "Taastatakse detsentraliseeritud juhtimisstruktuur (kaitseringkonnad) koos staapide ja allüksustega.",
+  "en": "Restore the decentralised command structure (defence districts) with headquarters and subunits."
+ },
+ "EKRE-059": {
+  "et": "Kaitseväele ja Kaitseliidule antakse sõjalise luure ja vastuluure õigused ja võime.",
+  "en": "Give the Defence Forces and the Kaitseliit (Defence League) the rights and capability for military intelligence and counter-intelligence."
+ },
+ "EKRE-060": {
+  "et": "Sõjaväestatud piirivalve taastatakse eraldi ametina koos kriisi- ja sõjaaja ülesannete, reservüksuste ja varustusega.",
+  "en": "Restore a militarised border guard as a separate agency with crisis and wartime tasks, reserve units and equipment."
+ },
+ "EKRE-061": {
+  "et": "Ajateenistusse kutsutakse kuni 4500 kutsealust aastas.",
+  "en": "Call up to 4,500 conscripts a year for conscript service."
+ },
+ "EKRE-062": {
+  "et": "Viiakse lõpule miiniveeskamise ja rannakaitse võime arendamine.",
+  "en": "Complete the development of minelaying and coastal defence capability."
+ },
+ "EKRE-063": {
+  "et": "Eesti võtmepiirkonnad kaetakse keskmaa õhutõrjega.",
+  "en": "Cover Estonia's key areas with medium-range air defence."
+ },
+ "EKRE-064": {
+  "et": "Kõik üksused, sh maakaitse, saavad lühimaa õhutõrje.",
+  "en": "Give all units, including territorial defence, short-range air defence."
+ },
+ "EKRE-065": {
+  "et": "Kaitseväe kaudtulevõime kahekordistatakse.",
+  "en": "Double the Defence Forces' indirect fire capability."
+ },
+ "EKRE-066": {
+  "et": "Mõlemasse jalaväebrigaadi luuakse vähemalt kompaniisuurune tankiüksus.",
+  "en": "Create a tank unit of at least company size in both infantry brigades."
+ },
+ "EKRE-067": {
+  "et": "Sõjaaja kaitsevägi suurendatakse kuni 55 000 inimeseni.",
+  "en": "Increase the wartime Defence Forces to up to 55,000 people."
+ },
+ "EKRE-068": {
+  "et": "Lisaks luuakse 40 000 inimese suurune täiendusreserv.",
+  "en": "In addition, create a replacement reserve of 40,000 people."
+ },
+ "EKRE-069": {
+  "et": "Elanikkonnakaitse (laiapõhjalise riigikaitse) ülesehitamiseks eraldatakse vähemalt 0,5% SKTst.",
+  "en": "Allocate at least 0.5% of GDP to building up civil protection (comprehensive national defence)."
+ },
+ "EKRE-070": {
+  "et": "Kaitsekulud tõstetakse lähiaastatel vähemalt 3%-ni SKTst.",
+  "en": "Raise defence spending to at least 3% of GDP in the coming years."
+ },
+ "EKRE-071": {
+  "et": "Ostetakse kaitseväe juhataja soovitud laskemoon.",
+  "en": "Buy the ammunition requested by the Commander of the Defence Forces."
+ },
+ "EKRE-072": {
+  "et": "Kaitseväe kaplaniteenistus taastatakse.",
+  "en": "Restore the Defence Forces chaplaincy service."
+ },
+ "EKRE-073": {
+  "et": "Reservväelased saavad isikliku varustuse kodusele hoiule.",
+  "en": "Let reservists keep their personal equipment at home."
+ },
+ "EKRE-074": {
+  "et": "Tühistatakse seadusemuudatus, millega kaotati kaitseväelaste eripensionid.",
+  "en": "Repeal the legislative amendment that abolished special pensions for military personnel."
+ },
+ "EKRE-075": {
+  "et": "Tegevväelaste ja kaitseliitlaste sotsiaalsed tagatised vaadatakse üle (koos riigikaitsesse panustajate staatust tõstva meetmepaketiga).",
+  "en": "Review the social guarantees of active-duty personnel and Kaitseliit (Defence League) members (together with a package of measures raising the status of those who contribute to national defence)."
+ },
+ "EKRE-076": {
+  "et": "Kaitseväelaste palgad hoitakse elukalliduse tõusuga samas tempos.",
+  "en": "Keep military salaries rising at the same pace as the cost of living."
+ },
+ "EKRE-077": {
+  "et": "Kaitseväe töötajate palku tõstetakse.",
+  "en": "Raise the salaries of Defence Forces employees."
+ },
+ "EKRE-078": {
+  "et": "Toetatakse Eesti kaitsetööstusettevõtete eksporti.",
+  "en": "Support exports by Estonian defence industry companies."
+ },
+ "EKRE-079": {
+  "et": "Kasvufaasis kaitsetööstusettevõtetele luuakse omakapitali toetusmeede.",
+  "en": "Create an equity support measure for defence industry companies in their growth phase."
+ },
+ "EKRE-080": {
+  "et": "Luuakse ülikoolide, kaitsetööstuse ning kaitse- ja siseministeeriumi koostööplatvorm arendustegevuseks.",
+  "en": "Create a cooperation platform for development work between universities, the defence industry, and the Ministries of Defence and the Interior."
+ },
+ "EKRE-081": {
+  "et": "Toetatakse kodumaise kaitsetööstuse arengut, sh täiendades riigikaitseseadust.",
+  "en": "Support the development of the domestic defence industry, including by amending the National Defence Act."
+ },
+ "EKRE-082": {
+  "et": "Riigikaitseõpetus viiakse igasse gümnaasiumisse ja kutseõppeasutusse.",
+  "en": "Bring national defence education to every upper secondary school and vocational school."
+ },
+ "EKRE-083": {
+  "et": "Tiheasustusalade uutele suurehitistele kehtestatakse varjendi rajamise nõue; varjumiskohti rajatakse ka olemasolevatesse hoonetesse.",
+  "en": "Require shelters to be built in new large buildings in densely populated areas; also create shelter spaces in existing buildings."
+ },
+ "EKRE-084": {
+  "et": "Välismaalastel keelatakse kinnisvara omandamine riigikaitseobjektide ümbruses.",
+  "en": "Ban foreigners from acquiring real estate in the vicinity of national defence sites."
+ },
+ "EKRE-085": {
+  "et": "Ministeeriumidele, riigiasutustele ja omavalitsustele määratakse konkreetsed elanikkonnakaitse ja laiapõhjalise riigikaitse ülesanded.",
+  "en": "Assign ministries, state agencies and local governments specific civil protection and comprehensive national defence tasks."
+ },
+ "EKRE-086": {
+  "et": "Koostatakse laiapõhjalise riigikaitse arenguvisioon ja arengukava.",
+  "en": "Draw up a development vision and development plan for comprehensive national defence."
+ },
+ "EKRE-087": {
+  "et": "Kaitseliitu tugevdatakse lisaametikohtade ja varustusega ning vähendatakse bürokraatiat; võitlevad üksused varustatakse kaitseväe tasemel.",
+  "en": "Strengthen the Kaitseliit (Defence League) with additional posts and equipment and reduce bureaucracy; equip combat units to the level of the Defence Forces."
+ },
+ "EKRE-088": {
+  "et": "Kiirkorras koostatakse sõjalise riigikaitse arenguvisioon aastani 2045 ja erakorraline arengukava.",
+  "en": "Urgently draw up a military national defence development vision to 2045 and an extraordinary development plan."
+ },
+ "EKRE-089": {
+  "et": "Tugevdatakse Riigikantselei võimet juhtida laiapõhjalist riigikaitset.",
+  "en": "Strengthen the capability of the Riigikantselei (Government Office) to lead comprehensive national defence."
+ },
+ "EKRE-090": {
+  "et": "Kaitseministeeriumi valitsemisala korrastatakse nii, et alles jääb kolm asutust.",
+  "en": "Reorganise the Ministry of Defence's area of government so that three agencies remain."
+ },
+ "EKRE-091": {
+  "et": "Peaministrile antakse riigikaitse kõrgeima juhi rolli täitmiseks vajalikud volitused ja vahendid (põhiseadust muutmata).",
+  "en": "Give the prime minister the powers and resources needed to act as supreme leader of national defence (without amending the constitution)."
+ },
+ "EKRE-092": {
+  "et": "Koostatakse elanikkonna kaitse plaan kriisi- ja sõjaajaks.",
+  "en": "Draw up a plan for protecting the population in times of crisis and war."
+ },
+ "EKRE-093": {
+  "et": "USA-lt taotletakse sõjalist abi kuni 1 miljardi dollari ulatuses ja abi küsitakse ka Euroopa suurriikidelt.",
+  "en": "Request military aid of up to $1 billion from the USA and also ask the major European powers for aid."
+ },
+ "EKRE-094": {
+  "et": "Eestisse paigutatakse kaugõhutõrje üksus ja NATO Balti õhuturbest kujundatakse õhukaitsemissioon.",
+  "en": "Station a long-range air defence unit in Estonia and turn NATO's Baltic Air Policing into an air defence mission."
+ },
+ "EKRE-095": {
+  "et": "Keskmine pension tõstetakse nelja aasta jooksul 1200 euroni.",
+  "en": "Raise the average pension to €1,200 within four years."
+ },
+ "EKRE-096": {
+  "et": "Miinimumpalk tõstetakse 60%-ni keskmisest palgast, 2023. aastal 1050 euroni.",
+  "en": "Raise the minimum wage to 60% of the average wage, to €1,050 in 2023."
+ },
+ "EKRE-097": {
+  "et": "Alla keskmise pensioni saajatele makstakse hinnatõusu hüvitamiseks igal aastal üks lisapension (13. pension).",
+  "en": "Pay recipients of below-average pensions one additional pension every year (a 13th pension) to compensate for price rises."
+ },
+ "EKRE-098": {
+  "et": "Rail Balticu projekt lõpetatakse ja selle asemel arendatakse olemasolevat raudteevõrku.",
+  "en": "End the Rail Baltic project and develop the existing railway network instead."
+ },
+ "EKRE-099": {
+  "et": "Tallinnast Tartusse, Pärnusse ja Narva ehitatakse neljarealised maanteed.",
+  "en": "Build four-lane highways from Tallinn to Tartu, Pärnu and Narva."
+ },
+ "EKRE-100": {
+  "et": "Alustatakse ettevalmistusi ohutu tuumaenergia kasutuselevõtuks.",
+  "en": "Start preparations for introducing safe nuclear energy."
+ },
+ "EKRE-101": {
+  "et": "Kiisa avariireservelektrijaam muudetakse eraldi tootmisettevõtteks, et selle toodang jõuaks turule.",
+  "en": "Turn the Kiisa emergency reserve power plant into a separate generating company so that its output reaches the market."
+ },
+ "EKRE-102": {
+  "et": "Narva jaamades käivitatakse kolm seisvat plokki, mis lisavad turule 500 MW.",
+  "en": "Restart three idle units at the Narva power plants, adding 500 MW to the market."
+ },
+ "EKRE-103": {
+  "et": "Elektri hind viiakse umbes 3 sendini kWh kohta, eemaldades hinnast CO2 kulu ning vähendades kaevandamis- ja keskkonnatasusid.",
+  "en": "Bring the electricity price to about 3 cents per kWh by removing the CO2 cost from the price and reducing mining and environmental charges."
+ },
+ "EKRE-104": {
+  "et": "Lõpetatakse Eesti Energia kasumi suunamine riigieelarvesse; elektrit müüakse tootmiskulu põhjal.",
+  "en": "Stop channelling Eesti Energia's profit into the state budget; sell electricity on the basis of production cost."
+ },
+ "EKRE-105": {
+  "et": "Toiduainete käibemaks langetatakse 20%-lt 5%-le.",
+  "en": "Cut VAT on food from 20% to 5%."
+ },
+ "EKRE-106": {
+  "et": "Ravimite käibemaksu soodusmäär langetatakse 9%-lt 5%-le.",
+  "en": "Cut the reduced VAT rate on medicines from 9% to 5%."
+ },
+ "EKRE-107": {
+  "et": "Diislikütuse, bensiini ja gaasi aktsiis langetatakse ELi lubatud miinimumini.",
+  "en": "Cut excise duties on diesel, petrol and gas to the minimum allowed by the EU."
+ },
+ "EKRE-108": {
+  "et": "Pärast sõja lõppu toetatakse Ukraina põgenike naasmist kodumaale.",
+  "en": "Support the return of Ukrainian refugees to their homeland after the war ends."
+ },
+ "EKRE-109": {
+  "et": "Lõpetatakse Ukraina õpilaste suunamine eesti- ja venekeelsetesse koolidesse (registri kokkuvõtte järgi; täpset sisu ei saanud algtekstist kontrollida).",
+  "en": "Stop placing Ukrainian pupils in Estonian- and Russian-language schools (according to the register summary; the exact content could not be verified from the source text)."
+ },
+ "EKRE-110": {
+  "et": "Kõik saabunud täiskasvanud läbivad täieliku julgeolekukontrolli.",
+  "en": "Subject all arriving adults to a full security check."
+ },
+ "EKRE-111": {
+  "et": "Ajutise kaitse saajatele seatakse selged ajalised nõuded riigis viibimise ja tööle asumise kohta.",
+  "en": "Set clear time requirements for recipients of temporary protection regarding their stay in the country and taking up work."
+ },
+ "EKRE-112": {
+  "et": "Ukraina mobilisatsioonikohuslastele ajutist kaitset ei anta ega pikendata.",
+  "en": "Do not grant or extend temporary protection to Ukrainians liable for mobilisation."
+ },
+ "EKRE-113": {
+  "et": "Idapiir suletakse ja riigipiiril kehtestatakse kontroll.",
+  "en": "Close the eastern border and introduce controls at the state border."
+ },
+ "EKRE-114": {
+  "et": "Põgenike vastuvõtt Eestisse lõpetatakse; abi antakse Ukrainas ja selle naaberriikides.",
+  "en": "Stop accepting refugees into Estonia; provide aid in Ukraine and its neighbouring countries instead."
+ },
+ "EKRE-115": {
+  "et": "Kriminaalkorras karistatud ja Eesti suhtes vaenulikult käitunud välismaalaste elamisload tühistatakse.",
+  "en": "Revoke the residence permits of foreigners who have been convicted of crimes or have acted with hostility towards Estonia."
+ },
+ "EKRE-116": {
+  "et": "Moodustatakse Välis-Eesti valimisringkond.",
+  "en": "Create a Välis-Eesti (Estonians abroad) electoral district."
+ },
+ "EKRE-K01": {
+  "et": "Martin Helme: hinnatõusu leevendamiseks tuleb langetada käibemaksu ja aktsiise; määrad on läbirääkimiste küsimus.",
+  "en": "Martin Helme: to ease price rises, VAT and excise duties must be lowered; the rates are a matter for negotiation."
+ },
+ "EKRE-K02": {
+  "et": "Martin Helme: võimule saades tühistab EKRE enne valimisi tehtud tippametnike ametissenimetamised (nimetas kaitseväe juhatajat, kaitsepolitsei ja PPA juhti).",
+  "en": "Martin Helme: on coming to power, EKRE will cancel the appointments of top officials made before the elections (he named the Commander of the Defence Forces and the heads of the Kaitsepolitsei (Internal Security Service) and the PPA (Police and Border Guard Board))."
+ },
+ "EKRE-K03": {
+  "et": "EKRE volikogul lubati tõsta kaitsekulud 3%-ni SKTst ja laiapõhjalise riigikaitse kulud 0,5%-ni SKTst ning peatada hinnatõus ja immigratsioon.",
+  "en": "The EKRE council was promised that defence spending would be raised to 3% of GDP and comprehensive national defence spending to 0.5% of GDP, and that price rises and immigration would be stopped."
+ },
+ "EKRE-K04": {
+  "et": "Martin Helme: EKRE tagab Euroopa soodsaima elektri- ja kütusehinna.",
+  "en": "Martin Helme: EKRE will ensure the lowest electricity and fuel prices in Europe."
+ },
+ "EKRE-K05": {
+  "et": "Martin Helme: peaministrina lõpetaks ta Ukraina sõjapõgenike vastuvõtu senises mahus.",
+  "en": "Martin Helme: as prime minister, he would stop accepting Ukrainian war refugees on the current scale."
+ },
+ "EKRE-K06": {
+  "et": "Martin Helme: eelarvetasakaal ei ole eesmärk omaette; majanduslanguse ajal tuleb majandust stimuleerida. Debatis ta maksutõusudest, automaksust ega käibemaksust ei rääkinud.",
+  "en": "Martin Helme: a balanced budget is not a goal in itself, and the economy must be stimulated during a downturn; in the debate he did not speak about tax increases, the car tax or VAT."
+ },
+ "EKRE-117": {
+  "et": "Elektri hinnast kaotatakse taastuvenergia tasu (üks elektrihinna kriisieelsele tasemele viimise meetmetest).",
+  "en": "Abolish the renewable energy fee in the electricity price (one of the measures to bring the electricity price back to its pre-crisis level)."
+ },
+ "EKRE-118": {
+  "et": "Rail Balticu asemel arendatakse olemasolevat raudteevõrku, sh taastatakse Tallinna–Haapsalu–Rohuküla raudteeühendus.",
+  "en": "Develop the existing railway network instead of Rail Baltic, including restoring the Tallinn–Haapsalu–Rohuküla railway connection."
+ },
+ "EKRE-119": {
+  "et": "Rail Balticu asemel arendatakse olemasolevat raudteevõrku, sh Tallinna–Pärnu raudteeühendust olemasoleval liinil.",
+  "en": "Develop the existing railway network instead of Rail Baltic, including the Tallinn–Pärnu railway connection on the existing line."
+ },
+ "EKRE-120": {
+  "et": "Rail Balticu asemel arendatakse olemasolevat raudteevõrku, sh Tartu–Riia ühenduse Eesti-poolset osa.",
+  "en": "Develop the existing railway network instead of Rail Baltic, including the Estonian section of the Tartu–Riga connection."
+ },
+ "EKRE-121": {
+  "et": "Täiskasvanute hambaravihüvitis muudetakse patsiendiga kaasaskäivaks, nii et kasutamata hüvitis ei kao aasta lõpus.",
+  "en": "Make the adult dental care benefit follow the patient, so that unused benefit is not lost at the end of the year."
+ },
+ "EKRE-122": {
+  "et": "Meditsiinilise näidustuseta (omal soovil) raseduse katkestamiste arvu vähendatakse.",
+  "en": "Reduce the number of abortions without medical indication (at the woman's own request)."
+ },
+ "EKRE-123": {
+  "et": "Seadusega välistatakse vaktsiinipasside (vaktsineerimist tõendava dokumendi nõude) kasutamine.",
+  "en": "Rule out by law the use of vaccine passports (a requirement for a document proving vaccination)."
+ },
+ "EKRE-124": {
+  "et": "Siseministeeriumi juhtimisvõimet tugevdatakse sisekaitse ühendstaabi loomisega.",
+  "en": "Strengthen the Ministry of the Interior's command capability by creating a joint internal security headquarters."
+ },
+ "EKRE-125": {
+  "et": "Küberväejuhatus korraldatakse ümber nii, et see hõlmab küberkaitset, infosõda ja elektroonilist võitlust.",
+  "en": "Reorganise the Cyber Command so that it covers cyber defence, information warfare and electronic warfare."
+ },
+ "EKRE-126": {
+  "et": "Kehtestatakse riigikaitse vajadusteks vara võõrandamise ja kompenseerimise selged reeglid.",
+  "en": "Set clear rules for the expropriation of property for national defence needs and for compensation."
+ },
+ "EKRE-127": {
+  "et": "Kaitseväele hangitakse mehitamata õhu- ja maismaasõidukid.",
+  "en": "Procure unmanned aerial and ground vehicles for the Defence Forces."
+ },
+ "EKRE-128": {
+  "et": "Eesti taotleb NATO-s Balti riikidele uusi väevõime-eesmärke brigaadide tasemel (Eesti ja Läti kaks, Leedu kolm brigaadi).",
+  "en": "Seek new brigade-level capability targets in NATO for the Baltic states (two brigades for Estonia and Latvia, three for Lithuania)."
+ },
+ "EKRE-129": {
+  "et": "Balti riikidesse luuakse NATO armeekorpuse staap.",
+  "en": "Establish a NATO army corps headquarters in the Baltic states."
+ },
+ "EKRE-130": {
+  "et": "NATO paigutab Läänemerele oma laevastiku.",
+  "en": "Have NATO station its own fleet in the Baltic Sea."
+ },
+ "KESK-001": {
+  "et": "Toiduainete käibemaksumäär langetatakse 20%-lt 5%-le.",
+  "en": "Lower the VAT rate on food from 20% to 5%."
+ },
+ "KESK-002": {
+  "et": "Ravimite käibemaksumäär langetatakse 9%-lt 5%-le.",
+  "en": "Lower the VAT rate on medicines from 9% to 5%."
+ },
+ "KESK-003": {
+  "et": "Retseptiravimid vabastatakse käibemaksust.",
+  "en": "Exempt prescription medicines from VAT."
+ },
+ "KESK-004": {
+  "et": "Raamatute ja e-raamatute käibemaks langetatakse 5%-le.",
+  "en": "Lower VAT on books and e-books to 5%."
+ },
+ "KESK-005": {
+  "et": "Toitlustusteenuste käibemaks viiakse majutusteenustega samale tasemele.",
+  "en": "Bring VAT on catering services to the same level as on accommodation services."
+ },
+ "KESK-006": {
+  "et": "Kehtestatakse kolmeastmeline tulumaks: alampalga suurune maksuvabastus, 20% kuni kahe keskmise palgani ja 30% sellest kõrgemalt tulult.",
+  "en": "Introduce a three-tier income tax: a tax exemption equal to the minimum wage, 20% up to twice the average wage, and 30% on income above that."
+ },
+ "KESK-007": {
+  "et": "Tulumaksuvaba miinimum võrdsustatakse alampalgaga.",
+  "en": "Make the tax-free allowance equal to the minimum wage."
+ },
+ "KESK-008": {
+  "et": "Suurt kasumit teenivad kommertspangad pannakse rohkem riigikassasse ja ühiskondlikesse programmidesse panustama.",
+  "en": "Make commercial banks that earn large profits contribute more to the state treasury and to social programmes."
+ },
+ "KESK-009": {
+  "et": "Toetatakse sotsiaalmaksu lae kehtestamist kõrgepalgaliste töökohtade soodustamiseks.",
+  "en": "Support introducing a social tax cap to encourage high-paying jobs."
+ },
+ "KESK-010": {
+  "et": "Töötajate tervise edendamise kulude maksuvaba piirmäär tõstetakse 800 euroni aastas.",
+  "en": "Raise the tax-free limit for employers' spending on employee health promotion to €800 per year."
+ },
+ "KESK-011": {
+  "et": "Omavalitsustele antakse õigus kehtestada kohaliku maksuna turismimaks.",
+  "en": "Give local governments the right to levy a tourist tax as a local tax."
+ },
+ "KESK-012": {
+  "et": "Dividendidelt kogutud tulumaksust suunatakse osa saaja elukohajärgsele omavalitsusele.",
+  "en": "Direct part of the income tax collected on dividends to the local government where the recipient lives."
+ },
+ "KESK-013": {
+  "et": "Algatatakse tööandjapensioni seadustamine.",
+  "en": "Initiate legislation for employer-provided pensions."
+ },
+ "KESK-014": {
+  "et": "Riigieelarves rakendatakse kaasava eelarve põhimõtet vähemalt 20 miljoni euro ulatuses.",
+  "en": "Apply the participatory budgeting principle in the state budget to at least €20 million."
+ },
+ "KESK-015": {
+  "et": "Rahanduspoliitikas hoitakse stabiilset joont ja laenuraha kasutatakse riiklikeks investeeringuteks.",
+  "en": "Keep a stable course in fiscal policy and use borrowed money for state investments."
+ },
+ "KESK-016": {
+  "et": "Mõnes piirkonnas või omavalitsuses viiakse läbi kodanikupalga pilootprojekt.",
+  "en": "Run a citizen's income (basic income) pilot project in some region or local government."
+ },
+ "KESK-017": {
+  "et": "Keskmine vanaduspension tõstetakse indekseerimise ja erakorraliste tõusude abil 2027. aastaks vähemalt 1000 euroni.",
+  "en": "Raise the average old-age pension to at least €1000 by 2027 through indexation and extraordinary increases."
+ },
+ "KESK-018": {
+  "et": "Keskmine vanaduspension hoitakse tulumaksuvaba.",
+  "en": "Keep the average old-age pension free of income tax."
+ },
+ "KESK-019": {
+  "et": "Kehtestatakse lesepension, mis suurendab pensioni abikaasa surma korral.",
+  "en": "Introduce a survivor's pension that increases the pension when a spouse dies."
+ },
+ "KESK-020": {
+  "et": "Kaotatakse üksi elava pensionäri toetuse sissetulekupiir (1,2-kordne keskmine vanaduspension) ja lubatakse toetust ka siis, kui samale aadressile on registreeritud lähisugulane.",
+  "en": "Abolish the income limit (1.2 times the average old-age pension) for the allowance for pensioners living alone, and allow the allowance even when a close relative is registered at the same address."
+ },
+ "KESK-021": {
+  "et": "II pensionisambast lahkunutele antakse erakorraline võimalus uuesti liituda.",
+  "en": "Give people who left the second pension pillar an extraordinary opportunity to rejoin it."
+ },
+ "KESK-022": {
+  "et": "Kogumispensionisse võimaldatakse täiendavaid vabatahtlikke sissemakseid.",
+  "en": "Allow additional voluntary contributions to the funded pension."
+ },
+ "KESK-023": {
+  "et": "Esimese ja teise lapse toetus tõstetakse kohe 100 euroni kuus.",
+  "en": "Immediately raise the child allowance for the first and second child to €100 per month."
+ },
+ "KESK-024": {
+  "et": "Üksikvanema lapse toetus tõstetakse 100 euroni ja seotakse indekseerimisega.",
+  "en": "Raise the child allowance for single parents to €100 and link it to indexation."
+ },
+ "KESK-025": {
+  "et": "Lapsetoetus indekseeritakse ja selle maksmist pikendatakse õppimise korral kuni lapse 21. eluaastani.",
+  "en": "Index the child allowance and extend its payment up to the child's 21st year of age if the child is studying."
+ },
+ "KESK-026": {
+  "et": "Igale lapsele tagatakse tasuta lasteaiakoht ning omavalitsustele hüvitatakse sellega seotud kulud.",
+  "en": "Guarantee a free kindergarten place for every child and compensate local governments for the related costs."
+ },
+ "KESK-027": {
+  "et": "Igale üldhariduskooli õpilasele võimaldatakse üks tasuta spordi- või huvialaring.",
+  "en": "Offer every general education school pupil one free sports or hobby club."
+ },
+ "KESK-028": {
+  "et": "Vanemahüvitis muudetakse paindlikumaks, nii et seda saab osaliselt maksta vanavanematele.",
+  "en": "Make parental benefit more flexible so that part of it can be paid to grandparents."
+ },
+ "KESK-029": {
+  "et": "Noortele peredele võimaldatakse riigi käendusel eluasemelaen ilma omafinantseeringuta.",
+  "en": "Allow young families to take out a state-guaranteed home loan without a down payment."
+ },
+ "KESK-030": {
+  "et": "Haiguspäevad hüvitatakse alates teisest haiguspäevast.",
+  "en": "Compensate sick leave from the second day of illness."
+ },
+ "KESK-031": {
+  "et": "Eakate hambaravihüvitis tõstetakse 170 euroni aastas.",
+  "en": "Raise the dental care benefit for older people to €170 per year."
+ },
+ "KESK-032": {
+  "et": "Kehtivad hambaravihüvitised kahekordistatakse ja omaosalust vähendatakse.",
+  "en": "Double the existing dental care benefits and reduce patients' co-payments."
+ },
+ "KESK-033": {
+  "et": "Riigi ja Tallinna linna koostöös rajatakse Tallinna Haigla.",
+  "en": "Build Tallinna Haigla (Tallinn Hospital) in cooperation between the state and the City of Tallinn."
+ },
+ "KESK-034": {
+  "et": "Ravikindlustus tagatakse kõigile Eestis elavatele inimestele.",
+  "en": "Guarantee health insurance for everyone living in Estonia."
+ },
+ "KESK-035": {
+  "et": "Alates 65. eluaastast vabastatakse inimesed tervishoiuteenuse visiiditasust.",
+  "en": "Exempt people from the health care visit fee from the age of 65."
+ },
+ "KESK-036": {
+  "et": "Igas maakonnas säilitatakse ja arendatakse vähemalt üht haiglavõrgu haiglat.",
+  "en": "Preserve and develop at least one hospital-network hospital in every county."
+ },
+ "KESK-037": {
+  "et": "Tervishoidu suunatakse lisaraha ravijärjekordade lühendamiseks.",
+  "en": "Direct additional money to health care to shorten treatment waiting lists."
+ },
+ "KESK-038": {
+  "et": "Hooldekoduteenust rahastatakse nii, et inimese omaosalus ei ületa keskmist vanaduspensioni.",
+  "en": "Fund care home services so that a person's co-payment does not exceed the average old-age pension."
+ },
+ "KESK-039": {
+  "et": "Seatakse eesmärk rahastada pikaajalist hooldust 2035. aastaks 2% ulatuses SKP-st.",
+  "en": "Set the goal of funding long-term care at 2% of GDP by 2035."
+ },
+ "KESK-040": {
+  "et": "Riiklik matusetoetus suurendatakse 500 euroni.",
+  "en": "Increase the state funeral allowance to €500."
+ },
+ "KESK-041": {
+  "et": "Puuetega inimeste sotsiaaltoetuste määrad kahekordistatakse.",
+  "en": "Double the rates of social benefits for people with disabilities."
+ },
+ "KESK-042": {
+  "et": "Igas omavalitsuses tagatakse vähemalt üks lastekaitsetöötaja 1000 lapse kohta.",
+  "en": "Ensure at least one child protection worker per 1000 children in every local government."
+ },
+ "KESK-043": {
+  "et": "Alampalk tõstetakse nelja aasta jooksul üle 1000 euro kuus.",
+  "en": "Raise the minimum wage to over €1000 per month within four years."
+ },
+ "KESK-044": {
+  "et": "Riigi- ja rahvuspühadega seotud puhkepäevade arvu suurendatakse.",
+  "en": "Increase the number of days off connected with state and national holidays."
+ },
+ "KESK-045": {
+  "et": "Töötuskindlustus ajakohastatakse ja osalist hüvitist hakatakse maksma ka omal soovil töölt lahkujatele.",
+  "en": "Modernise unemployment insurance and start paying a partial benefit also to people who leave their job voluntarily."
+ },
+ "KESK-046": {
+  "et": "Välistööjõule kehtestatakse sektoripõhine palganõue, mis ületab keskmist palka.",
+  "en": "Introduce a sector-specific wage requirement for foreign workers that exceeds the average wage."
+ },
+ "KESK-047": {
+  "et": "Õpetajate keskmine palk tõstetakse lähiaastatel 3000 euroni.",
+  "en": "Raise teachers' average salary to €3000 in the coming years."
+ },
+ "KESK-048": {
+  "et": "Alustava õpetaja ja tugispetsialisti lähtetoetus suurendatakse 25 000 euroni.",
+  "en": "Increase the starting allowance for new teachers and support specialists to €25,000."
+ },
+ "KESK-049": {
+  "et": "Riigi rahastus haridusasutuste toitlustusele kahekordistatakse.",
+  "en": "Double state funding for meals in educational institutions."
+ },
+ "KESK-050": {
+  "et": "Vene emakeelega õpilastele võimaldatakse osaliselt vene- või kakskeelset õpet koos süvendatud eesti keele õppega.",
+  "en": "Allow pupils whose mother tongue is Russian to have partly Russian-language or bilingual instruction together with intensive Estonian language study."
+ },
+ "KESK-051": {
+  "et": "Igale koolilõpetajale võimaldatakse riigi toel B-kategooria juhiluba.",
+  "en": "Offer every school graduate a state-supported category B driving licence."
+ },
+ "KESK-052": {
+  "et": "Riigikaitseõpetus muudetakse koolides õppekava kohustuslikuks osaks.",
+  "en": "Make national defence education a compulsory part of the school curriculum."
+ },
+ "KESK-053": {
+  "et": "Riiklik rahastus kõrgkoolidele tõstetakse 1,5%-ni SKP-st.",
+  "en": "Raise state funding for higher education institutions to 1.5% of GDP."
+ },
+ "KESK-054": {
+  "et": "Riigi teadus- ja arendustegevuse rahastus hoitakse 1% tasemel SKP-st.",
+  "en": "Keep state funding for research and development at 1% of GDP."
+ },
+ "KESK-055": {
+  "et": "Eesti üliõpilastele tagatakse tasuta eestikeelne kõrgharidus.",
+  "en": "Guarantee free Estonian-language higher education for Estonian students."
+ },
+ "KESK-056": {
+  "et": "Riik hüvitab õppelaenu täies mahus, kui lõpetaja töötab kolm aastat avalikus sektoris; lapse sünni korral taastatakse õppelaenu osaline kustutamine.",
+  "en": "Have the state fully reimburse the student loan if the graduate works in the public sector for three years, and restore partial cancellation of the student loan when a child is born."
+ },
+ "KESK-057": {
+  "et": "Kaitsekulutused hoitakse järgmistel aastatel 3% tasemel SKP-st.",
+  "en": "Keep defence spending at 3% of GDP in the coming years."
+ },
+ "KESK-058": {
+  "et": "Taastatakse Kaitseväe orkester.",
+  "en": "Restore the Kaitsevägi (Defence Forces) band."
+ },
+ "KESK-059": {
+  "et": "Vabatahtlikus ajateenistuses, sh naistele, luuakse rohkem valikuvõimalusi.",
+  "en": "Create more options in voluntary conscript service, including for women."
+ },
+ "KESK-060": {
+  "et": "Avalikule sektorile seatakse kohustus rajada uusehitistesse varjendid.",
+  "en": "Oblige the public sector to build shelters in new buildings."
+ },
+ "KESK-061": {
+  "et": "Elanikkonnakaitse arendamist toetatakse vähemalt 0,5% ulatuses SKP-st.",
+  "en": "Support the development of civil protection with at least 0.5% of GDP."
+ },
+ "KESK-062": {
+  "et": "Arendatakse välja kogu Eestit kattev sireenidel põhinev ohuteavitussüsteem.",
+  "en": "Develop a siren-based public warning system covering all of Estonia."
+ },
+ "KESK-063": {
+  "et": "Idapiiri väljaehitamist kiirendatakse.",
+  "en": "Speed up the construction of the eastern border."
+ },
+ "KESK-064": {
+  "et": "Taastatakse üle-eestiline päästekopterite programm.",
+  "en": "Restore the nationwide rescue helicopter programme."
+ },
+ "KESK-065": {
+  "et": "Mittekodanikele tagatakse hääletamisõigus kohalikel valimistel.",
+  "en": "Guarantee non-citizens the right to vote in local elections."
+ },
+ "KESK-066": {
+  "et": "Lubatakse mitmikkodakondsus Euroopa Liidu ja EFTA riikidega.",
+  "en": "Allow multiple citizenship with European Union and EFTA countries."
+ },
+ "KESK-067": {
+  "et": "Seadustatakse presidendi otsevalimine.",
+  "en": "Legislate direct election of the president."
+ },
+ "KESK-068": {
+  "et": "Seadustatakse rahvaalgatus, mis annab 25 000 kodanikule õiguse algatada eelnõu.",
+  "en": "Legislate a citizens' initiative giving 25,000 citizens the right to initiate a bill."
+ },
+ "KESK-069": {
+  "et": "Kandideerimisõiguse vanusepiir Riigikogu ja Euroopa Parlamendi valimistel langetatakse 18. eluaastani.",
+  "en": "Lower the minimum age for standing as a candidate in Riigikogu (parliament) and European Parliament elections to 18."
+ },
+ "KESK-070": {
+  "et": "Kohtute haldamine eraldatakse Justiitsministeeriumist ja luuakse sõltumatu kohtuhaldusorgan.",
+  "en": "Separate court administration from the Ministry of Justice and create an independent court administration body."
+ },
+ "KESK-071": {
+  "et": "Riigipalgalisi töökohti viiakse pealinnast välja ja jaotatakse piirkonniti õiglasemalt.",
+  "en": "Move state-funded jobs out of the capital and distribute them more fairly across regions."
+ },
+ "KESK-072": {
+  "et": "Jätkatakse tasuta maakondlikku ühistransporti.",
+  "en": "Continue free county public transport."
+ },
+ "KESK-073": {
+  "et": "Tallinna–Tartu, Tallinna–Pärnu ja Tallinna–Narva maantee ehitatakse 2+2 ristlõikega välja hiljemalt 2030. aastaks.",
+  "en": "Build the Tallinn–Tartu, Tallinn–Pärnu and Tallinn–Narva highways with a 2+2 cross-section by 2030 at the latest."
+ },
+ "KESK-074": {
+  "et": "Kruusakattega riigiteede mustkatte alla viimiseks eraldatakse igal aastal 25 miljonit eurot.",
+  "en": "Allocate €25 million every year to pave gravel-surfaced national roads."
+ },
+ "KESK-075": {
+  "et": "Jätkatakse Rohuküla raudtee ehitust nii, et esimene rong jõuab Haapsallu hiljemalt 2027. aastal.",
+  "en": "Continue building the Rohuküla railway so that the first train reaches Haapsalu by 2027 at the latest."
+ },
+ "KESK-076": {
+  "et": "„Viimase miili“ projektiga tagatakse kiire internet kogu Eestis hiljemalt 2027. aastaks.",
+  "en": "Ensure fast internet throughout Estonia by 2027 at the latest through the \"last mile\" project."
+ },
+ "KESK-077": {
+  "et": "Mandri ja saarte vaheliseks ühenduseks ostetakse uued laevad.",
+  "en": "Buy new ferries for connections between the mainland and the islands."
+ },
+ "KESK-078": {
+  "et": "Kõigile antakse võimalus kasutada tasuta ühistransporti Tallinnas ja teistes tasuta ühistranspordiga omavalitsustes.",
+  "en": "Give everyone the opportunity to use free public transport in Tallinn and in other local governments with free public transport."
+ },
+ "KESK-079": {
+  "et": "Jätkatakse riiklikult toetatud üürielamute programmi ja rajatakse üürimaju eri piirkondadesse.",
+  "en": "Continue the state-supported rental housing programme and build rental housing in different regions."
+ },
+ "KESK-080": {
+  "et": "Tugevdatakse kohalike omavalitsuste tulubaasi ning suurendatakse nende otsustusõigust ja eelarvet.",
+  "en": "Strengthen the revenue base of local governments and increase their decision-making powers and budgets."
+ },
+ "KESK-081": {
+  "et": "2030. aastaks toodetakse Eestis taastuvatest allikatest sama palju elektrit, kui riik aastas tarbib.",
+  "en": "Produce as much electricity from renewable sources in Estonia by 2030 as the country consumes in a year."
+ },
+ "KESK-082": {
+  "et": "Põlevkivielektri tootmist jätkatakse seni, kuni energiasõltumatus ja varustuskindlus on tagatud muude juhitavate võimsustega.",
+  "en": "Continue oil shale electricity production until energy independence and security of supply are ensured by other dispatchable capacity."
+ },
+ "KESK-083": {
+  "et": "Liigutakse edasi Paldiski pumphüdroelektrijaama (energiasalve) projektiga.",
+  "en": "Move forward with the Paldiski pumped-storage hydroelectric power plant (energy storage) project."
+ },
+ "KESK-084": {
+  "et": "Koostatakse kliimaseadus, kaasates ekspertidest ja teadlastest koosneva kliimakogu.",
+  "en": "Draft a climate law, involving a climate assembly made up of experts and scientists."
+ },
+ "KESK-085": {
+  "et": "Kõigile tagatakse elektri miinimumvajadus taskukohase hinnaga.",
+  "en": "Guarantee everyone a minimum amount of electricity at an affordable price."
+ },
+ "KESK-086": {
+  "et": "Eesti metsapindala suurendatakse 75 000 hektari võrra, rajades uut metsa väheväärtuslikele maadele.",
+  "en": "Increase Estonia's forest area by 75,000 hectares by planting new forest on low-value land."
+ },
+ "KESK-087": {
+  "et": "Jätkatakse uue põlvkonna tuumaenergeetika kasutuselevõtu riiklikku analüüsi.",
+  "en": "Continue the national analysis of introducing new-generation nuclear energy."
+ },
+ "KESK-088": {
+  "et": "Põllumajanduses ja kalanduses kasutatava diislikütuse aktsiisimäär hoitakse ELi lubatud miinimumtasemel.",
+  "en": "Keep the excise duty rate on diesel fuel used in agriculture and fisheries at the minimum level allowed by the EU."
+ },
+ "KESK-089": {
+  "et": "Seatakse eesmärk saavutada vähemalt 1 TWh biogaasi tootmisvõimekus.",
+  "en": "Set the goal of reaching biogas production capacity of at least 1 TWh."
+ },
+ "KESK-090": {
+  "et": "Võetakse vastu seadus väärtusliku põllumaa kaitseks.",
+  "en": "Adopt a law to protect valuable agricultural land."
+ },
+ "KESK-091": {
+  "et": "Käivitatakse miljardi euro suurune riiklik abipakett ettevõtluse konkurentsivõime hoidmiseks.",
+  "en": "Launch a €1 billion state aid package to maintain business competitiveness."
+ },
+ "KESK-092": {
+  "et": "Luuakse kõiki krediidiandjaid ühendav riiklik krediidiandmete register.",
+  "en": "Create a national credit data register linking all lenders."
+ },
+ "KESK-093": {
+  "et": "Kultuuriranitsa toetus suurendatakse 60 euroni õpilase kohta.",
+  "en": "Increase the Kultuuriranits (culture backpack) support to €60 per pupil."
+ },
+ "KESK-094": {
+  "et": "Igal kuul tagatakse ühel pühapäeval tasuta sissepääs muuseumidesse.",
+  "en": "Guarantee free entry to museums on one Sunday every month."
+ },
+ "KESK-095": {
+  "et": "Team Estonia rahastust suurendatakse vähemalt 1 miljoni euro võrra aastas.",
+  "en": "Increase Team Estonia funding by at least €1 million per year."
+ },
+ "KESK-096": {
+  "et": "Igasse maakonda tagatakse 2027. aastaks vähemalt üks multifunktsionaalne sisehall.",
+  "en": "Ensure at least one multi-purpose indoor sports hall in every county by 2027."
+ },
+ "KESK-097": {
+  "et": "Kutsekvalifikatsiooniga treenerite palk tõstetakse vähemalt õpetajate miinimumpalgani.",
+  "en": "Raise the pay of coaches with a professional qualification to at least the teachers' minimum salary."
+ },
+ "KESK-098": {
+  "et": "Ukrainat abistatakse sõjas, ülesehitamisel ning liikumisel Euroopa Liitu ja NATO-sse.",
+  "en": "Help Ukraine in the war, in its reconstruction and on its path into the European Union and NATO."
+ },
+ "KESK-099": {
+  "et": "Toetatakse Eesti osalemist 2025. aasta maailmanäitusel Osakas.",
+  "en": "Support Estonia's participation in the 2025 World Expo in Osaka."
+ },
+ "KESK-100": {
+  "et": "Tehakse tihedat koostööd NATO liitlastega ja tagatakse liitlasvägede tegelik kohalolek Eestis.",
+  "en": "Cooperate closely with NATO allies and ensure the actual presence of allied forces in Estonia."
+ },
+ "KESK-K01": {
+  "et": "Jüri Ratas teatas, et Keskerakond on kindlalt tarbimismaksude tõstmise vastu.",
+  "en": "Jüri Ratas stated that Keskerakond is firmly against raising consumption taxes."
+ },
+ "KESK-K02": {
+  "et": "Jüri Ratas lubas tõsta keskmise vanaduspensioni 1000 euroni ja hoida selle vähemalt 40% tasemel keskmisest palgast.",
+  "en": "Jüri Ratas promised to raise the average old-age pension to €1000 and keep it at no less than 40% of the average wage."
+ },
+ "KESK-K03": {
+  "et": "Jüri Ratas lubas tõsta esimese ja teise lapse toetuse 100 euroni ning selle indekseerida.",
+  "en": "Jüri Ratas promised to raise the child allowance for the first and second child to €100 and index it."
+ },
+ "KESK-K04": {
+  "et": "Jüri Ratas lubas langetada toidu ja ravimite käibemaksu 5%-le.",
+  "en": "Jüri Ratas promised to lower VAT on food and medicines to 5%."
+ },
+ "KESK-K05": {
+  "et": "Jüri Ratas pakkus ERR-i valimisdebatis lisaks astmelisele tulumaksule välja hoolduskindlustusmaksu ja riigieelarve revisjoni.",
+  "en": "In the ERR (Estonian Public Broadcasting) election debate, Jüri Ratas proposed, in addition to a progressive income tax, a long-term care insurance tax and a review of the state budget."
+ },
+ "KESK-K06": {
+  "et": "Jüri Ratas toetas ERR-i valimisdebatis võrgutasude nullimist ja taastuvenergia hinnalage.",
+  "en": "In the ERR election debate, Jüri Ratas supported cutting network fees to zero and a price cap for renewable energy."
+ },
+ "KESK-K07": {
+  "et": "Tõnis Mölder lubas platvormi tutvustades 300 miljonit eurot teedeehituseks, energiatoetusteks ja ettevõtete energiataristu tõhustamiseks.",
+  "en": "Presenting the platform, Tõnis Mölder promised €300 million for road construction, energy support and making companies' energy infrastructure more efficient."
+ },
+ "KESK-K08": {
+  "et": "Jüri Ratas ütles, et suurt kasumit teenivad pangad peavad Eesti ühiskonda ja riigieelarvesse rohkem panustama.",
+  "en": "Jüri Ratas said that banks earning large profits must contribute more to Estonian society and the state budget."
+ },
+ "KESK-K09": {
+  "et": "Taavi Aas lubas kiirendada 2+2 maanteede ehitust Tallinnast Tartu, Pärnu ja Narva suunal PPP-projektide ja laenude abil.",
+  "en": "Taavi Aas promised to speed up construction of 2+2 highways from Tallinn towards Tartu, Pärnu and Narva using PPP projects and loans."
+ },
+ "KESK-101": {
+  "et": "Huvihariduse õpetajate ja treenerite palgad seotakse õpetaja töötasu alammääraga.",
+  "en": "Link the salaries of hobby education teachers and coaches to the minimum teacher salary."
+ },
+ "KESK-102": {
+  "et": "Erasektori teadus- ja arendustegevuse rahastus tõstetakse 2%-ni SKP-st.",
+  "en": "Raise private-sector research and development funding to 2% of GDP."
+ },
+ "KESK-103": {
+  "et": "Igale põhikooli õpilasele tagatakse koolipäeva õppeprogrammi raames vähemalt 60 minutit aktiivset liikumist.",
+  "en": "Guarantee every basic school pupil at least 60 minutes of physical activity within the school-day curriculum."
+ },
+ "KESK-104": {
+  "et": "Keskmaa õhutõrjevõime väljaarendamist kiirendatakse koostöös liitlastega.",
+  "en": "Speed up the development of medium-range air defence capability in cooperation with allies."
+ },
+ "KESK-105": {
+  "et": "Kaitsetaristut arendatakse nii, et liitlasväed saaksid Eestis alaliselt paikneda.",
+  "en": "Develop defence infrastructure so that allied forces can be permanently stationed in Estonia."
+ },
+ "KESK-106": {
+  "et": "Kaitseliidu tegevustoetust suurendatakse ning Kaitseliitu koheldakse varustuse ja väljaõppe osas Kaitseväega võrdselt.",
+  "en": "Increase the operating grant of the Kaitseliit (Defence League) and treat the Kaitseliit equally with the Kaitsevägi (Defence Forces) in equipment and training."
+ },
+ "KESK-107": {
+  "et": "Kodumaise kaitsetööstuse arendamiseks suunatakse sellele kindel osa teadusrahast ja kaitsekuludest.",
+  "en": "Direct a fixed share of research funding and defence spending to developing the domestic defence industry."
+ },
+ "KESK-108": {
+  "et": "Kaitseväe kaplaniteenistus taastatakse.",
+  "en": "Restore the Kaitsevägi (Defence Forces) chaplaincy service."
+ },
+ "KESK-109": {
+  "et": "Luuakse merekaitsealad.",
+  "en": "Create marine protected areas."
+ },
+ "KESK-110": {
+  "et": "Pliid sisaldav laskemoon ja kalastusvahendid keelatakse kooskõlas EL-i regulatsiooniga.",
+  "en": "Ban lead-containing ammunition and fishing tackle in line with EU regulation."
+ },
+ "KESK-111": {
+  "et": "Eesti metsanduse arengukava võetakse kiiresti vastu.",
+  "en": "Adopt the Estonian forestry development plan quickly."
+ },
+ "KESK-112": {
+  "et": "Tallinna Lauluväljakut arendatakse arhitektuurivõistluse tulemuste põhjal.",
+  "en": "Develop the Tallinn Song Festival Grounds based on the results of an architecture competition."
+ },
+ "KESK-113": {
+  "et": "Toetatakse Tallinna filmilinnaku rajamist ja välismaiste filmitootmiste toomist Eestisse.",
+  "en": "Support building a film studio complex in Tallinn and bringing foreign film productions to Estonia."
+ },
+ "KESK-114": {
+  "et": "Vabakutselistele loovisikutele tagatakse sotsiaalsed garantiid, sealhulgas ravikindlustus.",
+  "en": "Guarantee freelance creative workers social protection, including health insurance."
+ },
+ "KESK-115": {
+  "et": "Olulised põllumajandus- ja toidutootmise ettevõtted nimetatakse riiklikult elutähtsa teenuse osutajateks.",
+  "en": "Designate important agricultural and food production companies as providers of vital services."
+ },
+ "KESK-116": {
+  "et": "Päikeseparkide rajamine väärtuslikule põllumaale peatatakse.",
+  "en": "Stop the building of solar parks on valuable agricultural land."
+ },
+ "KESK-117": {
+  "et": "Riigiettevõtete aktsiaid pakutakse avaliku emissiooniga inimestele, strateegilised ettevõtted jäävad riigi kätte.",
+  "en": "Offer shares of state-owned companies to the public through public offerings, while strategic companies remain in state hands."
+ },
+ "KESK-118": {
+  "et": "Rail Baltic ehitatakse välja piisava arvu kohalike peatustega.",
+  "en": "Build Rail Baltic with a sufficient number of local stops."
+ },
+ "KESK-119": {
+  "et": "Maakonnaliinidel suurendatakse mahtu ja võimaldatakse tasuta sõit ka maakondade vahel.",
+  "en": "Increase capacity on county bus routes and allow free travel between counties as well."
+ },
+ "KESK-120": {
+  "et": "Väljaspool suuremaid linnu jätkatakse hoonete rekonstrueerimistoetuste maksmist elamufondi kaasajastamiseks.",
+  "en": "Continue paying building renovation grants outside the larger cities to modernise the housing stock."
+ },
+ "KESK-121": {
+  "et": "Toetatakse alalise LNG-terminali rajamist Eestisse.",
+  "en": "Support building a permanent LNG terminal in Estonia."
+ },
+ "KESK-122": {
+  "et": "Veeteetasude süsteemi kaasajastatakse ja tasude taset alandatakse.",
+  "en": "Modernise the system of fairway dues and lower their level."
+ },
+ "KESK-123": {
+  "et": "Ehitatakse uus jäämurdja.",
+  "en": "Build a new icebreaker."
+ },
+ "KESK-124": {
+  "et": "Luuakse õiguslikud tingimused isejuhtivate sõidukite, droonide ja robotkullerite testimiseks.",
+  "en": "Create the legal conditions for testing self-driving vehicles, drones and delivery robots."
+ },
+ "KESK-125": {
+  "et": "Seadust muudetakse nii, et võetakse kasutusele e-arved ja e-tšekid.",
+  "en": "Amend the law to introduce e-invoices and e-receipts."
+ },
+ "KESK-126": {
+  "et": "Keskkonnatasudest suunatakse suurem osa kohalikele omavalitsustele ja põlevkivi ressursitasust suurem osa Ida-Virumaa omavalitsustele.",
+  "en": "Direct a larger share of environmental charges to local governments and a larger share of the oil shale resource charge to local governments in Ida-Virumaa."
+ },
+ "KESK-127": {
+  "et": "Suurkorporatsioonide Eestis teenitud tulu maksustatakse nii, et raha jääks Eesti majandusse.",
+  "en": "Tax the income that large corporations earn in Estonia so that the money stays in the Estonian economy."
+ },
+ "KESK-128": {
+  "et": "Määratlemata kodakondsusega püsielanikud, kes ise või kelle vanemad või vanavanemad elasid Eestis enne 20.08.1991, saavad taotleda kodakondsust lihtsustatud tingimustel.",
+  "en": "Allow permanent residents with undetermined citizenship who themselves, or whose parents or grandparents, lived in Estonia before 20.08.1991 to apply for citizenship on simplified terms."
+ },
+ "KESK-129": {
+  "et": "Kõigile soovijatele tagatakse tasuta eesti keele õpe.",
+  "en": "Guarantee free Estonian language learning for everyone who wants it."
+ },
+ "KESK-130": {
+  "et": "Jätkatakse ajalehtede kojukande riiklikku toetamist.",
+  "en": "Continue state support for home delivery of newspapers."
+ },
+ "KESK-131": {
+  "et": "Kohaliku omavalitsuse korrakaitseüksuste volitusi laiendatakse.",
+  "en": "Expand the powers of local government law enforcement units."
+ },
+ "KESK-132": {
+  "et": "Vabatahtlike abipolitseinike, päästjate ja merepäästjate arvu suurendatakse eraldi programmi ja lisarahastusega.",
+  "en": "Increase the number of volunteer assistant police officers, rescuers and maritime rescuers through a separate programme and additional funding."
+ },
+ "KESK-133": {
+  "et": "Luuakse eraldi digitaalne ohuteavitussüsteem sõjaliste ohtude, suurõnnetuste ja hädaolukordade korral.",
+  "en": "Create a separate digital public warning system for military threats, major accidents and emergencies."
+ },
+ "KESK-134": {
+  "et": "Omastehooldajatele tagatakse miinimumsissetulek, sotsiaalsed garantiid ja tugi tööle naasmiseks.",
+  "en": "Guarantee family carers a minimum income, social protection and support for returning to work."
+ },
+ "KESK-135": {
+  "et": "Erihoolekande rahastust ja teenuskohtade arvu suurendatakse.",
+  "en": "Increase funding and the number of service places for special care services."
+ },
+ "KESK-136": {
+  "et": "Puudega lapse toetuse vanusepiir tõstetakse 21. eluaastani.",
+  "en": "Raise the age limit for the disabled child allowance to 21."
+ },
+ "KESK-137": {
+  "et": "Erivajadusega inimesed vabastatakse tervishoiuteenuse visiiditasust.",
+  "en": "Exempt people with special needs from the health care visit fee."
+ },
+ "KESK-138": {
+  "et": "Praegused sportlasstipendiumid asendatakse sotsiaalsete tagatistega sportlaspalgaga.",
+  "en": "Replace the current athlete scholarships with an athlete salary that includes social protection."
+ },
+ "KESK-139": {
+  "et": "Toetatakse olümpiamõõtmetes ujula rajamist Tallinna.",
+  "en": "Support building an Olympic-size swimming pool in Tallinn."
+ },
+ "KESK-140": {
+  "et": "Kadrioru staadion renoveeritakse rahvusvaheliste võistluste korraldamiseks sobivaks.",
+  "en": "Renovate Kadriorg Stadium to make it suitable for hosting international competitions."
+ },
+ "KESK-141": {
+  "et": "Riik panustab Tallinna programmi „Euroopa spordipealinn 2025“.",
+  "en": "Have the state contribute to Tallinn's \"European Capital of Sport 2025\" programme."
+ },
+ "KESK-142": {
+  "et": "Patsiendi- ja vaktsiinikahju kindlustus muudetakse õiglaseks ja toimivaks.",
+  "en": "Make patient and vaccine injury insurance fair and functional."
+ },
+ "KESK-143": {
+  "et": "Tartu Ülikooli geenivaramu programmi jätkatakse ja laiendatakse ning selle põhjal pakutakse personaalseid ravimeid.",
+  "en": "Continue and expand the University of Tartu biobank (Geenivaramu) programme and offer personalised medicines based on it."
+ },
+ "KESK-144": {
+  "et": "Töötatakse välja „Vähitõrje tegevuskava 2020–2030“ rakenduskava ja alustatakse selle elluviimist.",
+  "en": "Draw up an implementation plan for the \"Cancer Control Action Plan 2020–2030\" and start carrying it out."
+ },
+ "KESK-145": {
+  "et": "Tartu Ülikooli ja tervishoiukõrgkoolide tervishoiuerialadel suurendatakse vastuvõttu.",
+  "en": "Increase admissions to health care programmes at the University of Tartu and the health care colleges."
+ },
+ "KESK-146": {
+  "et": "Igas koolis tagatakse kooliõde, tervisedendaja ja psühholoog.",
+  "en": "Guarantee a school nurse, a health promoter and a psychologist in every school."
+ },
+ "KESK-147": {
+  "et": "Haruldaste haiguste käsitlemiseks koostatakse rahastusega uus riiklik arengukava.",
+  "en": "Draw up a new funded national development plan for dealing with rare diseases."
+ },
+ "KESK-148": {
+  "et": "Kui rahvus- või riigipüha langeb nädalavahetusele, muudetakse sellele eelnev või järgnev tööpäev puhkepäevaks.",
+  "en": "When a national or state holiday falls on a weekend, make the working day before or after it a day off."
+ },
+ "KESK-149": {
+  "et": "Platvormitöö õiguslik mõiste ja maksustamine selgitatakse ning platvormitöötajatele tagatakse ravi-, töötus- ja pensionikindlustus ning kollektiivne esindatus.",
+  "en": "Clarify the legal definition and taxation of platform work and guarantee platform workers health, unemployment and pension insurance and collective representation."
+ },
+ "KESK-150": {
+  "et": "Eesti saatkondade ja esinduste võrku laiendatakse majanduslikult ja poliitiliselt olulistes riikides.",
+  "en": "Expand the network of Estonian embassies and missions in economically and politically important countries."
+ },
+ "KESK-151": {
+  "et": "E-residentsuse programmi jätkatakse ja laiendatakse.",
+  "en": "Continue and expand the e-residency programme."
+ },
+ "KESK-152": {
+  "et": "Omandireformi käigus kodudest välja tõstetud ja eluruumi erastada mitte saanud inimestele makstakse ekspertuuringu ja andmebaasi alusel hüvitist.",
+  "en": "Pay compensation, based on an expert study and a database, to people who were evicted from their homes during the property reform and could not privatise a dwelling."
+ },
+ "KESK-153": {
+  "et": "Kohtunike sotsiaalsed tagatised taastatakse, et soodustada pikka karjääri ja ühtlustada need teiste EL-i riikidega.",
+  "en": "Restore judges' social guarantees to encourage long careers and align them with other EU countries."
+ },
+ "KESK-154": {
+  "et": "Poliitreklaami piiratakse ja kõigile erakondadele tagatakse meediakampaanias võrdne maht ja eetriaeg.",
+  "en": "Restrict political advertising and guarantee all parties equal volume and airtime in media campaigns."
+ },
+ "KESK-155": {
+  "et": "Luuakse riiklik vabatahtlike register, et inimesi saaks kriiside lahendamiseks kiiresti kaasata.",
+  "en": "Create a national register of volunteers so that people can be quickly involved in resolving crises."
+ },
+ "E200-001": {
+  "et": "Hea kooliõpetaja kuupalk tõuseb 3000 euroni; programmi tutvustuse järgi juba valimistele järgnevast aastast.",
+  "en": "Raise the monthly salary of a good school teacher to €3,000; according to the programme's introduction, already from the year following the elections."
+ },
+ "E200-002": {
+  "et": "Õpetajate palgatõus kindlustatakse püsivalt, et palk püsiks konkurentsivõimeline.",
+  "en": "Secure teachers' pay rises permanently so that salaries stay competitive."
+ },
+ "E200-003": {
+  "et": "Haridustöötajatele luuakse karjäärimudelid ja nendega seotud palgamudel.",
+  "en": "Create career models for education staff, with a pay model linked to them."
+ },
+ "E200-004": {
+  "et": "Kohustuslik kooliiga tõstetakse 18. eluaastani.",
+  "en": "Raise the compulsory school age to 18."
+ },
+ "E200-005": {
+  "et": "Üldharidus muutub eestikeelseks aastaks 2030.",
+  "en": "Make general education Estonian-language by 2030."
+ },
+ "E200-006": {
+  "et": "Lasteaia- ja 1. klassi lapsed saavad 2024. a sügisest eestikeelse või keelekümblusõppe.",
+  "en": "Provide kindergarten and first-grade children with Estonian-language or language-immersion education from autumn 2024."
+ },
+ "E200-007": {
+  "et": "Alusharidus muutub täielikult eestikeelseks aastaks 2027.",
+  "en": "Make pre-school education fully Estonian-language by 2027."
+ },
+ "E200-008": {
+  "et": "Lastehoiutasu saab tulumaksust maha arvata.",
+  "en": "Make childcare fees deductible from income tax."
+ },
+ "E200-009": {
+  "et": "Igale lapsele tagatakse kodulähedane eestikeelne lasteaiakoht.",
+  "en": "Guarantee every child an Estonian-language kindergarten place close to home."
+ },
+ "E200-010": {
+  "et": "Haridusjuhtide värbamiseks ja hindamiseks luuakse eraldi komisjon.",
+  "en": "Create a separate commission for recruiting and evaluating education leaders."
+ },
+ "E200-011": {
+  "et": "Hajaasustuses asub algkool kuni 20 minuti ja gümnaasium 40–50 minuti kaugusel.",
+  "en": "Ensure that in sparsely populated areas a primary school is within 20 minutes and an upper secondary school within 40–50 minutes."
+ },
+ "E200-012": {
+  "et": "Ida-Virumaal käivitatakse koolipöörde programm.",
+  "en": "Launch a school transformation programme in Ida-Virumaa."
+ },
+ "E200-013": {
+  "et": "Üldharidusse ja ühtse Eesti kooli reformi suunatakse 250 miljonit eurot lisaraha aastas.",
+  "en": "Direct €250 million in additional funding per year to general education and the unified Estonian school reform."
+ },
+ "E200-014": {
+  "et": "Koolipäev ei alga varem kui kell 8.45.",
+  "en": "Ensure the school day does not start earlier than 8.45."
+ },
+ "E200-015": {
+  "et": "Luuakse kogu õppekava kattev eestikeelne digiõppevara.",
+  "en": "Create Estonian-language digital learning materials covering the entire curriculum."
+ },
+ "E200-016": {
+  "et": "Koolipsühholoogi teenus tagatakse kõikides koolides.",
+  "en": "Guarantee school psychologist services in all schools."
+ },
+ "E200-017": {
+  "et": "Kutseharidusse kaasatakse eraraha.",
+  "en": "Bring private money into vocational education."
+ },
+ "E200-018": {
+  "et": "Huviharidus saab lisaraha ja kvaliteedistandardi.",
+  "en": "Give hobby education additional funding and a quality standard."
+ },
+ "E200-019": {
+  "et": "Õppelaenu ülempiir tõuseb 6000 euroni õppeaastas.",
+  "en": "Raise the student loan ceiling to €6,000 per academic year."
+ },
+ "E200-020": {
+  "et": "Eestikeelne kõrgharidus jääb tasuta.",
+  "en": "Keep Estonian-language higher education free of charge."
+ },
+ "E200-021": {
+  "et": "Ülikoolidele antakse võimalus küsida eestikeelses õppes õppekoha tasu.",
+  "en": "Give universities the option to charge tuition fees for Estonian-language study places."
+ },
+ "E200-022": {
+  "et": "Sõlmitakse erakondadeülene kõrghariduse rahastamise kokkulepe.",
+  "en": "Conclude a cross-party agreement on higher education funding."
+ },
+ "E200-023": {
+  "et": "Igal aastal võetakse vastu vähemalt 500 doktoranti.",
+  "en": "Admit at least 500 doctoral students every year."
+ },
+ "E200-024": {
+  "et": "Luuakse kõiki kõrgkoole hõlmav e-ülikool.",
+  "en": "Create an e-university covering all higher education institutions."
+ },
+ "E200-025": {
+  "et": "Ettevõtete teadus- ja arenduskuludele kehtestatakse maksusoodustus.",
+  "en": "Introduce a tax incentive for companies' research and development expenditure."
+ },
+ "E200-026": {
+  "et": "Sõjalise riigikaitse kulud on vähemalt 3% SKP-st.",
+  "en": "Keep military defence spending at no less than 3% of GDP."
+ },
+ "E200-027": {
+  "et": "Rajatakse kogu Eestit kattev mitmekihiline õhu- ja raketikaitse (nn Kalevipoja kuppel).",
+  "en": "Build a multi-layered air and missile defence covering all of Estonia (the so-called Kalevipoeg's Dome)."
+ },
+ "E200-028": {
+  "et": "Tagatakse Ameerika Ühendriikide üksuste järjepidev paiknemine Eestis.",
+  "en": "Ensure the continuous presence of United States units in Estonia."
+ },
+ "E200-029": {
+  "et": "Arendatakse Eesti kaitsetööstust ja mitmeotstarbeliste droonide tootmisvõimet.",
+  "en": "Develop Estonia's defence industry and its capacity to produce multipurpose drones."
+ },
+ "E200-030": {
+  "et": "Tartusse luuakse sõja- ja katastroofimeditsiini keskus.",
+  "en": "Establish a centre for military and disaster medicine in Tartu."
+ },
+ "E200-031": {
+  "et": "Luuakse varjendid, ohusireenide võrk ja kriisivaru.",
+  "en": "Create shelters, a network of warning sirens and crisis reserves."
+ },
+ "E200-032": {
+  "et": "Peaminister määratakse üleriigiliste kriiside juhiks.",
+  "en": "Appoint the prime minister as the leader in nationwide crises."
+ },
+ "E200-033": {
+  "et": "Elanikkonnakaitse õpe tehakse kättesaadavaks kõigile.",
+  "en": "Make civil protection training available to everyone."
+ },
+ "E200-034": {
+  "et": "Eesti saab Põhjamaade Ministrite Nõukogu liikmeks.",
+  "en": "Make Estonia a member of the Nordic Council of Ministers."
+ },
+ "E200-035": {
+  "et": "Tugevdatakse suursaatkondi kaheksas võtmeriigis.",
+  "en": "Strengthen embassies in eight key countries."
+ },
+ "E200-036": {
+  "et": "Erakond ei toeta maksude tõstmist üksnes eelarvetulude suurendamiseks.",
+  "en": "The party does not support raising taxes solely to increase budget revenue."
+ },
+ "E200-037": {
+  "et": "Maksuküür kaotatakse.",
+  "en": "Abolish the tax hump."
+ },
+ "E200-038": {
+  "et": "Madala ja keskmise sissetulekuga inimeste tööjõumaksukoormust alandatakse.",
+  "en": "Lower the labour tax burden for people with low and middle incomes."
+ },
+ "E200-039": {
+  "et": "Käibemaksukohustuslaseks registreerimise piir tõstetakse 100 000 euroni.",
+  "en": "Raise the VAT registration threshold to €100,000."
+ },
+ "E200-040": {
+  "et": "Tööandja saab maksuvabalt panustada töötaja tervise- ja spordikuludesse 1200 eurot aastas.",
+  "en": "Allow employers to contribute €1,200 a year tax-free towards employees' health and sports expenses."
+ },
+ "E200-041": {
+  "et": "Annetuste tulumaksutagastuse piir tõuseb 1200 eurolt 2400 eurole aastas.",
+  "en": "Raise the limit on income tax refunds for donations from €1,200 to €2,400 a year."
+ },
+ "E200-042": {
+  "et": "Parandus- ja remonditeenuste maksumäär langetatakse 5%-ni.",
+  "en": "Lower the tax rate on repair and maintenance services to 5%."
+ },
+ "E200-043": {
+  "et": "Loomemajanduse tasutud käibemaksust suunatakse 15% tagasi valdkonda.",
+  "en": "Return 15% of the VAT paid by the creative industries to the sector."
+ },
+ "E200-044": {
+  "et": "Üle 10 miljoni euro investeerinud ettevõtetele kehtestatakse dividendidelt 5% tulumaksusoodustus.",
+  "en": "Introduce a 5% income tax relief on dividends for companies that have invested over €10 million."
+ },
+ "E200-045": {
+  "et": "Osa ettevõtete käibemaksust hakkab laekuma omavalitsustele.",
+  "en": "Have part of companies' VAT go to local governments."
+ },
+ "E200-046": {
+  "et": "Inimene saab suunata osa oma tulumaksust teise elukoha omavalitsusele.",
+  "en": "Allow people to direct part of their income tax to the local government of their second place of residence."
+ },
+ "E200-047": {
+  "et": "Metsa- ja põllumaa raadamine maksustatakse.",
+  "en": "Tax the deforestation and clearing of forest and agricultural land."
+ },
+ "E200-048": {
+  "et": "Luuakse lihtsustatud äriühingu vorm.",
+  "en": "Create a simplified form of company."
+ },
+ "E200-049": {
+  "et": "Luuakse riiklik investeerimisfond suurprojektide jaoks.",
+  "en": "Create a state investment fund for large projects."
+ },
+ "E200-050": {
+  "et": "Riigieelarve hoitakse üle majandustsükli tasakaalus.",
+  "en": "Keep the state budget balanced over the economic cycle."
+ },
+ "E200-051": {
+  "et": "Tehakse nulleelarve reform: riigieelarve ehitatakse nullist üles.",
+  "en": "Carry out a zero-based budget reform: build the state budget up from zero."
+ },
+ "E200-052": {
+  "et": "Riigikogu ja valitsuse liikmete nn katuserahade jagamine lõpetatakse.",
+  "en": "End the distribution of so-called katuserahad (\"roof money\", discretionary grants) by members of the Riigikogu (parliament) and the government."
+ },
+ "E200-053": {
+  "et": "Nullbürokraatia projekt käivitatakse uuesti.",
+  "en": "Relaunch the zero-bureaucracy project."
+ },
+ "E200-054": {
+  "et": "Ministeeriumide juhtimine vaadatakse üle ja ametnike arvu vähendatakse.",
+  "en": "Review the management of ministries and reduce the number of officials."
+ },
+ "E200-055": {
+  "et": "Luuakse ühtne riigivalitsus (valitsuskeskuse ja analüüsiüksuste ühendamine).",
+  "en": "Create a unified state government (merging the Government Office and analysis units)."
+ },
+ "E200-056": {
+  "et": "Iga uue õigusnormi kohta tunnistatakse kehtetuks kaks vana.",
+  "en": "Repeal two old legal norms for every new one."
+ },
+ "E200-057": {
+  "et": "Riigi vastamistähtaegu lühendatakse kaks korda ja vaikimine loetakse positiivseks vastuseks.",
+  "en": "Halve the state's response deadlines and treat silence as a positive answer."
+ },
+ "E200-058": {
+  "et": "Rakendatakse andmete ühekordse esitamise põhimõtet.",
+  "en": "Apply the once-only principle for submitting data."
+ },
+ "E200-059": {
+  "et": "Luuakse riigi e-teenuste mobiilirakendus.",
+  "en": "Create a mobile app for state e-services."
+ },
+ "E200-060": {
+  "et": "Toetused ja teenused muudetakse personaalseks ning avalduste esitamise kohustus kaob.",
+  "en": "Make benefits and services personalised and abolish the obligation to submit applications."
+ },
+ "E200-061": {
+  "et": "E-hääletamine tehakse võimalikuks mobiiltelefonis.",
+  "en": "Make e-voting possible on mobile phones."
+ },
+ "E200-062": {
+  "et": "E-arved võetakse täielikult kasutusele.",
+  "en": "Fully adopt e-invoices."
+ },
+ "E200-063": {
+  "et": "Valimisõigus antakse alates 16. eluaastast.",
+  "en": "Grant the right to vote from the age of 16."
+ },
+ "E200-064": {
+  "et": "Valimiskünnis langetatakse 3%-ni.",
+  "en": "Lower the electoral threshold to 3%."
+ },
+ "E200-065": {
+  "et": "President valitakse valimiskogus lihthäälteenamusega.",
+  "en": "Elect the president in the electoral college by simple majority."
+ },
+ "E200-066": {
+  "et": "Kompensatsioonimandaadid jagatakse kandidaatidele saadud häälte osakaalu, mitte nimekirja järjekorra alusel.",
+  "en": "Allocate compensation mandates to candidates according to their share of votes received, not according to their order on the list."
+ },
+ "E200-067": {
+  "et": "Riigikogu saab õiguse ministrikandidaat maha hääletada.",
+  "en": "Give the Riigikogu the right to vote down a ministerial candidate."
+ },
+ "E200-068": {
+  "et": "Erakondade riigieelarvelist rahastamist vähendatakse vähemalt 1,2 miljoni euro võrra.",
+  "en": "Reduce state budget funding of political parties by at least €1.2 million."
+ },
+ "E200-069": {
+  "et": "Kriminaalkorras karistatud erakond jääb riigitoetuseta.",
+  "en": "Leave a party convicted in criminal proceedings without state funding."
+ },
+ "E200-070": {
+  "et": "Rahvusringhäälingu nõukogu depolitiseeritakse.",
+  "en": "Depoliticise the council of the national public broadcaster."
+ },
+ "E200-071": {
+  "et": "Riigikogule koostatakse lobistidega suhtlemise hea tava.",
+  "en": "Draw up a code of good practice for the Riigikogu on dealing with lobbyists."
+ },
+ "E200-072": {
+  "et": "Töökohal õigusrikkumistest teavitajate kaitset parandatakse.",
+  "en": "Improve protection for whistleblowers who report violations of law in the workplace."
+ },
+ "E200-073": {
+  "et": "Perekonnaseadust muudetakse nii, et abielu sõlmitakse kahe täiskasvanu vahel.",
+  "en": "Amend the Family Law Act so that marriage is concluded between two adults."
+ },
+ "E200-074": {
+  "et": "Vägistamise käsitlus viiakse nõusoleku põhimõttele.",
+  "en": "Base the legal treatment of rape on the principle of consent."
+ },
+ "E200-075": {
+  "et": "Vaenukõne määratlust täiendatakse vägivallale õhutamisega.",
+  "en": "Supplement the definition of hate speech with incitement to violence."
+ },
+ "E200-076": {
+  "et": "Võetakse vastu inimõigusi arvestav assisteeritud enesetapu regulatsioon.",
+  "en": "Adopt a regulation on assisted suicide that respects human rights."
+ },
+ "E200-077": {
+  "et": "Algatatakse eraldi perevägivallavastase seaduse koostamine.",
+  "en": "Initiate the drafting of a separate law against domestic violence."
+ },
+ "E200-078": {
+  "et": "Esimese ja teise lapse toetus tõuseb 2024. aastast 150 euroni kuus.",
+  "en": "Raise the allowance for the first and second child to €150 a month from 2024."
+ },
+ "E200-079": {
+  "et": "Üksikvanema lapse toetus tõuseb 2024. aastast 150 euroni kuus.",
+  "en": "Raise the single parent's child allowance to €150 a month from 2024."
+ },
+ "E200-080": {
+  "et": "Lastetoetused indekseeritakse.",
+  "en": "Index child allowances."
+ },
+ "E200-081": {
+  "et": "Kummalegi vanemale nähakse ette kuni kuue kuu pikkune jagamatu vanemahüvitise aeg.",
+  "en": "Provide each parent with a non-transferable parental benefit period of up to six months."
+ },
+ "E200-082": {
+  "et": "Hooldushüvitis tõuseb 80%-lt 100%-ni sissetulekust.",
+  "en": "Raise the care benefit from 80% to 100% of income."
+ },
+ "E200-083": {
+  "et": "Igale inimesele luuakse personaalne tervisekonto.",
+  "en": "Create a personal health account for every person."
+ },
+ "E200-084": {
+  "et": "Tervishoiu ja sotsiaalsüsteemi rahastamist analüüsitakse ja seadusi muudetakse.",
+  "en": "Analyse the funding of the healthcare and social systems and amend the laws."
+ },
+ "E200-085": {
+  "et": "Eriõdede töötasuks kehtestatakse 2500 eurot kuus.",
+  "en": "Set the salary of specialist nurses at €2,500 a month."
+ },
+ "E200-086": {
+  "et": "Igasse maakonda luuakse tööajaväline esmatasandi valveteenus.",
+  "en": "Create an out-of-hours primary care on-call service in every county."
+ },
+ "E200-087": {
+  "et": "Kinnitatakse vaimse tervise tegevuskava püsiva rahastusega.",
+  "en": "Approve a mental health action plan with permanent funding."
+ },
+ "E200-088": {
+  "et": "Luuakse abivahendite keskus.",
+  "en": "Create an assistive devices centre."
+ },
+ "E200-089": {
+  "et": "Insenerid ja tippspetsialistid arvatakse sisserände piirarvu alt välja.",
+  "en": "Exempt engineers and top specialists from the immigration quota."
+ },
+ "E200-090": {
+  "et": "Välistööjõu palgakriteeriumiks seatakse vähemalt 1,5-kordne määr.",
+  "en": "Set the salary criterion for foreign labour at a rate of at least 1.5 times."
+ },
+ "E200-091": {
+  "et": "Tööõigus muudetakse tööaja ja -koha osas paindlikumaks.",
+  "en": "Make labour law more flexible regarding working time and place of work."
+ },
+ "E200-092": {
+  "et": "Kaheksa aastaga ehitatakse roheelektri tootmisvõimsused ja Eestist saab elektrit eksportiv riik.",
+  "en": "Build green electricity generation capacity within eight years and make Estonia an electricity-exporting country."
+ },
+ "E200-093": {
+  "et": "Tuumaenergiat toetatakse tingimusel, et see on turuhindade juures tasuv ja kaasatakse eraraha.",
+  "en": "Support nuclear energy on condition that it is profitable at market prices and private money is involved."
+ },
+ "E200-094": {
+  "et": "Roheenergia rajatiste planeeringud menetletakse kuue kuuga.",
+  "en": "Process spatial plans for green energy facilities within six months."
+ },
+ "E200-095": {
+  "et": "Eesti–Läti neljas ühendus ja Estlink 3 ehitatakse valmis.",
+  "en": "Complete the fourth Estonia–Latvia interconnection and Estlink 3."
+ },
+ "E200-096": {
+  "et": "Luuakse kliima- ja energiaministri ametikoht.",
+  "en": "Create the post of Minister of Climate and Energy."
+ },
+ "E200-097": {
+  "et": "Kehtestatakse kliimaseadus.",
+  "en": "Adopt a climate law."
+ },
+ "E200-098": {
+  "et": "Hoonete renoveerimise mahtu suurendatakse kümme korda.",
+  "en": "Increase the volume of building renovation tenfold."
+ },
+ "E200-099": {
+  "et": "Puidu energiaks põletamise doteerimine lõpetatakse.",
+  "en": "End subsidies for burning wood for energy."
+ },
+ "E200-100": {
+  "et": "2024. aastal emiteeritakse pikaajaline riiklik rohevõlakiri.",
+  "en": "Issue a long-term state green bond in 2024."
+ },
+ "E200-101": {
+  "et": "Alates 2024. aastast kehtestatakse kevadiseks pesitsusajaks kohustuslik raierahu.",
+  "en": "Introduce a mandatory logging moratorium during the spring nesting season from 2024."
+ },
+ "E200-102": {
+  "et": "Algatatakse metsanduse strateegia saja aasta vaates.",
+  "en": "Initiate a forestry strategy with a hundred-year perspective."
+ },
+ "E200-103": {
+  "et": "Olmejäätmete ringlussevõtt tõuseb 2030. aastaks 70%-ni.",
+  "en": "Raise municipal waste recycling to 70% by 2030."
+ },
+ "E200-104": {
+  "et": "2026. aastaks rakendatakse toidu keskkonnamõju kohustuslik tähistus.",
+  "en": "Introduce mandatory labelling of the environmental impact of food by 2026."
+ },
+ "E200-105": {
+  "et": "Avaliku sektori toitlustushangetes muutub taimne menüü kohustuslikuks.",
+  "en": "Make a plant-based menu mandatory in public-sector catering procurements."
+ },
+ "E200-106": {
+  "et": "Tasuta maakondlik ühistransport kaotatakse, soodustused jäävad vajaduspõhiseks.",
+  "en": "Abolish free county public transport, keeping discounts needs-based."
+ },
+ "E200-107": {
+  "et": "Riigimaanteede põhitrassid ehitatakse 2030. aastaks vähemalt 2+1 ristlõikega.",
+  "en": "Build the main routes of national roads with at least a 2+1 cross-section by 2030."
+ },
+ "E200-108": {
+  "et": "Rongide kiirus tõuseb 135 km/h-ni aastaks 2025 ja üle 160 km/h aastaks 2030.",
+  "en": "Raise train speeds to 135 km/h by 2025 and to over 160 km/h by 2030."
+ },
+ "E200-109": {
+  "et": "Jätkatakse Haapsalu–Rohuküla raudtee rajamist.",
+  "en": "Continue building the Haapsalu–Rohuküla railway."
+ },
+ "E200-110": {
+  "et": "Algatatakse Tallinna–Helsingi tunneli riigi eriplaneering.",
+  "en": "Initiate a national designated spatial plan for the Tallinn–Helsinki tunnel."
+ },
+ "E200-111": {
+  "et": "Luuakse ühtne üleriigiline ühistranspordi piletisüsteem ja liinivõrk.",
+  "en": "Create a unified nationwide public transport ticketing system and route network."
+ },
+ "E200-112": {
+  "et": "Aastaks 2027 ehitatakse igasse Ida-Virumaa omavalitsusse vähemalt üks üürielamu.",
+  "en": "Build at least one rental apartment building in every local government of Ida-Virumaa by 2027."
+ },
+ "E200-113": {
+  "et": "Vähemalt kaks kolmandikku EL-i toetustest suunatakse väljapoole Tallinna ja Harjumaad.",
+  "en": "Direct at least two-thirds of EU funding outside Tallinn and Harjumaa (Harju County)."
+ },
+ "E200-114": {
+  "et": "Riigieelarvelisi töökohti viiakse pealinnast maakonnakeskustesse.",
+  "en": "Move state-budget-funded jobs from the capital to county centres."
+ },
+ "E200-115": {
+  "et": "Suurem osa põlevkivi ressursitasust suunatakse tagasi Ida-Virumaale.",
+  "en": "Return a larger share of the oil shale resource fee to Ida-Virumaa."
+ },
+ "E200-116": {
+  "et": "Aastaks 2025 tagatakse kogu Eestis pealinnaga võrdväärsed internetiühendused.",
+  "en": "Guarantee internet connections throughout Estonia equivalent to those in the capital by 2025."
+ },
+ "E200-117": {
+  "et": "Kultuuritöötajatele tagatakse vääriline töötasu ja sotsiaalsed garantiid.",
+  "en": "Guarantee cultural workers decent pay and social guarantees."
+ },
+ "E200-118": {
+  "et": "Laulu- ja tantsupidude traditsioon võetakse seadusega kaitse alla.",
+  "en": "Place the Song and Dance Festival tradition under legal protection."
+ },
+ "E200-119": {
+  "et": "Luuakse riigiarhitekti ametikoht.",
+  "en": "Create the post of State Architect."
+ },
+ "E200-120": {
+  "et": "Ehitatakse rahvuskoondiste sisehall enam kui 10 000 pealtvaatajale.",
+  "en": "Build an indoor arena for national teams with more than 10,000 spectator seats."
+ },
+ "E200-121": {
+  "et": "Luuakse riiklik fond rahvusvaheliste võistluste korraldamiseks mahuga 6 miljonit eurot aastas.",
+  "en": "Create a state fund of €6 million a year for organising international competitions."
+ },
+ "E200-122": {
+  "et": "Spordikohtuniku maksuvaba tasu piiriks seatakse 2080 eurot aastas.",
+  "en": "Set the limit for sports referees' tax-free fees at €2,080 a year."
+ },
+ "E200-K01": {
+  "et": "Erakonna esimees lubas taastada ühetaolise tulumaksusüsteemi ja kaotada maksuküüru.",
+  "en": "The party chair promised to restore a uniform income tax system and abolish the tax hump."
+ },
+ "E200-K02": {
+  "et": "Esimees lubas, et riik laenab ainult hädavajalikeks investeeringuteks, mitte jooksvate kulude katteks.",
+  "en": "The chair promised that the state will borrow only for essential investments, not to cover current expenditure."
+ },
+ "E200-K03": {
+  "et": "Esimees lubas heale õpetajale 3000 euro suurust kuupalka.",
+  "en": "The chair promised a good teacher a monthly salary of €3,000."
+ },
+ "E200-K04": {
+  "et": "Esimees lubas, et Eesti on 2030. aastaks konkurentsivõimelist, peamiselt taastuvelektrit eksportiv riik.",
+  "en": "The chair promised that by 2030 Estonia will be a country exporting competitive, mainly renewable electricity."
+ },
+ "E200-K05": {
+  "et": "Esimees lubas sõlmida kõigi erakondadega riigikaitse kokkuleppe (programmi tutvustuse järgi kümneks aastaks, 3% SKP sõjalisele kaitsele).",
+  "en": "The chair promised to conclude a national defence agreement with all parties (according to the programme's introduction, for ten years, with 3% of GDP for military defence)."
+ },
+ "E200-K06": {
+  "et": "Esimees seadis sihiks viia Eesti ülikool maailma saja parima hulka.",
+  "en": "The chair set the goal of bringing an Estonian university into the world's top hundred."
+ },
+ "E200-K07": {
+  "et": "Esimees välistas valitsuskoostöö EKRE-ga.",
+  "en": "The chair ruled out government cooperation with EKRE."
+ },
+ "E200-123": {
+  "et": "Õppelaenu intressi alandatakse.",
+  "en": "Lower the interest rate on student loans."
+ },
+ "E200-124": {
+  "et": "Õppelaenu tagasimakseperiood pikendatakse kuni 25 aastani.",
+  "en": "Extend the student loan repayment period to up to 25 years."
+ },
+ "E200-125": {
+  "et": "Kui erasektori teadus- ja arendustegevuse kulud jõuavad 1,5%-ni SKT-st, tõstab riik riigieelarvelise TA eraldise samuti 1,5%-ni SKT-st.",
+  "en": "When private-sector research and development spending reaches 1.5% of GDP, raise the state budget R&D allocation to 1.5% of GDP as well."
+ },
+ "E200-126": {
+  "et": "Eestis paikneb alaliselt liitlaste maaväe brigaad Eesti diviisi koosseisus.",
+  "en": "Permanently station an allied land forces brigade in Estonia as part of the Estonian division."
+ },
+ "E200-127": {
+  "et": "Piirivalve lennuvahendid viiakse õhuväe juhtimise alla.",
+  "en": "Place the Border Guard's aircraft under Air Force command."
+ },
+ "E200-128": {
+  "et": "Korraldatakse Läänemere veealuse kriitilise taristu seire ja kaitse.",
+  "en": "Organise the monitoring and protection of critical underwater infrastructure in the Baltic Sea."
+ },
+ "E200-129": {
+  "et": "Ringhäälingu toimimine sätestatakse elutähtsa teenusena.",
+  "en": "Establish broadcasting by law as a vital service."
+ },
+ "E200-130": {
+  "et": "Rahvusringhäälingule ehitatakse uus kaasaegse tehnoloogiaga telemaja.",
+  "en": "Build a new television house with modern technology for the national public broadcaster."
+ },
+ "E200-131": {
+  "et": "Erakondade valimiskampaaniate kuludele kehtestatakse ülempiir.",
+  "en": "Introduce a ceiling on political parties' election campaign expenses."
+ },
+ "E200-132": {
+  "et": "Erakondade riigieelarvelist toetust võib kasutada ainult tegevuskuludeks; valimisreklaam kaetakse annetustest ja liikmemaksudest.",
+  "en": "Allow parties' state budget support to be used only for operating costs, with election advertising covered by donations and membership fees."
+ },
+ "E200-133": {
+  "et": "Presidendikandidaadid tuleb esitada hiljemalt 30 päeva enne esimest hääletusvooru Riigikogus.",
+  "en": "Require presidential candidates to be nominated no later than 30 days before the first round of voting in the Riigikogu."
+ },
+ "E200-134": {
+  "et": "Noortevolikogud saavad õiguse esitada volikogule eelnõusid ja volikogu peab küsima nende arvamust üldhariduse ja noorsootöö küsimustes.",
+  "en": "Give youth councils the right to submit draft decisions to the municipal council and require the council to ask their opinion on general education and youth work matters."
+ },
+ "E200-135": {
+  "et": "Riigikogu töökorras sätestatakse, et muudatusettepanekuid saab esitada ainult eelnõu eseme kohta.",
+  "en": "Stipulate in the Riigikogu Rules of Procedure that amendments may be submitted only on the subject matter of the bill."
+ },
+ "E200-136": {
+  "et": "KOV volikogu, Riigikogu ja Euroopa Parlamendi valimise seadustes sätestatakse, et iga järgmine mandaat tühistab eelmise.",
+  "en": "Stipulate in the laws on local council, Riigikogu and European Parliament elections that each subsequent mandate cancels the previous one."
+ },
+ "E200-137": {
+  "et": "Roheelektri tootmisvõimsuste rajamisega jõutakse õiglase elektri hinnani umbes 6 senti kilovatt-tunni kohta.",
+  "en": "Achieve a fair electricity price of about 6 cents per kilowatt-hour by building green electricity generation capacity."
+ },
+ "E200-138": {
+  "et": "Elektrivõrgu liitumiste broneerimisele kehtestatakse ajalised piirangud ja kasutamata broneeringuid rakendatakse tagasiulatuvalt.",
+  "en": "Introduce time limits on reserving grid connections and apply this retroactively to unused reservations."
+ },
+ "E200-139": {
+  "et": "Kogu CO2 kvoodimüügi tulu suunatakse kliimamuutuse mõjude vähendamisega seotud projektidesse.",
+  "en": "Direct all revenue from CO2 allowance sales to projects related to mitigating the effects of climate change."
+ },
+ "E200-140": {
+  "et": "Eesti metsatagavara ei vähene.",
+  "en": "Ensure that Estonia's forest stock does not decrease."
+ },
+ "E200-141": {
+  "et": "Riigihangete hindamisse lisatakse keskkonnamõju kriteerium, sh süsiniku jalajälg, ja luuakse vastav avalik andmeregister.",
+  "en": "Add an environmental impact criterion, including carbon footprint, to the evaluation of public procurements and create a corresponding public data register."
+ },
+ "E200-142": {
+  "et": "Riiklike kultuuripreemiate otsustuskogudes asendatakse ministeeriumi ametnikud valdkonna esindajatega.",
+  "en": "Replace ministry officials with representatives of the field on the decision-making bodies for state cultural awards."
+ },
+ "E200-143": {
+  "et": "Kirjanikele makstava raamatulaenutuse autorihüvitise määr kaasajastatakse.",
+  "en": "Update the rate of public lending remuneration paid to authors for library book loans."
+ },
+ "E200-144": {
+  "et": "Ettevõtted saavad suunata kuni 3% makstavast käibemaksust vabalt valitud tulumaksusoodustusega ühingule.",
+  "en": "Allow companies to direct up to 3% of the VAT they pay to an association of their choice with income tax incentive status."
+ },
+ "E200-145": {
+  "et": "Riiklik jalgpallihallide rajamise programm viiakse lõpule.",
+  "en": "Complete the state programme for building football halls."
+ },
+ "E200-146": {
+  "et": "Tööjõumaksud muudetakse nii, et neid tasub töötaja ise, mitte tööandja.",
+  "en": "Change labour taxes so that they are paid by the employee, not the employer."
+ },
+ "E200-147": {
+  "et": "Luuakse üleriiklikud jäätmekäitluse standardid ja arendatakse koos omavalitsustega jäätmete liigiti kogumise taristut.",
+  "en": "Create nationwide waste management standards and develop separate waste collection infrastructure together with local governments."
+ },
+ "E200-148": {
+  "et": "Tervisekeskuste meeskondi laiendatakse, tuues esmatasandile füsioterapeudid, vaimse tervise õed, psühholoogid ja teised spetsialistid.",
+  "en": "Expand health centre teams by bringing physiotherapists, mental health nurses, psychologists and other specialists into primary care."
+ },
+ "E200-149": {
+  "et": "Tervishoiutöötajatele pakutakse kõikjal hääl-kirjutamise (kõnest teksti) programme tööaja säästmiseks.",
+  "en": "Offer healthcare workers everywhere speech-to-text dictation programmes to save working time."
+ },
+ "E200-150": {
+  "et": "Kõikidesse tervisekeskustesse luuakse tervise- ja hoolduskoordinaatori töökohad.",
+  "en": "Create health and care coordinator positions in all health centres."
+ },
+ "E200-151": {
+  "et": "Luuakse ühtne abivajaduse hindamise süsteem ja sellest lähtuv integreeritud sotsiaal-, tervishoiu- ja tööturuteenuste pakett.",
+  "en": "Create a unified system for assessing the need for assistance and a package of integrated social, healthcare and labour market services based on it."
+ },
+ "E200-152": {
+  "et": "Koos omavalitsustega luuakse kompetentsi, rahastuse ja otsustusõigusega regionaalsed heaolukeskused, mis korraldavad juhtumeid ja integreeritud teenuseid.",
+  "en": "Together with local governments, create regional welfare centres with competence, funding and decision-making powers that manage cases and integrated services."
+ },
+ "E200-153": {
+  "et": "Kuulmispuudega inimestele tagatakse piisav juurdepääs viipekeeletõlkele.",
+  "en": "Guarantee people with hearing impairments sufficient access to sign language interpretation."
+ },
+ "E200-154": {
+  "et": "Luuakse valdkonnaülene ennetuse fond, millest rahastatakse ennetustööd, olemasolevate programmide laiendamist ja mõjuuuringuid.",
+  "en": "Create a cross-sectoral prevention fund to finance prevention work, the expansion of existing programmes and impact studies."
+ },
+ "E200-155": {
+  "et": "Esmatasandi vaimse tervise teenused viiakse kõikidesse erakorralise meditsiini osakondadesse ja perearstikeskustesse.",
+  "en": "Bring primary mental health services into all emergency medicine departments and family doctor centres."
+ },
+ "E200-156": {
+  "et": "Võrdse kohtlemise seadust muudetakse nii, et diskrimineerimine on keelatud kõigis eluvaldkondades kõigil alustel.",
+  "en": "Amend the Equal Treatment Act so that discrimination is prohibited in all areas of life on all grounds."
+ },
+ "E200-157": {
+  "et": "Erakondade riigieelarvelise toetuse jaotamisel arvestatakse naiste osakaalu Riigikogu fraktsioonides.",
+  "en": "Take into account the share of women in Riigikogu (parliament) factions when allocating state budget support to political parties."
+ },
+ "E200-158": {
+  "et": "Kaasamise hea tava järgimise nõue lisatakse kohaliku omavalitsuse korralduse seadusesse.",
+  "en": "Add a requirement to follow the code of good practice on public engagement to the Local Government Organisation Act."
+ },
+ "E200-159": {
+  "et": "Kohaliku ettevõtluse arengu toetamine sätestatakse omavalitsuse ühe peamise kohustusliku ülesandena.",
+  "en": "Stipulate supporting the development of local entrepreneurship as one of the main mandatory tasks of local governments."
+ },
+ "E200-160": {
+  "et": "Volikogu komisjonide liikmetest pooled on eksperdid ja kohalike huvirühmade esindajad.",
+  "en": "Ensure that half of the members of municipal council committees are experts and representatives of local interest groups."
+ },
+ "E200-161": {
+  "et": "Eesti jagatakse kaheks NUTS 2 piirkonnaks: Tallinn koos Harjumaaga ja ülejäänud Eesti.",
+  "en": "Divide Estonia into two NUTS 2 regions: Tallinn together with Harjumaa (Harju County), and the rest of Estonia."
+ },
+ "E200-162": {
+  "et": "Omavalitsuste detailplaneeringute menetlemist kiirendatakse vähemalt kolm korda ja arendajale tehakse ettekirjutused ühe korra tervikpaketina.",
+  "en": "Speed up the processing of local governments' detailed spatial plans at least threefold, and issue requirements to developers once as a complete package."
+ },
+ "E200-163": {
+  "et": "Ida-Virumaa praegused põlevkivi tootmisvõimsused jäetakse reservvõimsusteks.",
+  "en": "Keep Ida-Virumaa's current oil shale production capacities as reserve capacities."
+ },
+ "E200-164": {
+  "et": "Ida-Virumaa korteriühistute renoveerimistoetuse määr on 70% ja omaosalus 30%.",
+  "en": "Set the renovation grant rate for apartment associations in Ida-Virumaa at 70%, with 30% self-financing."
+ },
+ "E200-165": {
+  "et": "Riik suurendab investeeringuid Narva Kreenholmi kvartali projekti ja selle taristu väljaehitamiseks.",
+  "en": "Increase state investment in the Narva Kreenholm quarter project and the construction of its infrastructure."
+ },
+ "E200-166": {
+  "et": "Igast asulast on võimalik ühistranspordiga väljuda vähemalt neli korda päevas.",
+  "en": "Ensure that it is possible to leave every settlement by public transport at least four times a day."
+ },
+ "E200-167": {
+  "et": "Maapiirkondades käivitatakse koostöös omavalitsustega nõudepõhine ühistransport.",
+  "en": "Launch demand-responsive public transport in rural areas in cooperation with local governments."
+ },
+ "E200-168": {
+  "et": "Riiklik lennundusgrupp erastatakse osaliselt või täielikult.",
+  "en": "Partially or fully privatise the state aviation group."
+ },
+ "E200-169": {
+  "et": "Peamised põllumajandusettevõtjad ja toidutootjad arvatakse elutähtsa teenuse osutajate hulka.",
+  "en": "Include the main agricultural producers and food producers among providers of vital services."
+ },
+ "E200-170": {
+  "et": "Maaomaniku renditulu tulumaksumäära vähendatakse, kui maa on renditud süsinikuneutraalsust ja elurikkust parandavale ettevõttele.",
+  "en": "Lower the income tax rate on a landowner's rental income if the land is leased to a company that improves carbon neutrality and biodiversity."
+ },
+ "E200-171": {
+  "et": "Vabatahtliku loodushoiu põhimõtted seadustatakse ja riik toetab maaomaniku vabatahtlikku looduskaitset rahaliselt.",
+  "en": "Legalise the principles of voluntary nature conservation and have the state financially support landowners' voluntary nature protection."
+ },
+ "ISA-001": {
+  "et": "Kehtestada iga alaealise lapse kohta 5000 euro suurune tulumaksuvaba tulu aastas.",
+  "en": "Introduce €5000 of tax-free income per year for each minor child."
+ },
+ "ISA-002": {
+  "et": "Anda abikaasadele õigus esitada ühine tuludeklaratsioon.",
+  "en": "Give spouses the right to file a joint tax return."
+ },
+ "ISA-003": {
+  "et": "Tõsta paarisuhte- ja vanemahariduse programmide rahastus 2 miljoni euroni aastas.",
+  "en": "Raise funding for relationship and parenting education programmes to €2 million per year."
+ },
+ "ISA-004": {
+  "et": "Tõsta esimese ja teise lapse toetus 100 euroni kuus, et kõik lapsetoetused oleksid võrdsed.",
+  "en": "Raise the child allowance for the first and second child to €100 per month so that all child allowances are equal."
+ },
+ "ISA-005": {
+  "et": "Toetada neljanda või järgmise lapse sünni korral pere eluasemeinvesteeringut kuni 75 000 euroga.",
+  "en": "Support a family's housing investment with up to €75,000 when a fourth or subsequent child is born."
+ },
+ "ISA-006": {
+  "et": "Maksta vanemapuhkuselt tööle naasnud vanemale lapse haigestumisel hooldushüvitist keskmise palga alusel.",
+  "en": "Pay a parent who has returned to work from parental leave a care benefit based on their average wage when the child is ill."
+ },
+ "ISA-007": {
+  "et": "Kaotada abielu sõlmimise riigilõiv.",
+  "en": "Abolish the state fee for getting married."
+ },
+ "ISA-008": {
+  "et": "Tõsta riigi makstava elatisabi ülempiir 200 euroni kuus lapse kohta.",
+  "en": "Raise the ceiling of state-paid maintenance support to €200 per month per child."
+ },
+ "ISA-009": {
+  "et": "Algatada põhiseaduse täiendamine, et kaitsta abielu mehe ja naise liiduna.",
+  "en": "Initiate an amendment to the constitution to protect marriage as a union between a man and a woman."
+ },
+ "ISA-010": {
+  "et": "Tagada peredele piisav majanduslik tugi, et ükski laps ei jääks sündimata majanduslikel põhjustel (üldine eesmärk).",
+  "en": "Ensure sufficient financial support for families so that no child goes unborn for economic reasons (general goal)."
+ },
+ "ISA-011": {
+  "et": "Parandada lastega perede kodulaenu kättesaadavust, sh vanemapuhkuse ajal.",
+  "en": "Improve access to home loans for families with children, including during parental leave."
+ },
+ "ISA-012": {
+  "et": "Nõuda elatise maksmata jätnud vanemalt tagasi riigi makstud elatisabi.",
+  "en": "Recover state-paid maintenance support from the parent who failed to pay maintenance."
+ },
+ "ISA-013": {
+  "et": "Luua pedofiilide register.",
+  "en": "Create a register of paedophiles."
+ },
+ "ISA-014": {
+  "et": "Karmistada karistusi lähisuhtevägivalla ja alaealiste vastu suunatud vägivalla eest.",
+  "en": "Toughen penalties for domestic violence and for violence against minors."
+ },
+ "ISA-015": {
+  "et": "Viia lõpule üleminek eestikeelsele õppele kõigis lasteaedades ja koolides: algus 2024, põhikoolis lõpp 2029/30. õppeaastaks.",
+  "en": "Complete the transition to Estonian-language education in all kindergartens and schools: starting in 2024, and ending in basic school by the 2029/30 school year."
+ },
+ "ISA-016": {
+  "et": "Tõsta õpetaja töötasu alammäär 125 protsendini Eesti keskmisest palgast.",
+  "en": "Raise the minimum teacher salary to 125 percent of the Estonian average wage."
+ },
+ "ISA-017": {
+  "et": "Eraldada riigi palgatoetus alushariduse ja huvikoolide õpetajate palgatõusuks.",
+  "en": "Allocate a state wage subsidy for raising the pay of pre-school and hobby school teachers."
+ },
+ "ISA-018": {
+  "et": "Rahastada teadus-, arendus- ja innovatsioonitegevust koos erasektoriga 3 protsendi ulatuses SKP-st.",
+  "en": "Fund research, development and innovation together with the private sector at 3 percent of GDP."
+ },
+ "ISA-019": {
+  "et": "Võimaldada professorile neljakordne, kaasprofessorile kolmekordne ja doktorikraadiga lektorile kahekordne Eesti keskmine palk.",
+  "en": "Enable professors to earn four times, associate professors three times and lecturers with a doctorate twice the Estonian average wage."
+ },
+ "ISA-020": {
+  "et": "Lisada keeleseadusesse täiendavad eesti keele nõuded teenuste osutamisel, avalikus ruumis ja omavalitsuste volikogudes.",
+  "en": "Add further Estonian language requirements to the Language Act for the provision of services, in public spaces and in local government councils."
+ },
+ "ISA-021": {
+  "et": "Tõsta keelenõuete rikkumise sunniraha ülemmäär 9600 euroni.",
+  "en": "Raise the maximum penalty payment for violating language requirements to €9600."
+ },
+ "ISA-022": {
+  "et": "Suurendada täiskasvanutele mõeldud eesti keele kursuste mahtu.",
+  "en": "Increase the volume of Estonian language courses for adults."
+ },
+ "ISA-023": {
+  "et": "Saavutada, et vähemalt 50% doktorantuuri lõpetajatest oskab eesti keelt B2-tasemel.",
+  "en": "Ensure that at least 50% of doctoral graduates speak Estonian at B2 level."
+ },
+ "ISA-024": {
+  "et": "Suurendada kõrgkoolide rahastust rõhuga eestikeelsetel õppekavadel ning tagada bakalaureuse- ja magistritasemel eestikeelne õpe.",
+  "en": "Increase funding for higher education institutions with an emphasis on Estonian-language curricula, and guarantee Estonian-language instruction at bachelor's and master's level."
+ },
+ "ISA-025": {
+  "et": "Taastada õpetaja karjäärimudel, kus kvalifikatsiooni tõus toob kõrgema palga.",
+  "en": "Restore the teacher career model in which higher qualifications bring higher pay."
+ },
+ "ISA-026": {
+  "et": "Tagada lasteaiaõpetajale vähemalt 90% (bakalaureusekraadiga) ja 100% (magistrikraadiga) kooliõpetaja alammäärast.",
+  "en": "Guarantee kindergarten teachers at least 90% (with a bachelor's degree) and 100% (with a master's degree) of the minimum school teacher salary."
+ },
+ "ISA-027": {
+  "et": "Tõsta õppelaenu piirmäära, pikendada tagasimakseaega ja kustutada lapsevanemale osa laenust.",
+  "en": "Raise the student loan limit, extend the repayment period and cancel part of the loan for parents."
+ },
+ "ISA-028": {
+  "et": "Muuta riigikaitseõpetus gümnaasiumis ja kutsekoolis kohustuslikuks.",
+  "en": "Make national defence education compulsory in upper secondary schools and vocational schools."
+ },
+ "ISA-029": {
+  "et": "Töötada välja ja rakendada koolijuhtide atesteerimise süsteem.",
+  "en": "Develop and introduce a certification system for school heads."
+ },
+ "ISA-030": {
+  "et": "Tagada riigi-, munitsipaal- ja erakoolidele ühetaolised rahalised võimalused.",
+  "en": "Ensure equal financial opportunities for state, municipal and private schools."
+ },
+ "ISA-031": {
+  "et": "Algatada laulu- ja tantsupeo seaduse vastuvõtmine.",
+  "en": "Initiate the adoption of a Song and Dance Festival Act."
+ },
+ "ISA-032": {
+  "et": "Korraldada Eesti kultuuritaristu audit ja ajakohastada olemasolev taristu.",
+  "en": "Carry out an audit of Estonia's cultural infrastructure and modernise the existing infrastructure."
+ },
+ "ISA-033": {
+  "et": "Jätkata vabakutseliste loovisikute sotsiaalsete tagatiste süsteemi arendamist.",
+  "en": "Continue developing the system of social protection for freelance creative workers."
+ },
+ "ISA-034": {
+  "et": "Tõsta tulumaksusoodustusega annetuste ülempiiri kultuuri- ja spordiühendustele.",
+  "en": "Raise the ceiling on income-tax-deductible donations to cultural and sports associations."
+ },
+ "ISA-035": {
+  "et": "Kõrvaldada avalikust ruumist punamonumendid.",
+  "en": "Remove red monuments (Soviet-era monuments) from public spaces."
+ },
+ "ISA-036": {
+  "et": "Tagada igas koolipäevas vähemalt 60 minutit aktiivset liikumist.",
+  "en": "Guarantee at least 60 minutes of physical activity in every school day."
+ },
+ "ISA-037": {
+  "et": "Luua piirkondlike spordiliitude juurde lapssportlaste toetuskeskused.",
+  "en": "Create support centres for child athletes at the regional sports associations."
+ },
+ "ISA-038": {
+  "et": "Suurendada kaitsekulutusi, et kaitsevõime vastaks julgeolekuolukorrale.",
+  "en": "Increase defence spending so that defence capability matches the security situation."
+ },
+ "ISA-039": {
+  "et": "Suurendada kulutusi elanikkonnakaitsele ja laiapindsele riigikaitsele.",
+  "en": "Increase spending on civil protection and comprehensive national defence."
+ },
+ "ISA-040": {
+  "et": "Kehtestada Eestis elavatele Venemaa kodanikele kohustus allkirjastada agressiooni hukka mõistev lojaalsusdeklaratsioon ja tühistada keeldujate elamisload.",
+  "en": "Oblige Russian citizens living in Estonia to sign a declaration of loyalty condemning the aggression, and revoke the residence permits of those who refuse."
+ },
+ "ISA-041": {
+  "et": "Piirata Venemaa ja teiste terroristlikuks peetavate riikide kodanike ja ettevõtete kinnisvara omandamist Eestis.",
+  "en": "Restrict the acquisition of real estate in Estonia by citizens and companies of Russia and other states considered terrorist states."
+ },
+ "ISA-042": {
+  "et": "Kaotada Eesti suhtes vaenulike riikide kodanike õigus hääletada kohalike omavalitsuste valimistel.",
+  "en": "Abolish the right of citizens of states hostile to Estonia to vote in local government elections."
+ },
+ "ISA-043": {
+  "et": "Jätkata Ukraina poliitilist ja sõjalist toetamist kuni sõja võiduka lõpuni.",
+  "en": "Continue political and military support for Ukraine until the war ends in victory."
+ },
+ "ISA-044": {
+  "et": "Toetada Lääne täielikku kaubandusembargot Venemaa suhtes.",
+  "en": "Support a full Western trade embargo on Russia."
+ },
+ "ISA-045": {
+  "et": "Seista rahvusvahelise tribunali loomise eest Venemaa juhtkonna vastutusele võtmiseks.",
+  "en": "Advocate the creation of an international tribunal to hold Russia's leadership accountable."
+ },
+ "ISA-046": {
+  "et": "Toetada liitlaste alalise sõjalise kohaloleku suurendamist Eestis ja rajada selleks taristu.",
+  "en": "Support increasing the permanent military presence of allies in Estonia and build the infrastructure for it."
+ },
+ "ISA-047": {
+  "et": "Seista vastu EL-i liikumisele unitaarriigi suunas ning mitte toetada ühtset maksu-, sotsiaal- ja rändepoliitikat (väärtuslubadus).",
+  "en": "Oppose the EU moving towards a unitary state and do not support common tax, social and migration policies (values promise)."
+ },
+ "ISA-048": {
+  "et": "Suurendada Kaitseliidule eraldatavaid vahendeid riigikaitseliste ülesannete täitmiseks.",
+  "en": "Increase the resources allocated to the Kaitseliit (Defence League) for carrying out national defence tasks."
+ },
+ "ISA-049": {
+  "et": "Toetada otsuseid, mis võimaldavad jalaväemiinide kasutuselevõtu.",
+  "en": "Support decisions that make it possible to introduce anti-personnel mines."
+ },
+ "ISA-050": {
+  "et": "Suurendada kodus hoida lubatud laskemoona piirmäära ja lihtsustada tulirelva soetamist laskeharrastuseks.",
+  "en": "Raise the limit on ammunition allowed to be kept at home and simplify buying a firearm for sport shooting."
+ },
+ "ISA-051": {
+  "et": "Korjata Venemaa ja Valgevene kodanikelt kiiresti ära tulirelvad.",
+  "en": "Quickly confiscate firearms from citizens of Russia and Belarus."
+ },
+ "ISA-052": {
+  "et": "Mitte lubada mitmikkodakondsust.",
+  "en": "Do not allow multiple citizenship."
+ },
+ "ISA-053": {
+  "et": "Mitte suurendada sisserände piirarvu, mis on 0,1% alalisest elanikkonnast.",
+  "en": "Do not increase the immigration quota, which is 0.1% of the permanent population."
+ },
+ "ISA-054": {
+  "et": "Jätkata Eesti–Vene kontrolljoone kaitserajatiste kiiret väljaehitamist.",
+  "en": "Continue the rapid construction of defence installations along the Estonia–Russia control line."
+ },
+ "ISA-055": {
+  "et": "Tugevdada elanikkonnakaitse õiguslikku alust ning arendada varjumisvõimalusi ja strateegilisi varusid.",
+  "en": "Strengthen the legal basis for civil protection and develop sheltering options and strategic reserves."
+ },
+ "ISA-056": {
+  "et": "Tõsta päästjate ja politseinike palka.",
+  "en": "Raise the pay of rescuers and police officers."
+ },
+ "ISA-057": {
+  "et": "Vabastada kohtunikud õigusemõistmisega mitteseotud ülesannetest ja lihtsustada menetlusnorme.",
+  "en": "Relieve judges of tasks unrelated to administering justice and simplify procedural rules."
+ },
+ "ISA-058": {
+  "et": "Investeerida täiendavalt küberturvalisusse.",
+  "en": "Invest additionally in cybersecurity."
+ },
+ "ISA-059": {
+  "et": "Seada eesmärgiks üle 3-protsendiline majanduse reaalkasv.",
+  "en": "Set the goal of real economic growth above 3 percent."
+ },
+ "ISA-060": {
+  "et": "Olla vastu uute maksude kehtestamisele ja maksumäärade tõstmisele.",
+  "en": "Oppose introducing new taxes and raising tax rates."
+ },
+ "ISA-061": {
+  "et": "Vähendada ettevõtete maksukoormust ja otsida võimalusi tööjõumaksude vähendamiseks.",
+  "en": "Reduce the tax burden on companies and look for ways to reduce labour taxes."
+ },
+ "ISA-062": {
+  "et": "Ajakohastada tulumaksuvabastuse piirmäärad (välislähetuse päevaraha, isikliku sõiduauto hüvitis, vastuvõtukulud).",
+  "en": "Update the income tax exemption limits (daily allowance for foreign business trips, compensation for use of a personal car, hospitality expenses)."
+ },
+ "ISA-063": {
+  "et": "Lihtsustada dividendide maksustamist ja muuta 14/86 soodusmäära kasutamine vabatahtlikuks.",
+  "en": "Simplify dividend taxation and make use of the 14/86 reduced rate optional."
+ },
+ "ISA-064": {
+  "et": "Lõpetada alla 10% osalusega omanikele makstavate dividendide topeltmaksustamine.",
+  "en": "End the double taxation of dividends paid to owners with a holding of less than 10%."
+ },
+ "ISA-065": {
+  "et": "Luua riigi algatusel positiivne krediidiregister.",
+  "en": "Create a positive credit register on the state's initiative."
+ },
+ "ISA-066": {
+  "et": "Tagada seadusega toimiv järelevalve hoiu-laenuühistute üle.",
+  "en": "Ensure effective supervision of savings and loan associations by law."
+ },
+ "ISA-067": {
+  "et": "Hoida Eesti riigi krediidireiting vähemalt senisel tasemel.",
+  "en": "Keep Estonia's sovereign credit rating at least at its current level."
+ },
+ "ISA-068": {
+  "et": "Hoida tarbijahindade kasv keskpikas vaates alla 2% aastas.",
+  "en": "Keep consumer price growth below 2% per year over the medium term."
+ },
+ "ISA-069": {
+  "et": "Tagada riigi rahaline valmisolek ja puhvrid suurteks kriisideks.",
+  "en": "Ensure the state's financial preparedness and buffers for major crises."
+ },
+ "ISA-070": {
+  "et": "Toetada energiamaksude ajutist vähendamist kriisi ajal.",
+  "en": "Support temporarily reducing energy taxes during a crisis."
+ },
+ "ISA-071": {
+  "et": "Otsida võimalusi kriisiaegsete energiatoetuste laiendamiseks kõigile kodutarbijatele.",
+  "en": "Look for ways to extend crisis-time energy support to all household consumers."
+ },
+ "ISA-072": {
+  "et": "Toetada elektri universaalteenuse pakkumise jätkamist võimalikult suures ulatuses.",
+  "en": "Support continuing the universal electricity service to the greatest possible extent."
+ },
+ "ISA-073": {
+  "et": "Luua tingimused, et 2030. aastaks kataks kodumaine tootmine kogu Eesti elektritarbimise ja Eesti oleks taas elektrit eksportiv riik.",
+  "en": "Create conditions for domestic production to cover all of Estonia's electricity consumption by 2030 and for Estonia to become an electricity exporter again."
+ },
+ "ISA-074": {
+  "et": "Luua meetmed meretuuleparkide potentsiaali kasutuselevõtuks Eesti rannikuvetes.",
+  "en": "Create measures to tap the potential of offshore wind farms in Estonian coastal waters."
+ },
+ "ISA-075": {
+  "et": "Toetada tuumaenergia kasutuselevõtu uuringuid ja analüüse.",
+  "en": "Support studies and analyses on introducing nuclear energy."
+ },
+ "ISA-076": {
+  "et": "Säilitada põlevkivienergeetika võimekus seni, kuni energiajulgeolek on muul viisil tagatud.",
+  "en": "Maintain oil shale energy capacity until energy security is ensured by other means."
+ },
+ "ISA-077": {
+  "et": "Sünkroniseerida Eesti elektrisüsteem Mandri-Euroopa võrguga ja lõpetada sõltuvus Venemaast.",
+  "en": "Synchronise the Estonian electricity system with the continental European grid and end dependence on Russia."
+ },
+ "ISA-078": {
+  "et": "Kiirendada taastuvenergia projektide planeerimismenetlusi.",
+  "en": "Speed up planning procedures for renewable energy projects."
+ },
+ "ISA-079": {
+  "et": "Seadustada elektri mikrotootja staatus ja lubada ülejäägi müük võrku.",
+  "en": "Legislate the status of electricity micro-producer and allow surplus electricity to be sold to the grid."
+ },
+ "ISA-080": {
+  "et": "Jätkata investeeringuid Tallinn–Tartu, Tallinn–Pärnu ja Tallinn–Narva maantee neljarealiseks ehitamisse.",
+  "en": "Continue investing in building the Tallinn–Tartu, Tallinn–Pärnu and Tallinn–Narva highways as four-lane roads."
+ },
+ "ISA-081": {
+  "et": "Toetada Tallinna ja Tartu vahelise kiire raudteeühenduse väljaehitamist.",
+  "en": "Support building a fast rail connection between Tallinn and Tartu."
+ },
+ "ISA-082": {
+  "et": "Toetada Turba–Haapsalu–Rohuküla raudteeühenduse valmimist.",
+  "en": "Support completing the Turba–Haapsalu–Rohuküla rail connection."
+ },
+ "ISA-083": {
+  "et": "Siduda ühistransporditoetus lahti tasuta ühistranspordi kohustusest ja kasutada rohkem reisijate omaosalust.",
+  "en": "Decouple public transport subsidies from the obligation to provide free public transport and make greater use of passenger fares."
+ },
+ "ISA-084": {
+  "et": "Viia kiire internetiühendus kõikjale Eestis.",
+  "en": "Bring fast internet connections to every part of Estonia."
+ },
+ "ISA-085": {
+  "et": "Ajakohastada töösuhete ja sotsiaalsete tagatiste seadused, sh platvormitöö tegijate ja mitmel töökohal töötajate ligipääs töötuskindlustusele.",
+  "en": "Update the laws on employment relationships and social protection, including access to unemployment insurance for platform workers and people working in several jobs."
+ },
+ "ISA-086": {
+  "et": "Muuta töölepinguseadust nii, et oleks võimalik sõlmida paindliku koormusega töölepinguid.",
+  "en": "Amend the Employment Contracts Act to allow employment contracts with flexible working hours."
+ },
+ "ISA-087": {
+  "et": "Eelistada kolmandate riikide kodanikele töölubade andmisel töökohti, kus makstakse Eesti keskmisest kõrgemat palka.",
+  "en": "When granting work permits to third-country nationals, give preference to jobs paying more than the Estonian average wage."
+ },
+ "ISA-088": {
+  "et": "Laiendada ettevõtluskonto kasutamist ettevõtetele teenuste osutamisel.",
+  "en": "Expand the use of the business account (ettevõtluskonto) for providing services to companies."
+ },
+ "ISA-089": {
+  "et": "Jätkata riigi äriühingute või nende osaluste börsile viimist.",
+  "en": "Continue listing state-owned companies, or the state's holdings in them, on the stock exchange."
+ },
+ "ISA-090": {
+  "et": "Toetada mitmeotstarbelise konverentsi- ja messikeskuse rajamist Tallinna.",
+  "en": "Support building a multi-purpose conference and exhibition centre in Tallinn."
+ },
+ "ISA-091": {
+  "et": "Jätkata laevade Eesti lipu alla toomise programmi ja hoida veeteetasu konkurentsivõimeline.",
+  "en": "Continue the programme for bringing ships under the Estonian flag and keep fairway dues competitive."
+ },
+ "ISA-092": {
+  "et": "Tõsta lapse kasvatamise eest makstav pensionilisa 3,5 aastakoefitsiendilt 7 aastakoefitsiendini.",
+  "en": "Raise the pension supplement for raising a child from 3.5 annual coefficients to 7 annual coefficients."
+ },
+ "ISA-093": {
+  "et": "Laiendada pensionilisa õigust pärast 31.12.2012 sündinud lapse vanemale, kes ei ole liitunud teise sambaga.",
+  "en": "Extend the right to the pension supplement to parents of children born after 31.12.2012 who have not joined the second pension pillar."
+ },
+ "ISA-094": {
+  "et": "Võtta esmatasandi arstiabis kasutusele patsiendileping koos isikliku terviseplaaniga.",
+  "en": "Introduce a patient agreement with a personal health plan in primary health care."
+ },
+ "ISA-095": {
+  "et": "Parandada koduhoolduse kättesaadavust rahastust suurendades ja teenuseid mitmekesistades.",
+  "en": "Improve access to home care by increasing funding and diversifying services."
+ },
+ "ISA-096": {
+  "et": "Tõsta tööandja tehtavate tervise edendamise kulude maksuvabastus 100 eurolt vähemalt 200 eurole kvartalis.",
+  "en": "Raise the tax exemption for employers' health promotion expenses from €100 to at least €200 per quarter."
+ },
+ "ISA-097": {
+  "et": "Tõsta sõeluuringutele kutsutavate naiste vanusepiir 75. eluaastani.",
+  "en": "Raise the upper age limit for women invited to screening to 75."
+ },
+ "ISA-098": {
+  "et": "Vabastada üle 75-aastased eriarsti visiiditasust.",
+  "en": "Exempt people over 75 from the specialist doctor visit fee."
+ },
+ "ISA-099": {
+  "et": "Suurendada õe eriala vastuvõtukohtade ja perearstide residentuurikohtade arvu.",
+  "en": "Increase the number of study places in nursing and residency places for family doctors."
+ },
+ "ISA-100": {
+  "et": "Vaadata üle tervishoiutöötajate töökoormus ning tagada õiglane sissetulek ja piisav puhkeaeg.",
+  "en": "Review the workload of health care workers and ensure fair income and sufficient rest time."
+ },
+ "ISA-101": {
+  "et": "Suurendada riigieelarve eraldisi ravikindlustuseks kindlustamata ja kindlustatuga võrdsustatud isikute eest.",
+  "en": "Increase state budget allocations for the health insurance of uninsured persons and persons treated as equal to insured persons."
+ },
+ "ISA-102": {
+  "et": "Laiendada palliatiivravi ja hospiitsteenuse võrku üle Eesti.",
+  "en": "Expand the network of palliative care and hospice services across Estonia."
+ },
+ "ISA-103": {
+  "et": "Käivitada pilootprojektina isikliku sotsiaalteenuste eelarve süsteem.",
+  "en": "Launch a personal social services budget system as a pilot project."
+ },
+ "ISA-104": {
+  "et": "Kehtestada sotsiaalteenuste suurima omaosaluse reeglid nii, et koduteenused oleksid inimesele soodsamad kui hooldekodu.",
+  "en": "Set rules on maximum co-payments for social services so that home-based services are cheaper for a person than a care home."
+ },
+ "ISA-105": {
+  "et": "Ajakohastada puudega laste toetuste suurused ja tugiteenuste korraldus.",
+  "en": "Update the amounts of allowances for disabled children and the organisation of support services."
+ },
+ "ISA-106": {
+  "et": "Muuta kogumispensioniga liitunute ja mitteliitunute pensioni isikliku osa arvestus õiglaseks.",
+  "en": "Make the calculation of the personal part of the pension fair for those who have joined the funded pension and those who have not."
+ },
+ "ISA-107": {
+  "et": "Viia lõpule metsanduse arengukava koostamine ja kinnitamine, arvestades teadlaste ja huvirühmade seisukohti.",
+  "en": "Complete the drafting and approval of the forestry development plan, taking into account the views of scientists and interest groups."
+ },
+ "ISA-108": {
+  "et": "Algatada väärtusliku põllumajandusmaa kaitse seaduse vastuvõtmine.",
+  "en": "Initiate the adoption of a law on protecting valuable agricultural land."
+ },
+ "ISA-109": {
+  "et": "Tagada maaomanikele õiglane hüvitis looduskaitseliste piirangute eest, sh suurendada Natura 2000 toetusi.",
+  "en": "Ensure fair compensation for landowners for nature conservation restrictions, including increasing Natura 2000 support payments."
+ },
+ "ISA-110": {
+  "et": "Viia lasteaiad, koolid ja kaitseväe asutused üle mahetoitlustamisele, eelistades kohalikku toorainet.",
+  "en": "Switch kindergartens, schools and Kaitsevägi (Defence Forces) institutions to organic catering, giving preference to local ingredients."
+ },
+ "ISA-111": {
+  "et": "Luua võimalus saada range kaitse või sundvõõrandamise korral samaväärne asendusmaa.",
+  "en": "Create the option of receiving equivalent replacement land in the case of strict protection or compulsory expropriation."
+ },
+ "ISA-112": {
+  "et": "Metsastada raadatava metsamaa asemel samas mahus asendusala.",
+  "en": "Afforest a replacement area of the same size in place of forest land that is cleared."
+ },
+ "ISA-113": {
+  "et": "Kehtestada kaevandajale kohalike elanike taluvustasu sarnaselt tuuleenergiaga.",
+  "en": "Introduce a tolerance fee paid by mining companies to local residents, similar to the one for wind energy."
+ },
+ "ISA-114": {
+  "et": "Toetada kaalupõhist jäätmeveo tasu koos sorteerimist hõlbustava tehnoloogiaga.",
+  "en": "Support weight-based waste collection fees together with technology that makes sorting easier."
+ },
+ "ISA-115": {
+  "et": "Vältida kliimapopulismi ja lihtsustatud lähenemisi keskkonnapoliitikas (väärtuslubadus).",
+  "en": "Avoid climate populism and simplistic approaches in environmental policy (values promise)."
+ },
+ "ISA-116": {
+  "et": "Maksta noortele põllumajandustootjatele starditoetust ja soodustada põlvkonnavahetust.",
+  "en": "Pay a start-up grant to young farmers and encourage generational renewal."
+ },
+ "ISA-117": {
+  "et": "Toetada väikeste ja keskmiste talude asendusteenistust puhkuse ja haiguse ajaks.",
+  "en": "Support a farm relief service for small and medium-sized farms during holidays and illness."
+ },
+ "ISA-118": {
+  "et": "Mitte lubada jahipiirkonna vähima suuruse langemist alla 5000 hektari ja lubada öösihikute kasutamine.",
+  "en": "Do not allow the minimum size of a hunting district to fall below 5000 hectares, and allow the use of night-vision sights."
+ },
+ "ISA-119": {
+  "et": "Anda randlastele harrastuskalapüügilubade taotlemisel eelisõigus ja lubade väljastamine kohalikule omavalitsusele.",
+  "en": "Give coastal residents priority when applying for recreational fishing permits and have the permits issued by the local government."
+ },
+ "ISA-120": {
+  "et": "Piirata bürokraatiat, ülereguleerimist ja ametnike arvu kasvu.",
+  "en": "Limit bureaucracy, over-regulation and growth in the number of officials."
+ },
+ "ISA-121": {
+  "et": "Tagada digiriigi toimimiseks ja arendamiseks iga-aastane baasrahastus.",
+  "en": "Guarantee annual base funding for operating and developing the digital state."
+ },
+ "ISA-122": {
+  "et": "Reformida omavalitsuste tulubaasi kujunemise põhimõtteid, sh arvestada pensionitulu ning töö- ja elukohtade paiknemist.",
+  "en": "Reform the principles by which local governments' revenue base is formed, including taking into account pension income and where jobs and residences are located."
+ },
+ "ISA-123": {
+  "et": "Hüvitada omavalitsustele keskkonnakaitseliste piirangute tõttu saamata jääv maamaks.",
+  "en": "Compensate local governments for land tax revenue lost because of environmental protection restrictions."
+ },
+ "ISA-124": {
+  "et": "Viia riigiasutusi Tallinnast ja Harjumaalt välja ning laiendada kaugtöö võimalusi.",
+  "en": "Move state institutions out of Tallinn and Harjumaa and expand remote work opportunities."
+ },
+ "ISA-125": {
+  "et": "Leida omavalitsuste rahastamises lahendus valglinnastumisest tulenevatele probleemidele.",
+  "en": "Find a solution in local government funding to the problems caused by urban sprawl."
+ },
+ "ISA-126": {
+  "et": "Koostada ja viia ellu taristuehituse pikaajaline kava.",
+  "en": "Draw up and implement a long-term infrastructure construction plan."
+ },
+ "ISA-127": {
+  "et": "Vaadata riigieelarve seadus Riigikontrolli soovituste alusel üle (eelarve läbipaistvus).",
+  "en": "Review the State Budget Act based on the recommendations of the Riigikontroll (National Audit Office) (budget transparency)."
+ },
+ "ISA-128": {
+  "et": "Tagada huvirühmi esindavate ühenduste rahastamise läbipaistvus suuremate annetajate avalikustamisega.",
+  "en": "Ensure transparency in the funding of associations representing interest groups by disclosing major donors."
+ },
+ "ISA-129": {
+  "et": "Vähendada dubleerimist, liita asutusi ja rakendada põhimõtet 'kõik ühest kohast'.",
+  "en": "Reduce duplication, merge agencies and apply the 'one-stop shop' principle."
+ },
+ "ISA-130": {
+  "et": "Vähendada andmete esitamise koormust ühekordse sisestamise põhimõtte rakendamisega.",
+  "en": "Reduce the burden of submitting data by applying the once-only principle."
+ },
+ "ISA-131": {
+  "et": "Kujundada Tartust Eesti haridus-, innovatsiooni- ja teaduspealinn (üldine eesmärk).",
+  "en": "Make Tartu Estonia's capital of education, innovation and science (general goal)."
+ },
+ "ISA-K01": {
+  "et": "Seeder: kaitsekulud tuleb viia vajalikule tasemele, vajadusel üle 3% SKP-st, ja rahastada seda vajadusel kaitselaenuga.",
+  "en": "Seeder: defence spending must be brought to the necessary level, above 3% of GDP if needed, and funded with a defence loan if needed."
+ },
+ "ISA-K02": {
+  "et": "Seeder: esimese ja teise lapse toetus tõstetakse 100 eurole kuus, võrdsustades kõik lapsetoetused.",
+  "en": "Seeder: the child allowance for the first and second child will be raised to €100 per month, making all child allowances equal."
+ },
+ "ISA-K03": {
+  "et": "Seeder: perepõhise tulumaksureformiga saab pere iga alaealise lapse kohta 5000 eurot tulumaksuvabastust ja taastatakse abikaasade ühisdeklaratsioon.",
+  "en": "Seeder: under a family-based income tax reform, a family gets an income tax exemption of €5000 for each minor child, and spouses' joint tax returns are restored."
+ },
+ "ISA-K04": {
+  "et": "Isamaa lubas muuta elektri universaalteenuse hinnastamist nii, et tarbija maksaks börsihinna ja universaalteenuse hinna seast odavama järgi.",
+  "en": "Isamaa promised to change the pricing of the universal electricity service so that the consumer would pay the lower of the exchange price and the universal service price."
+ },
+ "ISA-K05": {
+  "et": "Hepner: kogu Isamaa fraktsioon toetab jalaväemiine keelavast Ottawa konventsioonist lahkumise eelnõu menetlemist.",
+  "en": "Hepner: the entire Isamaa parliamentary group supports proceeding with the bill to withdraw from the Ottawa Convention banning anti-personnel mines."
+ },
+ "ISA-K06": {
+  "et": "Seeder: perehüvitiste seadus tuleb pärast presidendi tagasilükkamist kiiresti uuesti vastu võtta, et toetuste tõus kehtiks 1. jaanuarist 2023.",
+  "en": "Seeder: after the president's rejection, the Family Benefits Act must be quickly re-adopted so that the increase in benefits takes effect from 1 January 2023."
+ },
+ "ISA-132": {
+  "et": "Arendada koostöös kõrgkoolidega välja mikrokraadide süsteem täiskasvanute enesetäiendamiseks.",
+  "en": "Develop a micro-credential system for adult continuing education in cooperation with higher education institutions."
+ },
+ "ISA-133": {
+  "et": "Luua Ukraina sõja olukorras eraldi piirivalveteenistus, millel on riigikaitseline ülesanne.",
+  "en": "Create a separate border guard service with a national defence role in the situation of the war in Ukraine."
+ },
+ "ISA-134": {
+  "et": "Seista vastu Venemaa kodanike Eestisse lubamisele, välja arvatud humanitaarsetel põhjustel.",
+  "en": "Oppose admitting Russian citizens to Estonia, except on humanitarian grounds."
+ },
+ "ISA-135": {
+  "et": "Tõsta väärtpaberite avaliku pakkumise prospekti koostamise kohustuse lävend suurimale lubatud tasemele.",
+  "en": "Raise the threshold above which a prospectus is required for public offers of securities to the highest permitted level."
+ },
+ "ISA-136": {
+  "et": "Laiendada pensioni investeerimiskonto kasutamise võimalusi.",
+  "en": "Expand the options for using the pension investment account."
+ },
+ "ISA-137": {
+  "et": "Toetada meeste terviseprogramme eesmärgiga pikendada meeste tervena elatud aastaid vähemalt nelja aasta võrra.",
+  "en": "Support men's health programmes with the aim of extending men's healthy life years by at least four years."
+ },
+ "ISA-138": {
+  "et": "Ühendada eri valdkondade erivajaduse hindamised, et vähendada dubleerimist ja ooteaega.",
+  "en": "Combine special-needs assessments in different fields to reduce duplication and waiting times."
+ },
+ "ISA-139": {
+  "et": "Takistada põllumajandusmaa koondumist suurtesse ja väliskapitalil põhinevatesse ettevõtetesse.",
+  "en": "Prevent agricultural land from becoming concentrated in large and foreign-capital-based companies."
+ },
+ "ISA-140": {
+  "et": "Pikendada metsanduse arengukava ajahorisonti senisest kümnest aastast pikemaks.",
+  "en": "Extend the time horizon of the forestry development plan beyond the current ten years."
+ },
+ "SDE-001": {
+  "et": "Alampalk tõuseb kolme aastaga 1200 euroni (2024: 1000, 2025: 1100, 2026: 1200 eurot).",
+  "en": "Raise the minimum wage to €1,200 over three years (2024: €1,000, 2025: €1,100, 2026: €1,200)."
+ },
+ "SDE-002": {
+  "et": "Alampalk viiakse Euroopas kokku lepitud tasemele ehk 50%-ni keskmisest palgast.",
+  "en": "Bring the minimum wage to the level agreed in Europe, i.e. 50% of the average wage."
+ },
+ "SDE-003": {
+  "et": "Alampalga tõusuga kaasneva lisakulu katab riik väikeettevõtetele ja omavalitsustele 2024. aastal 50% ja 2025. aastal 25% ulatuses.",
+  "en": "Have the state cover 50% in 2024 and 25% in 2025 of the additional costs of the minimum wage increase for small businesses and local governments."
+ },
+ "SDE-004": {
+  "et": "Õppepuhkust pikendatakse järk-järgult 50 päevani aastaks 2035, et õppiv töötaja saaks keskmiselt ühe päeva nädalas õppida.",
+  "en": "Gradually extend study leave to 50 days by 2035 so that a working student can study on average one day a week."
+ },
+ "SDE-005": {
+  "et": "Kui riigipüha langeb nädalavahetusele, antakse töötajale lisapuhkepäev.",
+  "en": "Give employees an extra day off when a public holiday falls on a weekend."
+ },
+ "SDE-006": {
+  "et": "Tööandja võib töötaja tervise, spordi ja kultuuri heaks kulutada 800 eurot aastas erisoodustusmaksuta.",
+  "en": "Allow employers to spend €800 a year on employees' health, sports and culture without fringe benefit tax."
+ },
+ "SDE-007": {
+  "et": "Töötuskindlustushüvitist hakatakse maksma ka töötaja algatusel või poolte kokkuleppel töölt lahkunutele.",
+  "en": "Pay unemployment insurance benefit also to those who left their job on their own initiative or by mutual agreement."
+ },
+ "SDE-008": {
+  "et": "Laiendatud palgakokkulepetega kaetakse 80% töötajatest.",
+  "en": "Cover 80% of employees with extended collective wage agreements."
+ },
+ "SDE-009": {
+  "et": "Pühapäeval tehtud töö eest makstakse kahekordset tasu.",
+  "en": "Pay double for work done on Sundays."
+ },
+ "SDE-010": {
+  "et": "Rakendusuuringute programmi suunatakse 300 miljonit eurot.",
+  "en": "Direct €300 million to an applied research programme."
+ },
+ "SDE-011": {
+  "et": "Kogu Eesti kaetakse ülikiire (5G) internetiga 2027. aastaks.",
+  "en": "Cover all of Estonia with ultra-fast (5G) internet by 2027."
+ },
+ "SDE-012": {
+  "et": "Igal aastal viiakse 200 km kruusateid mustkatte alla ja teehoiu raha suurendatakse.",
+  "en": "Pave 200 km of gravel roads every year and increase road maintenance funding."
+ },
+ "SDE-013": {
+  "et": "Taastatakse raudteeühendus Rohukülani.",
+  "en": "Restore the railway connection to Rohuküla."
+ },
+ "SDE-014": {
+  "et": "Maakonnaliinide võrku tihendatakse ja nõudepõhine ühistransport tehakse kättesaadavaks kogu Eestis.",
+  "en": "Make the county bus network denser and make demand-responsive public transport available throughout Estonia."
+ },
+ "SDE-015": {
+  "et": "Jalg- ja tõukerataste käibemaks langetatakse 5%-le.",
+  "en": "Lower VAT on bicycles and scooters to 5%."
+ },
+ "SDE-016": {
+  "et": "Kehtestatakse astmeline tulumaks: maksuvaba tulu ületav osa maksustatakse 20% ja üle 3000 euro kuus teenitav osa 28% määraga.",
+  "en": "Introduce progressive income tax: income above the tax-free allowance taxed at 20% and the part earned above €3,000 a month at 28%."
+ },
+ "SDE-017": {
+  "et": "Kaotatakse sissetulekust sõltuv maksuvaba tulu vähenemine ehk maksuküür.",
+  "en": "Abolish the income-dependent reduction of the tax-free allowance, i.e. the tax hump."
+ },
+ "SDE-018": {
+  "et": "Dividendid maksustatakse alates esimesest eurost 28% määraga ja regulaarselt makstavate dividendide soodusmäär kaob.",
+  "en": "Tax dividends at 28% from the first euro and abolish the reduced rate for regularly paid dividends."
+ },
+ "SDE-019": {
+  "et": "Viieks aastaks kehtestatakse ajutine riigikaitsemaks: 1% tuludelt, pensionid välja arvatud.",
+  "en": "Introduce a temporary national defence tax for five years: 1% on income, excluding pensions."
+ },
+ "SDE-020": {
+  "et": "Omavalitsustele antakse õigus kehtestada lisamakse, näiteks ummiku- või turismimaks.",
+  "en": "Give local governments the right to introduce additional taxes, such as a congestion or tourist tax."
+ },
+ "SDE-021": {
+  "et": "Kõigile töötamise vormidele laiendatakse tulu- ja sotsiaalmaksu kohustus koos sotsiaalsete tagatistega.",
+  "en": "Extend the income and social tax obligation, together with social guarantees, to all forms of work."
+ },
+ "SDE-022": {
+  "et": "Lapsetoetus tõstetakse 150 euroni lapse kohta.",
+  "en": "Raise the child allowance to €150 per child."
+ },
+ "SDE-023": {
+  "et": "Peretoetused seotakse elukallidusega ehk hakkavad indekseeruma.",
+  "en": "Link family benefits to the cost of living, i.e. index them."
+ },
+ "SDE-024": {
+  "et": "Üksikvanema lapse toetus kahekordistatakse.",
+  "en": "Double the single parent's child allowance."
+ },
+ "SDE-025": {
+  "et": "Toimetulekupiiri ja toimetulekutoetust tõstetakse.",
+  "en": "Raise the subsistence level and the subsistence benefit."
+ },
+ "SDE-026": {
+  "et": "Vanemapuhkuselt naasnu haigus- ja hooldushüvitis arvutatakse õiglasemalt (varasema sissetuleku alusel).",
+  "en": "Calculate sickness and care benefits more fairly for those returning from parental leave (based on previous income)."
+ },
+ "SDE-027": {
+  "et": "Veebiennustusmängude reklaam keelatakse.",
+  "en": "Ban advertising of online betting games."
+ },
+ "SDE-028": {
+  "et": "Üle Eesti ehitatakse 5000 uut korterit ja üürielamute programmi rahastust suurendatakse.",
+  "en": "Build 5,000 new apartments across Estonia and increase funding for the rental housing programme."
+ },
+ "SDE-029": {
+  "et": "Kodulaenu intresside mahaarvamine maksustatavast tulust taastatakse.",
+  "en": "Restore the deduction of home loan interest from taxable income."
+ },
+ "SDE-030": {
+  "et": "Kodu üürihinna kasvule seatakse piirmäärad.",
+  "en": "Set limits on the growth of home rents."
+ },
+ "SDE-031": {
+  "et": "Riigi toel rekonstrueeritakse 30 aastaga kogu elamufond ja avaliku sektori hooned energiatõhusaks.",
+  "en": "With state support, reconstruct the entire housing stock and public-sector buildings to be energy-efficient within 30 years."
+ },
+ "SDE-032": {
+  "et": "Luuakse laenutagatiste süsteem peredele, kes rajavad kodu suurematest keskustest eemale.",
+  "en": "Create a loan guarantee system for families who set up a home away from larger centres."
+ },
+ "SDE-033": {
+  "et": "Õpetaja miinimumpalk on vähemalt 130% eelmise aasta Eesti keskmisest palgast.",
+  "en": "Set teachers' minimum salary at no less than 130% of the previous year's Estonian average wage."
+ },
+ "SDE-034": {
+  "et": "Igale lapsele lasteaiast gümnaasiumini tagatakse üks tasuta huviring.",
+  "en": "Guarantee every child from kindergarten to upper secondary school one free hobby group."
+ },
+ "SDE-035": {
+  "et": "Igale lapsele tagatakse tasuta lasteaiakoht.",
+  "en": "Guarantee every child a free kindergarten place."
+ },
+ "SDE-036": {
+  "et": "Luuakse õpetaja karjäärimudel ja palgafondi jäetakse selle toetuseks 25% varu.",
+  "en": "Create a teacher career model and reserve 25% of the salary fund to support it."
+ },
+ "SDE-037": {
+  "et": "Koolikohustus pikeneb 18-aastaseks saamiseni või kutse omandamiseni.",
+  "en": "Extend compulsory schooling until the age of 18 or until a vocational qualification is obtained."
+ },
+ "SDE-038": {
+  "et": "Toetatakse üleminekut eestikeelsele õppele, arvestades seaduses lubatud erandeid.",
+  "en": "Support the transition to Estonian-language education, taking into account the exceptions allowed by law."
+ },
+ "SDE-039": {
+  "et": "Tugispetsialisti miinimumpalk on 150% ja erirühma õpetajal 130% õpetaja miinimumtöötasust.",
+  "en": "Set the minimum salary of support specialists at 150%, and of special-group teachers at 130%, of the teachers' minimum salary."
+ },
+ "SDE-040": {
+  "et": "Lasteaiaõpetajate, huvikooliõpetajate ja noorsootöötajate palk seotakse õpetajate palgakasvuga.",
+  "en": "Link the pay of kindergarten teachers, hobby school teachers and youth workers to the growth of teachers' pay."
+ },
+ "SDE-041": {
+  "et": "Kvaliteetne gümnaasiumiharidus tagatakse igas maakonnas ja väikekoolide püsimist soodustatakse.",
+  "en": "Guarantee quality upper secondary education in every county and encourage the survival of small schools."
+ },
+ "SDE-042": {
+  "et": "Teadus- ja arendustegevuse rahastus kasvab viie aastaga 3%-ni SKP-st, millest riik annab 1%.",
+  "en": "Increase research and development funding to 3% of GDP within five years, of which the state provides 1%."
+ },
+ "SDE-043": {
+  "et": "Kõrgharidus on tasuta kõigil õppeastmetel.",
+  "en": "Make higher education free at all levels of study."
+ },
+ "SDE-044": {
+  "et": "Vajaduspõhine õppetoetus tõstetakse 500 euroni ja õppelaenu tingimusi ajakohastatakse.",
+  "en": "Raise the needs-based study allowance to €500 and update the student loan conditions."
+ },
+ "SDE-045": {
+  "et": "Riiklik doktoranditoetus võrdsustatakse Eesti keskmise palgaga.",
+  "en": "Equalise the state doctoral allowance with the Estonian average wage."
+ },
+ "SDE-046": {
+  "et": "Doktorikraadiga õppejõu miinimumpalk on vähemalt kaks Eesti keskmist palka.",
+  "en": "Set the minimum salary of university lecturers with a doctorate at no less than two Estonian average wages."
+ },
+ "SDE-047": {
+  "et": "Ettevõtete teadus- ja arendusinvesteeringutele kehtestatakse maksuerandid.",
+  "en": "Introduce tax exemptions for companies' research and development investments."
+ },
+ "SDE-048": {
+  "et": "Kultuuriranitsa toetus tõstetakse 150 euroni lapse kohta.",
+  "en": "Raise the Kultuuriranits (\"culture backpack\" school culture programme) support to €150 per child."
+ },
+ "SDE-049": {
+  "et": "Omavalitsuste huvihariduse ja -tegevuse toetusfond kolmekordistatakse.",
+  "en": "Triple the local government support fund for hobby education and hobby activities."
+ },
+ "SDE-050": {
+  "et": "Riigi palgal olevate kõrgharidusega kultuuritöötajate miinimumpalk on vähemalt Eesti keskmine palk.",
+  "en": "Set the minimum salary of state-employed cultural workers with higher education at no less than the Estonian average wage."
+ },
+ "SDE-051": {
+  "et": "Kultuurisündmuste, perioodika ja raamatute käibemaksu alandatakse.",
+  "en": "Lower VAT on cultural events, periodicals and books."
+ },
+ "SDE-052": {
+  "et": "Vabakutselistele loovisikutele luuakse ravi-, töötus- ja pensionikindlustuse ning vanemahüvitise süsteem.",
+  "en": "Create a system of health, unemployment and pension insurance and parental benefit for freelance creative persons."
+ },
+ "SDE-053": {
+  "et": "Film Estonia tagasimaksefond suurendatakse nelja aastaga 32 miljoni euroni.",
+  "en": "Increase the Film Estonia cash rebate fund to €32 million over four years."
+ },
+ "SDE-054": {
+  "et": "Riigimuuseumidesse pääseb tasuta iga kuu esimesel pühapäeval.",
+  "en": "Provide free entry to state museums on the first Sunday of every month."
+ },
+ "SDE-055": {
+  "et": "Kultuurile ja spordile tehtavad annetused muudetakse maksuvabaks.",
+  "en": "Make donations to culture and sport tax-free."
+ },
+ "SDE-056": {
+  "et": "Kvalifitseeritud noortetreeneri palk on vähemalt Eesti keskmine.",
+  "en": "Set the salary of a qualified youth coach at no less than the Estonian average."
+ },
+ "SDE-057": {
+  "et": "Kõik lapsed õpetatakse ujuma esimese kooliastme lõpuks.",
+  "en": "Teach all children to swim by the end of the first school stage."
+ },
+ "SDE-058": {
+  "et": "Ravikindlustus laiendatakse kõigile Eesti elanikele.",
+  "en": "Extend health insurance to all residents of Estonia."
+ },
+ "SDE-059": {
+  "et": "Täiskasvanute hambaravihüvitis ja pensionäride proteesihüvitis kahekordistatakse.",
+  "en": "Double the adult dental care benefit and the denture benefit for pensioners."
+ },
+ "SDE-060": {
+  "et": "Haiguspäevi hüvitatakse alates teisest päevast.",
+  "en": "Compensate sick days from the second day."
+ },
+ "SDE-061": {
+  "et": "Retseptiravimite käibemaks langetatakse 5%-le.",
+  "en": "Lower VAT on prescription medicines to 5%."
+ },
+ "SDE-062": {
+  "et": "Ravi rahastamise süsteem uuendatakse ja ravijärjekordi lühendatakse.",
+  "en": "Renew the healthcare financing system and shorten treatment waiting lists."
+ },
+ "SDE-063": {
+  "et": "Luuakse terviklik vaimse tervise abi süsteem, mille keskmes on lapsed ja noored.",
+  "en": "Create a comprehensive mental health support system focused on children and young people."
+ },
+ "SDE-064": {
+  "et": "Riik ja pealinn leiavad koos lahenduse Tallinna Haigla rajamiseks.",
+  "en": "Have the state and the capital find a joint solution for building Tallinn Hospital."
+ },
+ "SDE-065": {
+  "et": "Tubakatooted muudetakse lastele kättesaamatuks.",
+  "en": "Make tobacco products inaccessible to children."
+ },
+ "SDE-066": {
+  "et": "Keskmine vanaduspension tõuseb 1200 euroni ja on vähemalt 50% keskmisest palgast.",
+  "en": "Raise the average old-age pension to €1,200 and keep it at no less than 50% of the average wage."
+ },
+ "SDE-067": {
+  "et": "Ükski pension ei jää alla 400 euro ehk kahe toimetulekupiiri.",
+  "en": "Ensure no pension falls below €400, i.e. two subsistence levels."
+ },
+ "SDE-068": {
+  "et": "Vanaduspensioniealiste puudetoetus kolmekordistatakse.",
+  "en": "Triple the disability allowance for people of old-age pension age."
+ },
+ "SDE-069": {
+  "et": "Hooldereformi jätkatakse nii, et hooldekodukoha eest saab vajaduse korral tasuda pensionist.",
+  "en": "Continue the care reform so that a care home place can be paid for from the pension if needed."
+ },
+ "SDE-070": {
+  "et": "Omavalitsustele antakse lisaraha koduteenusteks ja eaka omaosalus piiratakse 10%-ga sissetulekust.",
+  "en": "Give local governments additional funding for home services and limit the elderly person's co-payment to 10% of income."
+ },
+ "SDE-071": {
+  "et": "Kehtestatakse tööandjapension.",
+  "en": "Introduce an employer pension."
+ },
+ "SDE-072": {
+  "et": "Võetakse vastu omastehooldajate seadus ja tagatakse neile tasustatud puhkus.",
+  "en": "Adopt an informal carers act and guarantee them paid leave."
+ },
+ "SDE-073": {
+  "et": "Erivajadustega inimeste teenuste ja toetuse kättesaadavust parandatakse.",
+  "en": "Improve the availability of services and support for people with special needs."
+ },
+ "SDE-074": {
+  "et": "Võetakse vastu kliimaseadus selgete eesmärkide ja raamidega.",
+  "en": "Adopt a climate law with clear goals and frameworks."
+ },
+ "SDE-075": {
+  "et": "Luuakse teadlastest koosnev alaline kliimanõukogu, kes nõustab valitsust ja jälgib meetmete täitmist.",
+  "en": "Create a permanent climate council of scientists to advise the government and monitor the implementation of measures."
+ },
+ "SDE-076": {
+  "et": "Kaitstavate alade pindala tõstetakse 30%-ni maismaast ja merealast.",
+  "en": "Increase protected areas to 30% of land and sea area."
+ },
+ "SDE-077": {
+  "et": "RMK maadel asuvad jääkturbaväljad taastatakse märgaladeks aastaks 2030.",
+  "en": "Restore residual peat fields on RMK (State Forest Management Centre) land as wetlands by 2030."
+ },
+ "SDE-078": {
+  "et": "Eesti läheb 2030. aastaks üle taastuvenergiale; arendatakse meretuuleparke ja soositakse päikeseenergia väiketootmist.",
+  "en": "Transition Estonia to renewable energy by 2030, developing offshore wind farms and favouring small-scale solar energy production."
+ },
+ "SDE-079": {
+  "et": "Kodutarbijad ja korteriühistud saavad kuni 30 kW elektritootjana võrguga tasuta liituda.",
+  "en": "Allow home consumers and apartment associations to connect to the grid free of charge as electricity producers of up to 30 kW."
+ },
+ "SDE-080": {
+  "et": "Taastuvenergia tasu kaotatakse ja taastuvenergia arendamist rahastatakse CO2 kvoodimüügi tulust.",
+  "en": "Abolish the renewable energy fee and fund renewable energy development from CO2 allowance sales revenue."
+ },
+ "SDE-081": {
+  "et": "Liiga kõrgete elektrihindade korral makstakse toetust, ka puiduga kütjatele.",
+  "en": "Pay support in case of excessively high electricity prices, including to those heating with wood."
+ },
+ "SDE-082": {
+  "et": "Põlevkivi asendatakse järk-järgult taastuvenergiaga ja uusi kaevandusi ei avata.",
+  "en": "Gradually replace oil shale with renewable energy and open no new mines."
+ },
+ "SDE-083": {
+  "et": "Narva soojuselektrijaamades lõpetatakse puidu põletamine.",
+  "en": "End wood burning in the Narva power plants."
+ },
+ "SDE-084": {
+  "et": "Aastane raiemaht viiakse järk-järgult 8 miljoni tihumeetrini.",
+  "en": "Gradually bring the annual felling volume to 8 million cubic metres."
+ },
+ "SDE-085": {
+  "et": "Kaitsealadel keelatakse majanduslikel kaalutlustel tehtavad lageraied.",
+  "en": "Ban clear-cutting for economic reasons in protected areas."
+ },
+ "SDE-086": {
+  "et": "Erametsaomanikele makstakse õiglast hüvitist looduskaitsepiirangute ja raiemahu vähendamise eest.",
+  "en": "Pay private forest owners fair compensation for nature protection restrictions and reductions in felling volume."
+ },
+ "SDE-087": {
+  "et": "RMK dividendid suunatakse metsakaitsesse ja puidusektori väärindamisvõime tõstmisse.",
+  "en": "Direct RMK (State Forest Management Centre) dividends to forest protection and to increasing the wood sector's value-adding capacity."
+ },
+ "SDE-088": {
+  "et": "Maapiirkondadesse luuakse 500 miljoni euro investeeringuga 15 000 uut tasuvat töökohta.",
+  "en": "Create 15,000 new well-paid jobs in rural areas with a €500 million investment."
+ },
+ "SDE-089": {
+  "et": "Maakonnalinnadele kehtestatakse lisarahastus maakonna teenuskeskuse ülesannete täitmiseks.",
+  "en": "Introduce additional funding for county towns to perform the tasks of a county service centre."
+ },
+ "SDE-090": {
+  "et": "Hajaasustusprogrammi riigipoolset rahastust suurendatakse.",
+  "en": "Increase state funding for the sparsely populated areas programme."
+ },
+ "SDE-091": {
+  "et": "Leitakse lahendus, kuidas jagada inimese maksutulu mitme elukoha omavalitsuse vahel.",
+  "en": "Find a solution for dividing a person's tax revenue between the local governments of several places of residence."
+ },
+ "SDE-092": {
+  "et": "Riigiasutuste töökohti viiakse suurlinnadest välja ja toetatakse kaugtööd riigiasutustes.",
+  "en": "Move state agency jobs out of the big cities and support remote work in state agencies."
+ },
+ "SDE-093": {
+  "et": "Põllumajanduses ja kalanduses kasutatava diislikütuse aktsiis hoitakse ELi lubatud miinimumtasemel.",
+  "en": "Keep the excise duty on diesel fuel used in agriculture and fisheries at the EU minimum level."
+ },
+ "SDE-094": {
+  "et": "Jahipiirkonna väikseim lubatud suurus jääb 5000 hektarile.",
+  "en": "Keep the minimum permitted size of a hunting district at 5,000 hectares."
+ },
+ "SDE-095": {
+  "et": "Koostatakse koolitoidu programm, mis toob haridusasutustesse rohkem kohalikku toitu.",
+  "en": "Draw up a school food programme that brings more local food into educational institutions."
+ },
+ "SDE-096": {
+  "et": "Kaitsekulud on vähemalt 3% SKP-st ja järgmisel neljal aastal 3,5% SKP-st.",
+  "en": "Keep defence spending at no less than 3% of GDP, and at 3.5% of GDP over the next four years."
+ },
+ "SDE-097": {
+  "et": "Mittesõjalise valmisoleku suurendamiseks suunatakse lisaks vähemalt 0,5% SKP-st.",
+  "en": "Direct at least an additional 0.5% of GDP to increasing non-military preparedness."
+ },
+ "SDE-098": {
+  "et": "Nelja aastaga läbib pool elanikkonnast elanikkonnakaitse koolituse.",
+  "en": "Have half of the population complete civil protection training within four years."
+ },
+ "SDE-099": {
+  "et": "Uutele kortermajadele kehtestatakse varjendi rajamise kohustus ja toetatakse keldrite kohandamist varjumiskohtadeks.",
+  "en": "Introduce an obligation to build shelters in new apartment buildings and support adapting basements into shelters."
+ },
+ "SDE-100": {
+  "et": "Ohuteavituse sireenid paigaldatakse kõigisse linnadesse ja suurematesse asulatesse.",
+  "en": "Install warning sirens in all towns and larger settlements."
+ },
+ "SDE-101": {
+  "et": "Politseiametnike ja päästjate palk on vähemalt 1,2-kordne Eesti keskmine.",
+  "en": "Set the pay of police officers and rescuers at no less than 1.2 times the Estonian average."
+ },
+ "SDE-102": {
+  "et": "Idapiir ehitatakse välja täies ulatuses.",
+  "en": "Complete the construction of the eastern border in full."
+ },
+ "SDE-103": {
+  "et": "Noorsoopolitseinikud tuuakse tagasi.",
+  "en": "Bring back youth police officers."
+ },
+ "SDE-104": {
+  "et": "Rände- ja süüteomenetlus viiakse täielikult digitaalseks.",
+  "en": "Make migration and misdemeanour proceedings fully digital."
+ },
+ "SDE-105": {
+  "et": "Kaitseliidu rahastust ja palgataset tõstetakse.",
+  "en": "Raise the funding and pay levels of the Kaitseliit (Defence League)."
+ },
+ "SDE-106": {
+  "et": "Asendusteenistuse võimalusi laiendatakse.",
+  "en": "Expand the options for alternative civilian service."
+ },
+ "SDE-107": {
+  "et": "Eesti toetab Ukrainat majanduslikult, poliitiliselt ja sõjaliselt ning nõuab Venemaa-vastaste sanktsioonide karmistamist.",
+  "en": "Support Ukraine economically, politically and militarily, and demand tougher sanctions against Russia."
+ },
+ "SDE-108": {
+  "et": "Ukraina kodanikele luuakse eraldi programm tasuta e-residentsuse saamiseks.",
+  "en": "Create a separate programme for Ukrainian citizens to obtain e-residency free of charge."
+ },
+ "SDE-109": {
+  "et": "Perekonnaseaduses kehtestatakse abieluvõrdsus.",
+  "en": "Establish marriage equality in the Family Law Act."
+ },
+ "SDE-110": {
+  "et": "Vaenukõne keelustatakse ja vaenumotiiv muudetakse kuriteo raskendavaks asjaoluks.",
+  "en": "Ban hate speech and make hate motive an aggravating circumstance of a crime."
+ },
+ "SDE-111": {
+  "et": "Nõusolekuta seksuaalakt kriminaliseeritakse Istanbuli konventsiooni kohaselt.",
+  "en": "Criminalise non-consensual sexual intercourse in line with the Istanbul Convention."
+ },
+ "SDE-112": {
+  "et": "Pikaajalise elamisloaga elanikele säilitatakse hääleõigus kohalikel valimistel.",
+  "en": "Preserve the right to vote in local elections for residents with long-term residence permits."
+ },
+ "SDE-113": {
+  "et": "Eestis sündinud alla 15-aastased lapsed saavad vanema taotlusel Eesti kodakondsuse.",
+  "en": "Grant Estonian citizenship, at a parent's request, to children under 15 born in Estonia."
+ },
+ "SDE-114": {
+  "et": "Ettevõtete juhtorganites ja valimisnimekirjades tagatakse sooline tasakaal.",
+  "en": "Guarantee gender balance in companies' management bodies and on electoral lists."
+ },
+ "SDE-115": {
+  "et": "Diskrimineerimiskaitse laieneb kõigile tunnustele ja võrdõigusvoliniku volitusi suurendatakse.",
+  "en": "Extend protection against discrimination to all characteristics and increase the powers of the Gender Equality and Equal Treatment Commissioner."
+ },
+ "SDE-116": {
+  "et": "Eesti keele õpe on tasuta kõigile soovijatele sõltumata vanusest ja keeleoskuse tasemest.",
+  "en": "Make Estonian language learning free for everyone who wishes, regardless of age and language proficiency level."
+ },
+ "SDE-117": {
+  "et": "Välistööjõu maht ja palganõuded lepitakse kokku kolmepoolselt; ränne soosib kõrge kvalifikatsiooniga töötajaid.",
+  "en": "Agree the volume of foreign labour and salary requirements on a tripartite basis, with migration favouring highly qualified workers."
+ },
+ "SDE-118": {
+  "et": "Omavalitsuste tulubaasi, tasandusfondi ja laenupiiri suurendatakse.",
+  "en": "Increase local governments' revenue base, the equalisation fund and their borrowing limit."
+ },
+ "SDE-119": {
+  "et": "Riigieelarve muudetakse mõõdetavate eesmärkidega ja mitte-eksperdile arusaadavaks.",
+  "en": "Make the state budget based on measurable goals and understandable to non-experts."
+ },
+ "SDE-120": {
+  "et": "Riigi püsikulusid ei tohi katta laenurahaga.",
+  "en": "Prohibit covering the state's fixed costs with borrowed money."
+ },
+ "SDE-121": {
+  "et": "Riigi ja ELi toetustega seotud aruandlust ja mikroettevõtete halduskoormust vähendatakse oluliselt.",
+  "en": "Significantly reduce reporting related to state and EU grants and the administrative burden on micro-enterprises."
+ },
+ "SDE-122": {
+  "et": "Välditakse avaliku teenistuse politiseerimist ja muudetakse palgasüsteem läbipaistvamaks.",
+  "en": "Avoid politicisation of the civil service and make the pay system more transparent."
+ },
+ "SDE-123": {
+  "et": "Erakondade rahastamise järelevalvet tõhustatakse ja ERJK volitusi laiendatakse.",
+  "en": "Make supervision of party financing more effective and extend the powers of ERJK (Political Parties Financing Surveillance Committee)."
+ },
+ "SDE-124": {
+  "et": "Ühe füüsilise isiku annetus ühele erakonnale piiratakse 50 000 euroga kalendriaastas.",
+  "en": "Limit a single natural person's donation to one party to €50,000 per calendar year."
+ },
+ "SDE-125": {
+  "et": "Erakonna registreerimiseks nõutav liikmete arv langetatakse 500-lt 300-le.",
+  "en": "Lower the number of members required to register a party from 500 to 300."
+ },
+ "SDE-126": {
+  "et": "Luuakse avalik register Riigikogu liikmete kohtumistest lobistidega.",
+  "en": "Create a public register of meetings between Riigikogu (parliament) members and lobbyists."
+ },
+ "SDE-127": {
+  "et": "Valimiskampaaniate kuludele seatakse ülempiir ja tasulist välireklaami piiratakse.",
+  "en": "Set a ceiling on election campaign expenses and restrict paid outdoor advertising."
+ },
+ "SDE-128": {
+  "et": "Luuakse õigusraamistik sotsiaalsele ettevõtlusele.",
+  "en": "Create a legal framework for social entrepreneurship."
+ },
+ "SDE-K01": {
+  "et": "Valitsus peaks ühekordse erakorralise otsusega kehtestama alates 1.01.2024 alampalgaks 1200 eurot; riik kataks väikeettevõtetele 2024. aastal 50% ja 2025. aastal 25% lisakulust.",
+  "en": "The government should, by a one-off extraordinary decision, set the minimum wage at €1,200 from 1.01.2024; the state would cover 50% of the additional costs for small businesses in 2024 and 25% in 2025."
+ },
+ "SDE-K02": {
+  "et": "Praegune tulumaks asendatakse kolme- kuni neljaastmelise tulumaksuga, et jõukamad panustaksid rohkem; eelarvet ei saa tasakaalu viia ainult kärbetega.",
+  "en": "Replace the current income tax with a three- to four-bracket income tax so that the wealthier contribute more; the budget cannot be balanced by cuts alone."
+ },
+ "SDE-K03": {
+  "et": "Lähiaastatel tõusevad eelkõige madalamad palgad vähemalt 400 euro võrra kuus ning ühegi täiskohaga töötaja töö ei ole väärt vähem kui 1200 eurot.",
+  "en": "Raise above all lower wages by at least €400 a month in the coming years, so that no full-time employee's work is worth less than €1,200."
+ },
+ "SDE-K04": {
+  "et": "Ettevõtete innovatsiooni suunatakse kolme aastaga umbes 500 miljonit eurot ja üleminekuajal makstakse ettevõtetele palgatoetust.",
+  "en": "Direct about €500 million to company innovation over three years and pay companies a wage subsidy during the transition period."
+ },
+ "SDE-K05": {
+  "et": "Keskmine pension tõstetakse 1200 euroni ja ükski pension ei jää alla 400 euro.",
+  "en": "Raise the average pension to €1,200 and ensure no pension falls below €400."
+ },
+ "SDE-K06": {
+  "et": "Ehitatakse 5000 uut taskukohast üürikorterit ja aidatakse luua 15 000 töökohta maapiirkondades ja väikelinnades.",
+  "en": "Build 5,000 new affordable rental apartments and help create 15,000 jobs in rural areas and small towns."
+ },
+ "SDE-129": {
+  "et": "Lamellrehvide (naastudeta talverehvide) käibemaks langetatakse 5%-le.",
+  "en": "Lower VAT on friction tyres (studless winter tyres) to 5%."
+ },
+ "SDE-130": {
+  "et": "Koostöös Lätiga uuendatakse raudteetaristut ja luuakse head rongiühendused Tartu–Riia suunal.",
+  "en": "Upgrade railway infrastructure in cooperation with Latvia and create good train connections on the Tartu–Riga route."
+ },
+ "SDE-131": {
+  "et": "Kaugtööga seotud kulude hüvitamine muudetakse töötaja õiguseks ning tööandjale lihtsaks ja maksuvabaks.",
+  "en": "Make compensation of remote-work-related costs an employee's right, and simple and tax-free for the employer."
+ },
+ "SDE-132": {
+  "et": "Kriisis olevale inimesele makstavat töötutoetust suurendatakse, et parandada tema toimetulekut.",
+  "en": "Increase the unemployment allowance paid to a person in crisis to improve their ability to cope."
+ },
+ "SDE-133": {
+  "et": "Koostöös omavalitsustega tehakse tasuta menstruatsioonitooted kättesaadavaks kõigis Eesti koolides.",
+  "en": "Make free menstrual products available in all Estonian schools in cooperation with local governments."
+ },
+ "SDE-134": {
+  "et": "Kunstniku- ja kirjanikupalga kõrval rakendatakse ka filmirežissööri- ja heliloojapalga süsteem.",
+  "en": "Introduce a film director's and composer's salary system alongside the artist's and writer's salary."
+ },
+ "SDE-135": {
+  "et": "Rahvusvahelised voogedastusplatvormid kohustatakse panustama Eesti filmitootmisse.",
+  "en": "Oblige international streaming platforms to contribute to Estonian film production."
+ },
+ "SDE-136": {
+  "et": "Eesti Rahvusringhäälingu nõukogu koosseis muudetakse mitmekesisemaks ja pädevamaks.",
+  "en": "Make the composition of the Estonian Public Broadcasting council more diverse and competent."
+ },
+ "SDE-137": {
+  "et": "Luuakse ja rahastatakse hoolduskoordinaatorite ametikohad, et inimeste sotsiaal- ja terviseküsimustega tegeldaks terviklikult.",
+  "en": "Create and fund care coordinator positions so that people's social and health issues are dealt with holistically."
+ },
+ "SDE-138": {
+  "et": "Taastuvenergia projektidele rakendub talumistasu, millest saavad kasu kohalikud elanikud ja omavalitsused.",
+  "en": "Apply a tolerance fee to renewable energy projects, benefiting local residents and local governments."
+ },
+ "SDE-139": {
+  "et": "Taastuvenergialahenduste loamenetlusi kiirendatakse.",
+  "en": "Speed up permit procedures for renewable energy solutions."
+ },
+ "SDE-140": {
+  "et": "Töötatakse tehnoloogianeutraalselt välja Eesti energeetika pikaajaline kava, mis määrab juhitava ja juhitamatu tootmise sobiva vahekorra.",
+  "en": "Develop a technology-neutral long-term energy plan for Estonia that sets the appropriate balance between dispatchable and non-dispatchable generation."
+ },
+ "SDE-141": {
+  "et": "Sisekaitseakadeemia õppekohtade arvu suurendatakse.",
+  "en": "Increase the number of study places at the Sisekaitseakadeemia (Estonian Academy of Security Sciences)."
+ }
+}

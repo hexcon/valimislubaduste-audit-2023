@@ -101,6 +101,28 @@ async def main():
         hrefs = await off.eval_on_selector_all("#dlList a", "a => a.map(x => x.href)")
         check("võrguühenduseta versiooni lingid viitavad avalikule lehele", hrefs and all(h.startswith("https://hexcon.github.io/") for h in hrefs))
         check("konsoolivigu pole (võrguühenduseta)", not off.errors, off.errors[:3])
+
+        log = json.load(open(os.path.join(ROOT, "assets/data/muudatused.json"), encoding="utf-8"))
+        d = log[0]["kuupaev"].split("-")
+        et = await page_with_errors(b)
+        await et.goto(URL)
+        await et.wait_for_selector("#app:not([hidden])")
+        check("päises viimase uuenduse kuupäev", f"Seis {d[2]}.{d[1]}.{d[0]}" in await et.inner_text("#seis"), await et.inner_text("#seis"))
+        check("muudatuste logi kuvatud", await et.locator("#logList > li").count() == len(log))
+
+        en = await page_with_errors(b)
+        await en.goto(URL + "en/")
+        await en.wait_for_selector("#app:not([hidden])")
+        check("ingliskeelne leht laeb andmed", await en.inner_text("#count") == f"({n_prog} / {len(rows)})")
+        check("ingliskeelsed nimed ja kokkuvõtted", "Reform Party" in await en.inner_text("#fParty") and
+              all(r.get("kokkuvote_en") for r in rows), "puudu: " + str(sum(1 for r in rows if not r.get("kokkuvote_en"))))
+        check("ingliskeelne muudatuste logi", (await en.inner_text("#logList > li >> nth=0")).startswith(tuple("0123456789")))
+        await en.click("#tbl tbody tr.row")
+        check("ingliskeelne detailvaade", "Copy link" in await en.inner_text("#dlgBody"))
+        await en.click("#dlgClose")
+        hrefs = await en.eval_on_selector_all("#dlList a", "a => a.map(x => x.href)")
+        check("ingliskeelse lehe failide lingid", hrefs and all("/failid/" in h and "/en/failid/" not in h for h in hrefs))
+        check("konsoolivigu pole (inglise keel)", not en.errors, en.errors[:3])
         await b.close()
     srv.shutdown()
     failed = [n for n, ok in results if not ok]

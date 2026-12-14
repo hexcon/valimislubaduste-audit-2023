@@ -1,5 +1,6 @@
 // Koondnäitajad. Sama metoodika nagu raportis (vt analuus/scripts/compute.py).
 import { STATUSES, ASSESSABLE, WEIGHTS, CONSISTENCY, POSITION } from "./config.js";
+import { isEn } from "./i18n.js";
 
 export function stats(rows) {
   const c = Object.fromEntries(STATUSES.map((s) => [s, 0]));
@@ -22,12 +23,15 @@ export function stats(rows) {
 
 export function filterRows(rows, f) {
   const q = (f.q || "").trim().toLowerCase();
+  // Inglise keeles otsime sõna algusest (muidu leiaks „vat” ka eestikeelsete sõnade seest), eesti keeles kõikjalt.
+  const re = isEn && q ? new RegExp("(^|[^\\p{L}\\p{N}])" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "u") : null;
+  const hit = (text) => (re ? re.test(text) : text.includes(q));
   return rows.filter((r) =>
     (!f.party || r.erakond === f.party) &&
     (!f.dom || r.valdkond === f.dom) &&
     (!f.status || r.staatus === f.status) &&
     (!f.gov || POSITION[r.erakond] === f.gov) &&
     (!f.type || r.tyyp === f.type) &&
-    (!q || [r.id, r.kokkuvote, r.toendusmaterjal, r.pohjendus, r.alamvaldkond, r.valdkond]
-      .join(" ").toLowerCase().includes(q)));
+    (!q || hit([r.id, r.kokkuvote, r.kokkuvote_en, r.toendusmaterjal, r.pohjendus, r.alamvaldkond, r.valdkond]
+      .join(" ").toLowerCase())));
 }

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Election promise audit, Estonia 2023–2026</title>
+<meta name="description" content="Did Estonia's political parties keep their 2023 Riigikogu election promises? 914 promises with their status, the parties' votes and sources. As of 14 December 2026.">
+<meta property="og:title" content="Did Estonian parties keep their 2023 election promises?">
+<meta property="og:description" content="914 promises from six parties, with status, votes and sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hexcon.github.io/valimislubaduste-audit-2023/en/">
+<link rel="alternate" hreflang="et" href="https://hexcon.github.io/valimislubaduste-audit-2023/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script type="module" src="../assets/js/main.js"></script>
+</head>
+<body>
+<header><h1>Estonian parties' 2023 election promises: an audit</h1>
+<span class="sub" id="seis">As of 14 December 2026 · period 5 March 2023–14 December 2026</span>
+<div class="disclaimer" role="note">This audit was compiled with AI research agents and checked by spot fact-checks. It is not an official assessment or voting advice.</div>
+<nav class="actions" aria-label="Page tools"><button id="tourBtn" class="primary">How to use this page?</button><button id="glossBtn">Glossary</button><a class="btnlink" id="dlBtn" href="#downloads">Download</a><a class="btnlink" id="logBtn" href="#changelog">Changelog</a><a class="btnlink" id="langBtn" href="../" hreflang="et" lang="et">Eesti keeles</a><button id="theme" aria-label="Switch dark and light mode">Dark / light</button></nav></header>
+<div id="loading" class="loading" role="status">Loading data…</div>
+<noscript>
+<div class="error">This page needs JavaScript. Download the <a href="../failid/Erakondade_valimislubaduste_audit.pdf">full report (PDF, in Estonian)</a>.</div></noscript>
+<main id="app" hidden>
+<div class="warn" id="warn"><b>Read before interpreting.</b> The parties' percentages are not directly comparable: only part of each programme is covered,
+many promises could not be verified, and an opposition party cannot carry out a promise on its own. The status shows whether the outcome happened in Estonia;
+consistency shows whether the party itself acted in line with its promise.</div>
+<div class="filters" id="filters">
+<label>Party<select id="fParty"><option value="">All</option></select></label>
+<label>Area<select id="fDom"><option value="">All</option></select></label>
+<label>Status<select id="fStatus"><option value="">All</option></select></label>
+<label>Position<select id="fGov"><option value="">All</option><option value="g">In government (most of the period)</option><option value="m">In government part of the time</option><option value="o">In opposition</option></select></label>
+<label>Type<select id="fType"><option value="programm">Official programme</option><option value="kampaania">Campaign promise</option><option value="">Both</option></select></label>
+<label>Search<input type="search" id="q" placeholder="Search promises, evidence or ID (English or Estonian)"></label>
+<button id="reset">Reset</button><button id="csv">Export CSV</button>
+</div>
+<div class="grid">
+<section class="card" id="secStack">
+<h2>Outcome of promises by party</h2>
+<div id="stack"></div>
+<div class="legend" id="stackLegend"></div></section>
+<section class="card" id="secRates">
+<h2>Rates by party (%)</h2>
+<label class="sub">Measure <select id="metric"><option value="kaalutud">Weighted fulfilment rate</option><option value="range">Strict fulfilment rate</option><option value="jarjep">Consistency index</option><option value="vastup">Opposite-action rate</option></select></label>
+<div id="rates"></div>
+<div class="sub" id="ratesNote"></div>
+<details class="explain" id="ratesExplain"><summary>How is this calculated and what does it show?</summary><div id="ratesExplainBody"></div></details></section>
+</div>
+<div class="grid" style="grid-template-columns:1fr">
+<section class="card" id="secSummary">
+<h2>Summary table</h2>
+<div id="summary"></div></section>
+<section class="card" id="secHeat">
+<h2>Comparison by topic (weighted rate; number of assessable promises in brackets)</h2>
+<div id="heat"></div></section>
+</div>
+<section class="card" id="secCmp" style="margin-bottom:14px">
+<h2>Compare two parties</h2>
+<div class="filters">
+<label>First<select id="cA"></select></label>
+<label>Second<select id="cB"></select></label></div>
+<div class="cmp" id="cmp"></div></section>
+<section class="card" id="secTable">
+<h2>Promises <span class="muted" id="count"></span></h2>
+<div class="tablewrap"><table id="tbl"><thead><tr>
+<th data-k="id">ID</th><th data-k="erakond">Party</th><th data-k="valdkond">Area</th><th data-k="kokkuvote">Promise</th>
+<th data-k="staatus">Status</th><th data-k="jarjepidevus">Consistency</th><th data-k="taitmise_protsent" class="num">Fulfilment %</th><th data-k="usaldusvaarsus">Reliability</th>
+</tr></thead><tbody></tbody></table></div></section>
+</main>
+<section class="card" id="downloads" hidden style="margin:14px auto 30px;max-width:1500px">
+<h2>Read more and download</h2>
+<p>All audit files are here. The full report, the workbook and the detailed reasoning are in Estonian; your browser or a translation tool can translate them.</p>
+<ul class="dl" id="dlList"></ul>
+<p class="muted">All files and the source code are also on GitHub: <a href="https://github.com/hexcon/valimislubaduste-audit-2023" target="_blank" rel="noopener">github.com/hexcon/valimislubaduste-audit-2023</a>.
+Raw vote data: <a href="https://api.riigikogu.ee/" target="_blank" rel="noopener">Riigikogu open data API</a>. Click a promise in the table to see its sources.</p></section>
+<section class="card" id="changelog" hidden style="margin:0 auto 30px;max-width:1500px">
+<h2>Changelog</h2>
+<p class="muted">What changed on the page and when. Newest first. Each promise also shows when it was last checked.</p>
+<ol class="log" id="logList"></ol></section>
+<div id="tip"></div>
+
+<div id="tourHi"></div>
+<div id="tourCard" role="dialog" aria-live="polite" aria-labelledby="tourTitle"><h3 id="tourTitle"></h3>
+<div id="tourText"></div>
+<div class="tdots" id="tourDots"></div>
+<div class="tnav"><span class="tstep" id="tourStep"></span>
+<button id="tourPrev">Back</button>
+<button id="tourNext" class="primary">Next</button></div>
+<div style="text-align:right;margin-top:6px">
+<button id="tourClose" style="border:none;background:none;color:var(--text2);padding:2px 0;font-size:13px;text-decoration:underline">Close tutorial</button></div></div>
+<div id="welcome" role="dialog" aria-labelledby="welT"><b id="welT">First time here?</b>
+<div>Take the short tutorial. It takes about two minutes and shows how to read the page.</div>
+<div class="row"><button id="welYes" class="primary">Show tutorial</button><button id="welNo">No, thanks</button></div></div>
+<dialog id="gloss">
+<h2>Glossary: what do these words mean?</h2>
+<p class="muted">Plain explanations of the terms used on this page.</p>
+<dl>
+<dt>Promise</dt><dd>Something a party wrote in its 2023 election programme, for example “we will raise pensions”.</dd>
+<dt>Campaign promise</dt><dd>A promise a party leader made before the election, for example on a TV show. These are shown separately and do not affect the percentages.</dd>
+<dt><span class="dot" style="background:var(--s1)"></span> Fulfilled</dt><dd>The promised thing has been done, confirmed by a reliable source.</dd>
+<dt><span class="dot" style="background:var(--s2)"></span> Partly fulfilled</dt><dd>Some of it was done, but not all. For example, €100 was promised and €80 came.</dd>
+<dt><span class="dot" style="background:var(--s3)"></span> In progress</dt><dd>Work is under way: a law was passed or money allocated, but there is no result yet.</dd>
+<dt><span class="dot" style="background:var(--s4)"></span> Not fulfilled</dt><dd>The promise was not kept and the time is up, or it was abandoned.</dd>
+<dt><span class="dot" style="background:var(--s5)"></span> Opposite action</dt><dd>The party itself did the opposite of its promise. For example, it promised not to raise taxes but voted for a tax rise.</dd>
+<dt><span class="dot" style="background:var(--s6)"></span> Not yet due</dt><dd>There is still time. If no deadline was given, we use March 2027, when the current Riigikogu's term ends.</dd>
+<dt><span class="dot" style="background:var(--s7)"></span> Unverifiable</dt><dd>We could not check it. Either the promise was too general (“we will make Estonia better”) or we did not find enough information. This does NOT mean the promise was broken.</dd>
+<dt><span class="dot" style="background:var(--s8)"></span> Before the election</dt><dd>This had already been done before the 2023 election.</dd>
+<dt>Government and opposition</dt><dd>Parties in government can pass laws. Opposition parties have no majority in the Riigikogu (Estonia's parliament), so they cannot carry out their promises on their own.</dd>
+<dt>Strict fulfilment rate</dt><dd>The percentage of assessable promises that were fully fulfilled.</dd>
+<dt>Weighted fulfilment rate</dt><dd>Like a grade. A fulfilled promise gives 1 point, a partly fulfilled one half a point and one in progress a quarter point. The points are divided by the number of assessable promises.</dd>
+<dt>Consistency</dt><dd>Whether the party itself acted as it promised, for example how it voted in the Riigikogu. This is separate from whether the promise was eventually kept.</dd>
+<dt>Assessable promise</dt><dd>A promise whose outcome can already be judged. Promises that are not yet due or could not be verified are not included.</dd>
+<dt>Reliability</dt><dd>How confident we are in the rating: high, medium or low. Low means there were few sources.</dd>
+<dt>Source</dt><dd>Where the information comes from, for example the Riigikogu website or a news story from ERR (Estonian Public Broadcasting). Each promise has links.</dd>
+<dt>Party names</dt><dd>Reform Party (Reformierakond), EKRE (Conservative People's Party of Estonia), Centre Party (Keskerakond), Eesti 200, Isamaa (Pro Patria) and SDE (Social Democratic Party).</dd>
+</dl>
+<div style="text-align:right"><button id="glossClose" class="primary">Close</button></div></dialog>
+<dialog id="dlg">
+<div id="dlgBody"></div>
+<div style="text-align:right;margin-top:12px"><button id="dlgClose">Close</button></div></dialog>
+</body>
+</html>

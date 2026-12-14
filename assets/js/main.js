@@ -10,6 +10,7 @@ import { renderPromiseTable, renderDetail, renderDownloads } from "./views/promi
 import { exportCsv } from "./csv.js";
 import { initTheme } from "./theme.js";
 import { initTour } from "./tour.js";
+import { T, isEn, partyName, domainName, dateFmt } from "./i18n.js";
 
 let DATA = null;
 const CONTROLS = { fParty: "party", fDom: "dom", fStatus: "status", fGov: "gov", fType: "type", q: "q", metric: "metric", cA: "cmpA", cB: "cmpB" };
@@ -38,14 +39,26 @@ function render() {
   writeHash();
 }
 
+// Muudatuste logi ja päise kuupäev (viimase uuenduse kuupäev).
+function renderLog(log) {
+  if (!log.length) return;
+  const last = log[0].kuupaev;
+  $("#seis").textContent = T.seis(dateFmt(last), `${dateFmt("2023-03-05")}–${dateFmt(last)}`);
+  $("#logList").innerHTML = log.map((e) => {
+    const x = e[isEn ? "en" : "et"] || e.et;
+    return `<li><time datetime="${esc(e.kuupaev)}">${esc(dateFmt(e.kuupaev))}</time> <b>${esc(x.pealkiri)}</b><ul>${x.punktid.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></li>`;
+  }).join("");
+  $("#changelog").hidden = false;
+}
+
 function openDetail(id) {
   const r = DATA.rows.find((x) => x.id === id);
   if (!r) return null;
   const dlg = $("#dlg");
   $("#dlgBody").innerHTML = renderDetail(r);
   $("#copyLink").addEventListener("click", async (e) => {
-    try { await navigator.clipboard.writeText(location.href); e.target.textContent = "Link kopeeritud"; }
-    catch { e.target.textContent = "Kopeeri aadressiribalt"; }
+    try { await navigator.clipboard.writeText(location.href); e.target.textContent = T.linkCopied; }
+    catch { e.target.textContent = T.copyFromBar; }
   });
   state.id = id;
   writeHash();
@@ -96,16 +109,18 @@ async function main() {
   try {
     DATA = await loadData();
   } catch (err) {
-    $("#loading").outerHTML = `<div class="error" role="alert"><b>Andmete laadimine ebaõnnestus.</b> ${esc(err.message)}<br>
-      Proovi lehte uuesti laadida või lae alla <a href="failid/Erakondade_valimislubaduste_audit.pdf">täielik raport (PDF)</a>.</div>`;
+    $("#loading").outerHTML = `<div class="error" role="alert"><b>${T.loadFail}</b> ${esc(err.message)}<br>
+      ${T.retry} <a href="https://hexcon.github.io/valimislubaduste-audit-2023/failid/Erakondade_valimislubaduste_audit.pdf">${T.fullReport}</a>.</div>`;
     return;
   }
   const present = PARTIES.filter((p) => DATA.rows.some((r) => r.erakond === p));
-  addOptions($("#fParty"), present);
-  addOptions($("#fDom"), [...new Set(DATA.rows.map((r) => r.valdkond))].sort((a, b) => a.localeCompare(b, "et")));
+  const pNames = present.map(partyName);
+  addOptions($("#fParty"), present, pNames);
+  const doms = [...new Set(DATA.rows.map((r) => r.valdkond))].sort((a, b) => domainName(a).localeCompare(domainName(b), isEn ? "en" : "et"));
+  addOptions($("#fDom"), doms, doms.map(domainName));
   addOptions($("#fStatus"), STATUSES, STATUS_LABELS);
-  addOptions($("#cA"), present);
-  addOptions($("#cB"), present);
+  addOptions($("#cA"), present, pNames);
+  addOptions($("#cB"), present, pNames);
   readHash();
   setDefault("cmpA", present[0]);
   setDefault("cmpB", present[Math.min(1, present.length - 1)]);
@@ -113,6 +128,7 @@ async function main() {
   wire();
   render();
   renderDownloads($("#dlList"), DATA.files, DATA.filesBase);
+  renderLog(DATA.log || []);
   $("#loading").remove();
   $("#app").hidden = false;
   initTour(app);

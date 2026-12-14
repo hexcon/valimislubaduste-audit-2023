@@ -4,20 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Valimislubaduste audit 2023–2026</title>
-<meta name="description" content="Eesti erakondade 2023. aasta Riigikogu valimislubaduste audit: 914 lubadust, staatused, erakondade hääletused ja allikad. Seis 12.12.2026.">
+<meta name="description" content="Eesti erakondade 2023. aasta Riigikogu valimislubaduste audit: 914 lubadust, staatused, erakondade hääletused ja allikad. Seis 14.12.2026.">
 <meta property="og:title" content="Eesti erakondade 2023. aasta valimislubaduste audit">
 <meta property="og:description" content="Kas erakonnad tegid, mida lubasid? 914 lubadust, staatused, hääletused ja allikad.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hexcon.github.io/valimislubaduste-audit-2023/">
+<link rel="alternate" hreflang="en" href="https://hexcon.github.io/valimislubaduste-audit-2023/en/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/app.css">
 <script type="module" src="assets/js/main.js"></script>
 </head>
 <body>
 <header><h1>Eesti erakondade 2023. aasta valimislubaduste audit</h1>
-<span class="sub">Seis 12.12.2026 · periood 05.03.2023–12.12.2026</span>
+<span class="sub" id="seis">Seis 14.12.2026 · periood 05.03.2023–14.12.2026</span>
 <div class="disclaimer" role="note">Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga. See ei ole ametlik hinnang ega valimissoovitus.</div>
-<nav class="actions" aria-label="Lehe tööriistad"><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><a class="btnlink" id="dlBtn" href="#downloads">Lae alla</a><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></nav></header>
+<nav class="actions" aria-label="Lehe tööriistad"><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><a class="btnlink" id="dlBtn" href="#downloads">Lae alla</a><a class="btnlink" id="logBtn" href="#changelog">Muudatused</a><a class="btnlink" id="langBtn" href="en/" hreflang="en" lang="en">English</a><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></nav></header>
 <div id="loading" class="loading" role="status">Laadin andmeid…</div>
 <noscript>
 <div class="error">See leht vajab JavaScripti. Lae alla <a href="failid/Erakondade_valimislubaduste_audit.pdf">täielik raport (PDF)</a>.</div></noscript>
@@ -73,6 +74,10 @@ järjepidevus näitab, kas erakond tegutses lubadusega kooskõlas.</div>
 <ul class="dl" id="dlList"></ul>
 <p class="muted">Kõik failid ja lähtekood on ka GitHubis: <a href="https://github.com/hexcon/valimislubaduste-audit-2023" target="_blank" rel="noopener">github.com/hexcon/valimislubaduste-audit-2023</a>.
 Hääletuste algandmed: <a href="https://api.riigikogu.ee/" target="_blank" rel="noopener">Riigikogu avaandmete API</a>. Iga lubaduse allikad leiad, kui klõpsad tabelis lubaduse real.</p></section>
+<section class="card" id="changelog" hidden style="margin:0 auto 30px;max-width:1500px">
+<h2>Muudatuste logi</h2>
+<p class="muted">Mis ja millal lehel muutus. Uusim on üleval. Iga lubaduse juures on ka kirjas, millal seda viimati kontrolliti.</p>
+<ol class="log" id="logList"></ol></section>
 <div id="tip"></div>
 
 <div id="tourHi"></div>

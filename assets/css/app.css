@@ -95,3 +95,9 @@ header .actions{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;align-items
 .explain ul{margin:6px 0 6px 18px;padding:0}
 .explain .tblwrap{overflow-x:auto}
 .explain td.pn{white-space:nowrap}
+.log{list-style:none;padding:0;margin:8px 0}
+.log>li{padding:10px 0;border-top:1px solid var(--line)}
+.log>li:first-child{border-top:none}
+.log time{color:var(--text2);font-variant-numeric:tabular-nums;margin-right:6px}
+.log ul{margin:6px 0 0 18px;padding:0}
+.log ul li{margin:3px 0}

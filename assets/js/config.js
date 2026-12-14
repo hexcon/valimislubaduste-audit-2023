@@ -1,4 +1,5 @@
 // Püsiväärtused: erakonnad, staatused, valdkonnarühmad ja värvid.
+import { statusShort } from "./i18n.js";
 
 export const PARTIES = ["Reformierakond", "EKRE", "Keskerakond", "Eesti 200", "Isamaa", "SDE"];
 
@@ -12,10 +13,7 @@ export const STATUSES = [
   "TÄIDETUD", "OSALISELT TÄIDETUD", "ELLUVIIMISEL", "TÄITMATA",
   "VASTUPIDISELT TEGUTSETUD", "TÄHTAEG POLE SAABUNUD", "KONTROLLIMATU", "ENNE VALIMISI TÄIDETUD",
 ];
-export const STATUS_LABELS = [
-  "Täidetud", "Osaliselt", "Elluviimisel", "Täitmata",
-  "Vastupidiselt", "Tähtaeg ees", "Kontrollimatu", "Enne valimisi",
-];
+export const STATUS_LABELS = STATUSES.map((_, i) => statusShort(i));
 
 // Hinnatavad staatused (lähevad protsentide nimetajasse) ja nende kaalud.
 export const ASSESSABLE = STATUSES.slice(0, 5);

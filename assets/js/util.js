@@ -1,4 +1,5 @@
 // Väikesed abifunktsioonid.
+import { isEn } from "./i18n.js";
 
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -8,7 +9,7 @@ export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ESC[c]);
 
 // Arv eesti kujul ühe komakohaga; puuduv väärtus kriipsuna.
 // Pool üles ühe komakohani, samade tehetega nagu analuus/scripts/compute.py r1().
-export const fmt = (v) => (v == null ? "–" : (Math.floor(v * 10 + 1e-9 + 0.5) / 10).toFixed(1).replace(".", ","));
+export const fmt = (v) => (v == null ? "–" : (Math.floor(v * 10 + 1e-9 + 0.5) / 10).toFixed(1).replace(".", isEn ? "." : ","));
 
 // Lubame ainult http(s) linke, et andmetes olev tekst ei saaks käivitada skripti.
 export const safeUrl = (u) => (typeof u === "string" && /^https?:\/\//i.test(u) ? u : null);

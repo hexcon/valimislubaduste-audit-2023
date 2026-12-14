@@ -2,12 +2,14 @@
 
 **Ava leht: https://hexcon.github.io/valimislubaduste-audit-2023/**
 
+*English version: https://hexcon.github.io/valimislubaduste-audit-2023/en/*
+
 Kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid? See leht näitab, mida lubati, mis sellest sai ja kust see info pärit on.
 
 > Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
 > See ei ole ametlik hinnang ega valimissoovitus. Leht ei ütle, kelle poolt hääletada.
 
-Seis 12.12.2026. Vaadeldav periood: 5. märts 2023 kuni 12. detsember 2026.
+Seis 14.12.2026. Vaadeldav periood: 5. märts 2023 kuni 14. detsember 2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
 
 ## Mis siin on
 

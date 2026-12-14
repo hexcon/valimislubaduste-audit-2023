@@ -94,6 +94,12 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - `scripts/run_all.sh` ehitab kõik uuesti (Riigikogu andmed tänase kuupäevaga, parandused, arvutused, failid, veebirakenduse andmed, võrguühenduseta fail). `SKIP_FETCH=1` jätab API päringud vahele, `RECALC=<recalc.py tee>` arvutab Exceli valemid ümber. Riigikogu skriptid kasutavad nüüd tänast kuupäeva (`RK_END` kirjutab üle).
 - Ajastatud töö „Valimislubaduste audit: kuine uuendus” käivitub iga kuu 1. kuupäeval kell 3.17 (Tallinn): laadib uued hääletused ja eelnõud, uuendab pooleliolevad lubadused agentidega, laseb muudatused sõltumatult kontrollida ning avab haru `uuendus-<AAAA-KK>` pull requesti. Avaldamine toimub alles siis, kui omanik selle main-i liidab. Pärast 2027. a märtsi valimisi tuleks ajastatud töö välja lülitada.
 
+## Ingliskeelne leht ja muudatuste logi (14.12.2026 hilisõhtu)
+
+- Ingliskeelne leht on `en/index.html` (sama kood, keel tuleb `<html lang>`-ist). Kõik liidese tekstid on `assets/js/i18n.js`-is ja ingliskeelne õpetus `assets/js/tour.js`-is (`stepsEn`).
+- Lubaduste kokkuvõtete tõlked: `analuus/data/en/kokkuvote_en.json` (`{id: {et, en}}`). `export_app_data.py` lisab tõlke ainult siis, kui eestikeelne tekst on sama mis tõlkimisel; muidu prindib „NB: ingliskeelne kokkuvõte puudub või on aegunud” koos ID-dega. Siis tuleb need tõlkida ja faili lisada. Üksikasjalik põhjendus ja tõendid jäävad eesti keelde.
+- Muudatuste logi allikas on `analuus/data/muudatused.json` (uusim üleval; iga kirje `kuupaev`, `et` ja `en` koos pealkirja ja punktidega). Päise kuupäev („Seis”) võetakse viimase kirje kuupäevast. Iga uuendus peab lisama sinna uue kirje mõlemas keeles.
+
 ## Lõppseis 14.12.2026 ja peatumise põhjus
 
 - Programmilubadusi 876: kontrollimata 38, ebamääraseid 53, tõendamata järjepidevusega 380 (pärast toimetaja parandusi), vastuolude loendis 24 kirjet (VASTUPIDISELT TEGUTSETUD 16).

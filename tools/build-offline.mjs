@@ -16,6 +16,7 @@ const data = {
   rows: JSON.parse(await read("assets/data/lubadused.json")),
   meta: JSON.parse(await read("assets/data/meta.json")),
   files: JSON.parse(await read("assets/data/failid.json")).filter((f) => !f.fail.endsWith("offline.html")),
+  log: JSON.parse(await read("assets/data/muudatused.json")),
   filesBase: PAGES + "failid/",
 };
 // "</" peab olema skripti sees varjestatud, muidu lõpetaks see <script>-ploki.
@@ -27,6 +28,7 @@ html = html
   .replace(/<link rel="stylesheet" href="assets\/css\/app.css">/, () => `<style>\n${css}</style>`)
   .replace(/<script type="module" src="assets\/js\/main.js"><\/script>\n?/, "")
   .replace(/href="failid\//g, `href="${PAGES}failid/`)
+  .replace(/href="en\/"/g, `href="${PAGES}en/"`)
   .replace("</body>", () => `<script>window.__AUDIT_DATA__=${safe(JSON.stringify(data))};</script>\n<script>${safe(js)}</script>\n</body>`);
 await writeFile(new URL("../failid/valimislubadused_offline.html", import.meta.url), html);
 console.log("valmis: failid/valimislubadused_offline.html", (html.length / 1048576).toFixed(2), "MB");
