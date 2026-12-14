@@ -1,0 +1,90 @@
+{
+ "cluster": "Zzzzz_toimetaja3",
+ "patches": [
+  {
+   "id": "ISA-082",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehituseks raha eraldatud ei ole. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks. Riigikogu kõiki fraktsioone ühendav toetusrühm saatis 13.03.2026 valitsusele kirja raudtee riikliku tähtsusega projektiks nimetamiseks. Isamaa fraktsioon hääletas Rohuküla raudtee ehituse rahastamise muudatusettepanekute poolt: 2025. a eelarve 513 SE ettepanekud nr 23 ja 24 (14.11.2024) ning 2027. a eelarve 1037 SE ettepanek nr 35 (11.11.2026); 2024. a lisaeelarve 389 SE ettepaneku nr 4 hääletusel (7.05.2024) fraktsioon jagunes.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/votings/a47e645a-9be6-46ab-a33f-ee0e7fe42239",
+    "https://api.riigikogu.ee/api/votings/1138d78d-60a8-40a4-bb67-281c1e3854a8",
+    "https://api.riigikogu.ee/api/votings/4bc97adf-5850-4a98-8729-d061e2cd8662",
+    "https://api.riigikogu.ee/api/votings/b2ccdf63-803d-430c-82ca-5710fd0eaf06"
+   ],
+   "pohjendus": "Raudtee pole valminud ega ehitus käimas; tähtaega pole (vaikimisi märts 2027). Isamaa on opositsioonis; erakonnapõhist panust peale toetusrühma kuulumise ei tuvastatud. [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA: Isamaa hääletas Rohuküla raudtee rahastamise ettepanekute poolt; ühtlustatud kirjetega KESK-075 ja E200-109 (samad hääletused)]",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA"
+  },
+  {
+   "id": "SDE-013",
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud (ERR 12.02.2024); 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks. Valitsusperioodil ütles SDE taristuminister Svet 24.09.2024, et raudtee on plaanis viia Rohukülani ja selleks on tehtud tasuvusuuring, projekt ja osaline raadamine, kuid rahaline kate puudub; 2023. a koalitsioonileppesse (SDE allkirjastas) Läänemaa raudteed ei kirjutatud ja otsus jäeti ühistranspordireformi järele (ERR 24.09.2024). Rohuküla raudtee rahastamise muudatusettepanekute hääletustel oli SDE fraktsioon valitsuses olles vastu (389 SE nr 4, 7.05.2024; 513 SE nr 23 ja 24, 14.11.2024) ja opositsioonis poolt (1037 SE nr 35, 11.11.2026).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://www.err.ee/1609469779/svet-haapsalu-raudtee-peab-tulema-aga-raha-selleks-veel-pole",
+    "https://api.riigikogu.ee/api/votings/a47e645a-9be6-46ab-a33f-ee0e7fe42239",
+    "https://api.riigikogu.ee/api/votings/1138d78d-60a8-40a4-bb67-281c1e3854a8",
+    "https://api.riigikogu.ee/api/votings/4bc97adf-5850-4a98-8729-d061e2cd8662",
+    "https://api.riigikogu.ee/api/votings/b2ccdf63-803d-430c-82ca-5710fd0eaf06"
+   ],
+   "pohjendus": "Raudteeühendust Rohukülani ei ole taastatud ega ehitust rahastatud; tähtaega pole (vaikimisi märts 2027). SDE minister toetas valitsusperioodil sõnades raudtee viimist Rohukülani, kuid erakond ei saavutanud rahastust ega toonud valitsusse otsust ning koalitsioonilepe, millega SDE ühines, seda ei sisaldanud; järjepidevus on seetõttu osaline. [4. voor 12.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PASSIIVNE OSALEJA (SDE taristuministri seisukoht valitsusperioodil, rahastusotsust ei tehtud)] [Toimetaja, 14.12.2026: roll PASSIIVNE OSALEJA → VASTANE ja hääletused lisatud; valitsuses kolm vastuhäält, opositsioonis poolthääl, seega jääb OSALISELT KOOSKÕLAS; ühtlustatud kirjega E200-109]",
+   "erakonna_roll": "VASTANE"
+  },
+  {
+   "id": "SDE-014",
+   "toendusmaterjal": "11.12.2024 võttis Riigikogu vastu ühistranspordiseaduse muudatuse (499 SE, 75 poolt, 1 vastu); sisu ja mõju liinivõrgule ei kontrollitud. Ühistranspordiseaduse muudatus 499 SE (vastu võetud 11.12.2024) korrastas sõidusoodustuste hüvitamist kommertsvedajatele, mitte liinivõrku. SDE regionaal- ja põllumajandusminister Hartman tutvustas 2025. a jaanuaris ühistranspordikeskuste liitmise kava; liinide tihendamise või üleriigilise nõudetranspordi otsust artikkel ei maini (ERR 31.01.2025). SDE fraktsiooni liikmed esitasid 2026. a eelarve 737 SE muudatusettepaneku nr 24 (1 mln eurot puuduvatele bussiliinidele maakonna- ja tõmbekeskuste vahel) ja fraktsioon hääletas selle poolt (12.11.2025); ettepanek lükati tagasi.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings?startDate=2024-12-11&endDate=2024-12-11&lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2ea3f117-0673-468e-a7e3-f3028f9e69ed",
+    "https://www.err.ee/1609592708/uhistranspordikeskuste-juhid-ja-minister-vaidlesid-reformi-ule",
+    "https://api.riigikogu.ee/api/votings/7a3ceeb4-0a42-4324-94d0-2708fec571c8"
+   ],
+   "pohjendus": "Kontrollimata: maakonnaliinide tihendamist ja üleriigilist nõudetransporti ei õnnestunud allikatest kontrollida; ühistranspordireform oli SDE regionaalministri ajal (kuni märts 2025) arutelufaasis ja ministeerium avaldas 2026. a jaanuaris reformi kontseptsiooni, mille sisu ei avatud. [4. voor 12.12.2026: staatus jääb KONTROLLIMATU; lisatud kontrollitud allikad] [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → KAASALGATAJA: SDE ettepanek katab lubadusest vaid osa; ühtlustatud kirjega E200-166 (sama hääletus)]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "KAASALGATAJA"
+  },
+  {
+   "id": "SDE-031",
+   "toendusmaterjal": "2026. a aprilli 80 mln euro suuruses korterelamute rekonstrueerimistoetuse voorus sai toetuse 154 maja (üle 3200 leibkonna) üle 520 taotluse hulgast. ERR-i hilisema artikli järgi annab valitsus järgmise nelja aasta jooksul riigieelarvest 160 mln eurot, kuid toetusmäär langeb senise 30–50% asemel 20%-le; 2021–2027 ELi perioodis oli renoveerimistoetuseks ca 330 mln eurot ja 2025. a sügisvoorus jäi umbes 350 ühistut rahata. SDE fraktsioon hääletas 2027. a eelarve 1037 SE muudatusettepaneku nr 30 (+40 mln eurot renoveerimistoetusteks) poolt (11.11.2026); ettepanek lükati tagasi.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609548253/riigikogu-vottis-vastu-2025-aasta-riigieelarve",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja",
+    "https://api.riigikogu.ee/api/votings/75afc82a-40a1-47c9-9c09-27ce682431d5"
+   ],
+   "pohjendus": "30-aastase eesmärgi tähtaeg (2053) ei ole saabunud. Vaheseisuna renoveeritakse igal aastal sadakond korterelamut, kuid toetusmäär väheneb ja nõudlus ületab rahastust mitmekordselt. [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA: poolthääl ettepanekule, mis on lubadusest väiksem samm; ühtlustatud kirjega E200-098 (sama hääletus)]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA"
+  },
+  {
+   "id": "SDE-K05",
+   "toendusmaterjal": "Keskmine vanaduspension on alates 1.04.2026 860 €; rahvapensioni määr 414,10 €. Mõlemad muutused tulenevad korralisest indekseerimisest. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023). SDE fraktsioon hääletas 27.09.2023 valitsuses olles Keskerakonna eelnõu 142 SE tagasilükkamise poolt (8 poolt); eelnõu oleks tõstnud baaspensioni ja rahvapensioni.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608853235/lauri-laanemets-eesti-inimeste-toimetulek-on-meie-rahvuslik-julgeolek",
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b"
+   ],
+   "pohjendus": "1200 € siht on kaugel (vt programmi vastav lubadus); 400 € alampiir ületati 2026. aastal indekseerimise tulemusel. [Toimetaja, 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss; ühtlustatud programmikirjetega SDE-066 ja SDE-067 (sama hääletus)]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "koalitsioonikompromiss"
+  },
+  {
+   "id": "REF-054",
+   "toendusmaterjal": "Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest. Indekseerimine toimub aprillis, seega 1.01.2027 kehtib 860 €. Reformierakonna fraktsioon hääletas 27.09.2023 Keskerakonna pensionitõusu eelnõu 142 SE tagasilükkamise poolt (27 poolt).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608853364/reformierakond-keskerakond-ja-sde-pensionid-tousku-vahemalt-1000-euroni",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg (1.01.2027) ei ole 12.12.2026 seisuga saabunud, seetõttu ei saa anda lõplikku hinnangut TÄITMATA; vastu võetud 2027. a eelarve järgi jääb keskmine pension tähtpäeval 860 eurole ehk u 140 € sihist allapoole ja ka 2027. a aprilli tõusuga (u 904 €) sihti ei saavutata. Algväärtusena on ühtlustatult kõigi erakondade pensionilubaduste puhul kasutatud valimiste ajal kehtinud väärtust (u 615 €). [Toimetaja, 14.12.2026: lisatud 142 SE tagasilükkamise hääletus; hinnang muutmata]"
+  }
+ ]
+}

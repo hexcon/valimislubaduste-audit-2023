@@ -4,11 +4,11 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 
 | Kaust või fail | Sisu |
 |---|---|
-| `BRIEF.md` … `BRIEF7.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine, 7. voor uute kirjete kontroll). |
+| `BRIEF.md` … `BRIEF8V.md` | Uurimisagentide juhendid: metoodika, staatused, andmeskeem (1. voor erakonniti, 2. voor teemade kaupa, 3. voor Riigikogu hääletused, 4. voor eelnõude register, 5. voor teine faktikontroll, 6. voor katvuse laiendamine, 7. voor uute kirjete kontroll, 8. voor erakonna tegevus muudest hääletustest, 8V selle kontroll). |
 | `HANDOFF.md` | Töö seis, tehtud sammud, lahtised küsimused ja piirangud. |
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
 | `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
-| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja. |
+| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja, Zzz 8. voor, Zzzz neljas faktikontroll, Zzzzz toimetaja. |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
 
@@ -36,8 +36,8 @@ Väljundid tekivad kausta `out/`. Veebirakendus asub repo juurkaustas ja loeb an
 Võrguühenduseta versiooni koostamine ja testid on kirjeldatud repo juurkausta README-s.
 
 Riigikogu andmete uuendamiseks käivita `scripts/rk_fetch.py`, `scripts/rk_build.py`, `scripts/rk_drafts.py` ja
-`scripts/rk_drafts_build.py`. Need laadivad andmed avaandmete API-st (`api.riigikogu.ee`) ja kirjutavad
-`data/rk_loppaaletused.json` ning `data/rk_eelnoud.json`. Vahemälu (`rk/`) ei ole repos.
+`scripts/rk_drafts_build.py`, seejärel `scripts/rk_all_votes.py` (muud hääletused). Need laadivad andmed avaandmete API-st (`api.riigikogu.ee`) ja kirjutavad
+`data/rk_loppaaletused.json`, `data/rk_eelnoud.json` ning `data/rk_muud_haaletused.json`. Vahemälu (`rk/`) ei ole repos.
 
 Teise kausta kasutamiseks sea keskkonnamuutuja `AUDIT_BASE`. Vaikimisi on selleks see kaust.
 

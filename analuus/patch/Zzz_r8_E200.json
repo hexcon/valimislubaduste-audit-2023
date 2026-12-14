@@ -1,0 +1,74 @@
+{
+ "cluster": "Zx_r8_E200",
+ "patches": [
+  {
+   "id": "E200-109",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Turba–Rohuküla lõigud on projekteeritud (ehitus hinnanguliselt 115 mln eurot), kuid riik pole ehituseks raha eraldanud (ERR 12.02.2024). 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks ja maade omandamist enne EL-i rahastusotsust mõttetuks; Turba–Risti lõik võib edasi minna, kui eelarve raha annab. Riigikogu muudatusettepanekute hääletused (API; numbrid kontrollitud muudatusettepanekute loetelust ja stenogrammist): 389 SE (2024. a eelarve muutmine) 2. lugemine 7.05.2024, EKRE fraktsiooni ettepanek nr 4 eraldada 115 mln eurot Haapsalu–Rohuküla raudtee ehituseks – Eesti 200 fraktsioon 13 vastu, 1 ei hääletanud (16:53); 513 SE (2025. a eelarve) 2. lugemine 14.11.2024, Keskerakonna fraktsiooni ettepanek nr 23 (34 mln eurot Rohuküla raudtee jätkamiseks) ja J. Karilaidi ettepanek nr 24 (40 mln eurot Turba–Risti lõiguks) – mõlemal Eesti 200 fraktsioon 11 vastu (19:59 ja 19:58); 1037 SE (2027. a eelarve) 2. lugemine 11.11.2026, J. Karilaidi ettepanek nr 35 (15 mln eurot ehituse jätkamiseks Ellamaani) – Eesti 200 fraktsioon 12 vastu (45:50). Põhjendus: rahanduskomisjoni ettekandja (A. Akkermann) teatas 7.05.2024, et valitsuse üldine seisukoht oli ettepanekuid mitte toetada, kuna katteallikaks märgitud valitsuse reservid ei sobi ega ole piisavad; 11.11.2026 lükati muudatusettepanekud tagasi rahapuuduse ja reservi mitmekordse ületaotlemise tõttu. Eesti 200 fraktsiooni eraldi põhjendust stenogrammides ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/a47e645a-9be6-46ab-a33f-ee0e7fe42239",
+    "https://api.riigikogu.ee/api/votings/1138d78d-60a8-40a4-bb67-281c1e3854a8",
+    "https://api.riigikogu.ee/api/votings/4bc97adf-5850-4a98-8729-d061e2cd8662",
+    "https://api.riigikogu.ee/api/votings/b2ccdf63-803d-430c-82ca-5710fd0eaf06",
+    "https://stenogrammid.riigikogu.ee/202405071000",
+    "https://stenogrammid.riigikogu.ee/202411131400",
+    "https://stenogrammid.riigikogu.ee/202611111400"
+   ],
+   "pohjendus": "Ehitust ei ole jätkatud ega rahastatud; selge tähtaeg puudub (vaikimisi märts 2027). Eesti 200 eraldi tegevust ei tuvastatud. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 fraktsioon hääletas neli korda (389 SE 7.05.2024, 513 SE 14.11.2024 kaks ettepanekut, 1037 SE 11.11.2026) vastu riigieelarve muudatusettepanekutele, mis oleksid rahastanud just Rohuküla raudtee ehituse jätkamist. Hääletused on sättepõhised, mitte koondeelnõu; kuna tagasilükkamist põhjendati katteallika (valitsuse reservi) sobimatuse ja rahapuudusega, on hinnang 5. vooru reegli järgi OSALISELT KOOSKÕLAS, mitte VASTUOLUS; staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "kõrge"
+  },
+  {
+   "id": "E200-113",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 957 OE lõpphääletus 11.11.2026: 30 poolt, 47 vastu, 24 erapooletut; Eesti 200 fraktsioon 10 vastu, 2 ei hääletanud (seisukoht: vastu). SDE fraktsiooni Riigikogu otsuse eelnõu 957 OE tegi valitsusele ettepaneku töötada välja EL-i 2028–2034 vahendite regionaalselt tasakaalustatud jaotamise põhimõtted; eelnõu ei saanud koosseisu häälteenamust. Ettepanek ei sisaldanud konkreetset jaotusmäära, Eesti 200 fraktsiooni põhjendust auditis ei leitud; seetõttu ei järeldata sellest vastuolu lubadusega. Stenogramm 11.11.2026 (957 OE esimene ja ainus lugemine): eelnõu algataja A. Allase ja Isamaa saadiku A. Froschi kirjelduse järgi oleks ettepanek suunanud 2028–2034 ühtekuuluvusvahenditest 75% ühtekuuluvus- ja regionaalpoliitika eesmärkidele, s.t pealinnapiirkonnast välja. Juhtivkomisjoni (rahanduskomisjon) ettekandja M. Võrklaev põhjendas eitavat seisukohta sellega, et juba varem on otsustatud suunata 40% ettevõtlustoetustest regionaalselt, Eesti seisab EL-i läbirääkimistel piirialade lisavahendite eest ja ettepanekuga kaasneks liigne analüüsikoormus. Eesti 200 fraktsiooni eraldi sõnavõttu ei olnud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/68d307d4-25b1-41ec-9c5f-4b8dcb7077b5",
+    "https://stenogrammid.riigikogu.ee/202611111400"
+   ],
+   "pohjendus": "Kontrollimata: EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida. [Hääletusandmed 12.12.2026: lisatud 957 OE hääletus (fraktsioon vastu); hinnang muutmata, sest ettepanek ei sätestanud lubatud 2/3 jaotust ja vastuhääletuse põhjust ei leitud] [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; EL-i toetuste maakondliku jaotuse koondandmeid 2021–2027 perioodi kohta ei leitud] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 hääletas vastu 957 OE-le, mis oleks valitsuselt nõudnud EL-i vahendite regionaalselt tasakaalustatud jaotust (stenogrammi järgi 75% regioonidesse) ehk lubadusega samasuunalist sammu. Vastuolu on kaudne (siduva jõuta ettepanek, lubatud 2/3 jaotust otse ei sätestanud) ja hääletust põhjendati juhtivkomisjonis olemasolevate meetmetega, seega OSALISELT KOOSKÕLAS; staatus KONTROLLIMATU muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-166",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Riigikontrolli maakondliku ühistranspordi järelaudit (13.10.2025): ühistranspordi korraldamise eest vastutab alates 1.07.2023 Regionaal- ja Põllumajandusministeerium, mis ei ole kehtestanud siduvaid teenustaseme norme; ühistranspordikeskuste 2025. a ettepanek nägi ette 1–2 väljumist päevas maakonnakeskusesse ja seda ei olnud kokku lepitud; ministeerium kavandas ühistranspordiseaduse muutmist ja teenustaseme norme 2026. aastal. Ministeeriumi juhib alates 25.03.2025 Eesti 200 minister Hendrik Johannes Terras. 737 SE (2026. a riigieelarve) 2. lugemine 12.11.2025: SDE liikmete (H. Kütt jt) muudatusettepanek nr 24 suunata 1 mln eurot Regionaal- ja Põllumajandusministeeriumi ühistranspordi programmi maakonnakeskuste ja tõmbekeskuste vaheliste puuduvate bussiliinide toetuseks (katteallikas valitsuse reserv) – Eesti 200 fraktsioon 13 vastu (21:50; number kontrollitud muudatusettepanekute loetelust ja stenogrammist). Rahanduskomisjoni ettekandja põhjendas SDE ettepanekute tagasilükkamist sellega, et 36 mln euro suurust sihtotstarbeta reservi oli ettepanekutes kokku taotletud ligikaudu seitsmekordselt.",
+   "allikate_urlid": [
+    "https://www.riigikontroll.ee/sites/default/files/documents/2026-01/19857_RKTR_6606_2-1.4_2351_001-3.pdf",
+    "https://api.riigikogu.ee/api/votings/7a3ceeb4-0a42-4324-94d0-2708fec571c8",
+    "https://stenogrammid.riigikogu.ee/202511121400"
+   ],
+   "pohjendus": "Siduvat miinimumteenustaset ei ole ja nelja väljumise nõuet ei ole kehtestatud; vaikimisi tähtaeg ei ole möödas. Valdkonna eest vastutava ministri koht on alates 2025. aasta märtsist Eesti 200-l. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: ajal, mil valdkonna ministeeriumi juhtis Eesti 200, hääletas fraktsioon vastu muudatusettepanekule, mis oleks rahastanud puuduvaid bussiliine; ettepanek oleks lubatud väljumistiheduse tagamisele kaasa aidanud vaid osaliselt ja tagasilükkamist põhjendati katteallika ületaotlemisega, seega OSALISELT KOOSKÕLAS, mitte VASTUOLUS; staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-098",
+   "erakonna_roll": "VASTANE",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "2026. a aprilli 80 mln euro suuruses korterelamute rekonstrueerimistoetuse voorus sai toetuse 154 maja (üle 3200 leibkonna) üle 520 taotluse hulgast. ERR-i hilisema artikli järgi annab valitsus järgmise nelja aasta jooksul riigieelarvest 160 mln eurot, kuid toetusmäär langeb senise 30–50% asemel 20%-le; 2021–2027 ELi perioodis oli renoveerimistoetuseks ca 330 mln eurot ja 2025. a sügisvoorus jäi umbes 350 ühistut rahata. Eesti 200 on kogu perioodi valitsuses. 1037 SE (2027. a riigieelarve) 2. lugemine 11.11.2026: Keskerakonna fraktsiooni muudatusettepanek nr 30 suurendada korterelamute rekonstrueerimise toetust 40 mln euro võrra (katteallikas fraktsiooni pakutud astmelise tulumaksu lisatulu) – Eesti 200 fraktsioon 12 vastu (44:50; number kontrollitud muudatusettepanekute loetelust ja stenogrammist). Rahanduskomisjoni ettekandja põhjendas lisakulude ettepanekute tagasilükkamist rahapuuduse ja katteallika puudumisega.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja",
+    "https://api.riigikogu.ee/api/votings/75afc82a-40a1-47c9-9c09-27ce682431d5",
+    "https://stenogrammid.riigikogu.ee/202611111400"
+   ],
+   "pohjendus": "Tähtaega ei antud (vaikimisi märts 2027). Renoveerimise maht ei ole kümnekordistunud: riiklik toetus jätkub umbes senises rahalises suurusjärgus ja toetusmäär väheneb. Eesti 200 on valitsuspartner, kuid erakonna eraldi tegevust kümnekordse kasvu nimel ei leitud. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: fraktsioon hääletas vastu renoveerimistoetuse suurendamisele 40 mln euro võrra; ettepanek oleks mahtu suurendanud vaid osaliselt (mitte kümnekordselt) ja selle katteallikaks oli vastu võtmata maksumuudatus, seega kaudne vastuolu – OSALISELT KOOSKÕLAS; staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "8. voor 14.12.2026, Eesti 200: läbi vaadatud 79 TÕENDAMATA programmikirjet. Uus allikas: muudatusettepanekute loetelud (Riigikogu API, 70 eelnõu) seotud numbri kaudu data/rk_muud_haaletused.json hääletustega ja kontrollitud stenogrammidest (api.riigikogu.ee/api/steno/verbatims). 75 kirjet jäid TÕENDAMATA (asjakohast fraktsiooni hääletust, eelnõu või ministri otsust ei leitud; kandidaatide vihjed olid enamasti juhuslikud märksõnavasted). Ühtlus: KESK-075 (Rohuküla) ja KESK-120 (renoveerimine) said 8. voorus KOOSKÕLAS samade muudatusettepanekute algatamise eest; E200 hinnangud põhinevad samadel hääletustel."
+}

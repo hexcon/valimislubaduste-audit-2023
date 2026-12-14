@@ -1,0 +1,110 @@
+{
+ "cluster": "Zx_r8_SDE",
+ "patches": [
+  {
+   "id": "SDE-117",
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Ametiühingute keskliit soovis sektorite valikul kaasarääkimist, kuid sektorite loetelu kinnitab valitsus kuni viieks aastaks. (ERR-i uudise järgi hääletas SDE-st vastu viis saadikut; Riigikogu nimeline hääletuskirje näitab 2 vastu ja 5 mittehääletanut – kasutatud on hääletuskirjet.) Fraktsiooni seisukoht 785 SE lõpphääletusel (4.05.2026, SDE opositsiooniperioodil (alates 11.03.2025)) oli 'ei osalenud' (2 vastu, 5 ei hääletanud, 2 puudus). Ka ühtse loa muudatuse (786 SE, 4.05.2026) lõpphääletusel SDE fraktsioon ei osalenud. 8. voor: 785 SE esimesel lugemisel (28.01.2026) hääletas SDE fraktsioon eelnõu tagasilükkamise poolt (6 poolt, 2 ei hääletanud, 1 puudus) ning 22.04.2026 teise lugemise katkestamise poolt (6 poolt); muudatusettepanekute hääletustel fraktsioon ei osalenud. Esimese lugemise stenogrammi järgi põhjendasid SDE saadikud (T. Kiik, L. Läänemets) vastuseisu sellega, et keskmisest madalam palgakriteerium (80%) ei toeta tootlikkust ja otsustusse ei kaasata ametiühinguid; Läänemets ütles fraktsiooni nimel, et SDE on toetanud suuremat lisandväärtust loova tööjõu sissetoomist. Lisaks: valitsuse eelnõu 548 SE (algatatud 2.12.2024, ettevalmistaja Siseministeerium, minister L. Läänemets, SDE) seletuskiri seadis eesmärgiks soodustada suuremat lisaväärtust andvate välismaalaste elama asumist ja lõi kasvuettevõtetele lühiajalise töötamise kiirmenetluse.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-05-04&endDate=2026-05-04&lang=et",
+    "https://api.riigikogu.ee/api/votings/2a8c1a3f-62ed-4213-9738-dd9a7dcdcbb0",
+    "https://api.riigikogu.ee/api/votings/3b07c18e-8c2d-42dc-af9c-b12389fb8615",
+    "https://api.riigikogu.ee/api/votings/c69c432d-8228-4710-9a4b-c00f8e5974de",
+    "https://stenogrammid.riigikogu.ee/202601281400",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2041a802-27ac-4bd5-8668-df9dce31b376",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/09e3f3e0-0171-4bcb-8f27-c1af72c1ec64"
+   ],
+   "pohjendus": "Välistööjõu maht ja palganõue ei ole kolmepoolselt kokku lepitud: 2026. a seadus jätab otsuse valitsusele ja langetab erisuse palgakriteeriumi 0,8-le keskmisest. Tulemus ei vasta lubadusele; selge tähtaeg puudub. SDE oli muudatuse ajal opositsioonis ja fraktsiooni enamik ei hääletanud, seega erakonna seisukohta hääletus ei tõenda. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'ei osalenud' ei tõenda vastuseisu; järjepidevus OSALISELT KOOSKÕLAS → TÕENDAMATA; staatus muutmata] Lõpphääletusel fraktsioon ei osalenud, kuid tagasilükkamise ja katkestamise hääletustel oli SDE seisukoht ühene ning põhjendus (kolmepoolsuse puudumine, madalam palgakriteerium) vastab lubaduse sisule. [8. voor 14.12.2026: 785 SE tagasilükkamise (28.01.2026) ja katkestamise (22.04.2026) poolthääled koos stenogrammis esitatud põhjendusega; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → VASTANE; staatus muutmata]",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-066",
+   "toendusmaterjal": "Keskmine vanaduspension pärast indekseerimist: 1.04.2023 – 700 €, 2024 – 774 €, 1.04.2025 – 817 €, 1.04.2026 – 860 €. Statistikaameti 2025. a keskmine brutopalk oli 2092 € (pension ligikaudu 41% sellest, oma arvutus). Tõusud tulenesid seadusjärgsest indekseerimisest; erakorralist baasosa tõusu pärast valimisi ei tehtud. Keskmise pensioni tulumaksuvabastus on 2025–2026 fikseeritud 776 eurole, mis on keskmisest pensionist väiksem. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023). 8. voor: Keskerakonna eelnõu 142 SE (pensioni baasosa ja rahvapensioni erakorraline tõus 50 € võrra igal 1. aprillil 2024–2027) esimesel lugemisel 27.09.2023 hääletas valitsuses olnud SDE fraktsioon tagasilükkamise poolt (8 poolt, 1 ei hääletanud); poolt olid ka Reformierakond ja Eesti 200. Samal istungil ei esitatud tagasilükkamist Keskerakonna eelnõule 99 SE (baasosa ja rahvapensioni tõus 70 € võrra 2024–2026), mille esimene lugemine lõpetati; see on teisel lugemisel menetluses ega ole edenenud. Tagasilükkamise kohta SDE fraktsiooni esitatud põhjendust stenogrammist ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1609610084/keskmine-vanaduspension-touseb-817-euroni",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.stat.ee/et/avasta-statistikat/valdkonnad/tooelu/palk-ja-toojoukulu/keskmine-brutokuupalk",
+    "https://www.valitsus.ee/valitsuse-eesmargid-ja-tegevused/valitsemise-alused/koalitsioonilepe",
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/59086cf3-19fa-4fdd-a03f-073fa6c9fa12",
+    "https://stenogrammid.riigikogu.ee/202309271400"
+   ],
+   "pohjendus": "Pension kasvab ainult indeksiga ja jääb sihist kaugele; järgmine indekseerimine on 1.04.2027 ehk pärast vaikimisi tähtaega. SDE algatuste kohta baasosa tõstmiseks tõendeid ei leitud. SDE hääletas valitsuses erakorralist pensionitõusu ette näinud opositsioonieelnõu (142 SE) tagasilükkamise poolt. Eelnõu oleks lubatud sihti (1200 € ja 50% keskmisest palgast) täitnud vaid osaliselt ning sarnane eelnõu 99 SE jäi menetlusse, seega on vastuolu osaline (OSALISELT KOOSKÕLAS). Põhjus on liigitatud koalitsioonikompromissiks, sest koalitsioonierakonnad hääletasid ühiselt; erakonna enda põhjendust ei leitud. [8. voor 14.12.2026: 142 SE tagasilükkamise poolthäälest (27.09.2023, SDE 8 poolt); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE; staatus muutmata]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-067",
+   "toendusmaterjal": "Rahvapensioni määr oli pärast 1.04.2025 indekseerimist 393,26 € ja on alates 1.04.2026 414,10 €. 8. voor: Keskerakonna eelnõu 142 SE nägi ette ka rahvapensioni määra erakorralise tõstmise 50 € võrra igal 1. aprillil 2024–2027, mis oleks viinud rahvapensiooni üle 400 euro varem kui korraline indekseerimine. Esimesel lugemisel 27.09.2023 hääletas valitsuses olnud SDE fraktsioon tagasilükkamise poolt (8 poolt, 1 ei hääletanud). Eelnõu 99 SE (baas- ja rahvapensioni tõus 70 € võrra 2024–2026) esimene lugemine lõpetati samal päeval, kuid see on teisel lugemisel edenemata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1609610084/keskmine-vanaduspension-touseb-817-euroni",
+    "https://sotsiaalkindlustusamet.ee/en/pension-and-benefits/pension-amount/pension-and-allowances-rates",
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/59086cf3-19fa-4fdd-a03f-073fa6c9fa12",
+    "https://stenogrammid.riigikogu.ee/202309271400"
+   ],
+   "pohjendus": "400 euro piir ületati 2026. aasta korralise indekseerimisega, mitte eraldi poliitilise otsusega. Seos „kahe toimetulekupiiriga“ jäi kontrollimata, sest kehtivat toimetulekupiiri ei õnnestunud allikast kinnitada. Tulemus saabus, kuid SDE hääletas valitsuses opositsioonieelnõu tagasilükkamise poolt, mis oleks 400 euro piiri saavutamist kiirendanud. Vastuolu on kaudne (puudutab ajastust, mitte sihti), seega OSALISELT KOOSKÕLAS; sama otsust on hinnatud samamoodi kirjes SDE-066. [8. voor 14.12.2026: 142 SE tagasilükkamise poolthäälest (27.09.2023); järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE; staatus muutmata]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-104",
+   "toendusmaterjal": "26.03.2025 võttis Riigikogu vastu välismaalaste seaduse muudatuse rändemenetluste tõhustamiseks (548 SE; 60 poolt, 3 vastu); sisu ei kontrollitud. 8. voor: 548 SE on valitsuse eelnõu (algatatud 2.12.2024), mille koostas Siseministeerium (eelnõu toimik SIM/24-0222) ajal, mil siseminister oli Lauri Läänemets (SDE, kuni 11.03.2025). Seletuskirja ja eelnõu kokkuvõtte järgi saavad välismaalased ja neid kutsuvad tööandjad ning õppeasutused suhelda riigiga rändemenetluses elektrooniliselt ja paberivabalt (ühe akna põhimõte), andmekogud vahetavad andmeid X-tee kaudu. Seadus võeti vastu 26.03.2025 ja avaldati Riigi Teatajas 17.04.2025; lõpphääletusel (pärast SDE valitsusest lahkumist) SDE fraktsioon ei hääletanud (9 ei hääletanud). Süüteomenetluse digitaliseerimise SDE-poolset algatust ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings?startDate=2025-03-26&endDate=2025-03-26&lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/09e3f3e0-0171-4bcb-8f27-c1af72c1ec64",
+    "https://api.riigikogu.ee/api/votings/0d5da8bc-5b21-499f-8956-750057d3aab5"
+   ],
+   "pohjendus": "Rändemenetluse e-teenuste ja paberivaba asjaajamise seadus (548 SE) on vastu võetud, kuid täielikku digitaliseerimist ega süüteomenetluse osa ei ole tõendatud, seega ELLUVIIMISEL. Varasem hinnang: Kontrollimata: rände- ja süüteomenetluse täieliku digitaliseerimise kohta mõõdetavat allikat ei leitud; 26.03.2025 vastu võetud välismaalaste seaduse muudatuse (548 SE) sisu ei kontrollitud. SDE ministri juhitud ministeerium valmistas eelnõu ette, seega roll PEAMINE ALGATAJA; eelnõu kattis lubadusest ainult rändemenetluse osa. [8. voor 14.12.2026: 548 SE sisu kontrollitud (Siseministeeriumi eelnõu, minister SDE-st); staatus KONTROLLIMATU → ELLUVIIMISEL, järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "staatus": "ELLUVIIMISEL",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "SDE-119",
+   "toendusmaterjal": "3.12.2025 võttis Riigikogu vastu riigieelarve seaduse muudatuse (736 SE; 53 poolt, 33 vastu); sisu ja SDE hääli ei kontrollitud. 8. voor: Valitsuse eelnõu 511 SE (riigieelarve seaduse muutmine, algatatud 26.09.2024, Rahandusministeerium) lisas riigieelarve tegevuspõhisele jaotusele kulude majandusliku sisu jaotuse asutuste kaupa, et suurendada läbipaistvust; SDE fraktsioon hääletas 16.10.2024 tagasilükkamise vastu ja 20.11.2024 lõpphääletusel poolt (6 poolt). Isamaa eelnõu 525 SE (iga programmi kulude liigendamine majandusliku sisu järgi, toetused juriidiliste isikute kaupa; eesmärk läbipaistvus ja arusaadavus) esimesel lugemisel 17.12.2024 hääletas valitsuses olnud SDE tagasilükkamise poolt (5 poolt, 1 ei hääletanud). Hilisematel Isamaa sarnastel eelnõudel (580 SE, 730 SE) SDE fraktsioon ei hääletanud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings?startDate=2025-12-03&endDate=2025-12-03&lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c2616a72-3042-426d-bd30-82abdb9bc6db",
+    "https://api.riigikogu.ee/api/votings/195508a2-bb4c-458d-9714-9dcdb7d59195",
+    "https://api.riigikogu.ee/api/votings/c5dee48f-7c5c-4819-9698-c6b097516039",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/81bde00f-b560-484c-a00b-ab4daf2bbb4e",
+    "https://api.riigikogu.ee/api/votings/63554ffb-092d-44b3-bb1c-f95ea4c33371"
+   ],
+   "pohjendus": "Ebamäärane lubadus: „arusaadavaks“ ja „mõõdetavate eesmärkidega“ ei ole mõõdetavad; riigieelarve seadust muudeti perioodil mitu korda (nt 391, 511, 736 SE), kuid nende sisu ei hinnatud. SDE toetas riigieelarve läbipaistvust suurendanud valitsuse eelnõu (511 SE), kuid hääletas sarnase sisuga opositsioonieelnõu (525 SE) tagasilükkamise poolt; tegevus oli kahesuunaline, seega OSALISELT KOOSKÕLAS. Tagasilükkamise põhjust ei leitud. Staatus jääb KONTROLLIMATU (ebamäärane lubadus). [8. voor 14.12.2026: 511 SE poolthääl ja 525 SE tagasilükkamise poolthääl; järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA; staatus muutmata]",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [
+  {
+   "teema": "142 SE erakorraline pensionitõus",
+   "fakt": "27.09.2023 hääletas valitsuses olnud SDE fraktsioon Keskerakonna eelnõu 142 SE (baasosa ja rahvapensioni tõus 50 € aastas 2024–2027) tagasilükkamise poolt.",
+   "allikad": [
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b"
+   ],
+   "kirjed": [
+    "SDE-066",
+    "SDE-067"
+   ]
+  }
+ ],
+ "markused": "8. voor, SDE: läbi vaadatud kõik 67 programmikirjet jarjepidevusega TÕENDAMATA. Kandidaadid (r8/kandidaadid_SDE.json) olid suures osas müra; lisaks otsiti rk_eelnoud.json-ist märksõnadega, vaadati läbi kõik tagasilükkamise hääletused SDE seisukohaga ning SDE ministrite haldusalade valitsuse eelnõud. 4 veebiotsingut (noorsoopolitsei, hajaasustusprogramm, riigiasutuste kolimine) tulemust ei andnud. Paljudel juhtudel (nt 8 SE puudetoetused, 5 SE pensionid, 272/277 OE ravimite käibemaks, 932 SE kodakondsus, 612/610 SE looduskaitse) oli SDE seisukoht \"ei osalenud\" või hääletuse sisu kaudne, mistõttu hinnangut ei muudetud. 610 SE arutelul (14.05.2025) küsisid SDE saadikud erametsaomanike kompensatsiooni kohta ja fraktsioon hääletas tagasilükkamise poolt (SDE-086), kuid tagasilükkamise põhjust fraktsiooni nimel ei esitatud, seetõttu jäeti TÕENDAMATA. 967 OE (SDE metsandusreformi kava) ei käsitle RMK dividende (SDE-087). Ministrite otsused väljaspool eelnõusid (regionaalministeerium, siseministeerium) jäid veebiotsingu piirangu tõttu suures osas kontrollimata."
+}

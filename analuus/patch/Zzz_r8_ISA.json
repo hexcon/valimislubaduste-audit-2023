@@ -1,0 +1,152 @@
+{
+ "cluster": "Zx_r8_ISA (8. voor: Isamaa TÕENDAMATA-kirjete erakonna enda tegevus)",
+ "patches": [
+  {
+   "id": "ISA-021",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. Isamaa fraktsioon esitas eelnõule ka muudatusettepanekuid (2.12.2025). Hääletuskirje järgi oli Isamaa fraktsiooni seisukoht 740 SE lõpphääletusel 'jagunenud' (4 poolt, 3 ei hääletanud, 1 puudus). Isamaa muudatusettepanekute sisu sunniraha kohta ei kontrollitud. 740 SE kolmandal lugemisel 17.06.2026 teatas Tõnis Lukas Isamaa fraktsiooni nimel, et fraktsioon toetab eelnõu vastuvõtmist ja seaduseks saamist, kuigi pidas seda ebapiisavaks (nt teeninduse keelenõuete osas); lõpphääletusel ei hääletanud ükski Isamaa liige vastu (4 poolt, 3 ei hääletanud, 1 puudus). Isamaa oma keeleseaduse eelnõud (20 SE, 397 SE, 723 SE, 964 SE) sunniraha ülemmäära ei käsitlenud (20 SE ja 397 SE tekstist kontrollitud).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi",
+    "https://api.riigikogu.ee/api/files/910987ee-ed0c-4d58-9f52-8c004f45fb58/download",
+    "https://www.err.ee/1610022412/riigikogu-toetas-ajateenijatele-b1-tasemel-keeleoskusnoude-seadmist",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-06-17&endDate=2026-06-17",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a943ee86-164a-4bff-a29b-307103be881e"
+   ],
+   "pohjendus": "Lubatud 9600 euro suurune ülemmäär on seadusena vastu võetud (juriidilisele isikule; füüsilisele isikule 1280 eurot), kuid see säte jõustub alles 1.01.2027 – kontrolli päeval kehtib veel 640 eurot. Muudatus tuli valitsuse eelnõuga; Isamaa fraktsioon oli lõpphääletusel jagunenud. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'jagunenud' ei tõenda toetust; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → ROLLI EI SAA TÕENDADA; staatus muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA: fraktsiooni nimel avaldatud toetus 740 SE-le (stenogramm 17.06.2026) ja vastuhäälte puudumine lõpphääletusel; usaldusväärsus keskmine, sest fraktsioon hääletas osaliselt]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "ISA-046",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Kaitseministeeriumi 2026. a ülevaate järgi teenib Eestis üle 2000 Ühendkuningriigi, Prantsusmaa ja USA sõduri; Ühendkuningriigi juhitud NATO lahingugrupp on Eesti diviisi osa; Ämaris on Balti õhuturve ja Itaalia SAMP/T õhutõrjesüsteem. Liitlaste vastuvõtuks ehitatakse taristut (Reedo linnaku laiendus alates 2026. a suvest, Narva linnak, Tapa linnaku rajatised). Valitsuse eelnõu 789 SE (ehitusseadustiku muutmine, riigikaitseliste ehitiste planeerimise ja ehitamise kiirendamine; eesmärgina nimetatud ka liitlaste vastuvõtmine) lõpphääletusel 21.04.2026 (70 poolt, 1 vastu) hääletas Isamaa fraktsioon poolt (6 poolt, 2 puudus); usaldusküsimusega seotud ei olnud.",
+   "allikate_urlid": [
+    "https://kaitseministeerium.ee/sites/default/files/20260206_2026_aasta_riigikaitses.pdf",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd1a3db-3915-49c0-a198-24121528596f",
+    "https://api.riigikogu.ee/api/votings/61cb23e1-74e3-4f3b-b319-a711b5a1af30"
+   ],
+   "pohjendus": "Liitlaste kohalolek on olemas ja nende jaoks ehitatakse taristut, kuid püsiva kohaloleku suurenemist võrreldes 2023. aastaga ei õnnestunud arvuliselt tõendada. Isamaa oli opositsioonis. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll OTSUSTUSPROTSESSIST KÕRVAL → TOETAJA (789 SE poolthääl 21.04.2026)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-072",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Konkurentsiameti 2023. a aastaraamatu järgi läbis esimese lugemise eelnõu, mis lõpetaks universaalteenuse 2024. a mais. Baltic Timesi (9.04.2024) järgi oli eelnõu teisel lugemisel ja teenus võis lõppeda 1.07.2024; Enefit teavitas 15.04.2024 kliente eeldatavast lõppemisest 1.07.2024 ja automaatsest üleviimisest börsipaketile. Rahandusminister Võrklaev (Reformierakond) soovis 2023. a lõpetamist kaaluda varem. Elektrituruseaduse muudatus (351 SE) võeti vastu 16.04.2024 (64 poolt, 2 vastu), avaldati RT-s 2.05.2024; vastuvõetud teksti järgi lõpetati universaalteenuse pakkumine 1.07.2024 ja lepinguid sai sõlmida kuni 31.05.2024, misjärel tarbijad viidi üle börsihinnal põhinevale lepingule. Isamaa fraktsioon lõpphääletusel ei osalenud (2 vastu, 3 ei hääletanud, 3 puudus). 351 SE teisel lugemisel 10.04.2024 oli muudatusettepanek nr 1 Isamaa fraktsioonilt (juhtivkomisjon jättis arvestamata, hääletamisele ei tulnud); Mart Maastiku sõnul oli selle eesmärk universaalteenust mitte lõpetada, vaid muuta see tunnihinnapõhiseks hinnalaega. Kolmandal lugemisel 16.04.2024 kinnitas Maastik Isamaa fraktsiooni nimel, et fraktsioon ei toeta universaalteenuse lõpetamist, ja kutsus eelnõu mitte toetama.",
+   "allikate_urlid": [
+    "https://aastaraamat.konkurentsiamet.ee/en/annual-report-2023/amendments-legislation",
+    "https://www.baltictimes.com/estonian_parliament_wants_to_terminate_electricity_sale_as_universal_service_in_the_summer",
+    "https://enefit.ee/en/-/blogi/koik-mida-pead-teadma-elektri-universaalteenuse-loppemisest",
+    "https://news.err.ee/1609044521/finance-minister-wants-to-weigh-ending-universal-service-two-years-early",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/votings/40e2d527-dcb2-4b24-b99e-3bf55ce34d66",
+    "https://api.riigikogu.ee/api/volumes/drafts?mark=351&membership=15",
+    "https://api.riigikogu.ee/api/files/8bf5da67-5cab-4124-b7fd-e686f3b52b66/download",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-04-10&endDate=2024-04-10",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-04-16&endDate=2024-04-16",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0ec1f191-1427-4459-b984-5b514b569e2f"
+   ],
+   "pohjendus": "Universaalteenus lõpetati seadusega 1.07.2024, seega lubatud teenuse jätkamine katkes ja seda ei taastatud. Erandina vaikimisi tähtaja reeglist on staatus TÄITMATA, sest lubadus puudutas olemasoleva teenuse jätkumist. Isamaa fraktsiooni enamik lõpphääletusel ei hääletanud, mistõttu erakonna rolli hääletus ei tõenda. [Hääletusandmed 12.12.2026: 351 SE tekstist kinnitatud universaalteenuse lõppemine 1.07.2024; staatus KONTROLLIMATU → TÄITMATA (lubatud teenuse jätkumine katkes seadusega); Isamaa fraktsioon ei osalenud, järjepidevus TÕENDAMATA] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → VASTANE: Isamaa fraktsiooni muudatusettepanek universaalteenuse säilitamiseks ja fraktsiooni nimel väljendatud vastuseis 351 SE-le (stenogrammid 10. ja 16.04.2024); lõpphääletusel fraktsioon ühtselt ei osalenud]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-122",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "toendusmaterjal": "Valitsus kiitis 23.05.2024 heaks regionaalminister Piret Hartmani (SDE) esitatud tulumaksuseaduse muudatused: omavalitsustele laekuv osa pensionitulu tulumaksust tõuseb 2,5%-lt 10,23%-le ja muu tulu tulumaksu osa langeb 11,89%-lt 10,23%-le, üleminek 2025–2027, tulubaasi langus kompenseeritakse kuni 2035. Riigikohus jättis 30.06.2025 Saue valla taotluse need muudatused põhiseadusvastaseks tunnistada rahuldamata, seega muudatused kehtivad. 2026. a sügisel valmistas ministeerium ette eelnõu, millega toetusfondi sihtotstarbeline osa (~122 mln eurot) liidetakse tulubaasi alates 2027. Töökohtade paiknemist arvestavat muudatust ei leitud. Pensionitulu tulumaksu omavalitsustele eraldamise muudatuse (443 SE) lõpphääletusel 29.07.2024 (55 poolt, 10 vastu) Isamaa fraktsioon ei osalenud (3 vastu, 4 ei hääletanud, 1 puudus). 443 SE teisel lugemisel 29.07.2024 kritiseeris Helir-Valdor Seeder Isamaa fraktsiooni nimel omavalitsuste tulude ümberjagamist omavahel kui ebaõiglast; Isamaa toetab väiksema tuluga omavalitsuste tulubaasi suurendamist, kuid riigi tulude ümberjagamise kaudu. Isamaa fraktsioon tegi ettepaneku teine lugemine katkestada ja hääletas selle poolt (6 poolt, 2 ei hääletanud).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1609736394/mari-liis-viirsalu-mida-tahendab-riigikohtu-otsus-omavalitsuste-rahaasjadele",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609836402/opositsioon-soovib-riigieelarvesse-maksulangetusi-ja-lapsetoetuse-tousu",
+    "https://api.riigikogu.ee/api/votings/04fa4bc5-afd3-4ab5-a143-9a4c1ee993f6",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2024-07-29&endDate=2024-07-29",
+    "https://api.riigikogu.ee/api/votings/26ca4418-82dc-4969-beef-0f088ee42649"
+   ],
+   "pohjendus": "Omavalitsuste tulubaasi põhimõtteid muudeti ja pensionitulu arvestatakse nüüd varasemast oluliselt rohkem, kuid töö- ja elukohtade paiknemise arvestamist ei tuvastatud; seega osaliselt täidetud. Muudatused tegi valitsus, Isamaa oli opositsioonis ja tema seisukohta ei tuvastatud. [Hääletusandmed 12.12.2026: lisatud 443 SE hääletus; fraktsiooni seisukoht 'ei osalenud', järjepidevus TÕENDAMATA muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE: Isamaa püüdis peatada 443 SE (pensionitulu tulumaks omavalitsustele), kuid põhjendas seda rahastusallikaga (ümberjagamine omavalitsuste vahel, mitte riigi tuludest), toetades tulubaasi suurendamise eesmärki; osaline vastuolu põhjendatud seisukohaga]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-039",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029). Päästeameti peadirektori sõnul (ERR 27.01.2026) sai Päästeamet umbes neli aastat varem elanikkonnakaitse arendamiseks ühekordselt 51 mln eurot, kuid järgmistel aastatel on rahastus pidevalt vähenenud (artiklis nimetatud summad 10, 7, 5 ilma aastate täpsustuseta). Isamaa fraktsiooni muudatusettepanekutes 2024. a riigieelarve eelnõule (306 SE, usaldusküsimusega seotud eelnõu muudatusettepanekute loetelu) oli ettepanek suurendada siseministeeriumi programmi tegevust „Elanikkonnakaitse, kriisideks valmisolek ja kriiside lahendamine“ 20 mln euro võrra evakuatsiooni-, varjumis- ja kriisivarude süsteemi jaoks; valitsus jättis selle arvestamata.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.err.ee/1609923767/paasteameti-peadirektor-elanikkonnakaitse-arengusse-on-raha-aina-vahem-laekunud",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/files/319b962c-0625-4d77-95ca-991ec813f2c7/download"
+   ],
+   "pohjendus": "Kontrollimata: suunalubadusel puudub lähtetase ja allikad on vastuolulised. 2025. a lisaeelarves anti laiapindse riigikaitse projektidele 44,2 mln eurot, kuid Päästeameti peadirektori sõnul on elanikkonnakaitse arendamise rahastus pärast 2022. a ühekordset 51 mln euro eraldist pidevalt vähenenud; kogukulude muutust 2022. a tasemega võrreldes ei õnnestunud esmaallikast kinnitada. [4. voor 12.12.2026: lisatud Päästeameti juhi hinnang rahastuse vähenemise kohta; hinnang muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (Isamaa fraktsiooni muudatusettepanek +20 mln eurot elanikkonnakaitsele 2024. a eelarvesse, 306 SE); staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-054",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Isamaa fraktsiooni muudatusettepanekutes 2024. a riigieelarve eelnõule (306 SE, usaldusküsimusega seotud eelnõu) oli ettepanek suurendada programmi tegevust „Piirihaldus“ 20 mln euro võrra idapiiri taristu kiirendatud väljaehitamiseks (PPA lisataotluse katteks); valitsus jättis selle arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://www.err.ee/1609624004/eesti-ehitab-idapiiri-taielikult-valja-2027-aasta-lopuks",
+    "https://www.err.ee/1610057554/riigikogu-vottis-lisaeelarve-vastu",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/files/319b962c-0625-4d77-95ca-991ec813f2c7/download"
+   ],
+   "pohjendus": "Kontrolljoone kaitserajatiste ehitus jätkus kogu perioodi (80% maismaapiirist kaetud 8/2026, lõpp kavas 2027), kuigi osa töid lükati kokkuhoiu tõttu edasi. Isamaa oli opositsioonis; tulemust erakonnale ei omistata. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA (Isamaa fraktsiooni muudatusettepanek +20 mln eurot idapiiri väljaehitamiseks, 306 SE); staatus muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-012",
+   "toendusmaterjal": "Riigikogu võttis 9.12.2026 vastu sotsiaalkomisjoni algatatud perehüvitiste seaduse muudatuse (1022 SE; 49 poolt, 3 vastu, 1 erapooletu), mis annab riigile elatisabi tagasinõudmiseks sama pika nõudeaja, kui on lapsel. Isamaa fraktsiooni liige Lea Danilson-Järg võttis läbirääkimistel sõna; fraktsiooni hääletust allikas ei näita. 1022 SE kolmandal lugemisel 9.12.2026 kutsus Lea Danilson-Järg Isamaa fraktsiooni nimel eelnõu mitte toetama, kuid põhjendas seda üksnes vanemahüvitise arvutamise muudatusega (enneaegselt sündinud laste vanemad); elatisnõuete aegumise sätet ta ei käsitlenud. Lõpphääletusel fraktsioon ühtselt ei osalenud (2 vastu, 5 ei hääletanud, 1 puudus).",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-12-09&endDate=2026-12-09",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0b2c2360-eded-46c6-986c-131b4645d05f",
+    "https://api.riigikogu.ee/api/votings/af73d5b5-6987-466e-b75d-c4b3fde3cb63"
+   ],
+   "pohjendus": "Riigi tagasinõudeõigust tugevdav seadus on vastu võetud, kuid tegelik mõju sissenõudmisele pole veel mõõdetav. Isamaa rolli ei saa allikate põhjal tõendada. [8. voor 14.12.2026: lisatud 1022 SE stenogrammi andmed; vastuseis puudutas eelnõu teist sätet ja fraktsioon ei hääletanud ühtselt, koondeelnõu reegli järgi järjepidevus jääb TÕENDAMATA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-052",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini. Kodakondsuse seaduse muudatuse 932 SE seletuskirja (valitsus, 2026) järgi ei või Eesti kodanik üldjuhul olla samal ajal muu riigi kodakondsuses; erand kehtib alaealisena kodakondsuse saanutele kuni 21-aastaseks saamiseni ning 932 SE laiendas seda vähesel määral (taotluse menetluse ajal 18-aastaseks saavad, umbes 20–30 isikut aastas). Isamaa fraktsiooni kohalolnud liikmed hääletasid 932 SE lõpphääletusel vastu (4 vastu, 4 puudus); põhjust ei kontrollitud. 932 SE arutelul (28.10.2026) nimetas Helir-Valdor Seeder Isamaa fraktsiooni nimel topeltkodakondsuse võimaldamise kavatsust (eraldi eelnõu 1059 SE, menetluses, esimene lugemine toimumata) äärmiselt kahetsusväärseks; 11.11.2026 märkis ta, et 932 SE ise topeltkodakondsust ei käsitle. Isamaa vastuseis 932 SE-le oli põhjendatud kodakondsuse saamise lihtsustamisega.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/files/084ef8c0-a973-4ade-b7fc-314478946165/download",
+    "https://api.riigikogu.ee/api/votings/bce67b20-d25f-4389-b2d0-bda6aecfc6eb",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-10-28&endDate=2026-10-28",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-11-11&endDate=2026-11-11"
+   ],
+   "pohjendus": "Lubadus oli mitte lubada mitmikkodakondsust. Auditiperioodil mitmikkodakondsust ei lubatud: valitsuse 2026. a eelnõu seletuskiri kinnitab, et üldreegel (Eesti kodanik ei või olla samal ajal muu riigi kodanik) kehtib edasi, ja 932 SE laiendas vaid kitsast alaealiste erandit. Seega lubatud olukord püsib. Isamaa eraldi tegevust selle hoidmiseks ei tuvastatud. [4. voor 12.12.2026: staatus KONTROLLIMATU -> TÄIDETUD (932 SE seletuskiri)] [8. voor 14.12.2026: lisatud fraktsiooni seisukoht stenogrammist; mitmikkodakondsust puudutavat hääletust või eelnõu ei ole, järjepidevus jääb TÕENDAMATA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-033",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. SDE fraktsiooni otsuse eelnõu 966 OE (ebaregulaarse sissetulekuga loovisikute ravikindlustus rulluva sotsiaalmaksu põhimõttel) lõpphääletusel 18.11.2026 oli Isamaa fraktsioon jagunenud (4 poolt, 3 ei hääletanud, 1 puudus); Isamaa fraktsiooni sõnavõttu arutelul ei olnud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/08d063f4-b085-4d18-89cc-806fa80eb6c9",
+    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638"
+   ],
+   "pohjendus": "Ebamäärane lubadus: „jätkata arendamist“ ei sätesta mõõdetavat tulemust. Taustaks: SDE ettepanek loovisikute ravikindlustuse kohta (966 OE) ei leidnud 18.11.2026 Riigikogus toetust; valitsuse uusi samme ei tuvastatud. [8. voor 14.12.2026: lisatud 966 OE hääletus; jagunenud seisukoht ei tõenda toetust, järjepidevus jääb TÕENDAMATA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Läbi vaadatud 86 Isamaa programmikirjet (TÕENDAMATA). Allikad: rk_eelnoud, rk_loppaaletused, rk_muud_haaletused, Riigikogu API stenogrammid ja eelarve muudatusettepanekute loetelud (306 SE, 513 SE, 737 SE, 1037 SE, lisaeelarved). Kandidaatide nimekiri oli valdavalt müra. Paljudel hääletustel oli Isamaa seisukoht 'ei osalenud' või 'jagunenud', mida ei loetud tõendiks."
+}

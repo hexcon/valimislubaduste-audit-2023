@@ -1,0 +1,351 @@
+{
+ "cluster": "Zx_r8_EKRE",
+ "patches": [
+  {
+   "id": "EKRE-007",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu otsus 1083 OE (Euroopa Liidu asjade komisjoni eelnõu: põhjendatud arvamus, et EL-i taskukohaste eluasemete määruse ettepanek ei vasta subsidiaarsuse põhimõttele) võeti vastu 17.11.2026 (71 poolt, 0 vastu); EKRE fraktsioon hääletas poolt (7 poolt, 2 ei hääletanud). Vetoõiguse kaotamise ega aluslepingute muutmise kohta eraldi hääletust XV koosseisus ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-demokraatia-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/97b6af04-4000-4930-9f3d-1e0e4f5bb4c6",
+    "https://api.riigikogu.ee/api/votings/a6652379-7971-4efd-b37d-e959ac981045"
+   ],
+   "pohjendus": "Ebamäärane lubadus: väärtuslubadus ilma mõõdetava tulemuseta; erakonna hääletusi EL-i küsimustes ei kontrollitud. EKRE toetas ühel juhul Riigikogu vastuväidet EL-i pädevuse laiendamisele (subsidiaarsuse rikkumise arvamus 1083 OE). See on lubadusega samasuunaline, kuid puudutab vaid väikest osa üldisest suveräänsuslubadusest; vetoõiguse küsimuses erakonna tegu ei leitud. Seetõttu osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA (1083 OE hääletus)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "madal"
+  },
+  {
+   "id": "EKRE-009",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "XV koosseisu 1123 eelnõu seas ei ole ühtki, mis näeks ette vaktsineerimisnõude tõttu töö kaotanute õiguste taastamist või kahju hüvitamist; EKRE fraktsiooni ettepanek 557 OE (uurimiskomisjon mRNA-vaktsiinide ohtude hindamiseks, tagasi lükatud) hüvitamist ei käsitlenud. EKRE fraktsiooni liikme V. Vooglaiu 8.05.2023 algatatud karistusseadustiku täiendamise eelnõu 76 SE oleks kriminaliseerinud inimese sundimise või survestamise ravimi (sh vaktsiini) manustamisele, sh töösuhte lõpetamisega ähvardamise; eelnõu lükati esimesel lugemisel 13.12.2023 tagasi, EKRE fraktsioon hääletas tagasilükkamise vastu (13 vastu, 3 puudus). Lisaks tegid EKRE saadikud (E. Poolamets, A. Poolamets, H. Põlluaas) 2023. a lisaeelarve 303 SE ja 2024. a eelarve 306 SE kohta ettepaneku eraldada 200 000 eurot inimeste teadlikkuse tõstmiseks põhiõigustest seoses vaktsineerimisnõuetega (arvestamata). Vaktsineerimisnõude tõttu töö kaotanute õiguste taastamise või kahju hüvitamise eelnõu ei leitud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/67d4e40d-403a-48ce-b16f-610e5ee080ba",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a6b81ae0-8034-4159-9b39-20f9497ed2c0",
+    "https://api.riigikogu.ee/api/votings/66d14678-9fc1-4723-9c96-9ef4d3cf8c4e",
+    "https://api.riigikogu.ee/api/files/a2470e25-cb12-41bc-9196-6e3b1608931a/download",
+    "https://api.riigikogu.ee/api/files/c9a07c35-9c5e-46a7-aed9-4cf046a3c515/download"
+   ],
+   "pohjendus": "Hüvitamisskeemi ei ole loodud: Riigikogus ei ole menetletud ühtki sellekohast eelnõu. Vaikimisi tähtajaga TÄHTAEG POLE SAABUNUD; usaldusväärsus madal, sest valitsuse eelnõuväliseid otsuseid ei kontrollitud. EKRE enda tegevust hüvitamise küsimuses ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (eelnõude andmestik)] Erakonna oma eelnõu 76 SE käsitles sama probleemi (töökoha kaotamisega survestamine vaktsineerimisele) tuleviku jaoks, kuid ei näinud ette juba töö kaotanute õiguste taastamist ega hüvitist. Tegu on lubadusega samasuunalise, kuid ainult osa katva tegevusega, seega osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (76 SE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-045",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EKRE saadikud Mart Helme ja A. Frosch esitasid 2023. a lisaeelarve eelnõule 303 SE muudatusettepanekud (muudatusettepanekute loetelu nr 4, 5 ja 7): 2 mln eurot välismaalt koju naasvate eesti perede laste kooliteeks, 1 mln eurot naasvate perede kulude katteks, et lapsed läheksid eesti kooli, ja 4 mln eurot kodumaale naasvate eesti üliõpilaste õppetöö toetuseks. Juhtivkomisjon jättis need arvestamata; 9.11.2023 hääletusel lükati need tagasi (nt nr 4: 2 poolt, 24 vastu; EKRE-st 2 poolt, 12 ei hääletanud – hääletused toimusid 2023. a sügise menetluse venitamise ajal, mil EKRE saadikud jätsid sageli hääletamata). Rahvuskaaslaste toetamise programmi suurendamist (u 17 mln eurot) pakkusid EKRE saadikud ka 2024. a eelarve 306 SE kohta; 306 SE teine lugemine seoti usaldusküsimusega ja ettepanekuid eraldi ei hääletatud.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-rahvusriigi-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/28d14ff3-11ab-4a7b-b15b-fe1b27e601ba",
+    "https://api.riigikogu.ee/api/files/c9a07c35-9c5e-46a7-aed9-4cf046a3c515/download",
+    "https://api.riigikogu.ee/api/files/b79c7cc3-e88d-451a-9eaa-44782c013716/download",
+    "https://api.riigikogu.ee/api/votings/2d14d463-b9fb-417b-94df-f313e1ebe7cc",
+    "https://api.riigikogu.ee/api/votings/9249122e-4ebf-4aa5-9468-a26484a65b02",
+    "https://api.riigikogu.ee/api/votings/250839c9-ab98-45ff-b893-486ba05382f5"
+   ],
+   "pohjendus": "Ebamäärane lubadus: abistamise vorm ja maht ei ole määratud; tulemust ei kontrollitud. Erakonna saadikud tegid konkreetsed eelarveettepanekud tagasipöördujate abistamiseks, seega järjepidevus on kooskõlas. Lubaduse ebamäärasuse tõttu jääb staatus KONTROLLIMATU. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (303 SE muudatusettepanekud 4, 5, 7)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-069",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Elanikkonnakaitse eraldi rahastus on mõõdetud kümnetes miljonites, mitte 0,5% SKP-st (u 0,2 mld eurot): 2025. a lisaeelarves suunati laiapindse riigikaitse projektidele 44,2 mln eurot; siseministeeriumi kogukondliku kriisivalmiduse meede 2026 oli 1,6 mln eurot ja KOV-ide kriisivalmiduseks 2025–2027 kokku 3 mln eurot (Linnade ja Valdade Liidu nõuniku arvamuslugu ERR-is 25.05.2026, mis teeb ettepaneku seada 0,5% SKP siht alles 2027–2029). EKRE saadikud tegid 2024. a riigieelarve eelnõule 306 SE mitu ettepanekut suurendada Siseministeeriumi tulemusvaldkonda „Elanikkonnakaitse, kriisideks valmisolek ja kriiside lahendamine“: Mart Helme 30 mln eurot varjendite väljaehitamiseks (1-1/15-306/22), R. Kokk 10 mln eurot esmase varjumisvõimekuse loomiseks (306/28), A. Frosch 5 mln eurot ja A. Poolamets 1 mln eurot. 306 SE teine lugemine seoti 2023. a detsembris usaldusküsimusega, mistõttu ettepanekuid eraldi ei hääletatud. Need summad (kokku kümned miljonid) on tunduvalt väiksemad kui lubatud 0,5% SKP-st (u 0,2 mld eurot).",
+   "allikate_urlid": [
+    "https://www.err.ee/1610036245/robert-lippin-riigikaitsekolonni-tagumine-ots-vajab-tugevdamist",
+    "https://api.riigikogu.ee/api/volumes/drafts/73f20b01-d972-4db6-8db8-65e89676383b?lang=et",
+    "https://www.err.ee/1609881874/riigikogu-vottis-vastu-jargmise-aasta-riigieelarve",
+    "https://sonajategu.ee/topic/ekre-programm-paastame-eesti-sojast-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608794770/ekre-kampaania-fookuses-on-hinnatous-immigratsioon-ja-kaitsevoime",
+    "https://www.err.ee/1609810404/valitsus-kiitis-heaks-4-5-protsendiga-skp-st-defitsiidis-eelarve",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07",
+    "https://api.riigikogu.ee/api/files/6765825d-c2fd-4eaf-8e89-b50568f007fe/download",
+    "https://api.riigikogu.ee/api/files/a535435e-b0c4-443e-ab75-bd9747dc15f7/download",
+    "https://api.riigikogu.ee/api/files/2e134ebd-57ce-442e-88ea-4b1f34ab8f11/download"
+   ],
+   "pohjendus": "Elanikkonnakaitse lisarahastus 0,5% SKP ulatuses ei ole saavutatud: kontrollitud eraldised on kümnete miljonite suurused, sõjaline kaitse aga sai üle 5% SKP-st. Tähtaeg (vaikimisi 2027. a märts) pole möödas; tulemus on sihist kaugel. Täpset elanikkonnakaitse kogukulu % SKP-st ei õnnestunud ametlikust allikast leida. Erakonna saadikud pakkusid elanikkonnakaitse rahastuse suurendamist, kuid lubatud 0,5% SKP tasemest oluliselt väiksemas mahus; tegevus on samasuunaline, kuid katab lubadusest vaid osa, seega osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (306 SE muudatusettepanekud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-082",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Õppekava muudatusega muutus riigikaitseõpetus 2023. a sügisest koolides kohustuslikuks (teooriaosa; riigikaitselaager jääb vabatahtlikuks); uue ainena lisandus see umbes 40 koolile, varem oli aine kohustuslik või valikuline ligikaudu 135 koolis. Kutseõppeasutuste kohta allikas andmeid ei esita. EKRE saadikud E. Poolamets, A. Poolamets ja H. Põlluaas esitasid 2023. a lisaeelarve eelnõule 303 SE muudatusettepaneku (loetelu nr 29) eraldada 5 mln eurot riigikaitseõpetuse laiendamiseks koolidesse, kus seda ei ole; juhtivkomisjon jättis selle arvestamata ja 9.11.2023 hääletusel lükati see tagasi (1 poolt, 18 vastu; EKRE-st 1 poolt, 13 ei hääletanud, menetluse venitamise perioodil).",
+   "allikate_urlid": [
+    "https://www.err.ee/1608994106/sugisest-kohustuslik-riigikaitseope-tuleb-uue-ainena-40-kooli",
+    "https://www.err.ee/1608869933/mitu-erakonda-tahaks-muuta-riigikaitseopetuse-kohustuslikuks",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/28d14ff3-11ab-4a7b-b15b-fe1b27e601ba",
+    "https://api.riigikogu.ee/api/files/c9a07c35-9c5e-46a7-aed9-4cf046a3c515/download",
+    "https://api.riigikogu.ee/api/files/5d6342a6-3825-41af-9dc7-68c2e1794bc1/download",
+    "https://api.riigikogu.ee/api/votings/a56d93ea-37bb-4396-aa51-e2cafe8baf4e"
+   ],
+   "pohjendus": "Gümnaasiumides on riigikaitseõpetus 2023. a sügisest kohustuslik; kutseõppeasutuste katmist ei õnnestunud kinnitada, seega täidetud osaliselt. Otsuse tegi valitsus; EKRE oli opositsioonis. Erakonna saadikute eelarveettepanek oli suunatud just riigikaitseõpetuse laiendamisele, seega järjepidevus on kooskõlas; ettepanek jäi toetuseta. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (303 SE muudatusettepanek 29)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-083",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 24.09.2025 vastu valitsuse algatatud hädaolukorra seaduse ja teiste seaduste muutmise seaduse (662 SE; 66 poolt, 0 vastu; poolt hääletasid kõigi fraktsioonide kohalolijad: Reformierakond 34, Eesti 200 9, SDE 3, Isamaa 3, Keskerakond 2, EKRE 3). Päästeameti järgi peavad alates 1.07.2026 kavandatavad uued hooned suletud netopinnaga vähemalt 1200 m² (tööstushooned 1500 m²) rajama varjendi; olemasolevates hoonetes tuleb võimaluse korral kohandada varjumiskoht 1.07.2028-ks ja koostada varjumisplaan 1.07.2027-ks. Seadus kohustab ka riigi- ja KOV-asutusi tagama töötajate elanikkonnakaitse koolituse. Fraktsiooni tasemel: 662 SE (24.09.2025): EKRE fraktsioon ei osalenud hääletusel (3 poolt, 4 ei hääletanud, 3 puudus), st fraktsioon tervikuna hääletusel ei osalenud. EKRE saadikud tegid 2024. a riigieelarve eelnõule 306 SE ettepanekud suunata elanikkonnakaitsesse 30 mln eurot varjendite väljaehitamiseks ja elanike varjenditesse vastuvõtmise ettevalmistamiseks (Mart Helme, 1-1/15-306/22) ning 10 mln eurot esmase varjumisvõimekuse loomiseks (R. Kokk, 306/28); 306 SE teine lugemine seoti usaldusküsimusega ja ettepanekuid ei hääletatud. Uute suurehitiste varjendinõude kohta EKRE omaalgatust ei leitud.",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/6ee13b43-f1c7-44ab-a3ee-abb51efa8134?lang=et",
+    "https://api.riigikogu.ee/api/votings/b6978f8c-6b5c-4c1c-b07a-130bda606850?lang=et",
+    "https://www.rescue.ee/et/juhend/varjumine",
+    "https://www.err.ee/1609602059/eelnou-uutesse-hoonetesse-tuleb-0-75-ruutmeetrit-varjendipinda-inimese-kohta",
+    "https://www.err.ee/1609703319/korteriuhistud-peavad-oma-keldrid-varjumiseks-korda-tegema",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/votings/826f74f5-807a-46a9-8e25-b97b6c8cfb07",
+    "https://api.riigikogu.ee/api/files/6765825d-c2fd-4eaf-8e89-b50568f007fe/download",
+    "https://api.riigikogu.ee/api/files/a535435e-b0c4-443e-ab75-bd9747dc15f7/download"
+   ],
+   "pohjendus": "Lubaduse esimene osa (varjendinõue uutele suurehitistele) kehtib alates 1.07.2026; teine osa (varjumiskohad olemasolevates hoonetes) on seadusega kohustuslik 1.07.2028-ks ja alles täitmisel. EKRE kohalolnud saadikud (3) hääletasid seaduse poolt. EKRE fraktsioonist hääletas varjendinõude seaduse poolt 3 liiget, ülejäänud ei hääletanud või puudusid; kuna fraktsioon tervikuna ei osalenud, ei saa toetust erakonnale omistada. [Hääletusandmed 12.12.2026: 662 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → PASSIIVNE OSALEJA] Erakonna saadikute ettepanekud toetasid varjumiskohtade rajamist (lubaduse teine osa), kuid varjendinõude kehtestamisel uutele hoonetele fraktsioon tervikuna ei osalenud. Seetõttu osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PASSIIVNE OSALEJA → PEAMINE ALGATAJA (306 SE muudatusettepanekud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-085",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Fraktsiooni tasemel: 668 SE (02.06.2026): EKRE fraktsioon ei osalenud hääletusel (3 vastu, 3 ei hääletanud, 3 puudus). Kriisiolukorra ja riigikaitse seaduse eelnõu (668 SE) esimesel lugemisel 10.09.2025 tegi EKRE fraktsioon ettepaneku eelnõu tagasi lükata; tagasilükkamise poolt oli 7 (kõik EKRE fraktsioonist), vastu 61. Stenogrammi järgi põhjendas A. Aller fraktsiooni nimel seda sellega, et KOV-ide kriisiplaanide töö läheb uue seadusega raisku, uus „kriisiolukord“ annaks valitsusele liiga laiad õigused inimeste liikumist ja tegevust piirata ning Riigikogu roll jääb ebaselgeks. Tegu on mahuka koondeelnõuga (kolme seaduse liitmine).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://www.err.ee/1610218813/formaalselt-on-riigikaitsekohtu-loomise-plaan-riigikogus-veel-elus",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9",
+    "https://api.riigikogu.ee/api/votings/dc4d737c-fc40-47f4-927b-ab503cd5d78f",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-09-10&endDate=2025-09-10&membership=15"
+   ],
+   "pohjendus": "Varasem hinnang tugines väitele, et seadus on menetluses; tegelikult võeti kriisiolukorra ja riigikaitse seadus vastu 2.06.2026. See määrab püsiva kriisiülesandega asutuste ja KOV-ide kohustused; jõustumist ja rakendusaktide valmimist ei kontrollitud, seetõttu ELLUVIIMISEL. EKRE fraktsioon tervikuna lõpphääletusel ei osalenud (3 vastu, 3 ei hääletanud, 3 puudus), mistõttu järjepidevust ei saa selle lubaduse osas hinnata. [Hääletusandmed 12.12.2026: 668 SE fraktsiooni seisukoht \"ei osalenud\" (varasem väide vastuhäälest parandatud); roll OTSUSTUSPROTSESSIST KÕRVAL → PASSIIVNE OSALEJA] Seadus määrab ministeeriumidele, püsiva kriisiülesandega asutustele ja KOV-idele kriisiülesanded, mida lubadus nõuab. EKRE tegi ettepaneku lükata tagasi seaduse, mis seda osa lubadusest ellu viib, kuid põhjendas seda muude sätete (valitsuse erivolitused, KOV-ide koormus) ja ülesehitusega, mitte elanikkonnakaitse eesmärgiga. 5. vooru reegli ja ISA-055 hinnangu järgi (sama seadus, põhjendatud vastuseis) on järjepidevus osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE (668 SE tagasilükkamise ettepanek 10.09.2025)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-091",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Kriisiolukorra ja riigikaitse seaduse eelnõu (668 SE) esimesel lugemisel 10.09.2025 tegi EKRE fraktsioon ettepaneku eelnõu tagasi lükata; tagasilükkamise poolt oli 7 (kõik EKRE fraktsioonist), vastu 61. Stenogrammi järgi põhjendas A. Aller fraktsiooni nimel seda sellega, et KOV-ide kriisiplaanide töö läheb uue seadusega raisku, uus „kriisiolukord“ annaks valitsusele liiga laiad õigused inimeste liikumist ja tegevust piirata ning Riigikogu roll jääb ebaselgeks. Tegu on mahuka koondeelnõuga (kolme seaduse liitmine).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9",
+    "https://api.riigikogu.ee/api/votings/dc4d737c-fc40-47f4-927b-ab503cd5d78f",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-09-10&endDate=2025-09-10&membership=15"
+   ],
+   "pohjendus": "2026. a seadus annab peaministrile kriisiolukorra lahendamise juhtimise ilma põhiseadust muutmata; kas see annab peaministrile riigikaitse kõrgeima juhi volitused lubatud ulatuses, ei ole eelnõu sissejuhatusest kontrollitav. EKRE kohalolnud saadikud (3) hääletasid mahuka seaduse vastu; kuna seadus sisaldas paljusid muid sätteid, ei saa häälest järeldada vastuseisu just sellele lubadusele. Seadus annab kriisiolukorra lahendamise juhtimise peaministrile; EKRE vastuväide puudutas just valitsuse laiu volitusi, mis on lubadusega osaliselt vastuolus. EKRE tegi ettepaneku lükata tagasi seaduse, mis seda osa lubadusest ellu viib, kuid põhjendas seda muude sätete (valitsuse erivolitused, KOV-ide koormus) ja ülesehitusega, mitte elanikkonnakaitse eesmärgiga. 5. vooru reegli ja ISA-055 hinnangu järgi (sama seadus, põhjendatud vastuseis) on järjepidevus osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE (668 SE tagasilükkamise ettepanek 10.09.2025)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-092",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 2.06.2026 vastu valitsuse algatatud kriisiolukorra ja riigikaitse seaduse (668 SE, algne nimi tsiviilkriisi ja riigikaitse seadus; 64 poolt, 14 vastu): Reformierakond 35, Eesti 200 12, Keskerakond 5, SDE 4 poolt; Isamaa 7 ja EKRE 3 vastu. Seadus avaldati Riigi Teatajas 30.06.2026 (jõustumiskuupäeva ei kontrollitud). Eelnõu järgi juhib kriisiolukorra lahendamist peaminister; püsiva kriisiülesandega asutused peavad osalema ühises planeerimises, planeerima töötajate kriisirollid, varud ja toimepidevuse; KOV-id tagavad elutähtsad teenused, evakuatsioonikohad ja abi; valitsuse kriisiplaan ühendab senise tsiviil- ja riigikaitselise planeerimise. Seadusesse ei jõudnud riigikaitsekohus: eraldi eelnõu 979 SE (kohtute seaduse muutmine) on läbinud esimese lugemise (12.11.2026) ning Riigikohus ja justiitsminister on selle vastu. Fraktsiooni tasemel: 668 SE (02.06.2026): EKRE fraktsioon ei osalenud hääletusel (3 vastu, 3 ei hääletanud, 3 puudus). Kriisiolukorra ja riigikaitse seaduse eelnõu (668 SE) esimesel lugemisel 10.09.2025 tegi EKRE fraktsioon ettepaneku eelnõu tagasi lükata; tagasilükkamise poolt oli 7 (kõik EKRE fraktsioonist), vastu 61. Stenogrammi järgi põhjendas A. Aller fraktsiooni nimel seda sellega, et KOV-ide kriisiplaanide töö läheb uue seadusega raisku, uus „kriisiolukord“ annaks valitsusele liiga laiad õigused inimeste liikumist ja tegevust piirata ning Riigikogu roll jääb ebaselgeks. Tegu on mahuka koondeelnõuga (kolme seaduse liitmine).",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/679eeee7-62b9-4817-a660-745e6642a8d9?lang=et",
+    "https://api.riigikogu.ee/api/votings/549c7f02-28a9-4a26-860f-0a62802c704e?lang=et",
+    "https://www.err.ee/1609944682/kindralid-panid-taispiduri-tsiviilkriisi-ja-riigikaitseseaduse-eelnoule",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/679eeee7-62b9-4817-a660-745e6642a8d9",
+    "https://api.riigikogu.ee/api/votings/dc4d737c-fc40-47f4-927b-ab503cd5d78f",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-09-10&endDate=2025-09-10&membership=15"
+   ],
+   "pohjendus": "2026. a seadus näeb ette valitsuse kriisiplaani, mis ühendab tsiviil- ja riigikaitselise kriisiplaneerimise; plaani valmimist ei kontrollitud. EKRE oli opositsioonis; tema fraktsioon tervikuna lõpphääletusel ei osalenud (3 vastu, 3 ei hääletanud, 3 puudus), seega vastuseisu ei saa erakonnale omistada. [Hääletusandmed 12.12.2026: 668 SE fraktsiooni seisukoht \"ei osalenud\" (varasem väide vastuhäälest parandatud); roll OTSUSTUSPROTSESSIST KÕRVAL → PASSIIVNE OSALEJA] Seadus näeb ette valitsuse kriisiplaani, mis ühendab tsiviil- ja riigikaitselise planeerimise. EKRE tegi ettepaneku lükata tagasi seaduse, mis seda osa lubadusest ellu viib, kuid põhjendas seda muude sätete (valitsuse erivolitused, KOV-ide koormus) ja ülesehitusega, mitte elanikkonnakaitse eesmärgiga. 5. vooru reegli ja ISA-055 hinnangu järgi (sama seadus, põhjendatud vastuseis) on järjepidevus osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE (668 SE tagasilükkamise ettepanek 10.09.2025)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-087",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Valitsuse algatatud Kaitseliidu seaduse muutmise seadus (335 SE, vastu võetud 10.04.2024; EKRE fraktsioon ei osalenud: 7 poolt, 2 ei hääletanud, 7 puudus) muutis Kaitseliidu keskorganite toimimise paindlikumaks, andis relvade käitlemise lubamise pädevuse struktuuriüksuse juhile ja lihtsustas tegevliikmete tervisekontrolli. EKRE saadikud esitasid 2023. a lisaeelarve eelnõule 303 SE muudatusettepanekud Kaitseliidu tugevdamiseks: Martin Helme, A. Aller ja R. Epler (loetelu nr 30–45) Kaitseliidu malevate palgaliste töötajate arvu suurendamiseks (kokku 65 ametikohta, 1,25 mln eurot) ning E. Poolamets, A. Poolamets ja H. Põlluaas (nr 54) 500 000 eurot Kaitseliidu erivarustuseks; R. Kokk, L. Kunnas ja A. Laneman pakkusid lisaks maakaitseringkondade staapide mehitamist (nr 48–52). Juhtivkomisjon jättis need arvestamata; 9.11.2023 hääletustel lükati need tagasi (nt nr 45: 11 poolt, 30 vastu, EKRE-st 4 poolt; nr 54: 5 poolt, 32 vastu, EKRE-st 3 poolt; hääletused toimusid menetluse venitamise ajal). Samasisulised ettepanekud esitati ka 2024. a eelarvele 306 SE (A. Laneman), mille teine lugemine seoti usaldusküsimusega.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608970135/valitsus-tostis-sojaaja-ametikohtade-ulempiiri-43-700-inimeseni",
+    "https://icds.ee/en/citizens-in-defence-the-baltic-states-volunteer-defence-organisations/",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608832162/ekre-esitles-riigikaitseprogrammi-jalavaebrigaadidele-tankikompaniid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/91f358e0-a4ab-4132-9696-454b0a9c5ff1",
+    "https://api.riigikogu.ee/api/votings/7db08a72-8eba-4dcc-ad00-763edfd101e6",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/28d14ff3-11ab-4a7b-b15b-fe1b27e601ba",
+    "https://api.riigikogu.ee/api/files/c9a07c35-9c5e-46a7-aed9-4cf046a3c515/download",
+    "https://api.riigikogu.ee/api/votings/1529afb7-fa1b-4add-be23-5478263cc21b",
+    "https://api.riigikogu.ee/api/votings/24bb6dd1-518d-41bf-948e-e17a1b8b5d7d",
+    "https://api.riigikogu.ee/api/votings/fb231d40-e321-4376-b2e0-a95db7b30ede"
+   ],
+   "pohjendus": "Kaitseliidu bürokraatia vähendamiseks on jõustunud seadusemuudatus (335 SE), kuid lubatud lisaametikohtade ja kaitseväega samaväärse varustuse kohta ametlikku allikat ei leitud. Seetõttu ELLUVIIMISEL. Taust: maakaitse sõjaaja koosseis kahekordistati 2023. a ja Kaitseliidus on ICDS-i järgi rekordilised 18 000 liiget. EKRE fraktsiooni seisukohta 335 SE kohta ei saa järeldada (ei osalenud). [4. voor 12.12.2026: staatus KONTROLLIMATU → ELLUVIIMISEL (335 SE jõustunud)] Erakonna saadikud tegid konkreetsed eelarveettepanekud Kaitseliidu lisaametikohtade ja varustuse jaoks, mis vastavad lubadusele; järjepidevus on kooskõlas, kuigi ettepanekud jäid toetuseta. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (303 SE muudatusettepanekud 30–45, 54)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-095",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskmine vanaduspension: umbes 700 eurot pärast 1.04.2023 indekseerimist (ERR-i pealkiri), 817 eurot 2025, 860 eurot alates 1.04.2026. 2027. a eelarve eelnõu järgi on 44-aastase staažiga keskmine pension hinnanguliselt 904 eurot. Rahandusministeerium hindas lubaduse kuluks 415 mln eurot 2024. a ja 1250 mln eurot 2026. a. Ühtlustatud algväärtus: valimiste ajal kehtinud keskmine vanaduspension u 615 € (arvutuslik, ERR 2023). Keskerakonna fraktsiooni eelnõu 678 OE (ettepanek valitsusele maksta pensionäridele iga-aastast ühekordset 100-eurost pensionilisa) lükati 3.11.2025 tagasi (22 poolt, 0 vastu); EKRE fraktsioon hääletas poolt (7 poolt, 2 ei hääletanud, 1 puudus). Keskerakonna eelnõu 5 SE (pensionide erakorraline tõus 50 eurot neljal aastal) tagasilükkamisel 13.09.2023 EKRE fraktsioon ei osalenud (13 ei hääletanud), sellest järeldust ei tehta. EKRE oma eelnõu ega eelarveettepanekut keskmise pensioni tõstmiseks 1200 euroni ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://www.err.ee/1610150422/jargmise-aasta-riigieelarves-uletavad-kulud-tulusid-0-8-miljardi-euroga",
+    "https://online.le.ee/2023/02/28/rahandusministeerium-erakondade-pensionilubadused/",
+    "https://www.err.ee/1608884843/koige-kallimaks-valimislubaduseks-osutus-reformierakonna-tulumaksureform",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f44b79b0-eb8c-47c2-aff3-44df37263a29",
+    "https://api.riigikogu.ee/api/votings/cc2ceb4e-15ce-4a3c-a2e3-44f99f5c89ae"
+   ],
+   "pohjendus": "Nelja-aastane tähtaeg lõpeb 2027; ametliku prognoosi (904 eurot) järgi sihttaset ei saavutata, kuid tähtaeg ei ole formaalselt möödas. Kasv on tulnud tavapärasest indekseerimisest, mitte erakorralisest tõusust. EKRE vastavat eelnõu ei leitud. EKRE toetas häälega pensionäride sissetulekut suurendavat ettepanekut, kuid see oli ühekordne lisa ega tõstnud pensioni taset lubatud suunas olulises mahus; seega toetav tegevus katab lubadusest vaid väikese osa ja järjepidevus on osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA (678 OE hääletus)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "madal"
+  },
+  {
+   "id": "EKRE-102",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Seisvaid plokke turule ei toodud; vastupidi, Eesti Energia võttis 26.11.2024 Eesti elektrijaama plokid 3, 4, 6 ja 8 (kokku 693 MW) keskkonnaloa heitmepiirangute tõttu börsilt ära, jättes need käivitusvalmis reservi. Alates 2025. a hoitakse vanu jaamu Eleringi reservi kaudu. EKRE fraktsiooni eelnõu 619 OE (algatatud 9.04.2025) tegi valitsusele ettepaneku taotleda koos Läti, Leedu ja Poolaga energiatootjate ajutist vabastamist CO2 kvootide ostukohustusest; seletuskirja järgi võimaldaks see olulistel elektrijaamadel (nt põlevkivienergeetika) turule pääseda ja püsima jääda. Eelnõu lükati 14.05.2025 lõpphääletusel tagasi; EKRE fraktsioon hääletas poolt (8 poolt, 2 ei hääletanud). Narva seisvate plokkide käivitamist otse nõudvat eelnõu ei leitud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609533163/eesti-energia-vottis-vanemad-polevkiviplokid-elektriborsilt-ara",
+    "https://www.err.ee/1609710447/vanade-elektrijaamade-reservis-hoidmise-pikendamine-suurendab-elektriarvet",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1608866924/ekre-lubab-laenude-ja-tulumaksu-sidumist-laste-arvuga",
+    "https://www.err.ee/1609967633/ekre-volikogu-keskendus-riigikogu-valimistele",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/37d3e75e-b811-459b-a3cc-a36f7558d6c6",
+    "https://api.riigikogu.ee/api/votings/d71ed063-9cde-46cd-abba-ae21e1fa99d9"
+   ],
+   "pohjendus": "Tähtaega pole (vaikimisi märts 2027) ja tulemus liikus vastupidises suunas: turult võeti 693 MW maha. EKRE on opositsioonis, seetõttu VASTUPIDISELT TEGUTSETUD ei rakendu. Erakonna oma eelnõu püüdis luua põlevkivijaamade turule tuleku eeldused, mis on lubadusega samasuunaline, kuid ei nõudnud otse kolme seisva ploki käivitamist. Seetõttu osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (619 OE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-108",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu 30.09.2026 vastu võetud avaldus \"Ukraina võidu ja Euroopa julgeoleku tagamiseks\" (1015 AE) kinnitab Eesti toetust Ukrainale Venemaa jätkuvas agressioonisõjas, st sõda ei ole lõppenud. EKRE fraktsiooni eelnõu 279 OE (algatatud 20.09.2023) tegi valitsusele ettepaneku muuta põhikooli- ja gümnaasiumiseadust nii, et Ukraina sõjapõgenike laste õppekeel oleks ukraina keel; seletuskirja järgi on eesmärk, et kodumaale naasta kavatsevad lapsed jätkaksid haridusteed Ukraina haridussüsteemis ja integreeruksid naastes paremini kodumaa haridusse ja tööellu. Eelnõu lükati 3.04.2024 lõpphääletusel tagasi; EKRE fraktsioon hääletas poolt (14 poolt).",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a7211f7d-8961-4676-810d-d6e018086c35",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ba36fdae-9b0a-482f-b7af-40350371372d",
+    "https://api.riigikogu.ee/api/votings/f221f647-113d-4efd-9bac-a0f5a2e6d370"
+   ],
+   "pohjendus": "Lubaduse eeldus (sõja lõpp) ei ole 12.12.2026 seisuga saabunud, seega TÄHTAEG POLE SAABUNUD. EKRE oli opositsioonis; erakonna enda tegevust selles küsimuses ei leitud. [4. voor 12.12.2026: staatus KONTROLLIMATU → TÄHTAEG POLE SAABUNUD (sõda jätkub, 1015 AE)] Erakonna oma eelnõu toetas sõnaselgelt põgenike laste ettevalmistamist kodumaale naasmiseks, seega järjepidevus on kooskõlas. Staatus jääb, sest sõda ei ole lõppenud. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (279 OE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-110",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest.",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download"
+   ],
+   "pohjendus": "Kontrollimata: kõigi saabujate julgeolekukontrolli kohta allikat ei avatud. Kontrollitud 12.12.2026: valitsuse rändemenetluse eelnõu 548 SE (vastu võetud, EKRE ei osalenud) tugevdab kontrolli rände üle, kuid kõigi saabujate täielikku julgeolekukontrolli selle kokkuvõttest ei nähtu. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu nägi ette kõigi kaitse saajate ja taotlejate taustakontrolli, mis vastab lubaduse sisule; eelnõu võeti tagasi ja seda ei hääletatud. Järjepidevus on kooskõlas; staatus jääb kontrollimata. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-111",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download"
+   ],
+   "pohjendus": "Kontrollimata: Eesti siseriiklikke ajalisi nõudeid ajutise kaitse saajate viibimisele ja tööle asumisele ei õnnestunud kontrollida. Taust: EL-i otsusega pikendati ajutist kaitset 4.03.2028-ni ja alates 31.07.2026 peavad uued taotlejad tõendama sõjaväekohustuse täitmist (vt EKRE-112). Kontrollitud 12.12.2026: XV koosseisu eelnõude seas ei ole ajutise kaitse saajatele siseriiklikke ajalisi nõudeid seadvat eelnõu; EKRE fraktsiooni ettepanek 282 OE (ajutise kaitse saajate toetamise pakett, algatatud 20.09.2023) võeti tagasi. [4. voor 12.12.2026: kontrollitud eelnõude andmestik; staatus jäi KONTROLLIMATU] Erakonna oma eelnõu seadis ajutise kaitse saajatele selged ajalised nõuded riigis viibimisele (3 päeva, 15 päeva), kuid tööle asumise nõue oli vaid kaudne (riik tasuks tervisekindlustuse ainult 150 päeva eest). Seega katab tegevus lubadusest osa ja järjepidevus on osaliselt kooskõlas. Eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-112",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule. EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download"
+   ],
+   "pohjendus": "Alates 31.07.2026 ei anta EL-is (sh Eestis) ajutist kaitset uutele taotlejatele, kes ei tõenda sõjaväekohustuse täitmist või sellest vabastust; olemasolevate saajate kaitset pikendati 2028. aastani. Seega lubaduse uusi taotlejaid puudutav osa on täidetud, pikendamise keeld mitte. Otsuse tegi EL koos Eesti valitsusega; EKRE oli opositsioonis. Erakonna oma eelnõu nägi ette, et 18–60-aastastele meestele, kes ei tõenda õigust Ukrainast lahkuda, kaitset ei anta; see vastab lubaduse sisule (pikendamise keeldu eraldi ei sõnastatud, kuid teavitamata lahkumine lõpetaks kaitse). Järjepidevus on kooskõlas; eelnõu võeti tagasi. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-114",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EL pikendas Ukraina sõjapõgenike ajutist kaitset 4.03.2028-ni (rakendusotsus 2026/1912; nõukogu kokkulepe 15.07.2026). Alates 31.07.2026 peavad esmakordsed taotlejad tõendama, et on Ukraina sõjaväekohustuse täitnud või sellest vabastatud (nt seadusliku lahkumise tempel või Reserv+ dokument); juba kaitset saavaid isikuid see ei puuduta. Eesti siseminister I. Taro (Eesti 200) kinnitas Eesti toetust eelnõule. EKRE fraktsiooni eelnõu 282 OE (algatatud 20.09.2023, hiljem tagasi võetud) tegi valitsusele ettepaneku muuta õigusakte nii, et ajutise ja rahvusvahelise kaitse saajatele ja taotlejatele tehakse taustakontroll (kas isikul on kaitse mõnes teises EL-i riigis; kas tal on ka Venemaa või Valgevene kodakondsus; kas 18–60-aastastel meestel oli õigus Ukrainast lahkuda) ja kehtestatakse kohustuslik tervisekontroll; kaitset ei antaks topeltkodakondsetele ega meestele, kes ei tõenda õigust Ukrainast lahkuda; elukoha muutusest tuleb teavitada 3 päeva jooksul, üle 15 päeva deklareeritud aadressil mitteviibimine lõpetab toetuste maksmise ning teavitamata lahkumine lõpetab kaitse; riik tasuks tööealiste tervisekindlustuse vaid esimese 150 päeva eest. EKRE fraktsiooni muudatusettepanekud 2027. a riigieelarvele 1037 SE (4.11.2026) nägid ette loobuda pagulastele makstavatest toetustest (733 000 eurot), aga ka loobuda kogu arengukoostööst ja humanitaarabist (29,3 mln eurot), vähendada Ukraina abi kaitsevaldkonnas 116,1 mln euro võrra ning loobuda sissemaksetest Ukraina ülesehitust toetavatesse finantsinstitutsioonidesse (10 mln eurot); ka Mart Helme ettepanek 2024. a eelarvele 306 SE oleks võtnud 30 mln eurot arengukoostöö ja humanitaarabi realt.",
+   "allikate_urlid": [
+    "https://www.pmlp.gov.lv/en/article/eu-extends-temporary-protection-until-2028-introducing-new-requirements-proof-military-service",
+    "https://sud.ua/en/news/abroad/366221-estoniia-khoche-zminyty-umovy-tymchasovoho-zakhystu-ukrainskykh-bizhentsiv-obmezhennia-stosuvatymutsia-cholovikiv-pryzovnoho-viku",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://www.err.ee/1608895346/helme-massiimmigratsioonist-ule-minu-laiba",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d55b21f0-9965-49e5-b19f-c32f4d4239c3",
+    "https://api.riigikogu.ee/api/files/ce76d146-2384-4e21-a7d1-e1e0067b4509/download",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/776c8e2a-5c25-469a-863f-f1abcb5470b8",
+    "https://api.riigikogu.ee/api/files/6ec9ee73-2b46-47eb-97c1-a6253fbcb93f/download",
+    "https://api.riigikogu.ee/api/files/6765825d-c2fd-4eaf-8e89-b50568f007fe/download"
+   ],
+   "pohjendus": "Põgenike vastuvõtt Eestisse jätkub: ajutist kaitset pikendati EL-i otsusega 2028. aastani ja Eesti toetas seda; 2026. a juulist piirati vaid sõjaväekohustust mittetõendavate uute taotlejate vastuvõttu. Tulemus ei ole lubatud suunas oluliselt liikunud; vaikimisi tähtaeg pole möödas. EKRE oli opositsioonis. Erakonna tegevus toetas põgenike vastuvõtu piiramist (282 OE, pagulastoetuste kärpimise ettepanek), kuid samal ajal tegi fraktsioon ettepaneku kaotada humanitaarabi ja kärpida Ukraina toetamist, mis on vastuolus lubaduse teise osaga (abi andmine Ukrainas ja naaberriikides). Seetõttu osaliselt kooskõlas. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → PEAMINE ALGATAJA (282 OE; 1037 SE muudatusettepanekud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "EKRE-118",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Turba–Haapsalu–Rohuküla raudtee on projekteeritud, kuid ehitusraha ei ole eraldatud (ERR 12.02.2024); ERR-i järgi suunati eelarvestrateegias raudtee reale kirjutatud raha hoopis laevaehitusse ja 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis pidas 4.04.2026 maade omandamist enne EL-i rahastusotsust ennatlikuks. Riigikogu eelnõude registris (1123 eelnõu) ei leitud EKRE fraktsiooni eelnõu Haapsalu/Rohuküla raudtee kohta. Eelarvemenetluses tegid EKRE fraktsioon ja saadikud korduvalt ettepanekuid rahastada Haapsalu suuna raudteed: 2024. a lisaeelarve 389 SE kohta esitas EKRE fraktsioon 17.04.2024 muudatusettepaneku (loetelu nr 4) lisada 115 mln eurot „Haapsalu – Rohuküla raudtee ehitusele“, katteallikaks raudteetaristu (Rail Balticu) kulude vähendamine; ettepanek lükati 7.05.2024 tagasi (16 poolt, 53 vastu; EKRE-st 6 poolt, 9 ei hääletanud). Varem esitasid EKRE saadikud samasisulised ettepanekud 2023. a lisaeelarvele 303 SE (S. Pohlak, K. Kingo, V. Vooglaid 15 mln eurot; E. Poolamets, A. Poolamets, H. Põlluaas 300 000 eurot) ja 2024. a eelarvele 306 SE (H.-M. Helme 20 mln eurot Rail Balticu arvelt); need jäeti arvestamata või neid ei hääletatud (306 SE seoti usaldusküsimusega).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/25e9132d-fecb-47ec-9d60-4ad5f01943b5",
+    "https://api.riigikogu.ee/api/files/03c7c6f3-de29-4d18-8477-e815b62f777b/download",
+    "https://api.riigikogu.ee/api/votings/a47e645a-9be6-46ab-a33f-ee0e7fe42239",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/28d14ff3-11ab-4a7b-b15b-fe1b27e601ba",
+    "https://api.riigikogu.ee/api/files/c9a07c35-9c5e-46a7-aed9-4cf046a3c515/download",
+    "https://api.riigikogu.ee/api/files/cc4c57f1-95f1-46d8-bba5-23c77ba5f63d/download"
+   ],
+   "pohjendus": "Rohukülani raudteeühendust ei ole taastatud ega ehitust rahastatud; selget tähtaega pole (vaikimisi märts 2027). Sama fakt on teiste erakondade kirjetes (KESK-075, SDE-013, E200-109, ISA-082) hinnatud samuti. EKRE oli opositsioonis; erakonna enda tegevust selle lõigu heaks ei leitud. Erakond tegi korduvalt konkreetseid eelarveettepanekuid Haapsalu–Rohuküla raudtee ehituse rahastamiseks Rail Balticu arvel, seega järjepidevus on kooskõlas; ettepanekud jäid toetuseta ja staatus ei muutu. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll OTSUSTUSPROTSESSIST KÕRVAL → PEAMINE ALGATAJA (389 SE muudatusettepanek 4; 303 ja 306 SE ettepanekud)]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "kõrge"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "8. voor, EKRE: läbi vaadatud 74 programmikirjet järjepidevusega TÕENDAMATA. Uue tõendina kasutati tagasilükkamise ja muudatusettepanekute hääletusi ning EKRE fraktsiooni ja saadikute eelarve-muudatusettepanekuid (303, 306, 389, 513, 737, 1037 SE). 2023. a sügise eelarveettepanekud esitati menetluse venitamise ajal suure hulga ettepanekute osana; 306 SE ettepanekuid ei hääletatud (usaldusküsimus). Muudatusettepanekuid on viidatud muudatusettepanekute loetelu või faili allalaadimislingiga. EKRE-070 ei muudetud: julgeolekumaksu (512 SE) vastuhäält ei loeta kaitsekulude vastaseks, nagu KESK-057 puhul."
+}

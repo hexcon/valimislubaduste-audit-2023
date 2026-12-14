@@ -1,0 +1,70 @@
+{
+ "cluster": "Zzzz_fk4_B",
+ "patches": [
+  {
+   "id": "E200-109",
+   "jarjepidevus": "VASTUOLUS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "koalitsioonikompromiss",
+   "toendusmaterjal": "Turba–Rohuküla lõigud on projekteeritud (ehitus hinnanguliselt 115 mln eurot), kuid riik pole ehituseks raha eraldanud (ERR 12.02.2024). 2023. a sügisel selgus, et Rohuküla raudtee oli taastamiskavast välja jäetud. Taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks ja maade omandamist enne EL-i rahastusotsust mõttetuks; Turba–Risti lõik võib edasi minna, kui eelarve raha annab. Riigikogu muudatusettepanekute hääletused (API; numbrid kontrollitud muudatusettepanekute loetelust ja stenogrammist): 389 SE (2024. a eelarve muutmine) 2. lugemine 7.05.2024, EKRE fraktsiooni ettepanek nr 4 eraldada 115 mln eurot Haapsalu–Rohuküla raudtee ehituseks – Eesti 200 fraktsioon 13 vastu, 1 ei hääletanud (16:53); 513 SE (2025. a eelarve) 2. lugemine 14.11.2024, Keskerakonna fraktsiooni ettepanek nr 23 (34 mln eurot Rohuküla raudtee jätkamiseks) ja J. Karilaidi ettepanek nr 24 (40 mln eurot Turba–Risti lõiguks) – mõlemal Eesti 200 fraktsioon 11 vastu (19:59 ja 19:58); 1037 SE (2027. a eelarve) 2. lugemine 11.11.2026, J. Karilaidi ettepanek nr 35 (15 mln eurot ehituse jätkamiseks Ellamaani) – Eesti 200 fraktsioon 12 vastu (45:50). Põhjendus: rahanduskomisjoni ettekandja (A. Akkermann) teatas 7.05.2024, et valitsuse üldine seisukoht oli muudatusettepanekuid mitte toetada, sest enamiku katteallikaks oli märgitud valitsuse reserv, mis püsikulude katteks ei sobi ega ole piisav. Rohuküla raudtee ettepaneku nr 4 (389 SE) katteallikas oli aga sama valitsemisala raudteetaristu arendamise ja korrashoiu kulurida, mitte reserv; 513 SE ettepaneku nr 23 katteallikas oli valitsuse reserv ja nr 24 katteallikas keskvalitsuse kulude vähendamine; 1037 SE ettepaneku nr 35 katteallikas oli valitsuse reserv (muudatusettepanekute loetelud, kontrollitud faktikontrollis 4). 11.11.2026 põhjendas ettekandja lisakulude ettepanekute tagasilükkamist üldiselt rahapuuduse ja sihtotstarbeta reservi mitmekordse ületaotlemisega. Eesti 200 fraktsiooni eraldi põhjendust stenogrammides ei leitud.",
+   "pohjendus": "Ehitust ei ole jätkatud ega rahastatud; selge tähtaeg puudub (vaikimisi märts 2027). Eesti 200 eraldi tegevust ei tuvastatud. [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 fraktsioon hääletas neli korda (389 SE 7.05.2024, 513 SE 14.11.2024 kaks ettepanekut, 1037 SE 11.11.2026) vastu riigieelarve muudatusettepanekutele, mis oleksid rahastanud just Rohuküla raudtee ehituse jätkamist. Hääletused on sättepõhised, mitte koondeelnõu; kuna tagasilükkamist põhjendati katteallika (valitsuse reservi) sobimatuse ja rahapuudusega, on hinnang 5. vooru reegli järgi OSALISELT KOOSKÕLAS, mitte VASTUOLUS; staatus muutmata] [Faktikontroll 4, 14.12.2026: järjepidevus OSALISELT KOOSKÕLAS → VASTUOLUS (roll VASTANE ja vastuolu_liik koalitsioonikompromiss jäävad). Neli sättepõhist hääletust ettepanekute vastu, mis oleksid rahastanud just lubatud ehituse jätkamist; lubadus ei nõua ehituse lõpetamist, seega ei ole vastuolu osaline. Tagasilükkamise põhjus (raha ja sobiva katteallika puudumine) on koalitsioonikompromiss, mitte lubadusega mitteseotud põhjus; sama käsitlus kehtib 2. faktikontrollis kinnitatud E200-078 kohta. Eesti 200 fraktsiooni oma põhjendust ega lubadusega samasuunalist tegu ei leitud. Parandatud fakt: ettepanekute nr 4 ja 24 katteallikas ei olnud valitsuse reserv. Erinevus SDE-013-st (OSALISELT KOOSKÕLAS): SDE hääletas 2024. a samamoodi, kuid 2026. a ettepaneku nr 35 poolt ja tema taristuminister toetas raudteed avalikult; staatus muutmata]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609114307/eelarvestrateegias-raudtee-reale-kirjutatud-raha-laheb-hoopis-laevaehituseks",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/a47e645a-9be6-46ab-a33f-ee0e7fe42239",
+    "https://api.riigikogu.ee/api/votings/1138d78d-60a8-40a4-bb67-281c1e3854a8",
+    "https://api.riigikogu.ee/api/votings/4bc97adf-5850-4a98-8729-d061e2cd8662",
+    "https://api.riigikogu.ee/api/votings/b2ccdf63-803d-430c-82ca-5710fd0eaf06",
+    "https://stenogrammid.riigikogu.ee/202405071000",
+    "https://stenogrammid.riigikogu.ee/202411131400",
+    "https://stenogrammid.riigikogu.ee/202611111400",
+    "https://api.riigikogu.ee/api/files/03c7c6f3-de29-4d18-8477-e815b62f777b/download",
+    "https://api.riigikogu.ee/api/files/3fdd7310-ae9d-49aa-9f02-627243b07b26/download",
+    "https://api.riigikogu.ee/api/files/0978b440-ea82-4705-874e-f9f4d40adb34/download"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "E200-113",
+   "toendusmaterjal": "Auditi käigus ei õnnestunud selle lubaduse kohta sõltumatut tõendit avada (veebiotsingu maht sai enne otsa); kontrollitud allikates (2025–2027 koalitsiooniprogramm, MTA 2026. a maksumuudatuste ülevaade, 2026. ja 2027. a riigieelarve uudised) lubaduse täitmist ei kajastata. Riigikogu lõpphääletused (API): 957 OE lõpphääletus 11.11.2026: 30 poolt, 47 vastu, 24 erapooletut; Eesti 200 fraktsioon 10 vastu, 2 ei hääletanud (seisukoht: vastu). SDE fraktsiooni Riigikogu otsuse eelnõu 957 OE tegi valitsusele ettepaneku töötada välja EL-i 2028–2034 vahendite regionaalselt tasakaalustatud jaotamise põhimõtted; eelnõu ei saanud koosseisu häälteenamust. Eelnõu tekst seab eesmärgiks, et 2028–2034 programmiperioodil suunatakse vähemalt 75% EL-i ühtekuuluvus- ja regionaalpoliitika eesmärke teenivatest investeeringutest väljapoole Tallinna ja Tartu linnapiirkondade majanduslikke mõjualasid (eelnõu tekst, kontrollitud faktikontrollis 4); see on lubadusega samasuunaline, kuid hõlmab ainult ühtekuuluvusvahendeid ja järgmist perioodi ega ole siduv. Eesti 200 fraktsiooni põhjendust auditis ei leitud. Stenogramm 11.11.2026 (957 OE esimene ja ainus lugemine): eelnõu algataja A. Allase ja Isamaa saadiku A. Froschi kirjelduse järgi oleks ettepanek suunanud 2028–2034 ühtekuuluvusvahenditest 75% ühtekuuluvus- ja regionaalpoliitika eesmärkidele, s.t pealinnapiirkonnast välja. Juhtivkomisjoni (rahanduskomisjon) ettekandja M. Võrklaev põhjendas eitavat seisukohta sellega, et juba varem on otsustatud suunata 40% ettevõtlustoetustest regionaalselt, Eesti seisab EL-i läbirääkimistel piirialade lisavahendite eest ja ettepanekuga kaasneks liigne analüüsikoormus. Eesti 200 fraktsiooni eraldi sõnavõttu ei olnud.",
+   "pohjendus": "Kontrollimata: EL-i toetuste regionaalset jaotust ei õnnestunud allikatest kontrollida. [Hääletusandmed 12.12.2026: lisatud 957 OE hääletus (fraktsioon vastu); hinnang muutmata, sest ettepanek ei sätestanud lubatud 2/3 jaotust ja vastuhääletuse põhjust ei leitud] [4. voor 12.12.2026: jääb KONTROLLIMATU; tehtud veebiotsing; EL-i toetuste maakondliku jaotuse koondandmeid 2021–2027 perioodi kohta ei leitud] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE, vastuolu_liik → koalitsioonikompromiss: Eesti 200 hääletas vastu 957 OE-le, mis oleks valitsuselt nõudnud EL-i vahendite regionaalselt tasakaalustatud jaotust (stenogrammi järgi 75% regioonidesse) ehk lubadusega samasuunalist sammu. Vastuolu on kaudne (siduva jõuta ettepanek, lubatud 2/3 jaotust otse ei sätestanud) ja hääletust põhjendati juhtivkomisjonis olemasolevate meetmetega, seega OSALISELT KOOSKÕLAS; staatus KONTROLLIMATU muutmata] [Faktikontroll 4, 14.12.2026: parandatud fakt – 957 OE sisaldas arvulist sihti (vähemalt 75% ühtekuuluvus- ja regionaalpoliitika investeeringutest väljapoole Tallinna ja Tartu linnapiirkondi); hinnang OSALISELT KOOSKÕLAS jääb, sest ettepanek oli siduva jõuta, puudutas järgmist perioodi ja ainult osa EL-i vahenditest ning juhtivkomisjon esitas lubadusega mitteseotud põhjendused]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/68d307d4-25b1-41ec-9c5f-4b8dcb7077b5",
+    "https://stenogrammid.riigikogu.ee/202611111400",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/16dc5d80-7086-48d2-9425-0e164995f70f"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-118",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "pohjendus": "Kontrollimata: valimisjärgseid toidujäätmete andmeid ei leitud; kolmeaastane tähtaeg (umbes 2026) on möödumas. Erakonna ministri ministeerium on algatanud toidujäätmete vähendamise meetmed; 1108 SE eesmärk on lubatuga samas suurusjärgus, kuid tähtaeg (2030) on hilisem kui lubatud kolm aastat ja tööstuse siht väiksem. Tulemusandmed puuduvad, staatus jääb. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 430 SE ja 1108 SE (Kliimaministeeriumi eelnõud)] [Faktikontroll 4, 14.12.2026: järjepidevus KOOSKÕLAS → OSALISELT KOOSKÕLAS (roll PEAMINE ALGATAJA jääb): 430 SE toetab lubadust, kuid erakonna ministri ministeeriumi 1108 SE seab lubatud kolme aasta asemel tähtajaks 2030 ja toidutööstusele väiksema sihi (10%); erakonna enda algatus jääb lubadusest osaliselt maha. Sama käsitlus nagu REF-065 puhul, kus ministeeriumi kava lubatust lühem ajahorisont andis OSALISELT KOOSKÕLAS]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-026",
+   "pohjendus": "Ebamäärane lubadus: „võimalikult madal“ ei ole arvuline siht. Valitsussektori võlg kasvas 19,2%-lt (2022) 24,1%-le SKP-st (2025, Statistikaamet) ja 2027. a eelarve järgi 28,3%-le. Laenamine 2023.–2024. a majanduslanguses ja kaitsekulude katteks mahub lubaduse erandite alla, kuid erakonna ministeerium leevendas ise eelarvereegleid ja erakond kiitis heaks majanduse taastumise ajal suure puudujäägiga eelarved; vastuolu on osaline ja kaudne. Erinevus E200-050-st: Reformierakonna lubadus lubab sõnaselgelt laenata kriisikulude katteks. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS; lisatud 304 SE (Rahandusministeeriumi eelnõu) ning 737 ja 1037 SE hääletused] [Faktikontroll 4, 14.12.2026: võla protsendid ühtlustatud viidatud Statistikaameti allikaga (19,2% ja 24,1%); hinnang muutmata. Eelarvehääletused on võla- ja puudujäägilubaduse puhul lubadusepõhised, mitte koondeelnõu (nagu REF-024 ja E200-050); 304 SE oli usaldusküsimusega seotud]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-083",
+   "pohjendus": "Liitlaste kohalolek jätkub (Briti üksus suureneb 2027), kuid USA vägede arv vähenes 2026. aastal järsult ja edasine kohalolek on ebaselge. Erakonna ministeerium algatas seaduse, mis kiirendab muu hulgas liitlasvägede vastuvõtuks vajaliku taristu rajamist. Liitlaste kohalolek sõltub ka liitlaste otsustest, seega tõend on toetav, mitte tulemust tagav. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud Kaitseministeeriumi eelnõu 789 SE ja selle lõpphääletus] [Faktikontroll 4, 14.12.2026: eemaldatud 8. vooru lisandusega vastuolus olev lause erakonna panuse hindamata jätmise kohta; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-138",
+   "pohjendus": "Toetuse jätkumine on riigieelarvest tagatud, kuid väiksemas mahus ja pausiga 2026. aastal; piisavust ei ole saavutatud. Erakonna minister tagas toetuse jätkumise riigieelarvest (järjepidevus), kuid samal ajal vähendati toetusmäära ja 2026. a vooru ei avatud (piisavus). Tõend on kahesuunaline. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA; Reformierakonna taristuministri 2026. a otsused] [Faktikontroll 4, 14.12.2026: eemaldatud 8. vooru lisandusega vastuolus olev lause ministri rolli kohta; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "ISA-122",
+   "pohjendus": "Omavalitsuste tulubaasi põhimõtteid muudeti ja pensionitulu arvestatakse nüüd varasemast oluliselt rohkem, kuid töö- ja elukohtade paiknemise arvestamist ei tuvastatud; seega osaliselt täidetud. Muudatused tegi valitsus; Isamaa oli opositsioonis. [Hääletusandmed 12.12.2026: lisatud 443 SE hääletus; fraktsiooni seisukoht 'ei osalenud', järjepidevus TÕENDAMATA muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE: Isamaa püüdis peatada 443 SE (pensionitulu tulumaks omavalitsustele), kuid põhjendas seda rahastusallikaga (ümberjagamine omavalitsuste vahel, mitte riigi tuludest), toetades tulubaasi suurendamise eesmärki; osaline vastuolu põhjendatud seisukohaga] [Faktikontroll 4, 14.12.2026: eemaldatud 8. vooru lisandusega vastuolus olev väide, et Isamaa seisukohta ei tuvastatud; hinnang muutmata]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "Faktikontroll 4, rühm B (REF, E200, ISA, SDE 8. vooru 30 kirjet). Hinnang muutus kahes kirjes (E200-109, REF-118), fakt parandati ühes (E200-113), tekst neljas (REF-026, REF-083, REF-138, ISA-122). Aruanne: qa/faktikontroll4_B.md."
+}

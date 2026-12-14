@@ -1,3 +1,270 @@
+# Sõltumatu faktikontroll 4, rühm A: 8. vooru muudatused (EKRE ja Keskerakond)
+
+Kontrolli kuupäev: 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.
+
+**Mida kontrolliti:** kõik 36 kirjet failidest `patch/Zzz_r8_EKRE.json` (18) ja `patch/Zzz_r8_KESK.json` (18). Lähtetekst on võetud failist `out/lubadused.json`, kus 8. voor on juba rakendatud.
+
+**Väljund:** `patch/Zzzz_fk4_A.json`, milles on 15 patši. JSON on valideeritud, väljad kuuluvad hulka ALLOWED ja iga muudetud `pohjendus` lõpeb märkega „[Faktikontroll 4, 14.12.2026: …]“. Teisi faile ei muudetud.
+
+**Kasutatud tööriistad:**
+- Riigikogu API (curl):
+  - 29 viidatud hääletust. Iga hääletuse fraktsioonide jaotuse arvutasin ise üksikhäältest.
+  - Eelnõukirjed: 303, 306, 389 ja 1037 SE ning 279 OE.
+  - Muudatusettepanekute failid:
+    - 303 SE: loetelu (89 ettepanekut) ja 2 saadikute faili;
+    - 306 SE: 21 EKRE saadikute faili ja Keskerakonna fraktsiooni fail;
+    - 389 SE: loetelu;
+    - Keskerakonna fraktsiooni failid 513, 737 ja 1037 SE kohta (sh III lugemise fail);
+    - EKRE fraktsiooni 1037 SE fail ja selle lisa;
+    - Isamaa 306 SE fail (võrdluseks).
+  - Eelnõude tekstid: 76 SE, 282 OE ning 279 OE seletuskiri.
+  - Stenogrammid: 10.09.2025 (668 SE), 18.02.2026 (696 SE) ja 22.04.2026 (785 SE).
+- WebSearch: 0 päringut 5 lubatust.
+
+## Kasutatud reeglid ja otsused
+
+1. **Massiettepanekud (2023. a menetluse venitamine)**
+   - **303 SE:** EKRE saadikud esitasid 89 ettepanekust 86. Hääletati ainult nr 1–61, öisel istungil 9.11.2023 (alates kella 03.00-st). Kõigil EKRE ettepanekute hääletustel oli fraktsiooni seisukoht „ei osalenud“: poolt hääletas 1–4 saadikut, üldjuhul ainult esitajad.
+   - **306 SE:** EKRE saadikud esitasid 21 dokumendis üle 600 ettepaneku. Kuus dokumenti on peaaegu identsed (u 90 ettepanekut igaühes) ja nende summad erinevad 1000 euro kaupa. Näiteks rahvuskaaslaste programmi ettepanekud olid vahemikus 16 996 000 – 17 100 000 eurot ja Haapsalu raudtee ettepanekud 15, 16, 17 ja 19 mln eurot (H.-M. Helme eraldi failis 20 mln eurot). Teine lugemine seoti usaldusküsimusega ja ettepanekuid ei hääletatud.
+   - **Otsus:** mõlemal juhul on tegu nõrga tõendiga ja järjepidevus saab olla kõige rohkem OSALISELT KOOSKÕLAS, kui muud tõendit ei ole.
+2. **389 SE (2024)** ei olnud massiettepanek. EKRE fraktsioon esitas seal neli ettepanekut ja Isamaa kolm. Fraktsiooni enda lubadusepõhine ettepanek on tõend. Ettepaneku nr 4 poolt hääletas 6 EKRE liiget, 9 ei hääletanud.
+3. **Keskerakonna eelarveettepanekud (306, 513, 737 ja 1037 SE)** ei olnud massiettepanekud.
+   - Igaüks oli üks fraktsiooni dokument: 306 SE-le 30 ettepanekut, 513 SE-le 16, 737 SE-le 7 ja 1037 SE-le 9.
+   - Keskerakond hääletas opositsiooni ettepanekute poolt (513 SE: 22 korda 30-st, 737 SE: 29 korda 32-st).
+   - Koondeelnõu reegel neid ei välista, sest tegu on fraktsiooni sihtotstarbelise ettepanekuga.
+4. **Osalise katvuse reegel.** Kasutasin sama reeglit, mida 8. voor rakendas EKRE kirjetele (EKRE-009, -069, -095, -102, -111) ja mis on kirjas faktikontrolli 2 põhimõtetes („eelnõu oleks lubadust täitnud vaid osaliselt“):
+   - kui erakonna tegu kataks ainult osa lubadusest, annab see OSALISELT KOOSKÕLAS;
+   - sama kehtib, kui tegu jääb kvantitatiivsest sihist kaugele alla või on kaudne.
+   - 8. voor ei rakendanud seda reeglit Keskerakonna eelarveettepanekutele, kuigi kirjete enda tekst nimetas puuduvat osa. Need kirjed parandasin (vt b).
+
+## (a) Kirjed
+
+### EKRE
+
+| ID | Tulemus | Põhjendus |
+|---|---|---|
+| EKRE-007 | kinnitatud | 1083 OE (17.11.2026): API järgi EKRE 7 poolt ja 2 ei hääletanud. Kaitseb ainult väikest osa üldisest suveräänsuslubadusest, seega OSALISELT on õige. |
+| EKRE-009 | kinnitatud | 76 SE tekst on kontrollitud: V. Vooglaid kuulus algatamise ajal EKRE fraktsiooni. Eelnõu kriminaliseerib sundimise, ka töösuhte lõpetamisega ähvardamise. Tagasilükkamisel oli EKRE 13 vastu (3 puudus), mis vastab kirjele. 303 SE nr 89 ja 306 SE ettepanek (200 000 €) on massiettepanekud. Kuna 76 SE ei näe ette hüvitist, on OSALISELT õige. |
+| EKRE-045 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. Ainus tõend on 303 SE nr 4, 5 ja 7 (poolt 2, ei hääletanud 12; summad vastavad) ning 306 SE rahvuskaaslaste ettepanekud. Kõik on massiettepanekud, mille poolt fraktsioon ei hääletanud (vt reegel 1). |
+| EKRE-069 | kinnitatud | 306 SE ettepanekud on kontrollitud: Mart Helme 30 mln € (katteallikas arengukoostöö), R. Kokk 10 mln €, A. Frosch 5 mln € ja A. Poolamets 1 mln €. Massiettepanek ja summa jääb sihist kaugele alla, seega OSALISELT on maksimum ja kirje on õige. |
+| EKRE-082 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 303 SE nr 29 (5 mln €) on kontrollitud. Hääletusel oli 1 poolt ja 13 ei hääletanud. Tegu on massiettepanekuga ja muud tõendit ei ole. |
+| EKRE-083 | kinnitatud | 662 SE: EKRE 3 poolt, 4 ei hääletanud, 3 puudus. 306 SE ettepanekud (30 mln ja 10 mln €) on kontrollitud. Massiettepanek, seega OSALISELT on maksimum ja kirje on õige. Rolli PEAMINE ALGATAJA jätsin, kuid see tugineb ainult massiettepanekule. |
+| EKRE-085 | kinnitatud | 668 SE tagasilükkamine (10.09.2025): 7 poolt, kõik EKRE-st. Stenogrammis põhjendab A. Aller eelnõu tagasilükkamist kohalike omavalitsuste kriisiplaanide tööga ja valitsuse liiga laiade volitustega. Kirje on ühtlustatud ISA-055-ga. |
+| EKRE-091 | kinnitatud, märkus | Hinnang on õige. Põhjenduse lõpulause („mitte elanikkonnakaitse eesmärgiga“) on üle võetud EKRE-085-st ega sobi peaministri volituste lubadusega. Kuna see ei ole faktiviga, ei parandanud ma seda. |
+| EKRE-092 | kinnitatud | Sama tõend mis EKRE-085 puhul. 668 SE lõpphääletus: 3 vastu, 3 ei hääletanud, 3 puudus. |
+| EKRE-087 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 303 SE nr 30–45, 48–51 ja 54 on kontrollitud. Nr 45 hääletusel oli EKRE-st 4 poolt ja 11 puudus, nr 54 hääletusel 3 poolt ja 11 puudus. Massiettepanekud ning 335 SE lõpphääletusel EKRE ei osalenud. |
+| EKRE-095 | kinnitatud | 678 OE (22:0, nõutav oli koosseisu häälteenamus): EKRE 7 poolt. Ühekordne lisa ei tõsta pensioni taset, seega OSALISELT. |
+| EKRE-102 | kinnitatud | 619 OE: EKRE fraktsioon, 8 poolt, 2 ei hääletanud. Tegevus on kaudne ja osaline. |
+| EKRE-108 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 279 OE seletuskiri on kontrollitud: eelnõu sisu on ukrainakeelne õpe Eestis ja naasmine on üks põhjendus. Sõjajärgse naasmise toetamist eelnõu ette ei näe, seega on tegu kaudse teoga. Otsene seos on EKRE-109 lubadusega. Sama käsitlus on EKRE-009 ja EKRE-102 puhul. |
+| EKRE-110 | kinnitatud | 282 OE tekst on kontrollitud: kõigi kaitse saajate ja taotlejate taustakontroll ning tervisekontroll. Eelnõu käsitleb lubaduse objekti otse. Kas kontroll on „täielik“, jääb ebamääraseks, seega jätsin KOOSKÕLAS. |
+| EKRE-111 | kinnitatud | 282 OE punktid 4–6 on kontrollitud. |
+| EKRE-112 | kinnitatud | 282 OE punkt 3: kaitset ei anta 18–60-aastastele meestele, kes ei tõenda õigust Ukrainast lahkuda. See on lubaduse tuum. Pikendamise keeldu eraldi ei ole, kuid kirje märgib selle ära. |
+| EKRE-114 | kinnitatud | EKRE fraktsiooni 1037 SE ettepanekud on kontrollitud: −733 000 € pagulastoetusi, −29,335 mln € arengukoostööd ja humanitaarabi, −116,1 mln € Ukraina kaitseabi ja −10 mln € sissemakseid. Mart Helme 306 SE ettepaneku katteallikas oli arengukoostöö. Tegevus on kahesuunaline, seega OSALISELT. |
+| EKRE-118 | **parandatud (tekst)** | Hinnang KOOSKÕLAS jääb, sest 389 SE nr 4 (115 mln €) on fraktsiooni enda lubadusepõhine ettepanek ja see ei ole massiettepanek. Parandused tekstis: (1) 389 SE katteallikas oli kulurida „Raudteetransporditaristu arendamine ja korrashoid“, mitte nimeliselt Rail Baltic; (2) 303 SE ettepanekute (nr 68 ja 78) katteallikas oli reserv ja neid ei hääletatud; (3) Rail Balticu arvel olid ainult 306 SE massiettepanekud. |
+
+### Keskerakond
+
+| ID | Tulemus | Põhjendus |
+|---|---|---|
+| KESK-007 | kinnitatud | 509 SE: Keskerakond 4 poolt, 2 vastu, 1 ei hääletanud. Vastuolu on kaudne ja tuleb koondeelnõust, seega OSALISELT. Roll TOETAJA vastab andmestiku tavale (roll kirjeldab hääletust). |
+| KESK-037 | kinnitatud | 306 SE ja 513 SE: +100 mln € Tervisekassale ravijärjekordade lühendamiseks. Ettepanek on lubadusega otseselt sama. |
+| KESK-038 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 306 SE ettepaneku selgituse järgi on vaja vähemalt 30 mln € hooldereformi elluviimiseks. Omaosaluse lage ettepanek ei käsitle. Tekstist eemaldasin ettepanekus puuduva sõnastuse „omaosaluse vähendamise“. |
+| KESK-039 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 30 mln € on väike osa 2%-st SKP-st (u 0,8 mld €) ja SKP-sihti ei algatatud. Ühtlustatud EKRE-069-ga. |
+| KESK-046 | kinnitatud, tõend täpsustatud | 785 SE II lugemise katkestamise ettepaneku esitasid stenogrammi järgi ühiselt Keskerakonna, Isamaa, SDE ja EKRE fraktsioon (P. Ernits Keskerakonna nimel). Keskerakond oli 4 poolt, 3 puudus. Hinnang on sidus SDE-117 ja ISA-087-ga. |
+| KESK-072 | kinnitatud | 306 SE (+4 mln €), 513 SE (+46 mln €; selgitus: „peab olema jätkuvalt kõigile tasuta“) ja 737 SE (+50 mln €). Ettepanekud käsitlevad lubadust otse. |
+| KESK-073 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 306 SE: +50 mln € teehoidu Jõhvi–Narva lõigu ja Via Baltica jaoks, Tallinna–Tartu maanteed ei nimetata. Ühtlustatud REF-037 ja EKRE-111-ga. |
+| KESK-075 | kinnitatud | 306 SE ja 513 SE: 34 mln € Turba–Risti lõigule („Rohuküla raudtee projektiga jätkamine“). Ettepanek käsitleb lubatud tegevust otse. |
+| KESK-079 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. Ettepanek oli üks Narva üürielamu (9,8 mln €) toetusfondi kaudu, mitte programmi jätkamine eri piirkondades. Kirje tekst ise nimetas seda osaliseks. |
+| KESK-080 | **parandatud (tekst)** | Hinnang jääb. Hääletuste arvud parandatud: kõigil neljal tagasilükkamisel (133, 151, 155 ja 181 SE) oli Keskerakond 10 vastu, mitte „8–10“. |
+| KESK-095 | kinnitatud | 306 SE: +2,5 mln € Team Estoniale. Märkus: hilisematel eelarvetel sama ettepanekut ei tehtud. |
+| KESK-096 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 20 mln € jalgpallihallidele kolmes piirkonnas, mitte igasse maakonda. |
+| KESK-097 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. +1 mln € treenerite toetusmeetmele ei loo seost õpetaja alammääraga. Ühtlustatud EKRE-095-ga. |
+| KESK-101 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. Faktikontroll 3 jättis kirje tõendamata, sest palgaseost ei olnud. Uus tõend (sama +1 mln € mis KESK-097-l) ei loo palgaseost ega puuduta huvikooliõpetajaid. See ei ole piisav „selge uus tõend“ täielikuks kooskõlaks. Faktikontrolli 3 märkus jääb alles. |
+| KESK-102 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 1037 SE: +20 mln € EIS-i rakendusuuringutele. See on väike osa 2% sihi saavutamiseks puuduvast u 0,8%-st SKP-st (u 0,3 mld €). Ühtlustatud EKRE-069-ga. |
+| KESK-119 | **parandatud** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 513 SE ja 737 SE taotlesid tasuta maakonnaliinide taastamist ning kvaliteedi ja kättesaadavuse parandamist. Maakondadevahelist tasuta sõitu ettepanekud ei nimeta. |
+| KESK-120 | kinnitatud | 1037 SE: +40 mln € korterelamute rekonstrueerimise toetuseks (I ja III lugemise failid). Lubaduse tuum on toetuste jätkamine. Ettepanek ei piiritle toetust väljaspool suuri linnu, kuid hõlmab ka neid. |
+| KESK-154 | kinnitatud | 696 SE lõpphääletus: Keskerakond 5 vastu. II lugemise katkestamine: 5 poolt. Stenogrammi (18.02.2026) järgi pidas L. Laats kehtivat reklaami- ja erakondade reklaamiregulatsiooni piisavaks ning kritiseeris platvormide poliitreklaami keelde. Tegu on kaudse vastuoluga, millel on esitatud põhjus, seega OSALISELT. |
+
+**Viidete kontroll:**
+- **Hääletused:** kõigi 29 viidatud hääletuse fraktsioonide arvud vastasid API üksikhäältele, välja arvatud KESK-080 „8–10“.
+- **KESK-102 ja KESK-120 dokumendiviide** `api/documents/9cf87335-…` andis esimesel päringul vastuse „not found“, kordusel aga HTTP 200. Dokument on 1037 SE ettepanekute nimekirjas viitega 1-1/15-1037/10 ja viide on ehtne.
+- Väljamõeldud viiteid ei leitud.
+
+## (b) Erakondadevahelised ja vooru sisesed lahknevused
+
+| Otsus või tõendi liik | Kirjed | Leid ja tegevus |
+|---|---|---|
+| Eelarveettepanek, mis jääb lubatud SKP-määrast kaugele alla | EKRE-069 (OSALISELT) ja KESK-039, KESK-102 (KOOSKÕLAS) | Lahknevus. Parandasin Keskerakonna kirjed OSALISELT KOOSKÕLAS hinnanguks. Sidus on ka REF-034 (OSALISELT). |
+| Tegu katab ainult osa mitmeosalisest lubadusest | EKRE-009, -102, -111 (OSALISELT) ja KESK-073, -079, -096, -119 (KOOSKÕLAS, kuigi tekst nimetas puuduvat osa) | Lahknevus. Keskerakonna kirjed parandatud. KESK-073 on nüüd sidus ka REF-037-ga (2+2 maanteed, OSALISELT). |
+| Samasuunaline raha ilma lubatud taseme või seoseta | EKRE-095 (OSALISELT) ja KESK-097, -101 (KOOSKÕLAS) | Lahknevus, Keskerakonna kirjed parandatud. |
+| 303 ja 306 SE massiettepanekud | EKRE-069, -083 (OSALISELT) ja EKRE-045, -082, -087 (KOOSKÕLAS) | Vooru sisene lahknevus, kolm EKRE kirjet parandatud. |
+| 306 SE fraktsiooni ettepanekud | ISA-039 ja ISA-054 (KOOSKÕLAS) | Ei ole lahknevus. Isamaa 306 SE fail on üks 13 ettepanekuga fraktsiooni dokument, mitte massiettepanek. |
+| Haapsalu–Rohuküla raudtee | EKRE-118 ja KESK-075 (KOOSKÕLAS, oma ettepanekud), E200-109 (OSALISELT, VASTANE) | Sidus. |
+| 785 SE | KESK-046, SDE-117, ISA-087 ja EKRE-044 (KOOSKÕLAS, VASTANE) | Sidus. Keskerakond ja SDE ei osalenud lõpphääletusel, kuid esitasid ühiselt katkestamise ettepaneku. |
+| 668 SE | EKRE-085, -091, -092 ja ISA-055 (OSALISELT, VASTANE) | Sidus. |
+| 678 OE | EKRE-095 (OSALISELT), EKRE-097 (13. pension, KOOSKÕLAS), KESK-017 (5 SE, KOOSKÕLAS) | Sidus, sest lubaduste sisu on erinev. |
+| 279 ja 619 OE | EKRE-108 (nüüd OSALISELT) ja EKRE-109 (KOOSKÕLAS); EKRE-102 (OSALISELT) ja EKRE-103, EKRE-K04 (KOOSKÕLAS) | Sidus: otsene ja kaudne seos on eristatud. |
+
+**Teistele rühmadele (ei parandatud):** KESK-095 ja KESK-120 jätsin KOOSKÕLAS, sest ettepanek vastab lubaduse tuumale. Kui toimetaja rakendab ajalist katvust rangemalt (Team Estonia ettepanek ainult ühel aastal), võib kaaluda OSALISELT hinnangut.
+
+## (c) Paranduste osakaal ja usaldusväärsus
+
+| Rühm | Kirjeid | Patšitud | Hinnang muutus | Ainult tekst |
+|---|---|---|---|---|
+| EKRE | 18 | 5 (28%) | 4 (EKRE-045, -082, -087, -108) | 1 (EKRE-118) |
+| Keskerakond | 18 | 10 (56%) | 9 (KESK-038, -039, -073, -079, -096, -097, -101, -102, -119) | 1 (KESK-080) |
+| **Kokku** | **36** | **15 (42%)** | **13 (36%)** | **2** |
+
+- Kõik hinnangumuutused on suunaga KOOSKÕLAS → OSALISELT KOOSKÕLAS.
+- Rolle, staatuseid ja vastuolu liike ei muudetud.
+- 21 kirjet kinnitati.
+
+**Usaldusväärsuse hinnang:**
+
+- **Faktiline alus on tugev.**
+  - Kõik viidatud hääletused, muudatusettepanekute numbrid, summad, esitajad ja kuupäevad vastasid esmaallikale.
+  - Stenogrammide tsitaadid on parafraseeritud õigesti.
+  - Leidsin kaks tekstiviga: KESK-080 hääletuste arv ning EKRE-118 Rail Balticu omistamine 389 SE ettepanekule.
+- **Nõrk koht on hinnangute rangus ja ebaühtlus.**
+  - 8. voor rakendas osalise katvuse reeglit EKRE kirjetele, kuid mitte Keskerakonna eelarveettepanekutele. Üheksas Keskerakonna kirjes nimetas põhjendus ise puuduvat osa („kõiki maakondi ei katnud“, „palgaseost ei loonud“, „SKP-sihti ei algatatud“), kuid hinnang oli siiski KOOSKÕLAS.
+  - EKRE 2023. a massiettepanekuid käsitleti kolmes kirjes täisväärtusliku tõendina, kuigi samu 306 SE ettepanekuid hinnati teistes EKRE kirjetes OSALISELT.
+- **Pärast parandusi** tuginevad kõik 36 kirjet lubadusepõhisele tõendile ja sama tõendi liiki hinnatakse mõlemal erakonnal ühtemoodi.
+- **Avaldamine:** kirjed sobivad avaldamiseks pärast `Zzzz_fk4_A.json` rakendamist. Patšid jõuavad koondfaili alles pärast `apply_patches.py` ja koondskriptide käivitamist; mina neid ei käivitanud.
+
+
+---
+
+# Faktikontroll 4, rühm B: 8. vooru muudatused (REF, E200, ISA, SDE)
+
+Kontrolli kuupäev on 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.
+
+**Ulatus:** 30 kirjet: `patch/Zzz_r8_REF.json` (12), `Zzz_r8_E200.json` (4), `Zzz_r8_ISA.json` (9) ja `Zzz_r8_SDE.json` (5). Kõigi 30 patši tekst vastab `out/lubadused.json`-ile.
+
+**Väljund:** `patch/Zzzz_fk4_B.json`, 7 patši. JSON on valideeritud, väljad kuuluvad ALLOWED-hulka ja iga muudetud `pohjendus` lõpeb märkusega „[Faktikontroll 4, 14.12.2026: …]“. Fail järjestub pärast `Zzz_r8_*` faile. `apply_patches.py`-d ma ei käivitanud.
+
+**Kontrolli meetod:**
+- **Hääletused:** avasin API-st kõik 34 patšides viidatud hääletust (`/api/votings/{uuid}`) ja arvutasin fraktsioonide jaotuse ise üksikhäältest. Kõik viidatud arvud klappisid.
+- **Eelnõud ja ministeeriumid:** kontrollisin eelnõude algatajaid (`rk_eelnoud.json`) ja ministeeriumi toimikukoode API EIS-teadetest: KAM-25-1346, KLIM-23-0942, KLIM-24-0805, JDM-25-0243 ja SIM-24-0222. Ministrite erakonna ja ametiaja kontrollisin `koalitsioonid.json`-ist.
+- **Eelarve muudatusettepanekud:** API-st laadisin muudatusettepanekute loetelud:
+  - 306 SE (usaldusküsimusega seotud eelnõu loetelu);
+  - 389, 513, 737 ja 1037 SE teise lugemise loetelud (ME21).
+  
+  Ettepanekute järjekorranumbri, sisu, esitaja ja katteallika kontrollisin loetelu järjekorra põhjal.
+- **Eelnõude tekstid:** 957 OE, 928 SE algtekst, 351 SE ja 789 SE seletuskiri.
+- **Stenogrammid (10 istungit):** 7.05.2024, 16.04.2024, 29.07.2024, 27.09.2023, 12.11.2025, 28.01.2026, 17.06.2026, 28.10.2026, 11.11.2026 ja 9.12.2026.
+- **Veeb:** WebSearch 0 päringut 5 lubatust. WebFetchiga avasin 5 lehte: stat.ee ja ERR 1609233081, 1609566424, 1609993405 ning 1610152021.
+
+## Reeglite rakendamise otsused
+
+1. **Koondeelnõu reegel, REF-026 ja REF-098.**
+   - REF-026: võla- ja puudujäägilubaduse puhul on eelarvehääletus lubadusepõhine, mitte koondeelnõu. Sama käsitlus on REF-024 ja E200-050 puhul (faktikontroll 2). 304 SE on usaldusküsimusega seotud, kuid see on ühe teemaga eelnõu (eelarvereeglid) ja Reformierakonna ministri ministeeriumi eelnõu.
+   - REF-098: hinnang ei toetu eelarvehääletusele. Kui tegevustoetuse külmutamise (valitsuse otsus) tõendina kõrvale jätta, annab siduva jõuta avalduse 894 AE poolthääl, milles puudub 1,5% siht, ikkagi OSALISELT KOOSKÕLAS. Sama hinnang on KESK-053 puhul. Hinnang on kinnitatud.
+2. **Massiliste muudatusettepanekute reegel, ISA-039 ja ISA-054.** 306 SE loetelus on u 700 EKRE liikmete ettepanekut. Neis on palju peaaegu identseid variante elanikkonnakaitse ja piirihalduse kohta (nt +26, +27, +28, +29, +30 mln eurot). Isamaa esitas aga ühe tervikliku alternatiiveelarve: u 10 ettepanekut koos katteallikatega, sh +20 mln eurot elanikkonnakaitsele ja +20 mln eurot piirihaldusele (idapiir). Ettepanekute üle ei hääletatud, sest eelnõu oli seotud usaldusküsimusega. **Otsus:** Isamaa ettepanekud ei ole takistamise eesmärgil esitatud massettepanekud, seega jääb kehtima reegel „sätte kohta esitatud fraktsiooni ettepanek loeb“ ja KOOSKÕLAS PEAMINE ALGATAJA on õige. Massiliste ettepanekute reeglit on EKRE-069 puhul rakendatud õigesti (OSALISELT KOOSKÕLAS).
+3. **E200 vastuhääled opositsiooni eelarveettepanekutele.** Hinnang sõltub kahest asjast: kas ettepanek oleks lubadust otse täitnud ja kas erakonnal on muid tegusid. Sama põhimõte kehtib 2. faktikontrollis kinnitatud E200-078 (VASTUOLUS) ja SDE-022 (OSALISELT KOOSKÕLAS) puhul.
+   - **Osaliselt täitvad ettepanekud** annavad OSALISELT KOOSKÕLAS:
+     - E200-166: 1 mln eurot puuduvatele bussiliinidele, lubadus on neli väljumist päevas igast asulast;
+     - E200-098: +40 mln eurot, lubadus on kümnekordne maht;
+     - E200-113: siduva jõuta otsuse eelnõu järgmise perioodi kohta.
+   - **Otse täitvad ettepanekud:** E200-109. Ettepanekud oleksid rahastanud just lubatud raudtee ehituse jätkamist. Tagasilükkamise põhjus oli raha ja katteallika puudumine. See on koalitsioonikompromiss, mitte lubadusega mitteseotud põhjus. Eesti 200 lubadusega samasuunalist tegu ei leitud, seega VASTUOLUS.
+   - **Võrdlus Reformierakonna ja SDE-ga:** mõlemad hääletasid samade ettepanekute vastu, kuid nende vastavad kirjed (REF-119, REF-138, SDE-013) on OSALISELT KOOSKÕLAS. Erinevuse põhjus on mõlemal erakonnal dokumenteeritud vastassuunaline tegu:
+     - Reformierakond: taristuministri renoveerimiskava ja toetuse jätkamine;
+     - SDE: 2026. a ettepaneku nr 35 poolthääl ja taristuministri avalik toetus raudteele.
+   - **Järeldus:** E200 hääli on hinnatud sama reegli järgi nagu Reformierakonna ja SDE omi.
+4. **SDE-117 (KOOSKÕLAS, roll VASTANE).** BRIEF3 reegli järgi annab vastuseis eelnõule, mis on lubadusega vastuolus, tulemuse KOOSKÕLAS ja rolli VASTANE.
+   - 785 SE tagasilükkamise hääletusel oli SDE poolt (6 poolt, 2 ei hääletanud, 1 puudus) ja teise lugemise katkestamise hääletusel samuti poolt (6 poolt).
+   - Stenogrammi (28.01.2026) järgi oli põhjus lubaduse sisu: T. Kiik kritiseeris 80% palgakriteeriumi ja ametiühingute kaasamata jätmist. L. Läänemets ütles fraktsiooni nimel, et SDE toetab suuremat lisandväärtust loova tööjõu sissetoomist.
+   - Lõpphääletusel SDE ei osalenud. Seda ei käsitleta toetusena.
+   - Hinnang on sidus teiste erakondade kirjetega ISA-087, KESK-046 ja EKRE-044 (kõik KOOSKÕLAS ja VASTANE sama eelnõu vastuseisu põhjal). Hinnang on kinnitatud.
+
+## (a) Kirjete kaupa
+
+| ID | Tulemus | Põhjendus |
+|---|---|---|
+| REF-020 | kinnitatud | ERR 25.01.2024: Võrklaev pakkus osalist börsileviimist; ERR 3.01.2025: Ligi ütles, et tükeldamine ei ole päevakorras, ja ta eirab leppe seda punkti. Lepe nägi eraldamise ette. Tõend on kahesuunaline. |
+| REF-026 | parandatud (tekst) | 304 SE (usaldusküsimus, REF 36 poolt), 737 SE ja 1037 SE (36 poolt) vastavad API-le. Hinnang jääb. Põhjenduses olnud võlaprotsendid 19,1/24,0 ühtlustati viidatud stat.ee allikaga: 19,2/24,1. |
+| REF-036 | kinnitatud | 655 SE (JDM-25-0243, Eesti 200 ministeerium): REF 35 poolt. TOETAJA on õige. Eelnõu katab vaid osa lubadusest, kuid vastassuunalist tegu ei ole. |
+| REF-065 | kinnitatud | Sutt (REF) juhtis Kliimaministeeriumi 25.03.2025–15.09.2026. Arengukava ajahorisont on 2035 ja see ei sea raiemahtu, mis on osaline vastuolu. |
+| REF-083 | parandatud (tekst) | 789 SE: KAM-25-1346, kaitseminister Pevkur (REF), REF 33 poolt. Seletuskiri nimetab liitlaste vastuvõtmist. Eemaldati lause „erakonna eraldi panust ei hinnatud“, mis oli 8. vooru lisandusega vastuolus. |
+| REF-091 | kinnitatud | 351 SE: KLIM-23-0942, minister Michal (REF). Seletuskirja järgi kaetakse LNG haalamiskai halduskulud gaasi varumaksest. REF 34 poolt. |
+| REF-093 | kinnitatud, märkus | ERR 11.04.2026: Leis kaitses CRIST-i laeva valikuid (jääklass, hind). Laev on akutoitel ja diisel on varuks. Märkus: artikkel ei ütle, kas laev asendab vana laeva või on viies laev (vt REF-130). |
+| REF-098 | kinnitatud | 894 AE: REF 30 poolt, 4 ei hääletanud, 2 puudus. Avaldus ei sisalda 1,5% sihti. Sidus KESK-053-ga, koondeelnõu reeglit ei rikuta (vt ülal). |
+| REF-117 | kinnitatud | 928 SE (KLIM-24-0805, Sutt) algtekst kohustab omavalitsust koostama energia- ja kliimakava. Tagasilükkamise hääletusel oli REF 33 vastu. 3. faktikontrolli märkus on säilinud. |
+| REF-118 | **parandatud (hinnang)** | KOOSKÕLAS → OSALISELT KOOSKÕLAS. 430 SE toetab lubadust, kuid erakonna ministri 1108 SE seab tähtajaks 2030 (lubatud oli kolm aastat) ja toidutööstusele 10% sihi. Erakonna enda algatus on lubadusest nõrgem, käsitlus on sama mis REF-065 puhul. |
+| REF-119 | kinnitatud | ERR 29.05 ja 30.09.2026 (Leis): renoveerimiskava koostati, kuid rahastus ja toetusmäär on väiksemad. |
+| REF-138 | parandatud (tekst) | Hinnang on kinnitatud (ERR 30.09.2026 kontrollitud). Eemaldati lause „erakonna ministri rolli otsuses ei tuvastatud“, mis oli lisandusega vastuolus. |
+| E200-109 | **parandatud (hinnang ja fakt)** | OSALISELT KOOSKÕLAS → VASTUOLUS (vt otsus 3). Ettepanekud nr 4 (EKRE fraktsioon, 115 mln eurot), nr 23 (KESK fraktsioon, 34 mln eurot), nr 24 (J. Karilaid, 40 mln eurot) ja nr 35 (J. Karilaid, 15 mln eurot) ning nende hääletused vastavad loetelule ja API-le. Fakt parandati: ettepanekute nr 4 ja 24 katteallikas ei olnud valitsuse reserv. |
+| E200-113 | parandatud (fakt) | 957 OE tekst sisaldab sihti: vähemalt 75% ühtekuuluvusinvesteeringutest suunatakse Tallinna ja Tartu linnapiirkondadest välja. Väide „konkreetset jaotusmäära ei olnud“ oli vale. OSALISELT KOOSKÕLAS jääb (siduva jõuta, järgmine periood, Võrklaeva põhjendused stenogrammis). |
+| E200-166 | kinnitatud | 737 SE ettepanek nr 24 (SDE liikmed, 1 mln eurot, katteallikas valitsuse reserv): E200 13 vastu. Põhjendusena räägiti reservi seitsmekordsest ületaotlemisest (stenogramm 12.11.2025). Vastuolu on osaline. |
+| E200-098 | kinnitatud | 1037 SE ettepanek nr 30 (KESK fraktsioon, 40 mln eurot, katteallikaks vastu võtmata astmeline tulumaks): E200 12 vastu. Vastuolu on osaline. |
+| ISA-021 | kinnitatud | 740 SE: 4 poolt, 3 ei hääletanud, 1 puudus. 17.06.2026 ütles T. Lukas: „Isamaa fraktsioon toetab selle seaduseelnõu vastuvõtmist“. |
+| ISA-046 | kinnitatud | 789 SE: Isamaa 6 poolt, 2 puudus; usaldusküsimusega seotud ei olnud. Sidus REF-083-ga. |
+| ISA-072 | kinnitatud | Stenogramm 16.04.2024: Maastik rääkis fraktsiooni nimel, et Isamaa ettepanek oli universaalteenust mitte lõpetada, ja tegi ettepaneku lõpetamist mitte toetada. |
+| ISA-122 | parandatud (tekst) | Hinnang on kinnitatud. 29.07.2024: katkestamise hääletusel Isamaa 6 poolt; Seeder põhjendas vastuseisu ümberjagamisega omavalitsuste vahel ja toetas riigi tuludest tulubaasi suurendamist. Eemaldati väide, et Isamaa seisukohta ei tuvastatud. |
+| ISA-039 | kinnitatud | 306 SE Isamaa ettepanek +20 mln eurot elanikkonnakaitsele (varjumine, evakuatsioon, kriisivarud) on loetelust kontrollitud. Ettepanekud ei olnud massettepanekud (vt otsus 2). |
+| ISA-054 | kinnitatud | 306 SE Isamaa ettepanek +20 mln eurot piirihaldusele (idapiir, PPA lisataotlus) on loetelust kontrollitud. |
+| ISA-012 | kinnitatud | 1022 SE: 2 vastu, 5 ei hääletanud, 1 puudus. Danilson-Järg käsitles ainult vanemahüvitise sätet. TÕENDAMATA jääb. |
+| ISA-052 | kinnitatud | 932 SE: 4 vastu, 4 puudus. Seeder (28.10.2026) nimetas eraldi eelnõu 1059 SE (topeltkodakondsus) kahetsusväärseks. TÕENDAMATA jääb, sest hääletust ei ole. |
+| ISA-033 | kinnitatud | 966 OE: Isamaa 4 poolt, 3 ei hääletanud, 1 puudus, seega jagunenud. TÕENDAMATA jääb. |
+| SDE-117 | kinnitatud | Vt otsus 4. |
+| SDE-066 | kinnitatud | 142 SE tagasilükkamine 27.09.2023: SDE 8 poolt. Eelnõu oleks andnud +50 eurot aastas, mis ei ulatu 1200 euroni, seega vastuolu on osaline. |
+| SDE-067 | kinnitatud | Sama hääletus. Vastuolu puudutab ajastust, sest 400 eurot saavutati 1.04.2026. |
+| SDE-104 | kinnitatud | 548 SE: SIM-24-0222, algatatud 2.12.2024, minister Läänemets (SDE) kuni 11.03.2025. Lõpphääletusel 9 ei hääletanud. |
+| SDE-119 | kinnitatud | 511 SE: tagasilükkamise vastu ja lõpphääletusel poolt. 525 SE (Isamaa): tagasilükkamise poolt (5 poolt). Tõend on kahesuunaline. |
+
+## (b) Erakondadevahelised lahknevused
+
+Ükski 8. vooru kirje ei ole sama otsuse põhjal teistest lahknev pärast E200-109 ja REF-118 parandust. Allpool on lahknevused või lüngad kirjetes, mida 8. voor ei muutnud. Neid ma ei parandanud, sest brief lubab parandada ainult 8. vooru kirjeid. Toimetajal tuleks need üle vaadata.
+
+| Kirje | Lahknevus | Soovitus |
+|---|---|---|
+| ISA-082 (TÕENDAMATA) | Isamaa hääletas Rohuküla raudtee ettepanekute poolt: 513 SE nr 23 ja 24 (8 poolt), 1037 SE nr 35 (7 poolt); 389 SE nr 4 puhul oli jagunenud. KESK-075 on samade ettepanekute põhjal KOOSKÕLAS. | KOOSKÕLAS, roll TOETAJA. |
+| SDE-013 (OSALISELT, PASSIIVNE OSALEJA) | Kirjes puuduvad SDE vastuhääled 2024. a ettepanekutele nr 4, 23 ja 24 ning poolthääl 2026. a ettepanekule nr 35. Hinnang on E200-109 parandusega sidus. | Lisada hääletused tõenditesse. Roll on PASSIIVNE OSALEJA, kuigi E200-l on samade häälte põhjal roll VASTANE; roll tuleks ühtlustada. |
+| SDE-014 (TÕENDAMATA) | SDE liikmed esitasid 737 SE ettepaneku nr 24 (bussiliinid maakonna- ja tõmbekeskuste vahel) ja fraktsioon hääletas poolt (6 poolt). | OSALISELT KOOSKÕLAS või KOOSKÕLAS, roll KAASALGATAJA. |
+| SDE-031 (TÕENDAMATA) | SDE hääletas 1037 SE ettepaneku nr 30 (renoveerimine +40 mln eurot) poolt (9 poolt). | TOETAJA; ettepanek on lubadusest väiksem samm. |
+| SDE-K05 (kampaania, TÕENDAMATA) | Sama sisu nagu SDE-066 ja SDE-067, mis on 142 SE põhjal OSALISELT KOOSKÕLAS, roll VASTANE. | Ühtlustada. |
+| REF-054 (OSALISELT) | Reformierakond hääletas samuti 142 SE tagasilükkamise poolt (27 poolt); see kirjes puudub. Hinnang on sidus. | Lisada tõend. |
+| REF-130 (TÕENDAMATA) | REF-093 parvlaevahange võib olla just viienda parvlaeva hange. | Kontrollida. |
+| E200-126 (TÕENDAMATA) | E200 hääletas 789 SE poolt (13 poolt). REF-083 ja ISA-046 on selle põhjal KOOSKÕLAS, kuid alalise brigaadi lubadusega on seos kaudsem. | Kaaluda. |
+
+Kontrollitud ja sidusad:
+- 785 SE: SDE-117, ISA-087, KESK-046, EKRE-044.
+- 894 AE: REF-098, KESK-053. ISA-024 jääb TÕENDAMATA, sest Isamaa ei osalenud hääletusel.
+- 789 SE: REF-083, ISA-046. KESK-105 jääb TÕENDAMATA, sest KESK ei osalenud hääletusel (3 poolt, 4 puudus).
+- Võla- ja eelarvelubadused: REF-024, REF-026, E200-050.
+- Renoveerimine: REF-119, REF-138 ja E200-098 on kõik OSALISELT.
+- 655 SE: REF-036. ISA-084 jääb TÕENDAMATA, sest Isamaa ei osalenud hääletusel.
+
+## (c) Paranduste osakaal ja usaldusväärsus
+
+| | Kirjeid | Osakaal |
+|---|---|---|
+| Kontrollitud | 30 | 100% |
+| Parandatud kokku | 7 | 23% |
+| sh hinnang muutus (E200-109, REF-118) | 2 | 7% |
+| sh fakt parandatud, hinnang jäi (E200-113) | 1 | 3% |
+| sh ainult tekst (REF-026, REF-083, REF-138, ISA-122) | 4 | 13% |
+| Kinnitatud | 23 | 77% |
+
+**Usaldusväärsus**
+
+- **Faktiline alus on tugev.**
+  - Kõigi 34 viidatud hääletuse fraktsioonide jaotus vastas API üksikhäältele.
+  - Kõik eelarve muudatusettepanekute numbrid, sisu ja esitajad vastasid loeteludele.
+  - Kõik ministeeriumide omistused vastasid EIS-toimikukoodidele ja ministrite ametiaegadele.
+  - Stenogrammide tsitaadid leidsid kinnitust.
+  - Väljamõeldud URL-e ega arve ei leitud.
+  - Faktivigu oli kaks: E200-113 (957 OE sisaldas arvulist sihti) ja E200-109 (katteallikas ei olnud kõigil ettepanekutel reserv).
+- **Hinnangute nõrk koht on piiripealsed juhtumid.**
+  - E200-109 puhul rakendati „põhjendusega hääletus annab OSALISELT“ reeglit sõnasõnaliselt. Varasem pretsedent (E200-078) aga eristab lubadusega mitteseotud põhjust koalitsiooni rahastusotsusest.
+  - REF-118 hindas erakonna enda nõrgemat algatust rangemalt kui REF-065.
+- **Rakendamata jäetud ja tekstivead.**
+  - Koondeelnõu ja massiliste ettepanekute reegleid on 8. voorus rakendatud õigesti. Usaldusküsimuse märge on olemas.
+  - Lisatud tekstiga vastuolus olevad vanad laused tuleks edaspidi lisamisel eemaldada.
+- **Kokkuvõttes** sobivad 8. vooru rühma B kirjed pärast `Zzzz_fk4_B` patši rakendamist avaldamiseks. Toimetaja otsus: kui E200-109 puhul eelistatakse briefi sõnastust 2. faktikontrolli pretsedendile, tuleb see patš tagasi võtta. Sel juhul tuleks ühtlasi üle vaadata ka E200-078.
+
+
+---
+
 # Sõltumatu faktikontroll 3, rühm A: Reformierakond ja EKRE (6. vooru kirjed)
 
 Kontrolli kuupäev on 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.

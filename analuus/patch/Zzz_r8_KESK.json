@@ -1,0 +1,318 @@
+{
+ "cluster": "r8_KESK",
+ "patches": [
+  {
+   "id": "KESK-007",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2026: maksuvaba tulu 700 € kuus, alampalk 886 € ja alates 01.04.2026 946 € (EMTA). Valitsuse eelnõu 509 SE (vastu võetud 4.12.2024) lükkas 2023. a seadusega 2025. aastaks ette nähtud ühtse 700-eurose maksuvaba tulu jõustumise aasta võrra edasi (2025. a jäi kuni 1200-eurose sissetulekuga inimestele 654 eurot) ning tõstis muu hulgas päevaraha ja sõiduauto hüvitise maksuvabu piirmäärasid; lõpphääletusel 4.12.2024 oli Keskerakonna fraktsiooni seisukoht poolt (4 poolt, 2 vastu, 1 ei hääletanud). Fraktsiooni põhjendust stenogrammist (I lugemine 15.10.2024, III lugemine 4.12.2024) ei leitud.",
+   "allikate_urlid": [
+    "https://www.emta.ee/eraklient/maksud-ja-tasumine/tulu-deklareerimine/maksumaarad",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e95c8a2b-a742-4b72-b40a-d3a3610f6d92",
+    "https://api.riigikogu.ee/api/votings/229c159e-6326-43a9-ac49-547e39e51be2"
+   ],
+   "pohjendus": "Maksuvaba tulu (700 €) on alampalgast (946 €) väiksem; tähtaeg vaikimisi märts 2027. Eraldi eelnõu selle punkti kohta ei tuvastatud. [8. voor 14.12.2026: Keskerakonna fraktsioon hääletas 509 SE poolt, mis lükkas maksuvaba tulu tõusu madalapalgalistele aasta võrra edasi; vastuolu on kaudne ja osaline (eelnõu sisaldas ka teisi maksumuudatusi, fraktsioon jagunes 4:2), seega järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → TOETAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-037",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli (ERR 5.11.2026) andmeil ületas 2026. a märtsis ambulatoorse eriarstiabi mediaanootamine paljudel erialadel 42-päevast maksimumi; üle 10 500 esmase visiidi broneeringu oli oodanud üle 60 päeva, neist üle kolmandiku üle 90 päeva. Tervisekassa 2025. a eelarve kasvas 5,8%, kuid ERR-i (24.12.2024) järgi pidid järjekorrad pikenema; Tervisekassa 2026. a puudujääk on alla 90 mln € ja tasakaalu loodetakse 2030. aastaks; tervishoiutöötajate palgakomponendi tõus lükati 2028. aastasse. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada Tervisekassa tegevustoetust 100 mln euro võrra ravijärjekordade lühendamiseks; sama 100 mln euro ettepaneku esitas fraktsioon 2025. a eelarvele (Keskerakonna fraktsiooni muudatusettepanekud 2025. a riigieelarve eelnõule 513 SE (esitatud 30.10.2024)); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608889175/analuus-tervishoiulubadused-ehk-kes-palju-lubab-see-midagi-ikka-jouab",
+    "https://www.err.ee/1610186995/riigikontroll-tervishoiust-palju-reforme-ja-arengukavu-vahe-lahendusi",
+    "https://www.err.ee/1610122354/tervisekassa-loodab-2030-aastaks-eelarvetasakaaluni-jouda",
+    "https://www.err.ee/1609559992/tervisekassa-eelarve-kasvab-kuid-ravijarjekorrad-pikenevad",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://api.riigikogu.ee/api/documents/2ef6710a-d0a4-4385-8e3c-fec71467ccf9"
+   ],
+   "pohjendus": "Ravijärjekorrad ei ole lühenenud, vaid Riigikontrolli andmeil ületavad paljudel erialadel lubatud maksimumi; tervishoiu lisarahastus järjekordade lühendamiseks ei ole tulemust andnud. Tähtaeg vaikimisi 2027. a märts; Keskerakond oli opositsioonis. [8. voor 14.12.2026: fraktsiooni enda riigieelarve muudatusettepanekud 306 SE ja 513 SE (+100 mln € ravijärjekordade lühendamiseks); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-038",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Sotsiaalministeerium: hooldereform jõustus 01.07.2023; omavalitsus tasub hoolduskomponendi (hooldustöötajate kulud) ning katab alla keskmise vanaduspensioni sissetulekuga inimesel puudujäägi kuni keskmise pensionini; üldist omaosaluse lage ei ole. Riik eraldas 2023. a omavalitsustele 39,2 mln €. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada kohaliku omavalitsuse üksuste toetusfondi 32,85 mln euro võrra, millest 30 mln eurot omavalitsustele hooldereformi (hooldekodu omaosaluse vähendamise) elluviimiseks; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.sm.ee/hooldereform",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Reform vähendas omaosalust, kuid ei taga, et see jääb keskmise pensioni piiresse. Reformi otsustas eelmine Riigikogu koosseis; Keskerakonna rolli ei tõendatud. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+30 mln € omavalitsustele hooldereformi rahastamiseks); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-039",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Lubaduse olemasolu kinnitab ka ERR-i 2023. a analüüs. Praegust osakaalu SKP-st ei leitud. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut anda omavalitsustele hooldereformi elluviimiseks täiendavalt 30 mln eurot; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata. Pikaajalise hoolduse 2% SKP sihti fraktsioon eelnõuna ei esitanud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1608893720/analuus-erakondade-helded-sotsiaalkaitse-lubadused-eeldavad-maksumuudatusi",
+    "https://www.sm.ee/hooldereform",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg 2035. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE suurendada pikaajalise hoolduse rahastust (+30 mln €) on lubadusega samasuunaline; SKP-sihti ennast eraldi ei algatatud; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-046",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikogu võttis 4.05.2026 vastu välismaalaste seaduse muudatuse (785 SE, tööjõupuudusega tegevusalade erisus; 45 poolt, 31 vastu): üldise sisserände piirarvu (0,1% alalisest elanikkonnast) kõrvale loodi eraldi erisus kuni 0,2% elanikkonnast majanduskasvu korral (muidu 0,1%), palgakriteerium 80% Eesti keskmisest brutopalgast, Töötukassa loata. Nimeline hääletus: Reformierakond 33 ja Eesti 200 10 poolt; Isamaa 7, EKRE 10, Keskerakond 2 ja SDE 2 vastu (SDE-st 5 ei hääletanud). Valitsus kinnitas 10.12.2026 20 puudujäägisektorit ja erisuse mahuks 2027. aastal kuni 2569 elamisluba. Fraktsiooni tasemel: 785 SE (04.05.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus), st fraktsioon tervikuna hääletusel ei osalenud. Ka ühtse loa direktiivi ülevõtmise (786 SE, samal päeval) ja rändemenetluste tõhustamise (548 SE) lõpphääletusel Keskerakonna fraktsioon ei osalenud. Uus tõend: 785 SE teise lugemise katkestamise hääletusel 22.04.2026 hääletas Keskerakonna fraktsiooni seisukoht poolt (4 poolt, 3 puudus), st fraktsiooni kohalolijad toetasid eelnõu menetluse peatamist; esimese lugemise tagasilükkamise hääletusel (28.01.2026) ja lõpphääletusel fraktsioon tervikuna ei osalenud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610013904/riigikogu-lihtsustas-valistoojou-eestisse-toomist",
+    "https://www.err.ee/1610221333/valitsus-kinnitas-valistoojou-kaasamise-piirarvu-jargmiseks-aastaks",
+    "https://api.riigikogu.ee/api/votings/1ecf0d80-5f17-47f2-91e9-49ae0a6efaab?lang=et",
+    "https://api.riigikogu.ee/api/votings/2a8c1a3f-62ed-4213-9738-dd9a7dcdcbb0",
+    "https://api.riigikogu.ee/api/votings/0d5da8bc-5b21-499f-8956-750057d3aab5",
+    "https://api.riigikogu.ee/api/votings/c69c432d-8228-4710-9a4b-c00f8e5974de",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2041a802-27ac-4bd5-8668-df9dce31b376"
+   ],
+   "pohjendus": "Sektoripõhine kord loodi, kuid selle palgakriteerium on 80% Eesti keskmisest, mitte üle keskmise; tulemus ei vasta lubadusele. Selge tähtaeg puudub. Keskerakonna fraktsiooni seitsmest liikmest hääletas vastu kaks, ülejäänud ei hääletanud või puudusid; kuna fraktsioon tervikuna ei osalenud, ei saa vastuseisu erakonnale omistada (varasem hinnang tugines kahe saadiku häälele). [Hääletusandmed 12.12.2026: 785 SE fraktsiooni seisukoht \"ei osalenud\"; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll VASTANE → PASSIIVNE OSALEJA] [8. voor 14.12.2026: 785 SE (palgakriteerium 80% keskmisest) teise lugemise katkestamise hääletusel oli fraktsiooni seisukoht poolt; see on vastuseis lubadusest madalamale palganõudele, kuid lõpphääletusel fraktsioon tervikuna ei osalenud; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll PASSIIVNE OSALEJA → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-072",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2023. a aprilli koalitsioonileppes otsustati kõigile tasuta maakondlik ühistransport lõpetada; tasuta sõit jäi lastele, eakatele ja puuetega inimestele (ERR 08.04.2023). ERR-i 2023. a rohepöörde analüüsi järgi oli Keskerakond ainus erakond, kes lubas tasuta maakonnaliinide jätkamist. Keskerakonna fraktsioon esitas kolme aasta riigieelarvetele muudatusettepanekud tasuta maakondliku ühistranspordi säilitamiseks või taastamiseks: Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) (+4 mln € ühistransporditeenusele tasuta maakondliku ühistranspordi säilitamiseks), Keskerakonna fraktsiooni muudatusettepanekud 2025. a riigieelarve eelnõule 513 SE (esitatud 30.10.2024) (+46 mln € maakondliku ühistranspordi säilitamiseks; põhjendus: maakondlik ühistransport peab jääma kõigile tasuta) ja Keskerakonna fraktsiooni muudatusettepanekud 2026. a riigieelarve eelnõule 737 SE (esitatud 22.10.2025) (+50 mln € tasuta maakondliku ühistranspordi taastamiseks üle Eesti); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://www.err.ee/1608900884/analuus-rohepoorde-suurim-pidur-on-otsustamatus",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://api.riigikogu.ee/api/documents/2ef6710a-d0a4-4385-8e3c-fec71467ccf9",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cac6c58a-c884-423d-99b4-994b670b649a",
+    "https://api.riigikogu.ee/api/documents/f42ecf71-984b-4063-99c1-8e86da2cb645"
+   ],
+   "pohjendus": "Lubadusel pole sõnaselget tähtaega (vaikimisi märts 2027) ja tulemus liikus vastupidises suunas: 2024. a algusest kehtib maakonnaliinidel pilet (vähemalt 1,50 eurot või kuukaart 25 eurot), tasuta sõit jäi alla 20- ja vähemalt 63-aastastele. Otsuse tegi koalitsioon, Keskerakond oli opositsioonis, mistõttu erakonna vastutegevust ei ole ja staatus on ühtlustatud teiste tähtajata lubaduste reegliga. [8. voor 14.12.2026: fraktsiooni riigieelarve muudatusettepanekud 306 SE, 513 SE ja 737 SE tasuta maakondliku ühistranspordi rahastamiseks; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-073",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Lubadust tutvustas T. Aas ERR-is 22.12.2022. Teehoiukava 2026–2029 järgi valmivad Tallinna–Pärnu ja Tallinna–Tartu maantee 2+2 lahendusena 2035. aastaks; Jõhvi–Narva lõik võib neljarajaliseks saada alles kümnendi pärast. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada riigimaanteede remondi koondprojekti 50 mln euro võrra, sh Tallinna–Narva maantee Jõhvi–Narva lõigu neljarealiseks ehitamiseks ja Via Baltica väljaehitamise jätkamiseks; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata. Tallinna–Tartu maanteed ettepanek eraldi ei nimetanud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609940042/tuleva-nelja-aasta-jooksul-suunatakse-teehoidu-rohkem-kui-miljard-eurot",
+    "https://www.err.ee/1609830651/tee-johvi-ja-narva-vahel-voib-neljarajaliseks-saada-alles-kumnendi-parast",
+    "https://www.err.ee/1608828700/keskerakond-lubab-noudepohist-tasuta-uhistransporti-ja-2-2-maanteid",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2030 ja see pole saabunud, kuid kehtiva teehoiukava järgi valmivad Tartu ja Pärnu suund alles 2035 ning Narva suund hiljem, mistõttu 2030. a siht on ametlike plaanide järgi saavutamatu. Keskerakond on opositsioonis. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+50 mln € teehoidu, sh Narva ja Pärnu suuna neljarealiseks ehitamine) on lubadusega kooskõlas; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-075",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Turba–Rohuküla raudtee on projekteeritud, kuid ehitusraha pole eraldatud; taristuminister Leis (4.04.2026) pidas rahastust kaheldavaks ja maade omandamist enne EL-i rahastusotsust ennatlikuks. Keskerakonna fraktsioon tegi kahe aasta riigieelarvele ettepaneku eraldada 34 mln eurot Rohuküla raudtee jätkamiseks (Turba–Risti lõigu ehitus): Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) ja Keskerakonna fraktsiooni muudatusettepanekud 2025. a riigieelarve eelnõule 513 SE (esitatud 30.10.2024); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609250604/haapsalu-raudtee-on-projekteeritud-kuid-ehituseks-pole-riik-raha-eraldanud",
+    "https://www.err.ee/1609986501/leis-maade-omandamist-haapsalu-raudtee-ehitamiseks-veel-moistlikuks-ei-pea",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://api.riigikogu.ee/api/documents/2ef6710a-d0a4-4385-8e3c-fec71467ccf9"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg on 2027 ja see pole saabunud, kuid ehitus pole alanud ega rahastatud, seega rong Haapsallu 2027. a ei jõua. Keskerakond on opositsioonis. [8. voor 14.12.2026: fraktsiooni riigieelarve muudatusettepanekud 306 SE ja 513 SE (34 mln € Rohuküla raudtee ehituseks); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-079",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Riigikontrolli 2024. a septembri auditi järgi ehitati 2018–2019 taotlusvoorude toel liikuvale tööjõule 12 maja 239 korteriga ning väikese sissetulekuga inimestele 9 maja kaheksas omavalitsuses; taristuminister Vladimir Svet (SDE, 23.07.2024–11.03.2025) pidas programmi jätkamist vajalikuks ja koalitsioonilepe nimetas meetme jätkamist prioriteediks. 4.11.2026 tutvustas taristuminister Kuldar Leis (Reformierakond) plaani rajada paari aastaga maakonnakeskustesse ja väikelinnadesse 1000 üürikorterit Euroopa Investeerimispanga laenude toel; kaardistatud oli üle 130 krundi, ehitust ei olnud alustatud. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut eraldada omavalitsuste toetusfondi kaudu 9,8 mln eurot Narva linna üürielamu (kaks maja, 40 korterit avaliku sektori spetsialistidele) rajamiseks; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://kesknadal.ee/2023/01/14/tonis-molder-eesti-keskerakonna-valimisplatvorm-parandab-inimeste-elujarge/",
+    "https://www.err.ee/1609450415/riigikontroll-uurimajade-programmi-tulemuslikkus-jatab-soovida",
+    "https://www.err.ee/1610186296",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Riiklikult toetatud üürielamute meede jätkub ja 2026. a lõpus on kavandamisel 1000 üürikorterit eri piirkondades, kuid uusi maju perioodil 2023–2026 ei õnnestunud tuvastada. Keskerakond on opositsioonis. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (9,8 mln € üürielamu rajamiseks Narva); ettepanek puudutas üht piirkonda, mitte kogu programmi; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-080",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekuid suurendada kohaliku omavalitsuse üksuste toetusfondi (nt 30 mln € investeeringuteks ja 15 mln € kohalike teede hoiuks) ning Keskerakonna fraktsiooni muudatusettepanekud 2025. a riigieelarve eelnõule 513 SE (esitatud 30.10.2024) ettepanekut suurendada omavalitsuste tasandusfondi 79 mln euro võrra ja kohalike teede toetust 29 mln euro võrra; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata. Lisaks hääletas fraktsioon 25.10.2023 EKRE eelnõude (nt 155 SE, 151 SE, 133 SE, 181 SE), mis suurendanuks omavalitsustele laekuvat tulumaksu osa, esimese lugemise tagasilükkamise vastu (fraktsiooni seisukoht vastu, 8–10 vastu).",
+   "allikate_urlid": [
+    "https://www.err.ee/1609349919/valitsus-kiitis-heaks-omavalitsuste-rahastamise-muudatused",
+    "https://www.err.ee/1610149276/kohalike-omavalitsuste-rahastamist-ootab-jargmisest-aastast-suur-muudatus",
+    "https://www.err.ee/1608894917/analuus-riigivalitsemine-erakondade-valimisprogrammides",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://api.riigikogu.ee/api/documents/2ef6710a-d0a4-4385-8e3c-fec71467ccf9",
+    "https://api.riigikogu.ee/api/votings/39797f4b-4b93-4d26-b54c-20ad792de86f",
+    "https://api.riigikogu.ee/api/votings/51019c50-4b71-4b7c-beff-e8940986ce7a",
+    "https://api.riigikogu.ee/api/votings/9913ce4a-0934-43a7-a93c-685b90f81ac8",
+    "https://api.riigikogu.ee/api/votings/1b6a74e9-6042-4dea-af1c-180a259f2cdd"
+   ],
+   "pohjendus": "Ebamäärane lubadus: mõõdik puudub. Faktina: 2024. a muudatus jagas omavalitsuste tulumaksutulu ümber eelarveneutraalselt ja 2026. a eelnõu järgi liidetakse toetusfondi osa alates 2027 tulubaasi, andes omavalitsustele suurema otsustusvabaduse. [8. voor 14.12.2026: fraktsiooni riigieelarve muudatusettepanekud 306 SE ja 513 SE omavalitsuste rahastuse suurendamiseks ning vastuhääl EKRE tulumaksuosa eelnõude tagasilükkamisele; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA; staatus jääb ebamäärase lubadusena KONTROLLIMATU]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-095",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "EOK lepingutes olid tipp- ja koondisespordi read 2023. a kokku ligikaudu 6,69 mln eurot (koondiste toetus 1,09 mln, olümpiaettevalmistus 2,89 mln, tippspordi toetus 2,71 mln); 2024. ja 2025. a Team Estonia 4,69 mln ja Team Estonia koondiste toetus 3,01 mln ehk kokku 7,70 mln eurot. Kasv 2024. aastal (~1,0 mln) tuli samal ajal EOK tegevustoetuse vähenemisega (1,91 → 0,92 mln) ning EOK kogutoetus vähenes. 2025. aastal Team Estonia rahastus ei kasvanud. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada Team Estonia toetust 2,5 mln euro võrra (saavutusspordi toetamine, ettevalmistus Pariisi olümpiamängudeks); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://adr-docs.karlerss.com/3WeeaZpHkzoJz7RIU6Gaxvv67XtYTrYj/Tegevustoetus_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/PQ6UpGakxpFukkBkUD4iMgLd6g3EWHla/Tegevustoetus 2024_Eesti Olümpiakomitee.pdf",
+    "https://adr-docs.karlerss.com/crIVyJ8BWQMYjsMRkE2nPqYpTRPjXx2l/Tegevustoetus 2025- Eesti Olümpiakomitee.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Team Estoniaga seotud read kasvasid 2024. aastal ligikaudu 1 mln euro võrra, kuid 2025. aastal mitte; iga-aastast kasvu ei toimunud. Ridade nimetused muutusid 2024, mistõttu võrdlus on ligikaudne. Keskerakond oli opositsioonis. [Faktikontroll 2, 12.12.2026: allikas adr-docs.karlerss.com on kolmanda osapoole peegelsait (ametliku dokumendiregistri dokumentide koopiad, mitte ministeeriumi enda register); dokumentide sisu (lepingud/käskkirjad) näib autentne, kuid algset registrikirjet ei õnnestunud leida – viide tuleks asendada ministeeriumi dokumendiregistri lingiga; hinnang muutmata] [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+2,5 mln € Team Estoniale); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA; faktikontrolli märkus allika kohta jääb kehtima]",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "KESK-096",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut eraldada Kultuuriministeeriumi investeeringuteks 20 mln eurot jalgpalli sisehallide ehituse jätkamiseks Kagu-Eestis, Tartumaal ja Harjumaal; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Sõnaselge tähtaeg 2027; seisu ei kontrollitud. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+20 mln € sisehallide ehituseks kolmes piirkonnas); kõiki maakondi see ei katnud; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-097",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Klubijuhi andmetel oli kvalifitseeritud treeneri brutopalk 2024. aastal 1400 eurot, õpetaja töötasu alammäär samal aastal 1820 eurot (2026: 1970 eurot). Riik kattis 2024. a pool treeneri palgast (ca 12,3 mln eurot), 2025. a vähendati osa 45%-le (ca 11,8 mln eurot). Keskerakond oli opositsioonis. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada treenerite tööjõukulu toetusmeedet 1 mln euro võrra 13,3 mln euroni (toetus ka 4. kutsetaseme noortetreeneritele ja suurem toetus 6.–8. kutsetasemele); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat",
+    "https://www.err.ee/1609904155/valitsus-kinnitas-opetajate-tootasu-alammaaraks-1970-eurot",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Treenerite palk jääb õpetaja alammäärast (2024: 1820 eurot) ligi veerandi võrra madalamaks ja riigi toetus vähenes 2025. aastal. Vaikimisi tähtaeg pole möödas. Treenerite palga andmed pärinevad ühe klubijuhi hinnangust. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+1 mln € treenerite palgatoetuseks) on lubadusega samasuunaline, kuid ei seo treenerite palka õpetaja alammääraga; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-102",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Statistikaameti andmetel oli ettevõtlussektori T&A kulu 2022. a 0,99%, 2023. a 1,06%, 2024. a 1,18% ja 2025. a 1,17% SKP-st (T&A kogukulu 2025. a 2,08% SKP-st). Keskerakonna fraktsiooni muudatusettepanekud 2027. a riigieelarve eelnõule 1037 SE (esitatud 29.10.2026 ja III lugemiseks 25.11.2026) sisaldasid ettepanekut eraldada täiendavalt 20 mln eurot Ettevõtluse ja Innovatsiooni Sihtasutuse rakendusuuringute programmile ettevõtete teadus- ja arendustegevuse toetamiseks; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://stat.ee/en/avasta-statistikat/valdkonnad/infotehnoloogia-innovatsioon-ja-teadus-arendustegevus/research-and-development",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/776c8e2a-5c25-469a-863f-f1abcb5470b8",
+    "https://api.riigikogu.ee/api/documents/9cf87335-8762-4487-b31c-313d8c8160c2"
+   ],
+   "pohjendus": "Ettevõtlussektori T&A kulu kasvas 0,99%-lt 1,17%-ni SKP-st, kuid on sihist (2%) kaugel; tähtaeg vaikimisi märts 2027. Opositsioonierakonna mõju ei ole tõendatav. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 1037 SE (+20 mln € ettevõtete T&A toetuseks) on lubadusega samasuunaline; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-119",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2023. a koalitsioonileppe alusel lõppes 2024. aastast üldine tasuta sõit maakonnaliinidel: pilet vähemalt 1,50 eurot (kuukaart alates 25 eurot), tasuta sõit jäi alla 20- ja vähemalt 63-aastastele (sama fakt KESK-072 ja E200-106 kirjes). Maakondadevahelist tasuta sõitu ei ole kehtestatud. Keskerakonna fraktsiooni muudatusettepanekud 2026. a riigieelarve eelnõule 737 SE (esitatud 22.10.2025) sisaldasid ettepanekut suurendada ühistransporditeenuse toetust 50 mln euro võrra, et taastada tasuta maakondlik ühistransport üle Eesti ning parandada selle kvaliteeti ja kättesaadavust; 2025. a eelarvele tegi fraktsioon ettepaneku +46 mln € maakondliku ühistranspordi säilitamiseks (Keskerakonna fraktsiooni muudatusettepanekud 2025. a riigieelarve eelnõule 513 SE (esitatud 30.10.2024)); muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata. Maakondadevahelist tasuta sõitu ettepanekud eraldi ei nimetanud.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609206253/ulevaade-jargmisest-aastast-tousevad-maksud-ja-langevad-peretoetused",
+    "https://www.err.ee/1608941486/loodav-voimuliit-avalikustas-koalitsioonileppe",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cac6c58a-c884-423d-99b4-994b670b649a",
+    "https://api.riigikogu.ee/api/documents/f42ecf71-984b-4063-99c1-8e86da2cb645",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5b83028-9895-45eb-9b5c-df9b5e3fa9f9",
+    "https://api.riigikogu.ee/api/documents/2ef6710a-d0a4-4385-8e3c-fec71467ccf9"
+   ],
+   "pohjendus": "Tulemus liikus lubadusele vastupidises suunas (üldine tasuta sõit kaotati), kuid seda tegi valitsus; vaikimisi tähtaeg märts 2027. Keskerakonna eraldi tegevust selles küsimuses ei leitud. [8. voor 14.12.2026: fraktsiooni muudatusettepanekud 513 SE ja 737 SE maakonnaliinide rahastuse suurendamiseks ja tasuta sõidu taastamiseks; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-120",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "2026. a aprilli 80 mln euro suuruses korterelamute rekonstrueerimistoetuse voorus sai toetuse 154 maja (üle 520 taotluse); valitsus annab järgmise nelja aasta jooksul riigieelarvest 160 mln eurot, kuid toetusmäär langeb 30–50%-lt 20%-le (sama fakt E200-098 kirjes). Keskerakonna fraktsiooni muudatusettepanekud 2027. a riigieelarve eelnõule 1037 SE (esitatud 29.10.2026 ja III lugemiseks 25.11.2026) sisaldasid ettepanekut suurendada korteriühistutele antavat korterelamute rekonstrueerimise toetust täiendavalt 40 mln euro võrra; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata. Ettepanek ei piiritlenud toetust väljaspool suuri linnu.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609994845/rekonstrueerimise-toetusvoorust-saab-riigi-toel-korda-154-maja",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/776c8e2a-5c25-469a-863f-f1abcb5470b8",
+    "https://api.riigikogu.ee/api/documents/9cf87335-8762-4487-b31c-313d8c8160c2"
+   ],
+   "pohjendus": "Toetuste maksmine jätkub, kuid väiksema toetusmääraga; väljaspool suurlinnu antava toetuse osa ei kontrollitud. Keskerakonna rolli ei saa tõendada. [8. voor 14.12.2026: fraktsiooni muudatusettepanek 1037 SE (+40 mln € korterelamute rekonstrueerimise toetuseks); järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-154",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Reklaamiseaduse ja isikuandmete kaitse seaduse muutmise seadus 696 SE (valitsus; EL-i poliitreklaami läbipaistvuse määruse rakendamine; vastu võetud 18.02.2026, 42 poolt, 26 vastu; Keskerakonna fraktsioon vastu 5) nõuab poliitreklaamimärgist ja läbipaistvusteadet, kuid ei piira poliitreklaami mahtu ega taga võrdset eetriaega. Uus tõend: 696 SE teise lugemise katkestamise hääletusel 11.02.2026 oli Keskerakonna fraktsiooni seisukoht poolt (5 poolt). III lugemisel 18.02.2026 põhjendas L. Laats fraktsiooni nimel vastuseisu ülereguleerimise, halduskoormuse ja suurte trahvidega ning leidis, et reklaam, sh erakondade reklaami ostmise tingimused, on juba praegu hästi reguleeritud.",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/99053466-1b88-438f-9330-4d05b136b630",
+    "https://api.riigikogu.ee/api/votings/2cf02a21-acae-4956-ba8e-b544ed505b50",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/26e12dab-ed43-4966-be8a-074edbcf6416",
+    "https://stenogrammid.riigikogu.ee/202602181400"
+   ],
+   "pohjendus": "Poliitreklaami piiranguid ega võrdse eetriaja nõuet ei ole kehtestatud; vastu võetud muudatus puudutab läbipaistvust. Keskerakonna vastuhääl läbipaistvusnõuetele ei ole lubadusega otseselt seotud, seega järjepidevust ei saa tõendada. [8. voor 14.12.2026: stenogrammi järgi pidas fraktsioon erakondade reklaami kehtivat regulatsiooni piisavaks, mis on poliitreklaami piiramise lubadusega kaudselt vastuolus; vastuhääl oli põhjendatud EL-i määruse bürokraatia ja trahvidega ning eelnõu ei puudutanud reklaami mahtu ega eetriaega, seega järjepidevus TÕENDAMATA → OSALISELT KOOSKÕLAS, roll → VASTANE]",
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "KESK-101",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Huvikooliõpetajate palga seost õpetaja töötasu alammääraga ei ole kehtestatud: riiklik palgatoetuse tingimus (vähemalt 90/100% kooliõpetaja alammäärast) kehtib lasteaiaõpetajatele, huvikooliõpetajate ja noorsootöötajate kohta sellist seost ei tuvastatud (sama fakt SDE-040 kirjes). Keskerakonna fraktsiooni ettepanekud 407 OE (2024) ja 945 OE (2026) suurendada noorte huvitegevuse toetust lükati tagasi; need käsitlesid huvitegevuse rahastust, mitte huvikooliõpetajate palka. ERR 18.12.2024: riik katab kvalifitseeritud treeneri 1400-eurosest brutokuupalgast poole (2025. aastal 45%) ja treenerite tasu on püsinud kolm aastat samal tasemel; seost õpetaja töötasu alammääraga artikkel ei nimeta ega seda ole kehtestatud. Keskerakonna fraktsiooni muudatusettepanekud 2024. a riigieelarve eelnõule 306 SE (esitatud 1.11.2023) sisaldasid ettepanekut suurendada treenerite tööjõukulu toetusmeedet 1 mln euro võrra 13,3 mln euroni; muudatusettepanekute loetelu järgi jäeti ettepanek arvestamata.",
+   "allikate_urlid": [
+    "https://www.err.ee/1609245990/streik-toi-omavalitsustesse-segaduse-lasteaiaopetajate-palga-kusimuses",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/777ea9ab-142f-41f1-886c-397d22dfc101",
+    "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.err.ee/1609555069/valitsus-karpis-spordiklubide-treenerite-palkadeks-moeldud-summat",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eecf6951-4ce2-4c7b-89f3-7c4dd0779bec",
+    "https://api.riigikogu.ee/api/documents/642ec6d8-026d-46c2-80f0-14a4c26d4010"
+   ],
+   "pohjendus": "Lubatud palgaseost ei ole tekkinud; tähtaeg vaikimisi märts 2027. Keskerakonna huvitegevuse rahastamise ettepanekud on seotud, kuid ei käsitle palgaseost, mistõttu järjepidevust ei saa tõendada. [Faktikontroll 3, 14.12.2026: kokkuvõttesse lisatud treenerid (programmi lk 3 punkt seob õpetaja töötasu alammääraga nii huvihariduse kui ka treenerite palgad); lisatud treenerite palgatoetuse tõend (ERR 18.12.2024); hinnang muutmata] [8. voor 14.12.2026: fraktsiooni muudatusettepanek 306 SE (+1 mln € treenerite palgatoetuseks) on lubaduse treenerite osaga samasuunaline, kuigi palgaseost see ei loonud; hinnatud samamoodi nagu KESK-097; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → PEAMINE ALGATAJA; faktikontrolli märkus jääb kehtima]",
+   "usaldusvaarsus": "keskmine",
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "8. voor (14.12.2026): Keskerakonna 108 TÕENDAMATA programmikirjet kontrolliti uute hääletusandmete (tagasilükkamine, muudatusettepanekud, katkestamine), eelnõude registri ja Keskerakonna fraktsiooni riigieelarve muudatusettepanekute (306, 513, 737, 1037 SE) põhjal. Lisaeelarvetele (456, 651, 733, 910, 1019 SE) ja eelarvemuudatustele (389, 517 SE) fraktsioon muudatusettepanekuid ei esitanud. Lisaks kontrolliti 12 Zy/Zz-ga kattuvat kirjet (KESK-101, -103, -105, -106, -107, -111, -137, -144, -147, -148, -150, -155); muudeti ainult KESK-101."
+}

@@ -1,0 +1,189 @@
+{
+ "cluster": "Zx_r8_REF",
+ "patches": [
+  {
+   "id": "REF-020",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "VASTANE",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "Jaanuaris 2023 teatas toonane valitsus, et eraldamise otsust ei tehta. Hilisemat eraldamisotsust ei leitud; 2025. a koondas Eesti Energia elektriäri tütarfirmasse Enefit. ERR 25.01.2024: Reformierakonna rahandusminister Mart Võrklaev tegi ettepaneku Elektrilevi Eesti Energiast eraldamise asemel osa Elektrilevist börsile viia; koalitsioonileppes (Reformierakond, Eesti 200, SDE, 2023) oli Elektrilevi eraldamine kirjas. ERR 3.01.2025: Reformierakonna rahandusminister Jürgen Ligi (omanikuministeerium) ütles, et Eesti Energia tükeldamine ei ole päevakorras ega anna energiavarustusele kindlust ning et ta koalitsioonileppe seda punkti ei järgi.",
+   "pohjendus": "Eraldamist ei ole toimunud ja otsust ei leitud; ametlikku loobumist samuti mitte. Erakonna allkirjastatud 2023. a koalitsioonilepe toetas eraldamist, kuid erakonna rahandusministrid asendasid selle esmalt osalise börsileviimise kavaga ja 2025. a jaanuaris teatas omanikuministeeriumi juht, et tükeldamine ei ole päevakorras. Ametlikku valitsuse loobumisotsust ei leitud, seega staatus jääb; järjepidevus on osaline, sest tõend on kahesuunaline. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS ja roll → VASTANE; leitud Reformierakonna rahandusministrite seisukohad (Võrklaev 2024, Ligi 2025)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1608855650/praegune-valitsus-elektrilevi-eraldamise-otsust-ei-tee",
+    "https://www.err.ee/1608969229/durejko-elektrilevi-olemises-eesti-energia-kontsernis-pole-uhtki-probleemi",
+    "https://www.err.ee/1609816884/eesti-energia-uhendab-kogu-elektriari-tutarfirmasse-enefit",
+    "https://www.err.ee/1609233081/valitsus-laheb-eesti-energia-tukeldamise-plaaniga-edasi",
+    "https://www.err.ee/1609566424/ligi-eesti-energia-tukeldamine-energiavarustusele-kindlustunnet-ei-paku"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-026",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": "väliste asjaolude muutumine",
+   "toendusmaterjal": "Valitsussektori võlg oli 2022. a 19,2%, 2025. a 24,1% SKP-st; 2027. a eelarve järgi kasvab võlakoormus 28,3%-ni SKP-st. Reformierakonna rahandusministri (M. Võrklaev) ministeeriumi eelnõu 304 SE (riigieelarve seaduse muutmine, algatatud 27.09.2023, vastu võetud) kaotas riigisisesed rangemad eelarvereeglid ja viis need EL-i lubatud piiridele; põhjendusena toodi suurte majanduskriiside ja neist väljumise olukord. Lõpphääletus 7.12.2023 oli seotud usaldusküsimusega (Reformierakond 36 poolt). Reformierakonna fraktsioon hääletas ka 2026. a eelarve 737 SE (10.12.2025, 36 poolt; puudujääk 4,5% SKP) ja 2027. a eelarve 1037 SE (9.12.2026, 36 poolt; puudujääk 4% SKP) poolt; puudujääki põhjendatakse kaitsekulude kasvuga.",
+   "pohjendus": "Ebamäärane lubadus: „võimalikult madal“ ei ole arvuline siht. Valitsussektori võlg kasvas 19,1%-lt (2022) 24,0%-le SKP-st (2025, Eurostat) ja 2027. a eelarve järgi 28,3%-le. Laenamine 2023.–2024. a majanduslanguses ja kaitsekulude katteks mahub lubaduse erandite alla, kuid erakonna ministeerium leevendas ise eelarvereegleid ja erakond kiitis heaks majanduse taastumise ajal suure puudujäägiga eelarved; vastuolu on osaline ja kaudne. Erinevus E200-050-st: Reformierakonna lubadus lubab sõnaselgelt laenata kriisikulude katteks. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS; lisatud 304 SE (Rahandusministeeriumi eelnõu) ning 737 ja 1037 SE hääletused]",
+   "allikate_urlid": [
+    "https://stat.ee/en/news/government-budgetary-position-improved-last-year-government-debt-increased",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1ef04a09-9881-4ba1-92fa-99e924d5f5f9",
+    "https://api.riigikogu.ee/api/votings/0aefe9dc-04ff-41ec-a9fe-a7a75fea13d9",
+    "https://api.riigikogu.ee/api/votings/95454968-cfb3-4030-a82c-f36d02a7e8b6",
+    "https://api.riigikogu.ee/api/votings/90cb96f7-c794-4147-af58-08c0cf443b16"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-036",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR-i andmeil oli 2025. a märtsis üle 120 000 majapidamise ilma püsiva kiire (valguskaabel-) ühenduseta; 2026. a aprilli artikkel kordab sama suurusjärku. Aadressipõhist toetust tõsteti 3000 eurolt 4500 eurole, riiklik kaasfinantseering puudus eelarvepiirangute tõttu. 2025. a augustis teatas justiits- ja digiminister Liisa Pakosta (Eesti 200) uuest 45 mln euro suurusest investeeringust rangemate tingimustega (liitumistasu kuni 200 €, arendaja omaosalus 30%); varasemate maapiirkondade ühenduste kasutuselevõtt oli umbes veerand majapidamistest. Ehitusseadustiku ja teiste seaduste muutmise seadus 655 SE (valitsuse eelnõu, ette valmistanud Eesti 200 ministri juhitud Justiits- ja Digiministeerium; vastu võetud 5.11.2025, 68 poolt, 1 vastu; Reformierakonna fraktsioon 35 poolt) nõuab uutes ja põhjalikult rekonstrueeritavates korterelamutes kiire internetiühenduse taristut ja loob riiklikud digitaalsed teabepunktid sidevõrkude rajamise lihtsustamiseks.",
+   "pohjendus": "Tähtaeg on 2030. Vaheseisuna oli 2025–2026 üle 120 000 majapidamise kiire püsiühenduseta; riik jätkab rajamise toetamist (45 mln eurot), mida juhib Eesti 200 minister. Reformierakonna eraldi rolli ei tuvastatud. Reformierakond toetas hääletusel eelnõu, mis aitab kiiret ühendust laiendada, kuid katab vaid osa lubadusest (hoonesisene taristu ja teabevahetus, mitte kõigi soovijate ühendamine). [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; lisatud 655 SE lõpphääletus]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609632995/eestis-on-veel-ule-120-000-majapidamise-pusiva-kiire-internetiuhenduseta",
+    "https://www.err.ee/1609778517/valguskaabli-uhenduste-rajamine-maapiirkondades-pole-osutunud-tulemuslikuks",
+    "https://www.err.ee/1609993849/valguskaablita-majapidamised-otsivad-lahendusi-internetiuhenduse-saamiseks",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/64857a75-b3ec-4425-a53c-b55c76500833",
+    "https://api.riigikogu.ee/api/votings/76003f83-3473-48e8-b804-2c9aa0328afc"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-065",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": "teadlik poliitikamuutus",
+   "toendusmaterjal": "2023. a alguses Riigikogusse saadetud arengukava aastani 2030 jäi vastu võtmata. Kliimaministeerium teatas augustis 2025, et uus arengukava ulatub 2035. aastani ega sea pikaajalist raiemahtu; Riigikogu pidi selle kinnitama 2025. a jooksul, kinnitamist ei tuvastatud. Statistilise metsainventuuri järgi raiuti 2024. a ligi 11 mln m³ ja viimase kümne aasta jooksul rohkem, kui juurde kasvas. ERR 21.08.2025: uut metsanduse arengukava koostav Kliimaministeerium (keskkonnavaldkonda juhtis 25.03.2025–15.09.2026 Reformierakonna energeetika- ja keskkonnaminister Andres Sutt) seab eesmärgid aastani 2035 ega määra pikaajalist raiemahtu; 2023. a eelnõus oli soovituslik raiemaht 9–11 mln m³ aastas. ERR 17.04.2023: valitsusvahetuse ajal kinnitati, et toona menetletud arengukava võetakse vastu senisel kujul; see jäi vastu võtmata.",
+   "pohjendus": "Arengukava aastani 2050 ei ole vastu võetud (uus kava ulatub 2035. aastani) ja raie on kümnendi lõikes ületanud juurdekasvu; tähtaeg (märts 2027) pole möödas. Erakonna ministri juhitud ministeerium koostab arengukava, kuid lubatust lühema ajahorisondiga (2035, mitte 2050) ja loobus raiemahu seadmisest, mistõttu raie juurdekasvust allapoole viimise eesmärgile ei ole kavas mõõdikut. Vastuolu on osaline. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA; Kliimaministeeriumi (Reformierakonna minister) 2025. a otsus arengukava ulatuse ja raiemahu kohta]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609757784/eesti-metsa-tagavara-on-hakanud-stabiliseeruma",
+    "https://www.err.ee/1609774863/ministeerium-pikaajalist-raiemahtu-enam-ei-maara",
+    "https://www.err.ee/1608950794/kallas-metsanduse-arengukava-voetakse-senisel-kujul-vastu"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-083",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR 18.07.2026: Ühendkuningriik toob 2027. a aprillis Eestisse uue, praegusest umbes 300 inimese võrra suurema kergema tankitõrjebrigaadi üksuse; Briti kohalolek jätkub. ERR 5.07.2026: suurem osa Eestis paiknenud USA üksusest (varem 500–700 sõdurit) on lahkunud, alles on alla 100; uue rotatsiooni suurus ja edasine kohalolek on teadmata, kahepoolne kokkulepe ei ole muutunud. Ehitusseadustiku muutmise ja sellega seonduvalt teiste seaduste muutmise seadus 789 SE (riigikaitseliste ehitiste planeerimise ja ehitamise kiirendamine; valitsuse eelnõu, mille koostas Reformierakonna kaitseministri Hanno Pevkuri Kaitseministeerium, majanduskomisjoni ja riigikaitsekomisjoni ühisistungi protokoll 19.01.2026) põhjendab muudatusi muu hulgas liitlaste vastuvõtmise vajadusega; vastu võetud 21.04.2026 (70 poolt, 1 vastu; Reformierakond 33 poolt).",
+   "pohjendus": "Liitlaste kohalolek jätkub (Briti üksus suureneb 2027), kuid USA vägede arv vähenes 2026. aastal järsult ja edasine kohalolek on ebaselge. Erakonna eraldi panust ei hinnatud. Erakonna ministeerium algatas seaduse, mis kiirendab muu hulgas liitlasvägede vastuvõtuks vajaliku taristu rajamist. Liitlaste kohalolek sõltub ka liitlaste otsustest, seega tõend on toetav, mitte tulemust tagav. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud Kaitseministeeriumi eelnõu 789 SE ja selle lõpphääletus]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610080579/britid-toovad-siia-spetsiaalselt-eesti-jaoks-loodud-uksuse",
+    "https://www.err.ee/1610070589/endiselt-pole-teada-kui-suur-saab-eestis-edaspidi-olema-usa-uksus",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5cd1a3db-3915-49c0-a198-24121528596f",
+    "https://api.riigikogu.ee/api/votings/61cb23e1-74e3-4f3b-b319-a711b5a1af30"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-091",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Elering lõpetas Paldiskis LNG-laevade vastuvõtutaristu (kai ja torustikuühendus) 30.11.2022; taristu ehitati Soome renditud LNG-ujuvterminali laeva parameetritele. Elektrituruseaduse ja teiste seaduste muutmise seadus 351 SE (universaalteenuse lõpetamine ja varustuskindluse tagamine; valitsuse eelnõu, Kliimaministeeriumi toimik KLIM/23-0942, ministeeriumi juht toona Reformierakonna kliimaminister Kristen Michal; algatatud 11.12.2023) arvab strateegilise gaasivaru varumakse hulka ka LNG haalamiskai ja taristu halduskulud, et suurendada maagaasi varustuskindlust; vastu võetud 16.04.2024 (64 poolt, 2 vastu; Reformierakond 34 poolt).",
+   "pohjendus": "LNG vastuvõtuvõimekus loodi enne 5.03.2023 valimisi; hilisemat laiendamist ei kontrollitud. Vastuvõtuvõimekus loodi enne valimisi; pärast valimisi tagas erakonna ministri ministeeriumi eelnõu selle taristu püsiva rahastamise. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 351 SE (Kliimaministeeriumi eelnõu) ja selle lõpphääletus]",
+   "allikate_urlid": [
+    "https://www.err.ee/1608805636/elering-sai-valmis-paldiski-lng-laevade-vastuvotutaristu",
+    "https://www.err.ee/1608769828/paldiskis-sai-valmis-lng-terminali-kai",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0ec1f191-1427-4459-b984-5b514b569e2f",
+    "https://api.riigikogu.ee/api/votings/40e2d527-dcb2-4b24-b99e-3bf55ce34d66"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-093",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR 11.04.2026: uue suursaarte parvlaeva ehitab Poola laevatehas CRIST (50 mln eurot); laev on elektriline (kaldalt laetavad akud, diisel varuvõimalusena), valmib 2028. a lõpuks ja sõidab vaid Virtsu–Kuivastu liinil. Varasem hübriid- ja vesinikulaeva hange kukkus 2024. a läbi. ERR 11.04.2026: riigiettevõtte TS Laevad hankel tellitud uue suursaarte parvlaeva puhul kaitses taristuminister Kuldar Leis (Reformierakond) laeva tehnilisi valikuid; laev on akutoitel ja kaldalt laetav, diisel on varuks.",
+   "pohjendus": "Üks akutoitel parvlaev on tellitud, kuid see pole täiesti heitevaba (diisel varuks) ega ole veel valmis; teiste laevade asendamist ei kontrollitud. Erakonna minister toetas valdavalt elektritoitel laeva soetamist, mis on lubadusega samas suunas; laev ei ole täielikult heitevaba ja asendab esialgu vaid ühe laeva. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll TOETAJA; Reformierakonna taristuministri tegevus 2026. a parvlaevahankes]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609993405/uus-parvlaev-saab-soitma-hakata-vaid-virtsu-kuivastu-liinil",
+    "https://www.err.ee/1609307475/suursaarte-viienda-parvlaeva-ehituse-hange-kukkus-labi"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-098",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "TOETAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Kõrghariduse rahastuse osakaalu SKP-st ei leitud. Rektorite hinnangul (ERR 21.11.2025) jäid 2025. ja 2026. a lubatud 15% tõusud osaliselt tegemata (üle 34 mln euro) ning 2027–2028 tegevustoetus külmutatakse (vt ka REF-048). Riigikogu avaldus 894 AE „Kõrghariduse toetuseks“ (algatajad SDE ja Keskerakonna liikmed; vastu võetud 14.10.2026, 65 poolt, 0 vastu; Reformierakond 30 poolt) kutsub valitsusi üles jätkama eestikeelse kõrghariduse rahastamise suurendamist ning kõrvaldama takistused kõrgkoolide ja ettevõtete koostöölt; arvulist sihti (1,5% SKP-st) ega erarahastuse soodustamist avaldus ei sisalda.",
+   "pohjendus": "Kontrollimata: kõrghariduse kogurahastuse (avalik + era) osakaalu SKP-st ei õnnestunud leida; riigi rahastuse kasv on pidurdunud. Erakond toetas mittesiduvat avaldust kõrghariduse rahastuse suurendamiseks, kuid tema juhitud valitsus külmutas 2027.–2028. a tegevustoetuse (vt REF-048). Tõend on kahesuunaline ja kaudne. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll TOETAJA; lisatud 894 AE lõpphääletus]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609864749/ulikoolide-hinnangul-pole-valitsus-taitnud-korgharidusega-seotud-lubadusi",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/eb6fe433-5083-4ed0-92e0-0768c63ed9a4",
+    "https://api.riigikogu.ee/api/votings/dbbceb3c-eb80-488d-a8ad-35645ab62c2f"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "madal"
+  },
+  {
+   "id": "REF-117",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Kliimakindla majanduse seaduse eelnõu 928 SE (valitsuse eelnõu, algatatud 21.05.2026) on 12.12.2026 seisuga teisel lugemisel. ERR 10.07.2026: keskkonnakomisjoni muudatusettepanekud paneksid heitkoguste vähendamise kohustused vaid riigisektorile; omavalitsuste kavade kohustust artikkel ei maini. Programmi lk 54 tekst sõnastab kavade koostamise omavalitsuste võimalusena ('saavad koostada'), mitte kohustusena; riigi elukeskkonna arengukava olemasolu ei kontrollitud. Kliimakindla majanduse seaduse eelnõu 928 SE valmistas ette Kliimaministeerium (toimik KLIM/24-0805). Algatatud 928 SE tekst (§ 14) näeb ette, et kohaliku omavalitsuse üksus koostab kohaliku energia- ja kliimakava kliimamuutuste leevendamise ja kohanemise eesmärkide ning tegevuskavaga (§ 19: kinnitada kahe aasta jooksul pärast jõustumist). Eelnõu algatamise ajal (21.05.2026) juhtis Kliimaministeeriumi keskkonna- ja kliimavaldkonda Reformierakonna minister Andres Sutt. Reformierakonna fraktsioon hääletas 9.06.2026 eelnõu tagasilükkamise vastu (33 vastu).",
+   "pohjendus": "Kontrollimata: programm ei luba omavalitsustele kohustust, vaid võimalust koostada kliima- ja elukeskkonnakavad riigi elukeskkonna arengukava alusel. Riigi elukeskkonna arengukava olemasolu ega omavalitsuste kavade koostamist ei kontrollitud; menetluses olev kliimaseaduse eelnõu 928 SE paneks keskkonnakomisjoni ettepanekute järgi kohustused vaid riigisektorile. [Faktikontroll 3, 14.12.2026: kokkuvõte parandatud programmi lk 54 teksti järgi ('saavad koostada', mitte kohustus); staatus TÄHTAEG POLE SAABUNUD → KONTROLLIMATU, sest senine hinnang põhines kohustuse otsimisel] Erakonna ministri ministeerium algatas eelnõu, mis looks omavalitsustele kliimakavade koostamise aluse (algtekstis kohustusena), seega on erakonna tegevus lubadusega kooskõlas; eelnõu on menetluses ja staatus jääb. Faktikontrolli märkus kehtib edasi. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 928 SE algteksti § 14 ja tagasilükkamise hääletus]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7e58c8fd-5d85-4fd7-a05c-ff856fbfdafe",
+    "https://www.err.ee/1610074570/kliimaseaduse-ettepanekute-voor-labi-kohustused-tuleks-ainult-riigile",
+    "https://api.riigikogu.ee/api/votings/acd71dfc-6ec0-4e9a-b58d-1e921a22e48e"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-118",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "Euroopa Komisjoni toidukao ja -jäätmete keskuse andmetel oli Eesti toidujäätmete kogus 2020. a 167 000 t, 2021. a 170 501 t ja 2022. a 180 747 t; 2023.–2025. a andmeid lehel ei olnud. Riiklik eesmärk on jäätmekavas 2023–2028 seotud ÜRO säästva arengu eesmärgiga 12.3. Kliimaministeeriumi eelnõud: 430 SE (jäätmeseaduse ja pakendiseaduse muutmine, toimik KLIM/23-1418, algatatud 6.05.2024, kui ministeeriumi juhtis Reformierakonna kliimaminister Kristen Michal) sätestab toidujäätmete vältimisel toidu annetamise ja inimtoiduks ümberjaotamise eelistuse; vastu võetud 11.12.2024 (58 poolt, 10 vastu; Reformierakond 29 poolt). 1108 SE (jäätmeseaduse muutmine, toimik KLIM/26-0771, algatatud 26.11.2026, minister Erkki Keldo, Reformierakond; menetluses) seab eesmärgi vähendada 2030. aastaks toidujäätmeid 2021–2023. a keskmisega võrreldes toidutööstuses vähemalt 10% ning jaekaubanduses, toitlustuses ja kodumajapidamistes kokku 30% elaniku kohta.",
+   "pohjendus": "Kontrollimata: valimisjärgseid toidujäätmete andmeid ei leitud; kolmeaastane tähtaeg (umbes 2026) on möödumas. Erakonna ministri ministeerium on algatanud toidujäätmete vähendamise meetmed; 1108 SE eesmärk on lubatuga samas suurusjärgus, kuid tähtaeg (2030) on hilisem kui lubatud kolm aastat ja tööstuse siht väiksem. Tulemusandmed puuduvad, staatus jääb. [8. voor 14.12.2026: TÕENDAMATA → KOOSKÕLAS, roll PEAMINE ALGATAJA; lisatud 430 SE ja 1108 SE (Kliimaministeeriumi eelnõud)]",
+   "allikate_urlid": [
+    "https://ec.europa.eu/food/safety/food_waste/eu-food-loss-waste-prevention-hub/eu-member-state-page/show/EE",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7e4e0fd2-da41-4a6d-bd05-f0246c9f144e",
+    "https://api.riigikogu.ee/api/votings/2387ab23-d76d-46d9-8baa-f65c0ca55c87",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5af870e5-42ed-4251-9635-ef011612a186"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14",
+   "usaldusvaarsus": "keskmine"
+  },
+  {
+   "id": "REF-119",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR 29.05.2026: riiklik renoveerimiskava näeb ette 4000–5500 korterelamu renoveerimise kümne aastaga (8,6 mld eurot 2026–2035, sh riigi toetus u 100–150 mln eurot aastas); riik on viimastel aastatel kulutanud u 120 mln eurot aastas; EL-i 2026–2027 raha on kasutatud. ERR 30.09.2026: toetusmäär langeb 30–50%-lt 20%-le; valitsus katab EL-i perioodide vahe riigieelarvest 160 mln euroga nelja aasta jooksul; 2025. a voorus jäi u 350 ühistut toetuseta. ERR 29.05.2026: riikliku renoveerimiskava saatis avalikule konsultatsioonile taristuminister Kuldar Leis (Reformierakond); riigi osa oleks 100–150 mln eurot aastas. ERR 30.09.2026: valitsus otsustas eelarveläbirääkimistel katta renoveerimistoetuse riigieelarvest 160 mln euroga nelja aasta jooksul ja langetada toetusmäära 20%-le; Leisi sõnul toetusprotsendid tulevikus pigem vähenevad.",
+   "pohjendus": "Renoveerimiskava kiirendaks tempot, kuid rahastus on ebakindel ja toetusmäär väheneb; viiekordset kasvu ei ole tõendatud. 2050. a tähtaeg on kaugel. Erakonna minister koostas renoveerimiskava, kuid erakonna juhitud valitsuse rahastusotsus (u 40 mln eurot aastas riigieelarvest ja väiksem toetusmäär) jääb alla kava enda vajadusele ega toeta mahu viiekordset kasvu. Vastuolu on osaline. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA; Reformierakonna taristuministri renoveerimiskava ja 2026. a rahastusotsus]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610041771/lennuka-riikliku-renoveerimiskava-rahastus-on-lahtine",
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  },
+  {
+   "id": "REF-138",
+   "jarjepidevus": "OSALISELT KOOSKÕLAS",
+   "erakonna_roll": "PEAMINE ALGATAJA",
+   "vastuolu_liik": null,
+   "toendusmaterjal": "ERR 30.09.2026: EL-i eelarveperioodide vahelise augu katab valitsus riigieelarvest 160 mln euroga nelja aasta jooksul (esimene 80 mln euro voor 2027); toetusmäär langeb 30–50%-lt 20%-le; 2025. a sügisvoorus jäi u 350 korteriühistut toetuseta. ERR 29.05.2026: EL-i 2026–2027 raha on kasutatud ja 2026. a uut vooru ei avata. ERR 30.09.2026: rahastusotsust tutvustas taristuminister Kuldar Leis (Reformierakond), kelle sõnul toetusprotsendid tulevikus pigem vähenevad. ERR 29.05.2026: Leis saatis konsultatsioonile riikliku renoveerimiskava ja teatas, et 2026. a uut toetusvooru ei avata.",
+   "pohjendus": "Toetuse jätkumine on riigieelarvest tagatud, kuid väiksemas mahus ja pausiga 2026. aastal; piisavust ei ole saavutatud. Erakonna ministri rolli otsuses ei tuvastatud. Erakonna minister tagas toetuse jätkumise riigieelarvest (järjepidevus), kuid samal ajal vähendati toetusmäära ja 2026. a vooru ei avatud (piisavus). Tõend on kahesuunaline. [8. voor 14.12.2026: TÕENDAMATA → OSALISELT KOOSKÕLAS, roll PEAMINE ALGATAJA; Reformierakonna taristuministri 2026. a otsused]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610152021/riik-toetab-kortermajade-renoveerimist-vaiksemas-mahus",
+    "https://www.err.ee/1610041771/lennuka-riikliku-renoveerimiskava-rahastus-on-lahtine"
+   ],
+   "viimase_kontrolli_kuupaev": "2026-12-14"
+  }
+ ],
+ "ryhmad": [],
+ "markused": "8. voor: Reformierakonna programmikirjed järjepidevusega TÕENDAMATA (49). Muudetud 12, ülejäänud 37 jäävad TÕENDAMATA."
+}
