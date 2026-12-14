@@ -148,5 +148,5 @@ Esimese faktikontrolli lahtised küsimused (REF-009, E200-052, KESK-069, REF-050
 - Riigi Teataja ja api.riigikogu.ee on alates 12.12.2026 õhtust shellist kättesaadavad (domeenid lubatud). Hääletusandmed sisaldavad ainult lõpphääletusi.
 - KESK ja osaliselt E200, EKRE lubadused eraldati esimeses voorus Sõna ja Tegu registri kaudu; 6. voorus kontrolliti katvust algteksti vastu.
 - 6. voorus loeti PDF-e WebFetchi kokkuvõtete kaudu, mitte sõna-sõnalt; leheküljenumbrid võivad olla ühe võrra nihkes.
-- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast kümmet vooru on kontrollimata 38 ja ebamääraseid 53 programmilubadust; 381 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
+- Esimeses voorus sai ühine veebiotsingu limiit täis. Pärast kümmet vooru on kontrollimata 38 ja ebamääraseid 53 programmilubadust; 380 programmilubaduse puhul ei leitud erakonna enda tegevust (uued kirjed on suures osas tõendamata järjepidevusega).
 - Esimene faktikontrolli aruanne (`qa/faktikontroll.md`) on koostatud enne hääletusandmete vooru; teine (`qa/faktikontroll2.md`) pärast neljandat vooru. Kolmas (`qa/faktikontroll3_*.md`) kontrollis 6. vooru kõiki uusi kirjeid.
