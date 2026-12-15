@@ -32,6 +32,6 @@ export function filterRows(rows, f) {
     (!f.status || r.staatus === f.status) &&
     (!f.gov || POSITION[r.erakond] === f.gov) &&
     (!f.type || r.tyyp === f.type) &&
-    (!q || hit([r.id, r.kokkuvote, r.kokkuvote_en, r.toendusmaterjal, r.pohjendus, r.alamvaldkond, r.valdkond]
+    (!q || hit([r.id, r.kokkuvote, r.kokkuvote_en, r.toendusmaterjal_en, r.pohjendus_en, r.toendusmaterjal, r.pohjendus, r.alamvaldkond, r.valdkond]
       .join(" ").toLowerCase())));
 }

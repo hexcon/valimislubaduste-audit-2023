@@ -84,10 +84,35 @@ for r in rows:
 if stale:
     print("NB: ingliskeelne kokkuvõte puudub või on aegunud:", len(stale), ", ".join(stale[:20]))
 
+# Ingliskeelsed üksikasjad (põhjendus, tõendid, lühiväljad) eraldi failis, mida laeb ainult ingliskeelne leht.
+DETAIL_FIELDS = ("toendusmaterjal", "pohjendus", "alamvaldkond", "tahtaeg", "hilinemine", "mootuhik")
+DET = {}
+try:
+    DET = json.load(open(os.path.join(BASE, "data", "en", "detail_en.json"), encoding="utf-8"))
+except OSError:
+    pass
+detail_en, stale_d = {}, set()
+for r in rows:
+    tr = DET.get(r["id"], {})
+    out = {}
+    for fld in DETAIL_FIELDS:
+        v = r.get(fld)
+        if not isinstance(v, str) or not v.strip():
+            continue
+        t = tr.get(fld)
+        if t and t.get("et") == v:
+            out[fld] = t["en"]
+        else:
+            stale_d.add(r["id"])
+    if out:
+        detail_en[r["id"]] = out
+if stale_d:
+    print("NB: ingliskeelne põhjendus või tõend puudub või on aegunud:", len(stale_d), ", ".join(sorted(stale_d)[:20]))
+
 # Muudatuste logi (uusim enne).
 log = json.load(open(os.path.join(BASE, "data", "muudatused.json"), encoding="utf-8"))
 log.sort(key=lambda e: e["kuupaev"], reverse=True)
-for name, obj in (("lubadused", out_rows), ("meta", meta), ("failid", files), ("muudatused", log)):
+for name, obj in (("lubadused", out_rows), ("meta", meta), ("failid", files), ("muudatused", log), ("detail_en", detail_en)):
     with open(os.path.join(DATA, name + ".json"), "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 print("eksporditud", DATA, len(rows), "lubadust")

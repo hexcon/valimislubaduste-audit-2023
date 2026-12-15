@@ -9,7 +9,7 @@ Kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid? See
 > Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
 > See ei ole ametlik hinnang ega valimissoovitus. Leht ei ütle, kelle poolt hääletada.
 
-Seis 14.12.2026. Vaadeldav periood: 5. märts 2023 kuni 14. detsember 2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
+Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
 
 ## Mis siin on
 

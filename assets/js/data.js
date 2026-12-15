@@ -13,5 +13,18 @@ export async function loadData() {
       return res.json();
     }),
   );
+  // Ingliskeelsel lehel lisame põhjenduse ja tõendite tõlked (eraldi fail, eestikeelne leht seda ei lae).
+  if (document.documentElement.lang === "en") {
+    try {
+      const res = await fetch(new URL("data/detail_en.json", assets), { cache: "no-cache" });
+      if (res.ok) {
+        const det = await res.json();
+        for (const r of rows) {
+          const d = det[r.id];
+          if (d) for (const [k, v] of Object.entries(d)) r[k + "_en"] = v;
+        }
+      }
+    } catch { /* tõlked puuduvad: näitame eesti keeles */ }
+  }
   return { rows, meta, files, log, filesBase: new URL("../failid/", assets).href };
 }

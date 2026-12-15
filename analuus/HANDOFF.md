@@ -97,7 +97,7 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 ## Ingliskeelne leht ja muudatuste logi (14.12.2026 hilisõhtu)
 
 - Ingliskeelne leht on `en/index.html` (sama kood, keel tuleb `<html lang>`-ist). Kõik liidese tekstid on `assets/js/i18n.js`-is ja ingliskeelne õpetus `assets/js/tour.js`-is (`stepsEn`).
-- Lubaduste kokkuvõtete tõlked: `analuus/data/en/kokkuvote_en.json` (`{id: {et, en}}`). `export_app_data.py` lisab tõlke ainult siis, kui eestikeelne tekst on sama mis tõlkimisel; muidu prindib „NB: ingliskeelne kokkuvõte puudub või on aegunud” koos ID-dega. Siis tuleb need tõlkida ja faili lisada. Üksikasjalik põhjendus ja tõendid jäävad eesti keelde.
+- Lubaduste kokkuvõtete tõlked: `analuus/data/en/kokkuvote_en.json` (`{id: {et, en}}`). `export_app_data.py` lisab tõlke ainult siis, kui eestikeelne tekst on sama mis tõlkimisel; muidu prindib „NB: ingliskeelne kokkuvõte puudub või on aegunud” koos ID-dega. Siis tuleb need tõlkida ja faili lisada. Tõendid, põhjendused ja lühiväljad (alamvaldkond, tähtaeg, hilinemine, mõõtühik) on tõlgitud failis `analuus/data/en/detail_en.json` (`{id: {väli: {et, en}}}`); `export_app_data.py` kirjutab need eraldi faili `assets/data/detail_en.json`, mida laeb ainult ingliskeelne leht. Aegunud või puuduva tõlke korral prinditakse „NB: ingliskeelne põhjendus või tõend puudub või on aegunud”. Viide originaalsõnastusele jääb eesti keelde.
 - Muudatuste logi allikas on `analuus/data/muudatused.json` (uusim üleval; iga kirje `kuupaev`, `et` ja `en` koos pealkirja ja punktidega). Päise kuupäev („Seis”) võetakse viimase kirje kuupäevast. Iga uuendus peab lisama sinna uue kirje mõlemas keeles.
 
 ## Lõppseis 14.12.2026 ja peatumise põhjus

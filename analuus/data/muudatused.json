@@ -1,5 +1,22 @@
 [
   {
+    "kuupaev": "2026-12-15",
+    "et": {
+      "pealkiri": "Ingliskeelsel lehel on nüüd ka põhjendused ja tõendid",
+      "punktid": [
+        "Kõigi 914 lubaduse tõendid, põhjendused, alamvaldkonnad ja tähtajad on tõlgitud inglise keelde. Kontrollisime skriptiga, et kõik numbrid ja eelnõude numbrid on tõlgetes alles.",
+        "Hinnangud ega arvud ei muutunud."
+      ]
+    },
+    "en": {
+      "pealkiri": "Evidence and reasoning now in English",
+      "punktid": [
+        "The evidence, reasoning, sub-areas and deadlines of all 914 promises are now translated into English. A script checked that every number and bill number is kept in the translations.",
+        "No ratings or figures changed."
+      ]
+    }
+  },
+  {
     "kuupaev": "2026-12-14",
     "et": {
       "pealkiri": "Ingliskeelne leht, muudatuste logi ja toimetaja parandused",

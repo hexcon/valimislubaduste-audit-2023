@@ -83,7 +83,7 @@ const DICT = {
     baseline: "Baseline", target: "Target", actual: "Actual value", fulfilPct: "Fulfilment %", deadline: "Deadline",
     delay: "Delay", role: "Party's role", consistency: "Consistency", conflict: "Type of conflict", evidence: "Evidence",
     reasoning: "Reasoning", reliability: "Reliability", lastCheck: "Last checked", sources: "Sources",
-    estNote: "The summary is translated. The evidence and reasoning below are in Estonian; your browser can translate them.",
+    estNote: "Some fields of this promise are not translated yet and are shown in Estonian; your browser can translate them.",
     party: "Party", total: "Total", rangeP: "Strict %", weightedP: "Weighted %", consP: "Consist. %", coverP: "Coverage %",
     kWeighted: "weighted fulfilment", kCons: "consistency", kFulAss: "fulfilled / assessable", kOpp: "opposite action",
     kUnver: "unverifiable", kGov: "of the period in government", assessable: "assessable promises", withAction: "with evidence of the party's action",
