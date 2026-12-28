@@ -1,0 +1,576 @@
+[
+ {
+  "id": "KESK27-001",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Keskerakond kaotab automaksu täies ulatuses, nii aastamaksu kui ka registreerimistasu.",
+  "kokkuvote_en": "The Centre Party will abolish the car tax in full, both the annual tax and the registration fee.",
+  "viide": "Volikogu avaldus 15.11.2025, maksupoliitika punkt; registreerimistasu: Kesknädal 5.11.2026",
+  "allika_url": "https://keskerakond.ee/2025/11/15/keskerakonna-volikogu-avaldus-eesti-vaarib-reformierakonna-vaba-valitsust/",
+  "allika_kuupaev": "2025-11-15",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/11/05/keskerakond-on-vastu-pensionide-kulmutamisele/",
+   "https://kesknadal.ee/2025/12/19/kohus-riik-peab-soidukiomanikule-automaksu-tagasi-maksma/",
+   "https://kesknadal.ee/2026/12/09/keskerakond-haaletab-reformierakonna-ambitsioonitu-riigieelarve-vastu/",
+   "https://kesknadal.ee/2026/10/12/keskerakond-35/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "KESK27-002",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Toiduainete käibemaks langetatakse 9 protsendini.",
+  "kokkuvote_en": "VAT on food will be cut to 9%.",
+  "viide": "Kesknädal 9.12.2026, Lauri Laatsi tsitaat; volikogu avaldus 15.11.2025",
+  "allika_url": "https://kesknadal.ee/2026/12/09/keskerakond-haaletab-reformierakonna-ambitsioonitu-riigieelarve-vastu/",
+  "allika_kuupaev": "2026-12-09",
+  "lisaallikad": [
+   "https://keskerakond.ee/2025/11/15/keskerakonna-volikogu-avaldus-eesti-vaarib-reformierakonna-vaba-valitsust/",
+   "https://kesknadal.ee/2026/10/12/keskerakond-35/"
+  ],
+  "sihtvaartus": "9%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 956 SE: põhitoiduainete käibemaks 24 protsendilt 13 protsendile.",
+    "kirjeldus_en": "Centre Party bill 956 SE: cut VAT on basic food from 24% to 13%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c45d6806-334e-4746-9a99-fafe76cc475e",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 672 OE: põhitoidugruppide käibemaks 9 protsendile.",
+    "kirjeldus_en": "Centre Party bill 672 OE: cut VAT on basic food groups to 9%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2748fc79-2b3c-44bb-9a0c-a87937d4dda6",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (I ptk): toiduainete käibemaksu langetamise toetamine.",
+    "kirjeldus_en": "2025 local election platform (I ptk): support for a lower food VAT.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 492 OE: toidukaupade käibemaks 5 protsendile.",
+    "kirjeldus_en": "Centre Party bill 492 OE: cut VAT on food to 5%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8cda26b1-aa6d-46b3-990f-77ee89a40013",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: toiduainete käibemaks 20 protsendilt 5 protsendile.",
+    "kirjeldus_en": "2023 election programme: cut food VAT from 20% to 5%.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-001",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "2015. aasta valimisprogramm (Rahandusministeeriumi analüüsi lk 7): madaldatud käibemaksumäär muu hulgas põhitoiduainetele.",
+    "kirjeldus_en": "2015 election programme (Finance Ministry analysis p. 7): a reduced VAT rate on goods including basic food.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_keskerakond_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Eelnõus 956 SE (2026) on siht 13%, hilisemates avaldustes 9%."
+ },
+ {
+  "id": "KESK27-003",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Lõpetatakse kalli tuuleenergia ületoetamine maksumaksja raha eest, sealhulgas tühistatakse tuuleparkide hiidtoetused.",
+  "kokkuvote_en": "End the over-subsidising of wind power with taxpayer money, including cancelling very large wind farm subsidies.",
+  "viide": "Volikogu avaldus 15.11.2025, maksupoliitika punkt; 2025. aasta juuni voldik",
+  "allika_url": "https://keskerakond.ee/2025/11/15/keskerakonna-volikogu-avaldus-eesti-vaarib-reformierakonna-vaba-valitsust/",
+  "allika_kuupaev": "2025-11-15",
+  "lisaallikad": [
+   "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (III ptk): ideoloogilise rohepöörde peatamine ja juhitava elektritootmise säilitamine.",
+    "kirjeldus_en": "2025 local election platform (III ptk): stop the ideological green transition and keep dispatchable generation.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "KESK27-004",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Ehitatakse uue põlvkonna juhitavad elektritootmisüksused, mis tuginevad eelkõige põlevkivile, ja arendatakse põlevkivitööstust.",
+  "kokkuvote_en": "Build new-generation dispatchable power units based mainly on oil shale and develop the oil shale industry.",
+  "viide": "Volikogu avaldus 15.11.2025; 2025. aasta juuni voldik; Kõlvart 31.01.2026",
+  "allika_url": "https://keskerakond.ee/2025/11/15/keskerakonna-volikogu-avaldus-eesti-vaarib-reformierakonna-vaba-valitsust/",
+  "allika_kuupaev": "2025-11-15",
+  "lisaallikad": [
+   "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf",
+   "https://kesknadal.ee/2026/01/31/mihhail-kolvart-polevkivielekter-tuleb-sailitada-aastakumneteks-ja-jaamu-juurde-ehitada/",
+   "https://kesknadal.ee/2026/10/12/keskerakond-35/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (IV ptk): põlevkivist energiatootmine jätkub, kuni on olemas kestlikud alternatiivid.",
+    "kirjeldus_en": "2025 local election platform (IV ptk): keep oil shale power until sustainable alternatives exist.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "Volikogu avaldus: põlevkivienergeetikast ei tohi kergekäeliselt loobuda.",
+    "kirjeldus_en": "Council statement: Estonia should not lightly give up oil shale power.",
+    "url": "https://keskerakond.ee/2024/12/07/keskerakonna-volikogu-avaldus-polevkivi-teenib-eesti-majandust-toimetulekut-ja-julgeolekut/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: põlevkivielektri tootmine jätkub, kuni muud juhitavad võimsused tagavad varustuskindluse.",
+    "kirjeldus_en": "2023 election programme: keep oil shale power until other dispatchable capacity secures supply.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-082",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Reformierakonna ja Keskerakonna koalitsioonilepe: põlevkivielektri tootmisest väljutakse hiljemalt 2035. aastaks.",
+    "kirjeldus_en": "Reform and Centre coalition agreement: exit oil shale electricity by 2035 at the latest.",
+    "url": "https://reform.ee/allkirjastasime-koalitsioonileppe-tulevikku-vaatav-eesti/",
+    "id2023": null,
+    "seos": "VASTUPIDINE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Keskerakonna, EKRE ja Isamaa koalitsioonilepe: põlevkivisõltuvuse vähendamine koos põlevkivi tõhusa kasutamise jätkamisega.",
+    "kirjeldus_en": "Centre, EKRE and Isamaa agreement: reduce dependence on oil shale while still using it efficiently.",
+    "url": "https://valitsus.ee/media/4044/download",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "2015. aasta valimisprogramm (Rahandusministeeriumi analüüsi lk 2): toetus põlevkivitööstusele ja teiste maavarade kasutamisele.",
+    "kirjeldus_en": "2015 election programme (Finance Ministry analysis p. 2): support for the oil shale industry and use of other mineral resources.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_keskerakond_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "2021. aasta leppe sõnastus loeti Reformierakonna avaldatud kokkuvõtte lehelt."
+ },
+ {
+  "id": "KESK27-005",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kehtestatakse astmeline tulumaks.",
+  "kokkuvote_en": "Introduce a progressive income tax.",
+  "viide": "2025. aasta juuni voldik, lahendused; Kesknädal 12.10.2026",
+  "allika_url": "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf",
+  "allika_kuupaev": "2025-06-17",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/10/12/keskerakond-35/",
+   "https://kesknadal.ee/2025/10/22/keskerakond-riigieelarve-peab-parandama-inimeste-toimetulekut/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 1074 OE: õiglane astmeline tulumaks alates 1. juulist 2027.",
+    "kirjeldus_en": "Centre Party bill 1074 OE: a fair progressive income tax from 1 July 2027.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f33d7a38-15a3-4909-b6cc-0f1ae7a9e3a1",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 745 OE: astmeline tulumaks alates 1. juulist 2026.",
+    "kirjeldus_en": "Centre Party bill 745 OE: a progressive income tax from 1 July 2026.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/de300ffa-5007-4779-b7e8-7bfebc5fec98",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "programm",
+    "kirjeldus": "Erakonna üldprogramm (mitte valimisprogramm): klassikalise astmelise tulumaksusüsteemi kehtestamine.",
+    "kirjeldus_en": "General party programme (not an election programme): introduce a classic progressive income tax.",
+    "url": "https://keskerakond.ee/erakonnast/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: kolmeastmeline tulumaks.",
+    "kirjeldus_en": "2023 election programme: a three-step income tax.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-006",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "2015. aasta valimisprogramm (Rahandusministeeriumi analüüsi lk 5): euroopaliku astmelise tulumaksu kehtestamine.",
+    "kirjeldus_en": "2015 election programme (Finance Ministry analysis p. 5): introduce a European-style progressive income tax.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_keskerakond_koik.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "KESK27-006",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kehtestatakse pankade kasumimaks.",
+  "kokkuvote_en": "Introduce a tax on bank profits.",
+  "viide": "2025. aasta juuni voldik, lahendused; Kesknädal 29.09.2026",
+  "allika_url": "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf",
+  "allika_kuupaev": "2025-06-17",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/09/29/keskerakond-pangamaks-toob-liigkasumi-uhiskonda-tagasi/",
+   "https://kesknadal.ee/2026/10/12/keskerakond-35/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 1038 OE: pankade 18% avansiline tulumaks asendatakse 24% lõpliku kasumimaksuga.",
+    "kirjeldus_en": "Centre Party bill 1038 OE: replace the 18% advance tax on banks with a final 24% profit tax.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a5133c4d-87c0-4e13-bb86-4ac2e7bd3be2",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Keskerakonna fraktsiooni eelnõu 746 OE: ajutine 30% solidaarsusmaks pankadele aastateks 2026–2028.",
+    "kirjeldus_en": "Centre Party bill 746 OE: a temporary 30% solidarity tax on banks for 2026-2028.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/34c1116a-4c1e-4a47-b7de-5e806bedcc1a",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: suurt kasumit teenivad pangad panustavad rohkem riigikassasse.",
+    "kirjeldus_en": "2023 election programme: banks with large profits to contribute more to the state.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-008",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Määr 24% pärineb eelnõust 1038 OE (september 2026)."
+ },
+ {
+  "id": "KESK27-007",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Maksustatakse Eesti reklaamiturul tegutsevad suurkorporatsioonid, kellel on praegu eelis kohalike meediaväljaannete ees.",
+  "kokkuvote_en": "Tax the large corporations active in the Estonian advertising market that now have an advantage over local media.",
+  "viide": "2025. aasta juuni voldik, lahendused",
+  "allika_url": "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf",
+  "allika_kuupaev": "2025-06-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: suurkorporatsioonide Eestis teenitud tulu maksustamine.",
+    "kirjeldus_en": "2023 election programme: tax the income large corporations earn in Estonia.",
+    "url": "https://sonajategu.ee/promise/rakendame-eestis-tegutsevate-suurkorporatsioonide-maksustamist-siin-teenitud-tulult/",
+    "id2023": "KESK-127",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Leitud ainult voldikust; hilisemat kinnitust ei leitud."
+ },
+ {
+  "id": "KESK27-008",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Lõpetatakse maksumaksja raha põletamine Rail Balticus.",
+  "kokkuvote_en": "Stop what the party calls the burning of taxpayer money on Rail Baltic.",
+  "viide": "2025. aasta juuni voldik, lahendused; Kõlvart 21.07.2026 (uus tasuvusanalüüs)",
+  "allika_url": "https://keskerakond.ee/wp-content/uploads/2025/06/Leaflet_piketil_A4_EE_3mm-bleed-copy.pdf",
+  "allika_kuupaev": "2025-06-17",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/07/21/mihhail-kolvart-riigi-rahandust-ei-saa-korda-teha-majanduse-arvelt/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: Rail Baltic ehitatakse välja piisava arvu kohalike peatustega.",
+    "kirjeldus_en": "2023 election programme: build Rail Baltic with enough local stops.",
+    "url": "https://sonajategu.ee/promise/toetame-tallinn-helsingi-tunneli-kavandamist-ning-rail-balticu-valmimist/",
+    "id2023": "KESK-118",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Reformierakonna ja Keskerakonna koalitsioonilepe: Rail Balticu ehitamist kiirendatakse.",
+    "kirjeldus_en": "Reform and Centre coalition agreement: speed up the construction of Rail Baltic.",
+    "url": "https://reform.ee/allkirjastasime-koalitsioonileppe-tulevikku-vaatav-eesti/",
+    "id2023": null,
+    "seos": "VASTUPIDINE"
+   }
+  ],
+  "markus": "Lubadus ei ütle, et projekt peatatakse, ega anna mõõdetavat sihti. 2021. aasta leppe sõnastus loeti Reformierakonna avaldatud kokkuvõtte lehelt."
+ },
+ {
+  "id": "KESK27-009",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Kehtestatakse presidendi otsevalimine.",
+  "kokkuvote_en": "Introduce direct election of the president.",
+  "viide": "Volikogu avaldus 13.06.2026",
+  "allika_url": "https://keskerakond.ee/2026/06/13/eesti-vajab-uhendavat-riigipead-kelle-valimisel-tuleb-usaldada-rahvast/",
+  "allika_kuupaev": "2026-06-13",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/02/02/video-keskerakond-nouab-presidendi-otsevalimisi/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 872 SE, mille algatasid Keskerakonna ja teiste erakondade saadikud: rahvas valib presidendi otse.",
+    "kirjeldus_en": "Bill 872 SE, started by MPs of the Centre Party and other parties: the people elect the president directly.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e873e38c-bcbf-447e-b9b8-28342d22eccb",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "programm",
+    "kirjeldus": "Erakonna üldprogramm (mitte valimisprogramm): rahvas peab saama valida presidenti.",
+    "kirjeldus_en": "General party programme (not an election programme): the people should be able to elect the president.",
+    "url": "https://keskerakond.ee/erakonnast/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: presidendi otsevalimise seadustamine.",
+    "kirjeldus_en": "2023 election programme: legislate direct presidential election.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-067",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "2015. aasta valimisprogramm (Rahandusministeeriumi analüüsi lk 45): toetus presidendi otsevalimisele.",
+    "kirjeldus_en": "2015 election programme (Finance Ministry analysis p. 45): support for direct election of the president.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_keskerakond_koik.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "KESK27-010",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Taastatakse tasuta maakondlik ühistransport.",
+  "kokkuvote_en": "Restore free county public transport.",
+  "viide": "Kesknädal 15.01.2026; riigieelarve muudatusettepanekud 22.10.2025",
+  "allika_url": "https://kesknadal.ee/2026/01/15/keskerakond-korraldab-tana-meeleavalduse-tasuta-bussisoit-lastele-ja-pensionaridele-peab-jaama/",
+  "allika_kuupaev": "2026-01-15",
+  "lisaallikad": [
+   "https://kesknadal.ee/2025/10/22/keskerakond-riigieelarve-peab-parandama-inimeste-toimetulekut/",
+   "https://kesknadal.ee/2026/12/11/reformierakonna-riigieelarve-viib-eesti-riigi-volaorjusesse/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (III ja IV ptk): tasuta ühistransport kõigis omavalitsustes.",
+    "kirjeldus_en": "2025 local election platform (III ja IV ptk): free public transport in all municipalities.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "programm",
+    "kirjeldus": "Erakonna üldprogramm (mitte valimisprogramm): maakondliku ühistranspordi arendamine ja tasuta kättesaadavuse tagamine.",
+    "kirjeldus_en": "General party programme (not an election programme): develop county public transport and make it free.",
+    "url": "https://keskerakond.ee/erakonnast/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: jätkatakse tasuta maakondlikku ühistransporti.",
+    "kirjeldus_en": "2023 election programme: continue free county public transport.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-072",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Keskerakonna, EKRE ja Isamaa koalitsioonilepe: tagatakse vahendid, et ühistranspordikeskused saaksid rakendada tasuta ühistransporti.",
+    "kirjeldus_en": "Centre, EKRE and Isamaa agreement: fund transport centres so that they can offer free public transport.",
+    "url": "https://valitsus.ee/media/4044/download",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "2015. aasta valimisprogramm (Rahandusministeeriumi analüüsi lk 2): üle-eestiline maakonnasisene tasuta ühistransport.",
+    "kirjeldus_en": "2015 election programme (Finance Ministry analysis p. 2): a nationwide system of free transport within counties.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_keskerakond_koik.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "KESK27-013",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Langetatakse lasteaia kohatasu.",
+  "kokkuvote_en": "Lower the kindergarten fee.",
+  "viide": "Kesknädal 11.12.2026, Keskerakonna seisukoht riigieelarve arutelul",
+  "allika_url": "https://kesknadal.ee/2026/12/11/reformierakonna-riigieelarve-viib-eesti-riigi-volaorjusesse/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (V ptk): tasuta lasteaiakoht igale lapsele, kohatasu järkjärguline kaotamine.",
+    "kirjeldus_en": "2025 local election platform (V ptk): a free kindergarten place for every child, phasing out the fee.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "programm",
+    "kirjeldus": "Erakonna üldprogramm (mitte valimisprogramm): kurss üldisele tasuta lasteaiaharidusele.",
+    "kirjeldus_en": "General party programme (not an election programme): aim for free kindergarten education for all.",
+    "url": "https://keskerakond.ee/erakonnast/programm/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: igale lapsele tasuta lasteaiakoht.",
+    "kirjeldus_en": "2023 election programme: a free kindergarten place for every child.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-026",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "KESK27-014",
+  "erakond": "Keskerakond",
+  "tyyp": "kampaania",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Pensionide indekseerimine jätkub ja pensione ei külmutata.",
+  "kokkuvote_en": "Keep pension indexation and do not freeze pensions.",
+  "viide": "Kesknädal 12.10.2026; Kesknädal 5.11.2026",
+  "allika_url": "https://kesknadal.ee/2026/10/12/keskerakond-35/",
+  "allika_kuupaev": "2026-10-12",
+  "lisaallikad": [
+   "https://kesknadal.ee/2026/11/05/keskerakond-on-vastu-pensionide-kulmutamisele/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV valimisplatvorm (VII ptk): indekseeritud pensionisüsteemi kaitsmine.",
+    "kirjeldus_en": "2025 local election platform (VII ptk): defend the indexed pension system.",
+    "url": "https://keskerakond.ee/wp-content/uploads/2025/06/Keskerakonna_valimisplatvorm_Ummikust_valja_KOVV2025-EST.pdf.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta valimisprogramm: keskmine vanaduspension vähemalt 1000 euroni indekseerimise ja erakorraliste tõusudega.",
+    "kirjeldus_en": "2023 election programme: raise the average old-age pension to at least 1,000 euros through indexation and extra rises.",
+    "url": "https://sonajategu.ee/topic/keskerakonna-programm-riigikogu-valimistel-2023-aastal/",
+    "id2023": "KESK-017",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ }
+]

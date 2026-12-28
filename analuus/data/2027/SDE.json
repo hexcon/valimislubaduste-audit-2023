@@ -1,0 +1,1628 @@
+[
+ {
+  "id": "SDE27-001",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Esimese ja teise lapse toetus ning üksikvanema lapse toetus tõstetakse 80 eurolt 100 eurole kuus.",
+  "kokkuvote_en": "Raise the benefit for the first and second child and the single parent benefit from 80 to 100 euros a month.",
+  "viide": "Iga laps loeb!, lk 9-10",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lapsed/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-plaan-iga-laps-loeb-keskendub-laste-heaolu-parandamisele/",
+   "https://www.sotsid.ee/sotsiaaldemokraadid-esimese-ja-teise-lapse-toetus-peab-tousma-100-euroni/"
+  ],
+  "sihtvaartus": "100 eurot kuus",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu tõsta lapsetoetus 100 euroni ja suurendada üksikvanema toetust.",
+    "kirjeldus_en": "Bill to raise child benefit to 100 euros and increase the single parent benefit.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1ab00cd6-56c7-4fa5-952f-ddf930a8efc7",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu tõsta lapsetoetus 100 euroni ja suurendada üksikvanema toetust.",
+    "kirjeldus_en": "Bill to raise child benefit to 100 euros and increase the single parent benefit.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cface207-eef4-4cbe-aca2-be200b451128",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tõsta lapsetoetus 150 euroni lapse kohta.",
+    "kirjeldus_en": "Pledge to raise child benefit to 150 euros per child.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-022",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kahekordistada üksikvanema lapse toetus.",
+    "kirjeldus_en": "Pledge to double the single parent benefit.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-024",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tõsta esimese ja teise lapse toetus 100 euroni.",
+    "kirjeldus_en": "Pledge to raise the benefit for the first and second child to 100 euros.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tõsta lapsetoetus 75 euroni.",
+    "kirjeldus_en": "Pledge to raise child benefit to 75 euros.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-002",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Riigi makstava elatisabi ülempiir tõstetakse 200 eurolt 300 eurole kuus.",
+  "kokkuvote_en": "Raise the ceiling of the state maintenance allowance from 200 to 300 euros a month.",
+  "viide": "Iga laps loeb!, lk 5 ja 10",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [
+   "https://www.sotsid.ee/sotsiaaldemokraadid-elatisvolgnikel-meie-erakonnas-kohta-ei-ole/"
+  ],
+  "sihtvaartus": "300 eurot kuus",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek valitsusele muuta elatisabi ja elatisvõlgade sissenõudmist.",
+    "kirjeldus_en": "Proposal to the government on maintenance allowance and collection of maintenance debts.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/55c26aa9-8837-4c72-928f-abfc7da1f03b",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati tõsta elatisabi 200 euroni.",
+    "kirjeldus_en": "The coalition agreement pledged to raise maintenance allowance to 200 euros.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-003",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Riik võtab elatisvõlgade sissenõudmise enda kanda, peatab pahatahtlikelt võlgnikelt raha kinni automaatselt ja takistab sissetulekute varjamist.",
+  "kokkuvote_en": "The state takes over collection of maintenance debts, withholds pay of wilful debtors automatically and prevents hiding income.",
+  "viide": "pressiteade; Iga laps loeb!, lk 12",
+  "allika_url": "https://www.sotsid.ee/sotsiaaldemokraadid-elatisvolgnikel-meie-erakonnas-kohta-ei-ole/",
+  "allika_kuupaev": "2026-12-18",
+  "lisaallikad": [
+   "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+   "https://www.sotsid.ee/zuleyxa-izmailova-riik-elab-volgu-elatisvolglased-aga-maksumaksja-ja-ettevotjate-kulul/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek valitsusele tõhustada elatisvõlgade sissenõudmist.",
+    "kirjeldus_en": "Proposal to the government to improve collection of maintenance debts.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/55c26aa9-8837-4c72-928f-abfc7da1f03b",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus luua elatise tagatisfond.",
+    "kirjeldus_en": "Pledge to create a maintenance guarantee fund.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-004",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Lastetoidu ja imiku piimasegude käibemaks vähendatakse nulli.",
+  "kokkuvote_en": "Cut the VAT rate on food for young children and infant formula to zero.",
+  "viide": "Iga laps loeb!, lk 12-14",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": "käibemaks 0%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu kehtestada lastetoidule ja piimasegudele 0% käibemaks.",
+    "kirjeldus_en": "Bill to set 0% VAT on children's food and formula.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/34e697fa-b749-4eb7-8865-cd7c127bd493",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-005",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Mähkmete, menstruatsioonitoodete ja uriinipidamatuse toodete käibemaks vähendatakse nulli.",
+  "kokkuvote_en": "Cut the VAT rate on nappies, menstrual products and incontinence products to zero.",
+  "viide": "Iga laps loeb!, lk 14-15",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": "käibemaks 0%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu kehtestada mähkmetele, menstruatsiooni- ja uriinipidamatuse toodetele 0% käibemaks.",
+    "kirjeldus_en": "Bill to set 0% VAT on nappies, menstrual and incontinence products.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2c01abd2-eadd-4f9b-bc4d-e2105fd04ec1",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-006",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Noorel perel võimaldatakse kasutada II samba vara ja laiemat riigi käendust, et osta kodu ilma sissemakseta.",
+  "kokkuvote_en": "Let young families use second pillar pension assets and a wider state guarantee to buy a home with no down payment.",
+  "viide": "Iga laps loeb!, lk 5 ja 18",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": "sissemakse 0%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek lubada kasutada II pensionisamba vara kodu ostmisel.",
+    "kirjeldus_en": "Proposal to allow second pillar assets to be used for buying a home.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/136ff52b-cf79-44c2-ae07-c1c627201ea8",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-007",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Jätkatakse ja laiendatakse taskukohaste munitsipaalüürikorterite rajamist.",
+  "kokkuvote_en": "Continue and expand the building of affordable municipal rental housing.",
+  "viide": "Iga laps loeb!, lk 18",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Lubadus laiendada riigi toetatud üürielamute programmi.",
+    "kirjeldus_en": "Pledge to expand the state backed rental housing programme.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2025/06/Sotsiaaldemokraatliku-Erakonna-programm_KOV-2025-1.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati jätkata üürielamute programmi.",
+    "kirjeldus_en": "The coalition agreement pledged to continue the rental housing programme.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2024/07/Koalitsioonilepe-22.07.2024.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus ehitada 5000 uut korterit ja suurendada üürielamute programmi raha.",
+    "kirjeldus_en": "Pledge to build 5000 new flats and raise funding of the rental housing programme.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-028",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "Lubadus ehitada 5000 taskukohast üürikorterit.",
+    "kirjeldus_en": "Pledge to build 5000 affordable rental flats.",
+    "url": "https://www.err.ee/1608853235/lauri-laanemets-eesti-inimeste-toimetulek-on-meie-rahvuslik-julgeolek",
+    "id2023": "SDE-K06",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus jätkata üürielamute programmi.",
+    "kirjeldus_en": "Pledge to continue the rental housing programme.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-008",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Muudetakse ministri määrust miinimumsissetuleku arvestamise kohta, et laste arv peret ei karistaks.",
+  "kokkuvote_en": "Change the minister's regulation on minimum income calculation so that the number of children does not penalise a family.",
+  "viide": "Iga laps loeb!, lk 18-19",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-009",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Tõstetakse vanemahüvitise alammäära, mis on praegu 946 eurot.",
+  "kokkuvote_en": "Raise the minimum parental benefit, now 946 euros.",
+  "viide": "Iga laps loeb!, lk 19-20",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-010",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Kaitstakse vanemahüvitise suurust, kui lapsed sünnivad kolme aasta sees, ja arvestatakse palgakasvu.",
+  "kokkuvote_en": "Protect the level of parental benefit for births within three years and recalculate it with wage growth.",
+  "viide": "Iga laps loeb!, lk 20",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu kaitsta järjestikuste sündide korral vanemahüvitise suurust.",
+    "kirjeldus_en": "Bill to protect the parental benefit for consecutive births.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5d58e6bb-e266-4a1b-832b-8326eb8ce17c",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-011",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Pikendatakse isale mõeldud ja teisele vanemale mitte üle antavat vanemapuhkust, mis on praegu 30 päeva.",
+  "kokkuvote_en": "Lengthen the non transferable parental leave for fathers, now 30 days.",
+  "viide": "Iga laps loeb!, lk 20-21",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus pikendada isapuhkust kolme kuuni.",
+    "kirjeldus_en": "Pledge to extend paternity leave to three months.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-012",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Tõstetakse riigi rahastatud viljatusravi vanusepiiri, mis on praegu 40 aastat.",
+  "kokkuvote_en": "Raise the age limit for state funded infertility treatment, now 40.",
+  "viide": "Iga laps loeb!, lk 22",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek tõsta viljatusravi vanusepiir vähemalt 42 aastani ja suurendada ravivõimekust.",
+    "kirjeldus_en": "Proposal to raise the age limit for infertility treatment to at least 42 and add capacity.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/250bac90-ef30-4e57-bc32-8f5941023286",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-013",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Munarakkude külmutamise säilitusaega pikendatakse 7 aastalt vähemalt 10 aastani ja seda lubatakse noorematele naistele ka ilma meditsiinilise näidustuseta.",
+  "kokkuvote_en": "Extend egg freezing storage from 7 to at least 10 years and allow it for younger women without a medical reason.",
+  "viide": "Iga laps loeb!, lk 22-23",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt 10 aastat",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-014",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Palga läbipaistvuse direktiivi ülevõtmisel analüüsitakse vanemapuhkuse mõju palgale.",
+  "kokkuvote_en": "When transposing the pay transparency directive, analyse how parental leave affects pay.",
+  "viide": "Iga laps loeb!, lk 25",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati palkade läbipaistvuse direktiiv üle võtta.",
+    "kirjeldus_en": "The coalition agreement pledged to transpose the pay transparency directive.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus muuta palgad läbipaistvaks ja tagada võrdne palk.",
+    "kirjeldus_en": "Pledge to make pay transparent and ensure equal pay.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-015",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Tööinspektsioonile antakse ülesanne kontrollida võrdset kohtlemist omal algatusel.",
+  "kokkuvote_en": "Have the Labour Inspectorate proactively monitor equal treatment at work.",
+  "viide": "Iga laps loeb!, lk 25",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus anda Tööinspektsioonile õigus kontrollida võrdset palka.",
+    "kirjeldus_en": "Pledge to give the Labour Inspectorate powers to check equal pay.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-016",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Vanemale antakse õigus naasta pärast lapsepuhkust paindlikult tööle.",
+  "kokkuvote_en": "Give parents a right to a flexible return to work after parental leave.",
+  "viide": "Iga laps loeb!, lk 25",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-017",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Luuakse üleriigiline huvihariduse kaart 6-18-aastastele.",
+  "kokkuvote_en": "Create a national hobby education card for children aged 6 to 18.",
+  "viide": "Iga laps loeb!, lk 5 ja 26-27",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek valitsusele parandada huvihariduse kättesaadavust.",
+    "kirjeldus_en": "Proposal to the government to improve access to hobby education.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b3d43d70-1f4e-4d84-8002-519187365ea8",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tagada igale lapsele üks tasuta huviring.",
+    "kirjeldus_en": "Pledge to give every child one free hobby group.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-034",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kolmekordistada huvihariduse toetusfond.",
+    "kirjeldus_en": "Pledge to triple the hobby education support fund.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-049",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus luua riiklik huvitegevuse toetamise süsteem.",
+    "kirjeldus_en": "Pledge to create a national system to support hobby activities.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Dokumendi hinnangul maksab umbes 105,76 miljonit eurot."
+ },
+ {
+  "id": "SDE27-018",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Igas koolis tagatakse koolipsühholoog.",
+  "kokkuvote_en": "Ensure a school psychologist in every school.",
+  "viide": "Iga laps loeb!, lk 28",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati parandada koolipsühholoogi kättesaadavust.",
+    "kirjeldus_en": "The coalition agreement pledged better access to school psychologists.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-019",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Esmatasandi vaimse tervise õdesid rahastatakse vajaduse järgi.",
+  "kokkuvote_en": "Fund primary care mental health nurses according to need.",
+  "viide": "Iga laps loeb!, lk 28",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus jätkata vaimse tervise õdede koolitamist.",
+    "kirjeldus_en": "Pledge to keep training mental health nurses.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-020",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Võetakse meetmed, et kaitsta laste ja noorte vaimset tervist sotsiaalmeedia kahju eest.",
+  "kokkuvote_en": "Take measures to protect the mental health of children and young people from social media harm.",
+  "viide": "Iga laps loeb!, lk 28-29",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek parandada noorte vaimse tervise abi ja piirata nutiseadmete kasutust.",
+    "kirjeldus_en": "Proposal to improve youth mental health care and limit device use.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2b81379c-048a-4014-b617-82a1a2714216",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek töötada välja meetmed laste sotsiaalmeedia kahju vähendamiseks (vastu võetud).",
+    "kirjeldus_en": "Proposal for measures against social media harm to children (adopted).",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0405dd60-a56e-4bc0-82ec-b8cead294d85",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus luua vaimse tervise abi süsteem, mille keskmes on lapsed ja noored.",
+    "kirjeldus_en": "Pledge to build a mental health system focused on children and young people.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-063",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-021",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Koolilõuna toetust suurendatakse 50 sendi võrra.",
+  "kokkuvote_en": "Raise the school lunch subsidy by 50 cents.",
+  "viide": "Iga laps loeb!, lk 5 ja 29-30",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": "+50 senti",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus koostada koolitoidu programm kohaliku toidu osakaalu suurendamiseks.",
+    "kirjeldus_en": "Pledge to draw up a school food programme with more local food.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-095",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus toetada koolilõunat 1 euroga.",
+    "kirjeldus_en": "Pledge to subsidise school lunch with 1 euro.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Erakonna 2026. aasta eelnõu 969 SE näeb ette toetuse alammäära 2 eurot päevas (https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a45dabc0-b6b1-4fd5-b208-e914368a2eaf), mis erineb plaani summast."
+ },
+ {
+  "id": "SDE27-022",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Alandatakse lasteaia kohatasu ülempiiri ja liigutakse tasuta lasteaiakoha poole.",
+  "kokkuvote_en": "Lower the ceiling of the kindergarten fee and move towards free kindergarten places.",
+  "viide": "Iga laps loeb!, lk 30",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [
+   "https://www.sotsid.ee/sotsiaaldemokraadid-tasuta-lasteaed-ei-tohi-olla-vaid-pealinna-privileeg/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu tagada tasuta lasteaiakoht.",
+    "kirjeldus_en": "Bill to guarantee a free kindergarten place.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e7d655e6-da2c-4b94-9053-6d4b47586a4c",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Lubadus liikuda tasuta alushariduse poole, alustades vähekindlustatud ja suurtest peredest.",
+    "kirjeldus_en": "Pledge to move to free early education, starting with low income and large families.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2025/06/Sotsiaaldemokraatliku-Erakonna-programm_KOV-2025-1.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tagada igale lapsele tasuta lasteaiakoht.",
+    "kirjeldus_en": "Pledge to give every child a free kindergarten place.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-035",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kaotada lasteaia kohatasu.",
+    "kirjeldus_en": "Pledge to abolish kindergarten fees.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-023",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Paaridele pakutakse nõustamist ja lapsevanematele vanemlusprogramme.",
+  "kokkuvote_en": "Offer couple counselling and parenting programmes.",
+  "viide": "Iga laps loeb!, lk 31",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-024",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Laiendatakse Perepesade võrgustikku.",
+  "kokkuvote_en": "Expand the Perepesa family centre network.",
+  "viide": "Iga laps loeb!, lk 31",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-025",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Koostatakse pereelu, suhete ja seksuaalkasvatuse õppematerjalid.",
+  "kokkuvote_en": "Produce teaching materials on family life, relationships and sex education.",
+  "viide": "Iga laps loeb!, lk 31-32",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-026",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Taastatakse õppelaenu põhiosa tasumine riigi poolt lapse sünni korral.",
+  "kokkuvote_en": "Restore state repayment of student loan principal when a child is born.",
+  "viide": "Iga laps loeb!, lk 5",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/05/0505_FINAL_Iga-laps-loeb.pdf",
+  "allika_kuupaev": "2026-05-05",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lapsed/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus taastada õppelaenu põhiosa tasumine lapse sünni puhul (enne 2009. aasta juulit võetud laenud).",
+    "kirjeldus_en": "Pledge to restore loan principal repayment on a birth (loans taken before July 2009).",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-027",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Taastuvelektri tootmine kolmekordistatakse 2032. aastaks.",
+  "kokkuvote_en": "Triple renewable electricity production by 2032.",
+  "viide": "Energiaplaan 2032, lk 2 ja 6",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": "3 korda",
+  "tahtaeg": "2032",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus minna 2030. aastaks üle taastuvenergiale.",
+    "kirjeldus_en": "Pledge to switch to renewable energy by 2030.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-078",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Kuupäev on plaani tutvustava pressiteate kuupäev; PDF ise kuupäeva ei näita."
+ },
+ {
+  "id": "SDE27-028",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Tuuleparkidele rakendatakse pikaajaline toetusskeem pöördoksjonitega, et tuuleenergia toodang jõuaks 8 TWh-ni.",
+  "kokkuvote_en": "Use a long term support scheme with reverse auctions to raise wind power output to 8 TWh.",
+  "viide": "Energiaplaan 2032, lk 2 ja 6",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": "8 TWh",
+  "tahtaeg": "2032",
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati tuuleparkide vähempakkumisi.",
+    "kirjeldus_en": "The coalition agreement pledged wind park tenders.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2024/07/Koalitsioonilepe-22.07.2024.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati tuuleenergia vähempakkumisi.",
+    "kirjeldus_en": "The coalition agreement pledged wind energy tenders.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-029",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Riik võtab tuuleparkide planeerimise enda juhtida ja viib menetluse läbi 2 aastaga.",
+  "kokkuvote_en": "The state takes the lead in wind park planning and completes it within 2 years.",
+  "viide": "Energiaplaan 2032, lk 2 ja 6",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": "2 aastat",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kiirendada taastuvenergia loamenetlusi.",
+    "kirjeldus_en": "Pledge to speed up renewable energy permits.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-139",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-030",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Tagatakse, et Eesti toodab oma elektrivajaduse ise, nii aasta lõikes kui ka tootmisvõimsuste mõttes.",
+  "kokkuvote_en": "Ensure Estonia is self sufficient in electricity, both on an annual basis and in capacity.",
+  "viide": "Energiaplaan 2032, lk 6",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek rajada kiiresti uusi elektritootmise võimsusi.",
+    "kirjeldus_en": "Proposal to build new electricity generation capacity quickly.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c779375a-0112-4b4e-ba13-cdcc382ed38e",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek rajada kiiresti uusi elektritootmise võimsusi.",
+    "kirjeldus_en": "Proposal to build new electricity generation capacity quickly.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/33f5d603-5003-4472-94b4-cb5b2c0995dc",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-031",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Hangitakse kuni 300 MW ulatuses piirkonniti hajutatud gaasijaamu.",
+  "kokkuvote_en": "Procure up to 300 MW of regionally dispersed gas power plants.",
+  "viide": "Energiaplaan 2032, lk 6",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": "kuni 300 MW",
+  "tahtaeg": "2027",
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati juhitava võimsuse vähempakkumisi.",
+    "kirjeldus_en": "The coalition agreement pledged tenders for dispatchable capacity.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2024/07/Koalitsioonilepe-22.07.2024.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati juhitava võimsuse hanget 2027. aastaks.",
+    "kirjeldus_en": "The coalition agreement pledged a tender for dispatchable capacity by 2027.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-032",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Olemasolevad põlevkivikatlad hoitakse reservis vähemalt 2040. aastani.",
+  "kokkuvote_en": "Keep the existing oil shale boilers in reserve until at least 2040.",
+  "viide": "Energiaplaan 2032, lk 2 ja 7",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": "2040",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-033",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Uusi põlevkivijaamu ei lubata rajada.",
+  "kokkuvote_en": "Do not allow new oil shale power plants to be built.",
+  "viide": "Energiaplaan 2032, lk 2 ja ptk III D",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus asendada põlevkivi taastuvenergiaga ja mitte avada uusi kaevandusi.",
+    "kirjeldus_en": "Pledge to replace oil shale with renewables and open no new mines.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-082",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-034",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Elektri keskmine börsihind langetatakse Soome tasemele ehk umbes 4 senti odavamaks.",
+  "kokkuvote_en": "Bring the average wholesale electricity price down to the Finnish level, about 4 cents lower.",
+  "viide": "Energiaplaan 2032, lk 2 ja 7",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": "umbes 4 senti/kWh madalam",
+  "tahtaeg": "2032",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-035",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Taastuvenergia toetusi rahastatakse CO2 kvoodi müügitulust, mitte elektritarbijate tasust.",
+  "kokkuvote_en": "Fund renewable support from CO2 quota revenue instead of a fee on electricity users.",
+  "viide": "Energiaplaan 2032, ptk III C, lk 7",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/",
+   "https://www.sotsid.ee/lauri-laanemetsa-kone-2026-aasta-uldkogul-laheme-riigikogu-valimistele-tugevamana-kui-kunagi-varem/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kaotada taastuvenergia tasu ja rahastada arendust CO2 kvooditulust.",
+    "kirjeldus_en": "Pledge to abolish the renewable energy fee and fund development from CO2 quota revenue.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-080",
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-036",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Tuuleparkide talumistasu kujundatakse ümber, et kogukonnad ja ettevõtted saaksid soodsamat elektrit või otseliine.",
+  "kokkuvote_en": "Redesign the wind park tolerance fee so communities and businesses can get cheaper power or direct lines.",
+  "viide": "Energiaplaan 2032, ptk III",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kehtestada talumistasu, millest saavad kasu kohalikud elanikud.",
+    "kirjeldus_en": "Pledge to introduce a tolerance fee that benefits local residents.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-138",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-037",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Praegu tuumajaama ei ehitata ja küsimust hinnatakse uuesti kümnendi lõpus.",
+  "kokkuvote_en": "Do not build a nuclear plant now and reassess the question at the end of the decade.",
+  "viide": "Energiaplaan 2032, ptk III D, lk 8",
+  "allika_url": "https://www.sotsid.ee/wp-content/uploads/2026/06/SDE-energiaplaan2032.pdf",
+  "allika_kuupaev": "2026-06-15",
+  "lisaallikad": [
+   "https://www.sotsid.ee/energia/",
+   "https://www.sotsid.ee/sotsiaaldemokraatide-energeetikaplaan-toob-elektri-hinna-alla/",
+   "https://www.err.ee/1610058457"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": "kümnendi lõpp",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati jõuda tuumaenergia otsuseni.",
+    "kirjeldus_en": "The coalition agreement pledged a decision on nuclear energy.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-038",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kehtestatakse astmeline tulumaks nii, et maksukoormus tõuseb vaid ligikaudu 10-20% suurima sissetulekuga inimestel.",
+  "kokkuvote_en": "Introduce a progressive income tax that raises the burden only for roughly the top 10 to 20 percent of earners.",
+  "viide": "erakonna artikkel",
+  "allika_url": "https://www.sotsid.ee/tanel-kiik-pensionide-kulmutamises-pole-midagi-moistlikku/",
+  "allika_kuupaev": "2026-12-23",
+  "lisaallikad": [
+   "https://www.sotsid.ee/tanel-kiik-reformierakond-hirmutab-valijaid-iseendaga/",
+   "https://www.sotsid.ee/lauri-laanemets-peame-maksukoormat-nihutama-keskmise-pere-pealt-rikkamate-kanda/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kehtestada astmeline tulumaks määradega 20% ja 28%.",
+    "kirjeldus_en": "Pledge to introduce a progressive income tax with rates of 20% and 28%.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-016",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "Lubadus asendada tulumaks kolme- kuni neljaastmelise tulumaksuga.",
+    "kirjeldus_en": "Pledge to replace the income tax with a three or four band tax.",
+    "url": "https://www.err.ee/1608794245/sotsid-panustavad-valimiskampaanias-palgatousule-ja-maksumuudatustele",
+    "id2023": "SDE-K02",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubadus muuta üksikisiku tulumaks õiglasemaks lisaastmetega.",
+    "kirjeldus_en": "Pledge to make personal income tax fairer with extra bands.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2019/05/2019-PROGRAMM-lo%CC%83plik-kinnitatud.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus kehtestada astmeline tulumaks.",
+    "kirjeldus_en": "Pledge to introduce a progressive income tax.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-039",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Pensionide indekseerimine säilitatakse ja pensione ei külmutata.",
+  "kokkuvote_en": "Keep pension indexation and do not freeze pensions.",
+  "viide": "erakonna artikkel",
+  "allika_url": "https://www.sotsid.ee/tanel-kiik-pensionide-kulmutamises-pole-midagi-moistlikku/",
+  "allika_kuupaev": "2026-12-23",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-040",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Kaitsekulud hoitakse 5% tasemel SKP-st.",
+  "kokkuvote_en": "Keep defence spending at the 5 percent level.",
+  "viide": "ERR uudis, Jonatan Vseviov",
+  "allika_url": "https://www.err.ee/1610186476/vseviov-tootab-maksufestivalile-valimisvoidu-korral-lopu-teha",
+  "allika_kuupaev": "2026-11-04",
+  "lisaallikad": [],
+  "sihtvaartus": "5% SKP-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus hoida kaitsekulud vähemalt 3% SKP-st ja neljal aastal 3,5%.",
+    "kirjeldus_en": "Pledge to keep defence spending at least 3% of GDP and 3.5% over four years.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-096",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "2025. aasta märtsis kutsus esimees Lauri Läänemets tõstma kulu 6-7%-ni SKP-st (https://www.err.ee/1609637098)."
+ },
+ {
+  "id": "SDE27-041",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Rutakaid maksumuudatusi ei tehta.",
+  "kokkuvote_en": "Do not make hasty tax changes.",
+  "viide": "ERR uudis, Jonatan Vseviov",
+  "allika_url": "https://www.err.ee/1610186476/vseviov-tootab-maksufestivalile-valimisvoidu-korral-lopu-teha",
+  "allika_kuupaev": "2026-11-04",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Üldine lubadus maksupoliitika stabiilsuse kohta."
+ },
+ {
+  "id": "SDE27-042",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Põhitoiduainete käibemaks langetatakse 9%-ni.",
+  "kokkuvote_en": "Cut the VAT rate on basic foods to 9 percent.",
+  "viide": "esimehe kõne üldkogul",
+  "allika_url": "https://www.sotsid.ee/lauri-laanemetsa-kone-2026-aasta-uldkogul-laheme-riigikogu-valimistele-tugevamana-kui-kunagi-varem/",
+  "allika_kuupaev": "2026-03-29",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lauri-laanemets-pohitoiduainete-madalam-maksumaar-teenib-inimeste-paremat-toimetulekut/",
+   "https://www.sotsid.ee/piret-hartman-jurgen-ligi-ei-pea-rumalaks-vaid-eestlasi-vaid-ka-pea-koiki-euroopa-riike/"
+  ],
+  "sihtvaartus": "9%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu kehtestada põhitoiduainetele 9% käibemaks.",
+    "kirjeldus_en": "Bill to set 9% VAT on basic foods.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3f0327de-e159-4b9b-a99d-facb25d3a2f7",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Kõne nimetab toiduainete käibemaksu langetamist; määr 9% tuleb 2025. aasta pressiteatest ja eelnõust 661 SE, mis käsitleb põhitoiduaineid."
+ },
+ {
+  "id": "SDE27-043",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Luuakse arengupank ettevõtete kasvu ja ekspordi rahastamiseks.",
+  "kokkuvote_en": "Create a development bank to finance company growth and exports.",
+  "viide": "esimehe kõne üldkogul",
+  "allika_url": "https://www.sotsid.ee/lauri-laanemetsa-kone-2026-aasta-uldkogul-laheme-riigikogu-valimistele-tugevamana-kui-kunagi-varem/",
+  "allika_kuupaev": "2026-03-29",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-044",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Kaotatakse väga kõrged elektrivõrguga liitumise tasud ja ühtlustatakse liitumistingimused.",
+  "kokkuvote_en": "Remove very high grid connection fees and harmonise connection terms.",
+  "viide": "esimehe kõne üldkogul",
+  "allika_url": "https://www.sotsid.ee/lauri-laanemetsa-kone-2026-aasta-uldkogul-laheme-riigikogu-valimistele-tugevamana-kui-kunagi-varem/",
+  "allika_kuupaev": "2026-03-29",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lauri-laanemets-sotsiaaldemokraatide-majanduspoliitika-on-kompromissitu-investeerimine-2/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Lubadus, et riik tasub osa maapiirkonna ettevõtete liitumistasust.",
+    "kirjeldus_en": "Pledge that the state pays part of grid connection fees for rural companies.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2016/10/SDE-programm-2015-RK-valimised.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-045",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Regionaalpoliitika",
+  "kokkuvote": "Igasse maakonda tuuakse vähemalt üks suur strateegiline investeering.",
+  "kokkuvote_en": "Bring at least one large strategic investment to every county.",
+  "viide": "esimehe kõne üldkogul",
+  "allika_url": "https://www.sotsid.ee/lauri-laanemetsa-kone-2026-aasta-uldkogul-laheme-riigikogu-valimistele-tugevamana-kui-kunagi-varem/",
+  "allika_kuupaev": "2026-03-29",
+  "lisaallikad": [
+   "https://www.sotsid.ee/jonatan-vseviov-eesti-poliitika-peab-olema-eesti-vaariline-laperdava-keskparasuse-asemel-vajame-julget-sihikindlust/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus luua maapiirkondadesse 500 miljoni euro investeeringuga 15 000 töökohta.",
+    "kirjeldus_en": "Pledge to create 15,000 rural jobs with a 500 million euro investment.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-088",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-046",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Toetatakse Ukrainat ja õiglast rahu.",
+  "kokkuvote_en": "Support Ukraine and a just peace.",
+  "viide": "Jonatan Vseviovi kõne",
+  "allika_url": "https://www.sotsid.ee/jonatan-vseviov-eesti-poliitika-peab-olema-eesti-vaariline-laperdava-keskparasuse-asemel-vajame-julget-sihikindlust/",
+  "allika_kuupaev": "2026-11-01",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus toetada Ukrainat majanduslikult, poliitiliselt ja sõjaliselt.",
+    "kirjeldus_en": "Pledge to support Ukraine economically, politically and militarily.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-107",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-047",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Pensionifondide ja muud kasvukapitali suunatakse rohkem Eesti ettevõtetesse.",
+  "kokkuvote_en": "Direct more pension fund money and growth capital into Estonian companies.",
+  "viide": "Jonatan Vseviovi kõne",
+  "allika_url": "https://www.sotsid.ee/jonatan-vseviov-eesti-poliitika-peab-olema-eesti-vaariline-laperdava-keskparasuse-asemel-vajame-julget-sihikindlust/",
+  "allika_kuupaev": "2026-11-01",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lauri-laanemets-sotsiaaldemokraatide-majanduspoliitika-on-kompromissitu-investeerimine-2/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati soodustada pensionifondide investeeringuid Eesti majandusse.",
+    "kirjeldus_en": "The coalition agreement pledged to encourage pension funds to invest in the Estonian economy.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-048",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Regionaalpoliitika",
+  "kokkuvote": "Euroopa Liidu raha kasutamisel seatakse peamiseks sihiks piirkondliku ettevõtluse toetamine.",
+  "kokkuvote_en": "Make support for regional business the main priority for EU funds.",
+  "viide": "esimehe artikkel",
+  "allika_url": "https://www.sotsid.ee/lauri-laanemets-sotsiaaldemokraatide-majanduspoliitika-on-kompromissitu-investeerimine-2/",
+  "allika_kuupaev": "2026-11-18",
+  "lisaallikad": [
+   "https://www.sotsid.ee/lauri-laanemets-sotsiaaldemokraatide-majanduspoliitika-on-kompromissitu-investeerimine/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-050",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Pool uuest riigivõlast laenatakse Eesti inimestelt ja pensionifondidelt ning jaevõlakirju pakutakse 1-2 korda aastas.",
+  "kokkuvote_en": "Borrow half of new state debt from Estonians and pension funds and offer retail bonds once or twice a year.",
+  "viide": "pressiteade",
+  "allika_url": "https://www.sotsid.ee/sotsiaaldemokraadid-eesti-riigi-volg-toogu-eesti-inimestele-tulu/",
+  "allika_kuupaev": "2026-12-03",
+  "lisaallikad": [],
+  "sihtvaartus": "pool uuest laenust",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-053",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Õpetajate palk liigub 120% suunas keskmisest palgast.",
+  "kokkuvote_en": "Move teacher pay towards 120 percent of the average wage.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "120% keskmisest palgast",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonileppes lubati tõsta õpetajate palk nelja aastaga 120%-ni keskmisest.",
+    "kirjeldus_en": "The coalition agreement pledged teacher pay at 120% of average within four years.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/04/Koalitsioonilepe-08.04.2023a.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus, et õpetaja miinimumpalk on vähemalt 130% keskmisest palgast.",
+    "kirjeldus_en": "Pledge of a minimum teacher salary of at least 130% of the average wage.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-033",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-054",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Õpetajate töökoormus ja õpilaste õppekoormus vaadatakse üle.",
+  "kokkuvote_en": "Review teacher workload and pupil study load.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-055",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Koolis lubatakse nutiseadmeid kasutada vaid õppetööks.",
+  "kokkuvote_en": "Allow smart devices at school only for learning.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Ettepanek kehtestada ühtsed piirangud nutiseadmetele koolis.",
+    "kirjeldus_en": "Proposal for uniform limits on smart devices in schools.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1ab47173-3444-4575-82d9-522f2b6d4c0c",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-056",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Algklassid hoitakse võimalikult kodulähedases koolis, kui kogukond seda soovib.",
+  "kokkuvote_en": "Keep the early school stages close to home where the community wants it.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus soodustada väikekoolide püsimist.",
+    "kirjeldus_en": "Pledge to help small schools survive.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-041",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "SDE27-057",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Koolide õpitulemusi jälgitakse täpsemalt, et ükski kool maha ei jääks.",
+  "kokkuvote_en": "Monitor school results more closely so that no school falls behind.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-058",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tagatakse kättesaadav eestikeelne huviharidus.",
+  "kokkuvote_en": "Ensure accessible hobby education in Estonian.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "SDE27-059",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Kõigile noortele tagatakse ligipääs kõrgharidusele.",
+  "kokkuvote_en": "Ensure all young people have access to higher education.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus, et kõrgharidus on tasuta kõigil õppeastmetel.",
+    "kirjeldus_en": "Pledge of free higher education at all levels.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-043",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Leht ütleb ligipääsu, mitte tasuta kõrgharidust."
+ },
+ {
+  "id": "SDE27-060",
+  "erakond": "SDE",
+  "tyyp": "kampaania",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Vajaduspõhiseid õppetoetusi makstakse piisaval tasemel.",
+  "kokkuvote_en": "Pay need based study grants at an adequate level.",
+  "viide": "erakonna hariduse leht",
+  "allika_url": "https://www.sotsid.ee/haridus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lubadus tõsta vajaduspõhine õppetoetus 500 euroni.",
+    "kirjeldus_en": "Pledge to raise the need based study grant to 500 euros.",
+    "url": "https://www.sotsid.ee/wp-content/uploads/2023/01/LO%CC%83PLIK_SDE-PROGRAMM-2023.-AASTA-RIIGIKOGU-VALIMISTEL_u%CC%88ldkogul-kinnitatud-2.pdf",
+    "id2023": "SDE-044",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ }
+]

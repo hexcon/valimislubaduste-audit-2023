@@ -1,5 +1,27 @@
 [
   {
+    "kuupaev": "2026-12-28",
+    "leht": "2027",
+    "et": {
+      "pealkiri": "Uus leht: lubadused 2027. aasta valimisteks",
+      "punktid": [
+        "Leht „Lubadused 2027” näitab 355 lubadust kuuelt erakonnalt: Reformierakond, EKRE, Keskerakond, Isamaa, SDE ja Parempoolsed.",
+        "Kui erakond on sama või sarnast asja varem lubanud, siis on lubaduse juures aasta ja link.",
+        "Iga lubadus sai arvutusliku tõenäosuse, et see saab tehtud enne 2031. aasta märtsi. Arvutuse kirjeldus, kontroll ja piirangud on samal lehel.",
+        "2023. aasta auditi hinnangud ega arvud ei muutunud."
+      ]
+    },
+    "en": {
+      "pealkiri": "New tab: promises for the 2027 election",
+      "punktid": [
+        "The tab “Promises 2027” shows 355 promises from six parties: Reform Party, EKRE, Centre Party, Isamaa, SDE and Parempoolsed.",
+        "If the party made the same or a similar promise before, the entry shows the year and a link.",
+        "Each promise has a calculated probability that it is done before March 2031. The same tab explains the method, its check and its limits.",
+        "No ratings or figures of the 2023 audit changed."
+      ]
+    }
+  },
+  {
     "kuupaev": "2026-12-15",
     "et": {
       "pealkiri": "Ingliskeelsel lehel on nüüd ka põhjendused ja tõendid",

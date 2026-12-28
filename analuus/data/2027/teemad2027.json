@@ -1,0 +1,454 @@
+{
+ "EKRE27-002": {
+  "teema": "polevkivi_tootmine",
+  "suund": 1
+ },
+ "EKRE27-003": {
+  "teema": "tuumaenergia",
+  "suund": 1
+ },
+ "EKRE27-005": {
+  "teema": "kytuseaktsiis",
+  "suund": 1
+ },
+ "EKRE27-006": {
+  "teema": "vorgutasud",
+  "suund": 1
+ },
+ "EKRE27-008": {
+  "teema": "uldine_kaibemaks",
+  "suund": 1
+ },
+ "EKRE27-009": {
+  "teema": "automaks",
+  "suund": 1
+ },
+ "EKRE27-011": {
+  "teema": "toidu_kaibemaks",
+  "suund": 1
+ },
+ "EKRE27-014": {
+  "teema": "burokraatia",
+  "suund": 1
+ },
+ "EKRE27-017": {
+  "teema": "lapsetoetus",
+  "suund": 1
+ },
+ "EKRE27-018": {
+  "teema": "kodulahedane_kool",
+  "suund": 1
+ },
+ "EKRE27-022": {
+  "teema": "rail_baltic",
+  "suund": -1
+ },
+ "EKRE27-023": {
+  "teema": "tuule_paikese_toetus",
+  "suund": -1
+ },
+ "EKRE27-028": {
+  "teema": "eelarve_puudujaak",
+  "suund": 1
+ },
+ "EKRE27-030": {
+  "teema": "opetajate_palk",
+  "suund": 1
+ },
+ "ISA27-004": {
+  "teema": "burokraatia",
+  "suund": 1
+ },
+ "ISA27-008": {
+  "teema": "teadusraha_ettevotlusele",
+  "suund": 1
+ },
+ "ISA27-010": {
+  "teema": "automaks",
+  "suund": 1
+ },
+ "ISA27-011": {
+  "teema": "toidu_kaibemaks",
+  "suund": 1
+ },
+ "ISA27-018": {
+  "teema": "vorgutasud",
+  "suund": 1
+ },
+ "ISA27-031": {
+  "teema": "eestikeelne_haridus",
+  "suund": 1
+ },
+ "ISA27-033": {
+  "teema": "opetajate_koormus",
+  "suund": 1
+ },
+ "ISA27-035": {
+  "teema": "tasuta_korgharidus",
+  "suund": 1
+ },
+ "ISA27-042": {
+  "teema": "kaitsekulu_5",
+  "suund": 1
+ },
+ "ISA27-043": {
+  "teema": "kaitsetoostus",
+  "suund": 1
+ },
+ "ISA27-047": {
+  "teema": "ukraina_toetus",
+  "suund": 1
+ },
+ "ISA27-052": {
+  "teema": "menetlusajad",
+  "suund": 1
+ },
+ "ISA27-054": {
+  "teema": "pohioigused_jalgimine",
+  "suund": 1
+ },
+ "ISA27-056": {
+  "teema": "valitsemiskulude_karbe",
+  "suund": 1
+ },
+ "ISA27-060": {
+  "teema": "pensionide_indekseerimine",
+  "suund": 1
+ },
+ "ISA27-063": {
+  "teema": "ravijarjekorrad_konkurents",
+  "suund": 1
+ },
+ "ISA27-068": {
+  "teema": "toidujulgeolek",
+  "suund": 1
+ },
+ "ISA27-069": {
+  "teema": "neljarealised_maanteed",
+  "suund": 1
+ },
+ "ISA27-076": {
+  "teema": "polevkivi_reserv",
+  "suund": 1
+ },
+ "ISA27-077": {
+  "teema": "kytuseaktsiis",
+  "suund": 1
+ },
+ "KESK27-001": {
+  "teema": "automaks",
+  "suund": 1
+ },
+ "KESK27-002": {
+  "teema": "toidu_kaibemaks",
+  "suund": 1
+ },
+ "KESK27-003": {
+  "teema": "tuule_paikese_toetus",
+  "suund": -1
+ },
+ "KESK27-004": {
+  "teema": "polevkivi_tootmine",
+  "suund": 1
+ },
+ "KESK27-005": {
+  "teema": "astmeline_tulumaks",
+  "suund": 1
+ },
+ "KESK27-008": {
+  "teema": "rail_baltic",
+  "suund": -1
+ },
+ "KESK27-009": {
+  "teema": "presidendi_otsevalimine",
+  "suund": 1
+ },
+ "KESK27-010": {
+  "teema": "tasuta_yhistransport",
+  "suund": 1
+ },
+ "KESK27-013": {
+  "teema": "lasteaia_kohatasu",
+  "suund": 1
+ },
+ "KESK27-014": {
+  "teema": "pensionide_indekseerimine",
+  "suund": 1
+ },
+ "PAR27-008": {
+  "teema": "ukraina_toetus",
+  "suund": 1
+ },
+ "PAR27-010": {
+  "teema": "kaitsetoostus",
+  "suund": 1
+ },
+ "PAR27-011": {
+  "teema": "kaitsekulu_5",
+  "suund": 1
+ },
+ "PAR27-017": {
+  "teema": "erastamine",
+  "suund": 1
+ },
+ "PAR27-020": {
+  "teema": "riigi_volakirjad",
+  "suund": 1
+ },
+ "PAR27-025": {
+  "teema": "toidu_kaibemaks",
+  "suund": -1
+ },
+ "PAR27-026": {
+  "teema": "astmeline_tulumaks",
+  "suund": -1
+ },
+ "PAR27-029": {
+  "teema": "uldine_kaibemaks",
+  "suund": 1
+ },
+ "PAR27-030": {
+  "teema": "automaks",
+  "suund": 1
+ },
+ "PAR27-031": {
+  "teema": "maksurahu",
+  "suund": 1
+ },
+ "PAR27-032": {
+  "teema": "valitsemiskulude_karbe",
+  "suund": 1
+ },
+ "PAR27-036": {
+  "teema": "eelarve_puudujaak",
+  "suund": 1
+ },
+ "PAR27-040": {
+  "teema": "tuumaenergia",
+  "suund": 1
+ },
+ "PAR27-041": {
+  "teema": "polevkivi_reserv",
+  "suund": 1
+ },
+ "PAR27-043": {
+  "teema": "neljarealised_maanteed",
+  "suund": 1
+ },
+ "PAR27-044": {
+  "teema": "rail_baltic",
+  "suund": 1
+ },
+ "PAR27-046": {
+  "teema": "tasuta_yhistransport",
+  "suund": -1
+ },
+ "PAR27-048": {
+  "teema": "presidendi_otsevalimine",
+  "suund": -1
+ },
+ "PAR27-053": {
+  "teema": "pohioigused_jalgimine",
+  "suund": 1
+ },
+ "PAR27-055": {
+  "teema": "menetlusajad",
+  "suund": 1
+ },
+ "PAR27-057": {
+  "teema": "burokraatia",
+  "suund": 1
+ },
+ "PAR27-066": {
+  "teema": "opetajate_koormus",
+  "suund": 1
+ },
+ "PAR27-068": {
+  "teema": "tasuta_korgharidus",
+  "suund": -1
+ },
+ "PAR27-071": {
+  "teema": "teadusraha_ettevotlusele",
+  "suund": 1
+ },
+ "PAR27-074": {
+  "teema": "eestikeelne_haridus",
+  "suund": 1
+ },
+ "PAR27-076": {
+  "teema": "toidujulgeolek",
+  "suund": 1
+ },
+ "PAR27-080": {
+  "teema": "piirangute_hyvitamine",
+  "suund": 1
+ },
+ "PAR27-085": {
+  "teema": "ravijarjekorrad_konkurents",
+  "suund": 1
+ },
+ "PAR27-094": {
+  "teema": "elatis",
+  "suund": 1
+ },
+ "PAR27-096": {
+  "teema": "noore_vanema_hyvitis",
+  "suund": 1
+ },
+ "PAR27-097": {
+  "teema": "vanavanema_vanemahyvitis",
+  "suund": 1
+ },
+ "PAR27-106": {
+  "teema": "huvikaart",
+  "suund": 1
+ },
+ "REF27-001": {
+  "teema": "kaitsekulu_5",
+  "suund": 1
+ },
+ "REF27-004": {
+  "teema": "ukraina_toetus",
+  "suund": 1
+ },
+ "REF27-005": {
+  "teema": "eelarve_puudujaak",
+  "suund": 1
+ },
+ "REF27-006": {
+  "teema": "maksurahu",
+  "suund": 1
+ },
+ "REF27-013": {
+  "teema": "pensionide_indekseerimine",
+  "suund": 1
+ },
+ "REF27-014": {
+  "teema": "piirangute_hyvitamine",
+  "suund": 1
+ },
+ "REF27-031": {
+  "teema": "astmeline_tulumaks",
+  "suund": -1
+ },
+ "REF27-034": {
+  "teema": "burokraatia",
+  "suund": 1
+ },
+ "REF27-035": {
+  "teema": "tuumaenergia",
+  "suund": 1
+ },
+ "REF27-036": {
+  "teema": "erastamine",
+  "suund": 1
+ },
+ "REF27-042": {
+  "teema": "noore_vanema_hyvitis",
+  "suund": 1
+ },
+ "REF27-043": {
+  "teema": "vanemahyvitis_jarjest",
+  "suund": 1
+ },
+ "REF27-044": {
+  "teema": "vanavanema_vanemahyvitis",
+  "suund": 1
+ },
+ "REF27-045": {
+  "teema": "ii_sammas_kodulaen",
+  "suund": 1
+ },
+ "REF27-046": {
+  "teema": "neljarealised_maanteed",
+  "suund": 1
+ },
+ "REF27-047": {
+  "teema": "rail_baltic",
+  "suund": 1
+ },
+ "REF27-048": {
+  "teema": "eestikeelne_haridus",
+  "suund": 1
+ },
+ "SDE27-001": {
+  "teema": "lapsetoetus",
+  "suund": 1
+ },
+ "SDE27-003": {
+  "teema": "elatis",
+  "suund": 1
+ },
+ "SDE27-006": {
+  "teema": "ii_sammas_kodulaen",
+  "suund": 1
+ },
+ "SDE27-010": {
+  "teema": "vanemahyvitis_jarjest",
+  "suund": 1
+ },
+ "SDE27-017": {
+  "teema": "huvikaart",
+  "suund": 1
+ },
+ "SDE27-022": {
+  "teema": "lasteaia_kohatasu",
+  "suund": 1
+ },
+ "SDE27-028": {
+  "teema": "tuule_paikese_toetus",
+  "suund": 1
+ },
+ "SDE27-032": {
+  "teema": "polevkivi_reserv",
+  "suund": 1
+ },
+ "SDE27-033": {
+  "teema": "polevkivi_tootmine",
+  "suund": -1
+ },
+ "SDE27-037": {
+  "teema": "tuumaenergia",
+  "suund": -1
+ },
+ "SDE27-038": {
+  "teema": "astmeline_tulumaks",
+  "suund": 1
+ },
+ "SDE27-039": {
+  "teema": "pensionide_indekseerimine",
+  "suund": 1
+ },
+ "SDE27-040": {
+  "teema": "kaitsekulu_5",
+  "suund": 1
+ },
+ "SDE27-042": {
+  "teema": "toidu_kaibemaks",
+  "suund": 1
+ },
+ "SDE27-044": {
+  "teema": "vorgutasud",
+  "suund": 1
+ },
+ "SDE27-046": {
+  "teema": "ukraina_toetus",
+  "suund": 1
+ },
+ "SDE27-050": {
+  "teema": "riigi_volakirjad",
+  "suund": 1
+ },
+ "SDE27-053": {
+  "teema": "opetajate_palk",
+  "suund": 1
+ },
+ "SDE27-054": {
+  "teema": "opetajate_koormus",
+  "suund": 1
+ },
+ "SDE27-056": {
+  "teema": "kodulahedane_kool",
+  "suund": 1
+ }
+}

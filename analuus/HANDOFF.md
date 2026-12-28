@@ -127,10 +127,24 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 4. REF-051 ja KESK-095 tuginevad peegelsaidi lepingutele; leia asendus Kultuuriministeeriumi dokumendiregistrist.
 5. REF-058 parandati 7. voorus.
 
+## 2027. aasta lubadused (28.12.2026)
+
+- Leht „Lubadused 2027” (`#vaade=2027`): 355 lubadust, REF 48, EKRE 38, KESK 12, ISA 81, SDE 57, PAR 119. Eesti 200 ei kandideeri.
+- Reeglid, andmeskeem, valem ja uuendamise sammud: `BRIEF_2027.md`. Andmed: `data/2027/`. Arvutus: `scripts/lubadused2027.py`.
+- Välja jäi 22 kirjet, mis olid ainult ettepanekud praegusele valitsusele või Riigikogule: `data/2027/valjajaetud.json`.
+- Kolm agenti kodeerisid lubaduste tunnused ilma erakonna nimeta. Neljas agent kontrollis 62 kirjet: `qa/lubadused2027_kontroll.md`.
+- Pärast esimest arvutust muutsime kaht reeglit, sest presidendi otsevalimine sai suurema protsendi kui tavaline seadus:
+  liik `POHISEADUS` loeb mudelis seadusena ja põhiseaduse muutmine vajab vähemalt 61 kohaga valitsust.
+- Väikesed erakonnad, kelle toetus jääb künnisest kaugele, ei ole kaetud.
+- Leidmata või lugemata allikad: EKRE 2015. aasta programm, KESK 2019. aasta programm, SDE 2015., 2016. ja 2022. aasta
+  koalitsioonilepingud. Puuduv vaste ei tõesta, et erakond ei ole sama varem lubanud.
+- **Järgmine samm:** Reformierakonna volikogu kinnitab programmi 16.01.2027. Võrdle siis REF kirjeid lõpliku programmiga.
+  Lisa ka KESK, SDE, EKRE ja ISA täisprogrammid, kui need ilmuvad.
+
 ## Uuendamine tulevikus
 
 1. Lisa parandused uue failina `patch/` kausta (sama vorming, vt BRIEF2.md).
-2. Käivita järjekorras: rk_fetch.py, rk_build.py, rk_drafts.py ja rk_drafts_build.py (kui vaja uusi Riigikogu andmeid), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, build_json.py, export_app_data.py; repo juurkaustas `npm run build:offline` ja `npm test`.
+2. Käivita järjekorras: rk_fetch.py, rk_build.py, rk_drafts.py ja rk_drafts_build.py (kui vaja uusi Riigikogu andmeid), apply_patches.py, compute.py, leibkonnad.py, top20.py, narratiiv.py, metoodika.py, build_xlsx.py (+ recalc), build_pdf.py, build_json.py, export_app_data.py, lubadused2027.py; repo juurkaustas `npm run build:offline` ja `npm test`.
 3. Veebirakendus (repo juurkaust: index.html, assets/) loeb andmeid kaustast assets/data/. Tee push; GitHub Pages avaldab muudatuse.
 4. Kontrolli: narratiiv.py prindib tundmatud ID-d; top20.py prindib hinnanguta vastuolud (lisa neile punktid SC sõnastikku).
 

@@ -19,6 +19,7 @@
 <span class="sub" id="seis">Seis 15.12.2026 · periood 05.03.2023–15.12.2026</span>
 <div class="disclaimer" role="note">Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga. See ei ole ametlik hinnang ega valimissoovitus.</div>
 <nav class="actions" aria-label="Lehe tööriistad"><button id="tourBtn" class="primary">Kuidas lehte kasutada?</button><button id="glossBtn">Sõnastik</button><a class="btnlink" id="dlBtn" href="#downloads">Lae alla</a><a class="btnlink" id="logBtn" href="#changelog">Muudatused</a><a class="btnlink" id="langBtn" href="en/" hreflang="en" lang="en">English</a><button id="theme" aria-label="Vaheta tume ja hele režiim">Tume / hele</button></nav></header>
+<div class="tabs" id="tabs" role="tablist" aria-label="Lehe valik" hidden><button type="button" role="tab" data-tab="" aria-controls="app" aria-selected="true">2023. aasta audit</button><button type="button" role="tab" data-tab="2027" aria-controls="app27" aria-selected="false">Lubadused 2027</button></div>
 <div id="loading" class="loading" role="status">Laadin andmeid…</div>
 <noscript>
 <div class="error">See leht vajab JavaScripti. Lae alla <a href="failid/Erakondade_valimislubaduste_audit.pdf">täielik raport (PDF)</a>.</div></noscript>
@@ -68,6 +69,7 @@ järjepidevus näitab, kas erakond tegutses lubadusega kooskõlas.</div>
 <th data-k="staatus">Staatus</th><th data-k="jarjepidevus">Järjepidevus</th><th data-k="taitmise_protsent" class="num">Täitmine %</th><th data-k="usaldusvaarsus">Usaldus</th>
 </tr></thead><tbody></tbody></table></div></section>
 </main>
+<main id="app27" hidden></main>
 <section class="card" id="downloads" hidden style="margin:14px auto 30px;max-width:1500px">
 <h2>Loe rohkem ja lae alla</h2>
 <p>Kui tahad rohkem teada, siis siit saad kõik auditi failid. Kõige lihtsam on alustada täielikust raportist (PDF).</p>
@@ -113,6 +115,7 @@ Hääletuste algandmed: <a href="https://api.riigikogu.ee/" target="_blank" rel=
 <dt>Hinnatav lubadus</dt><dd>Lubadus, mille kohta saab juba öelda, kas see täitus. Siia ei kuulu need, mille aeg pole veel käes, ega need, mida ei saanud kontrollida.</dd>
 <dt>Usaldusväärsus</dt><dd>Kui kindlad me hinnangus oleme: kõrge, keskmine või madal. Madal tähendab, et allikaid oli vähe.</dd>
 <dt>Allikas</dt><dd>Koht, kust info pärineb, näiteks Riigikogu koduleht või ERR-i uudis. Iga lubaduse juures on lingid.</dd>
+<dt>Tõenäosus (2027. aasta lubadused)</dt><dd>Arvutuslik hinnang, mitu protsenti on võimalust, et lubadus saab täielikult tehtud enne 2031. aasta märtsi. Aluseks on küsitlused ja see, kui palju 2023. aasta lubadusi täideti.</dd>
 </dl>
 <div style="text-align:right"><button id="glossClose" class="primary">Sulge</button></div></dialog>
 <dialog id="dlg">

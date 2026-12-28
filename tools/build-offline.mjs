@@ -17,6 +17,7 @@ const data = {
   meta: JSON.parse(await read("assets/data/meta.json")),
   files: JSON.parse(await read("assets/data/failid.json")).filter((f) => !f.fail.endsWith("offline.html")),
   log: JSON.parse(await read("assets/data/muudatused.json")),
+  l27: JSON.parse(await read("assets/data/lubadused2027.json")),
   filesBase: PAGES + "failid/",
 };
 // "</" peab olema skripti sees varjestatud, muidu lõpetaks see <script>-ploki.

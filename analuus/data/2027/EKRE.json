@@ -1,0 +1,1441 @@
+[
+ {
+  "id": "EKRE27-001",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Loobutakse kliimaneutraalsuse eesmärgist ja lõpetatakse CO2 vähendamine kõrgete maksudega, sh võetakse CO2 kulu elektri hinnast välja.",
+  "kokkuvote_en": "Drop the climate neutrality goal and stop cutting CO2 through high taxes, including removing CO2 costs from the electricity price.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 2. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633",
+   "https://uueduudised.ee/martin-helme-kui-viskame-co2-kvoodi-elektrihinnast-valja-on-see-kohe-poole-odavam/"
+  ],
+  "sihtvaartus": "Martin Helme 4.06.2026: ilma CO2 kvoodita on elekter poole odavam",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 839 SE: lõpetada ELi heitkogustega kauplemise süsteemi riiklik jõustamine.",
+    "kirjeldus_en": "Bill 839 SE: end state enforcement of the EU emissions trading system.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/041bac29-c8ef-478f-b007-f9250a9ae8f8",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 619 OE: taotleda energiatootjatele vabastust CO2 kvootide ostmisest.",
+    "kirjeldus_en": "Bill 619 OE: seek an exemption for power producers from buying CO2 quotas.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/37d3e75e-b811-459b-a3cc-a36f7558d6c6",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "Partei on vastu ELi rohepöördele ja süsinikuneutraalse majanduse sunnimeetmetele.",
+    "kirjeldus_en": "The party opposes the EU green transition and coercive carbon neutrality measures.",
+    "url": "https://ekre.ee/eesti-eest-euroopas-ekre-programm-euroopa-liidu-parlamendi-valimisteks-2024/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Elektri tootmiskulust eemaldatakse CO2 kvoot.",
+    "kirjeldus_en": "Remove the CO2 quota from electricity production costs.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-103",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 28 SE: denonsseerida Pariisi kokkulepe.",
+    "kirjeldus_en": "Bill 28 SE: denounce the Paris Agreement.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/174b17e6-c524-49e1-8436-9659d688f345",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "KOV programm",
+    "kirjeldus": "Partei ei lähe kaasa rohepöördega.",
+    "kirjeldus_en": "The party will not go along with the green transition.",
+    "url": "https://ekre.ee/ekre-viis-plussi-rahvuskonservatiivide-ule-eestiline-programm-kohalikeks-valimisteks/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Avalduse sõnastus on üldine. CO2 kvoodi eemaldamine hinnast tuleb kampaaniaallikast."
+ },
+ {
+  "id": "EKRE27-002",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Toodetakse palju ja odavat elektrit põlevkivist ning käivitatakse põlevkivijaamad uuesti täisvõimsusel.",
+  "kokkuvote_en": "Produce plentiful cheap electricity from oil shale and restart the oil shale plants at full capacity.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 3. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633",
+   "https://www.err.ee/1610189782"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "Kaitsta Eesti põlevkivitööstust.",
+    "kirjeldus_en": "Protect the Estonian oil shale industry.",
+    "url": "https://ekre.ee/eesti-eest-euroopas-ekre-programm-euroopa-liidu-parlamendi-valimisteks-2024/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Narva jaamades käivitatakse kolm seisvat plokki (500 MW).",
+    "kirjeldus_en": "Restart three idle units at the Narva plants (500 MW).",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-102",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Jätkata põlevkivi tõhusat kasutamist, kuid vähendada elektritootmise sõltuvust põlevkivist (lk 35)",
+    "kirjeldus_en": "Keep using oil shale efficiently but reduce the dependence of power generation on it (p. 35)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Helme 8.11.2026: gaasijaamu, tuulikuid ega päikeseparke pole vaja. 2019 koalitsioonilepe nägi ette ka sõltuvuse vähendamist põlevkivist."
+ },
+ {
+  "id": "EKRE27-003",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Asendatakse põlevkivielekter aja jooksul odava tuumaelektriga.",
+  "kokkuvote_en": "Over time, replace oil shale power with cheap nuclear power.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 3. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "Soodustada tuumaenergia laialdasemat kasutamist.",
+    "kirjeldus_en": "Encourage wider use of nuclear energy.",
+    "url": "https://ekre.ee/eesti-eest-euroopas-ekre-programm-euroopa-liidu-parlamendi-valimisteks-2024/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Alustada ettevalmistusi ohutu tuumaenergia kasutuselevõtuks.",
+    "kirjeldus_en": "Start preparations to introduce safe nuclear energy.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-100",
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-004",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Langetatakse elektriaktsiisi.",
+  "kokkuvote_en": "Lower the excise duty on electricity.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 4. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782"
+  ],
+  "sihtvaartus": "Helme: aktsiisid Euroopa Liidu madalaimale tasemele",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vähendada gaasi- ja elektriaktsiisi.",
+    "kirjeldus_en": "Cut gas and electricity excise.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-005",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse kütuseaktsiise.",
+  "kokkuvote_en": "Lower fuel excise duties.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 4. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": "Helme: aktsiisid Euroopa Liidu madalaimale tasemele",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1017 SE: viia kütuseaktsiisid ELi miinimumi ja kütuste käibemaks 9%-le.",
+    "kirjeldus_en": "Bill 1017 SE: cut fuel excise to the EU minimum and VAT on fuels to 9%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5870c066-7fea-40da-92fc-bbb19d10c9bb",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 844 SE: viia kütuseaktsiisid ELi miinimumi.",
+    "kirjeldus_en": "Bill 844 SE: cut fuel excise to the EU minimum.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bd72062f-0dff-4de0-be0a-03c721db2f0f",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Kütuseaktsiisi tuleb langetada.",
+    "kirjeldus_en": "Fuel excise must come down.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 594 SE: viia kütuseaktsiisid ELi miinimumi.",
+    "kirjeldus_en": "Bill 594 SE: cut fuel excise to the EU minimum.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/20852387-320b-4811-88fb-d55eae3b5fb6",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Diisli-, bensiini- ja gaasiaktsiis viiakse ELi miinimumi.",
+    "kirjeldus_en": "Cut diesel, petrol and gas excise to the EU minimum.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-107",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Ohjeldada piirikaubandust aktsiiside langetamise kaudu (lk 29)",
+    "kirjeldus_en": "Curb cross-border trade by lowering excise (p. 29)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Langetada kütuseaktsiisi.",
+    "kirjeldus_en": "Lower fuel excise.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-006",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Tuuakse alla elektri võrgutasud ja liitumistasud.",
+  "kokkuvote_en": "Bring down electricity network fees and grid connection fees.",
+  "viide": "Volikogu avaldus 8.11.2026, energia lõik ('EKRE teab, kuidas saada alla elektri- ja kütusearved'), 4. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada elektri võrgutasusid ja taastuvenergia tasusid (lk 29)",
+    "kirjeldus_en": "Reduce electricity network fees and renewable energy fees (p. 29)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vähendada elektri võrgutasusid.",
+    "kirjeldus_en": "Reduce electricity network fees.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-007",
+  "erakond": "EKRE",
+  "tyyp": "kampaania",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Vähendatakse või kaotatakse riiklikud maksud ja lõivud põlevkivielektri tootmisel.",
+  "kokkuvote_en": "Reduce or abolish state taxes and fees on producing electricity from oil shale.",
+  "viide": "ERR 14.03.2026, volikogu avalduse tsitaat ('Riiklikke makse ja lõive põlevkivielektri tootmisel...')",
+  "allika_url": "https://www.err.ee/1609967633",
+  "allika_kuupaev": "2026-03-14",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Langetada keskkonna- ja kaevandustasusid.",
+    "kirjeldus_en": "Lower environmental and mining fees.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-103",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-008",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse käibemaksu.",
+  "kokkuvote_en": "Lower VAT.",
+  "viide": "Volikogu avaldus 8.11.2026, maksude lõik ('Me teame, kuidas saada hinnad alla'), 2. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": "Helme: tagasi varasemale tasemele",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1060 SE: langetada käibemaks 24%-lt 20%-le.",
+    "kirjeldus_en": "Bill 1060 SE: lower VAT from 24% to 20%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0207fff0-d3c0-4d3a-b106-40c26b501a49",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 596 SE: langetada käibemaksu standardmäära.",
+    "kirjeldus_en": "Bill 596 SE: lower the standard VAT rate.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/128fe3b6-5b6c-41b9-abf0-c0a95e488e27",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "Martin Helme: hinnatõusu leevendamiseks tuleb langetada käibemaksu ja aktsiise.",
+    "kirjeldus_en": "Martin Helme: VAT and excise should be lowered to ease price rises.",
+    "url": "https://www.err.ee/1608621238/helme-tarbimismaksude-langetamine-on-tohusam-kui-toetuste-maksmine",
+    "id2023": "EKRE-K01",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Langetada käibemaks 15%-le.",
+    "kirjeldus_en": "Lower VAT to 15%.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-009",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kaotatakse automaks, sh registreerimistasu.",
+  "kokkuvote_en": "Abolish the car tax, including the registration fee.",
+  "viide": "Volikogu avaldus 8.11.2026, maksude lõik ('Me teame, kuidas saada hinnad alla'), 2. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Automaks tuleb tühistada.",
+    "kirjeldus_en": "The car tax must be repealed.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 592 SE: tunnistada mootorsõidukimaksu seadus kehtetuks.",
+    "kirjeldus_en": "Bill 592 SE: repeal the Motor Vehicle Tax Act.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c4f49e8e-a3c0-4863-bf0d-61cda55ee1d7",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "2018. aasta majandusprogramm pakkus ettevõtte sõiduautole 100-eurost kuumaksu. See on teine maks."
+ },
+ {
+  "id": "EKRE27-010",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse maamaksu.",
+  "kokkuvote_en": "Lower the land tax.",
+  "viide": "Volikogu avaldus 8.11.2026, maksude lõik ('Me teame, kuidas saada hinnad alla'), 2. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": "Helme: maamaksu tõus pöörata tagasi",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Maamaksu tuleb langetada.",
+    "kirjeldus_en": "Land tax must be lowered.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Tallinnas vähendada maamaksu ja jätta elamualune maa maksuvabaks.",
+    "kirjeldus_en": "In Tallinn, lower land tax and keep residential land tax-free.",
+    "url": "https://kov.ekre.ee/mk/harju-maakond/tallinna-linn/programm",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-011",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse toidu käibemaksu, et toit oleks taas piirkonna odavaimate seas.",
+  "kokkuvote_en": "Lower VAT on food so that food is again among the cheapest in the region.",
+  "viide": "Volikogu avaldus 8.11.2026, maksude lõik ('Me teame, kuidas saada hinnad alla') ('EKRE-ga muutub toit taas piirkonna odavamaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://uueduudised.ee/joulud-i-martin-helme-oigete-valikute-korral-on-jargmisel-aastal-joululaual-koik-odavam"
+  ],
+  "sihtvaartus": "Helme 26.12.2026: aasta pärast toit viiendiku võrra odavam",
+  "tahtaeg": "umbes aasta pärast valimisi (Helme)",
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1011 SE: langetada toiduainete käibemaks 9%-le.",
+    "kirjeldus_en": "Bill 1011 SE: lower VAT on food to 9%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/69d709b3-0a2d-4728-83c2-d0e2c3a41ac3",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 593 SE: langetada toiduainete käibemaks 5%-le.",
+    "kirjeldus_en": "Bill 593 SE: lower VAT on food to 5%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/53a6ad38-c71f-4bac-9b72-1095735feff7",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 539 SE: langetada toiduainete käibemaks 5%-le.",
+    "kirjeldus_en": "Bill 539 SE: lower VAT on food to 5%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/988cff4a-35ce-4745-8b7a-3b19b12abf9f",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toiduainete käibemaks langetatakse 20%-lt 5%-le.",
+    "kirjeldus_en": "Lower VAT on food from 20% to 5%.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-105",
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Avaldus ei nimeta toidu käibemaksu. Käibemaksu langetamise nimetab Helme."
+ },
+ {
+  "id": "EKRE27-012",
+  "erakond": "EKRE",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Pööratakse tagasi Reformierakonna, SDE ja Eesti 200 ajal tehtud maksutõusud.",
+  "kokkuvote_en": "Reverse the tax rises made under the Reform Party, SDE and Eesti 200.",
+  "viide": "ERR 8.11.2026, Helme vastus küsimusele maksude kohta",
+  "allika_url": "https://www.err.ee/1610189782",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Maksud hakkavad langema.",
+    "kirjeldus_en": "Taxes will start to fall.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "KOV programm",
+    "kirjeldus": "Uusi makse ei kehtestata ega olemasolevaid tõsteta.",
+    "kirjeldus_en": "No new taxes and no increases to existing ones.",
+    "url": "https://ekre.ee/ekre-viis-plussi-rahvuskonservatiivide-ule-eestiline-programm-kohalikeks-valimisteks/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-013",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Peatatakse massiline sisseränne.",
+  "kokkuvote_en": "Stop mass immigration.",
+  "viide": "Volikogu avaldus 8.11.2026, palkade ja pensionide lõik, 2. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": "14.03.2026: ainus vajalik sisseränne on eestlaste tagasiränne",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Partei on vastu immigratsioonile idast, läänest ja lõunast.",
+    "kirjeldus_en": "The party opposes immigration from east, west and south.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "Immigratsioon tuleb peatada ja immigrandid saata tagasi.",
+    "kirjeldus_en": "Immigration must be stopped and immigrants sent back.",
+    "url": "https://ekre.ee/eesti-eest-euroopas-ekre-programm-euroopa-liidu-parlamendi-valimisteks-2024/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 3 SE: piirata odava välistööjõu sissevoolu.",
+    "kirjeldus_en": "Bill 3 SE: restrict the inflow of cheap foreign labour.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cb128726-03e0-4bcd-b9fe-4b446727afb0",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Sisserände kvoot 0,1% püsielanikkonnast.",
+    "kirjeldus_en": "Set the immigration quota at 0.1% of the resident population.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-042",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lõpetada odava välistööjõu import.",
+    "kirjeldus_en": "End the import of cheap foreign labour.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-047",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Järgida ranget sisserändepoliitikat (lk 28)",
+    "kirjeldus_en": "Follow a strict immigration policy (p. 28)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Hoida ära massiimmigratsioon.",
+    "kirjeldus_en": "Prevent mass immigration.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-014",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Kärbitakse otsustavalt ettevõtteid koormavat bürokraatiat.",
+  "kokkuvote_en": "Make deep cuts in the bureaucracy that burdens businesses.",
+  "viide": "Volikogu avaldus 8.11.2026, palkade ja pensionide lõik, 4. lause",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada liigset bürokraatiat ja halduskoormust (lk 8)",
+    "kirjeldus_en": "Reduce excess bureaucracy and administrative burden (p. 8)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Tühistada või ümber teha 25 kõige kulukamat bürokraatlikku seadust või määrust.",
+    "kirjeldus_en": "Repeal or rewrite the 25 most costly bureaucratic laws or regulations.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-015",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Tagatakse noortele peredele taskukohane oma kodu.",
+  "kokkuvote_en": "Ensure that young families can get an affordable home of their own.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Soodne kodulaen, millest iga uue lapse sünniga kustutatakse neljandik.",
+    "kirjeldus_en": "A cheap home loan with a quarter written off for each new child.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-049",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Lasterikastele ja noortele peredele kodulaen riigi käendusel ilma omafinantseeringuta (lk 25)",
+    "kirjeldus_en": "State-guaranteed home loans without a down payment for large and young families (p. 25)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Aidata noortel peredel kodu soetada ja tasuda 25% kodulaenust lapse kohta.",
+    "kirjeldus_en": "Help young families buy a home and pay 25% of the home loan per child.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-016",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Taastatakse peretoetused, mis motiveerivad lapsi saama.",
+  "kokkuvote_en": "Restore family benefits that motivate people to have children.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tõsta peretoetusi ja vanemahüvitist.",
+    "kirjeldus_en": "Raise family benefits and parental benefit.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-053",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-017",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Suurendatakse lastetoetusi.",
+  "kokkuvote_en": "Increase child benefits.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1039 SE: lapsetoetus 300 eurot kuus iga lapse kohta.",
+    "kirjeldus_en": "Bill 1039 SE: child benefit of 300 euros a month for every child.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5d5b3c17-0905-4e5f-bec3-56e1c8298bcb",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tõsta peretoetusi.",
+    "kirjeldus_en": "Raise family benefits.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-053",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-018",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tagatakse kodulähedane kool ja lasteaed.",
+  "kokkuvote_en": "Ensure schools and kindergartens close to home.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Kool peab olema kodu lähedal.",
+    "kirjeldus_en": "Schools must be close to home.",
+    "url": "https://uueduudised.ee/rahvuskonservatiivide-loosung-valimistel-muidugi-ekre/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2021,
+    "kus": "KOV programm",
+    "kirjeldus": "Hoida koolid kodu lähedal.",
+    "kirjeldus_en": "Keep schools close to home.",
+    "url": "https://ekre.ee/ekre-viis-plussi-rahvuskonservatiivide-ule-eestiline-programm-kohalikeks-valimisteks/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Hoida koolid, lasteaiad ja teenused kättesaadavad elukohast sõltumata.",
+    "kirjeldus_en": "Keep schools, kindergartens and services available wherever people live.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-019",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tagatakse igale lapsele tasuta trenni- või huviringikoht.",
+  "kokkuvote_en": "Give every child a free place in a sports group or hobby club.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Tallinnas vähemalt üks tasuta huviring igale noorele.",
+    "kirjeldus_en": "In Tallinn, at least one free hobby club for every young person.",
+    "url": "https://kov.ekre.ee/mk/harju-maakond/tallinna-linn/programm",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "KOV programm",
+    "kirjeldus": "Igale lapsele vähemalt üks tasuta huviring.",
+    "kirjeldus_en": "At least one free hobby club for every child.",
+    "url": "https://ekre.ee/ekre-viis-plussi-rahvuskonservatiivide-ule-eestiline-programm-kohalikeks-valimisteks/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Igale lapsele vähemalt üks tasuta huviring.",
+    "kirjeldus_en": "At least one free hobby club for every child.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "14.03.2026 avalduses on sõnastus \"taskukohane huviring\", mitte tasuta."
+ },
+ {
+  "id": "EKRE27-020",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Lõpetatakse see, mida erakond nimetab LGBT-ideoloogiliseks ajupesuks.",
+  "kokkuvote_en": "End what the party calls LGBT ideological brainwashing.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Tallinnas hoida LGBT+ propaganda lasteaedadest ja koolidest eemal.",
+    "kirjeldus_en": "In Tallinn, keep LGBT+ propaganda out of kindergartens and schools.",
+    "url": "https://kov.ekre.ee/mk/harju-maakond/tallinna-linn/programm",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2021,
+    "kus": "KOV programm",
+    "kirjeldus": "Hoida LGBT+ propaganda lasteaedadest ja koolidest eemal.",
+    "kirjeldus_en": "Keep LGBT+ propaganda out of kindergartens and schools.",
+    "url": "https://ekre.ee/ekre-viis-plussi-rahvuskonservatiivide-ule-eestiline-programm-kohalikeks-valimisteks/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Avaldus ei nimeta meedet ega valdkonda, kus see toimuks."
+ },
+ {
+  "id": "EKRE27-021",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Toetatakse riiklikult peresõbralikku väärtuskasvatust.",
+  "kokkuvote_en": "Give state support to family-friendly values education.",
+  "viide": "Volikogu avaldus 8.11.2026, perede lõik ('Me teame, kuidas saada noored pered lasterikkaks')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Toetada rahvusliku kasvatusega tegelevaid organisatsioone.",
+    "kirjeldus_en": "Support organisations that provide national upbringing.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-022",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Lõpetatakse Rail Balticu ehitamine.",
+  "kokkuvote_en": "Stop the construction of Rail Baltic.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 806 OE: loobuda Rail Balticu elluviimisest Eestis.",
+    "kirjeldus_en": "Bill 806 OE: abandon the Rail Baltic project in Estonia.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/caaa6331-8525-42bc-9558-78bab5c4c869",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 650 OE: loobuda Rail Balticu elluviimisest Eestis.",
+    "kirjeldus_en": "Bill 650 OE: abandon the Rail Baltic project in Estonia.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/e5ec8e7d-71f3-4f12-a779-c5c81e856414",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lõpetada Rail Balticu projekt ja arendada olemasolevat raudteed.",
+    "kirjeldus_en": "End the Rail Baltic project and develop the existing railway.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-098",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Projekt vaadatakse üle ainult siis, kui ELi kaasrahastus jääb alla 81% (lk 33)",
+    "kirjeldus_en": "Review the project only if EU co-funding falls below 81% (p. 33)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "VASTUPIDINE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lõpetada Rail Balticu projekt.",
+    "kirjeldus_en": "End the Rail Baltic project.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-023",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Lõpetatakse tuule- ja päikeseenergia subsideerimine.",
+  "kokkuvote_en": "End subsidies for wind and solar power.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1609967633",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 568 SE: lõpetada taastuvenergia toetused tuuleenergia tootjatele.",
+    "kirjeldus_en": "Bill 568 SE: end renewable energy support to wind power producers.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9165a1fb-5ced-4b9c-ae16-4608225c8f51",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lõpetada taastuvenergia tasude maksmine.",
+    "kirjeldus_en": "Stop the payment of renewable energy charges.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-117",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Asendada taastuvenergia toetused järk-järgult (lk 35)",
+    "kirjeldus_en": "Gradually replace renewable energy subsidies (p. 35)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Sama 2019 koalitsioonilepe nägi ette ka taastuvenergia osakaalu suurendamise (lk 35)."
+ },
+ {
+  "id": "EKRE27-024",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Lõpetatakse see, mida erakond nimetab korruptiivseks skeemitamiseks Ukraina abistamisel.",
+  "kokkuvote_en": "End what the party calls corrupt schemes in the delivery of aid to Ukraine.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 73 SE: eemaldada MTÜ Slava Ukraini tulumaksuerisusega ühingute hulgast.",
+    "kirjeldus_en": "Bill 73 SE: remove the NGO Slava Ukraini from the list of tax-favoured recipients.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6c9e6f81-da15-4f5e-a80b-cb39ad3b149c",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-025",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Välispoliitika",
+  "kokkuvote": "Lõpetatakse raha saatmine teistesse riikidesse, kui pole teada, kuhu see jõuab.",
+  "kokkuvote_en": "Stop sending money to other countries when it is not known where it ends up.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-026",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Lõpetatakse nende MTÜ-de rahastamine, mida erakond peab äärmusideoloogilisteks.",
+  "kokkuvote_en": "End funding for NGOs that the party considers ideologically extremist.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "Tallinnas lõpetada erakondlike MTÜ-de rahastamine linna rahast.",
+    "kirjeldus_en": "In Tallinn, stop city funding of party-linked NGOs.",
+    "url": "https://kov.ekre.ee/mk/harju-maakond/tallinna-linn/programm",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-027",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Lõpetatakse riiklik ettevõtlus seal, mida erakond nimetab ettevõtluse mängimiseks.",
+  "kokkuvote_en": "End what the party describes as the state playing at doing business.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Avaldus ei nimeta, milliseid riigiettevõtteid see puudutab."
+ },
+ {
+  "id": "EKRE27-028",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Viiakse riigieelarve tasakaalu kulusid kärpides ja peatatakse riigivõla kasv.",
+  "kokkuvote_en": "Balance the state budget by cutting spending and halt the growth of public debt.",
+  "viide": "Volikogu avaldus 8.11.2026, riigirahanduse lõik ('EKRE teab ka, kuidas teha korda riigirahandus')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189782",
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": "Helme: kärpeettepanekud 1,1 miljardit eurot; avaldus: üle miljardi euro ebavajalikke kulusid",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "Martin Helme: eelarve tasakaal ei ole talle fetiš, languse ajal tuleb majandust stimuleerida.",
+    "kirjeldus_en": "Martin Helme: a balanced budget is not a fetish for him; stimulate the economy in a downturn.",
+    "url": "https://www.err.ee/1608943427/vana-kuld-enamik-parteijuhte-hoidus-err-i-valimisdebatis-maksutousudest-raakimast",
+    "id2023": "EKRE-K06",
+    "seos": "VASTUPIDINE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-029",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Tõstetakse päästjate palka.",
+  "kokkuvote_en": "Raise rescue workers' pay.",
+  "viide": "Volikogu avaldus 8.11.2026, lõik 'Õigete kärbete tegemine võimaldab...'",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Eesmärk on päästjate palgatõus (lk 6)",
+    "kirjeldus_en": "Aim to raise rescue workers' pay (p. 6)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Patrullpolitseinikele ja päästjatele 1,2-kordne keskmine palk.",
+    "kirjeldus_en": "Pay patrol police and rescue workers 1.2 times the average wage.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-030",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tõstetakse õpetajate palka.",
+  "kokkuvote_en": "Raise teachers' pay.",
+  "viide": "Volikogu avaldus 8.11.2026, lõik 'Õigete kärbete tegemine võimaldab...'",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Jätkata õpetajate palga tõstmist (lk 21)",
+    "kirjeldus_en": "Continue raising teachers' pay (p. 21)",
+    "url": "https://valitsus.ee/sites/default/files/documents/2020-12/Koalitsioonileping.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-031",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Suurendatakse pensione.",
+  "kokkuvote_en": "Increase pensions.",
+  "viide": "Volikogu avaldus 8.11.2026, lõik 'Õigete kärbete tegemine võimaldab...'",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Keskmine pension 1200 euroni nelja aastaga.",
+    "kirjeldus_en": "Raise the average pension to 1200 euros within four years.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-095",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "13. pension alla keskmist pensioni saajatele.",
+    "kirjeldus_en": "A 13th pension for those with below-average pensions.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-097",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kahekordistada keskmine pension ligikaudu 800 euroni.",
+    "kirjeldus_en": "Double the average pension to about 800 euros.",
+    "url": "https://ekre.ee/ekre-programm-riigikogu-valimisteks-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-032",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Vähendatakse bürokraatiat tervishoius.",
+  "kokkuvote_en": "Reduce bureaucracy in health care.",
+  "viide": "Volikogu avaldus 8.11.2026, tervishoiu lõik ('EKRE teab, kuidas saada inimeste tervis korda')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-033",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Antakse patsientidele rohkem võimalust ise arsti ja raviviisi valida.",
+  "kokkuvote_en": "Give patients more say in choosing their doctor and treatment.",
+  "viide": "Volikogu avaldus 8.11.2026, tervishoiu lõik ('EKRE teab, kuidas saada inimeste tervis korda')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Programmi tervisepeatükk lubab, et inimeste valikuvõimalus suureneb.",
+    "kirjeldus_en": "The health chapter says people will have more choice.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-034",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Jäetakse vangid tervishoiu riiklikust rahastamisest välja.",
+  "kokkuvote_en": "Remove prisoners from publicly funded health care.",
+  "viide": "Volikogu avaldus 8.11.2026, tervishoiu lõik ('EKRE teab, kuidas saada inimeste tervis korda')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-035",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Jäetakse immigrandid tervishoiu riiklikust rahastamisest välja.",
+  "kokkuvote_en": "Remove immigrants from publicly funded health care.",
+  "viide": "Volikogu avaldus 8.11.2026, tervishoiu lõik ('EKRE teab, kuidas saada inimeste tervis korda')",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Avaldus ei täpsusta, keda loetakse immigrandiks."
+ },
+ {
+  "id": "EKRE27-036",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Nõutakse tagasi kaitsehangetes kadunud miljonid ja suunatakse need riigikaitsesse.",
+  "kokkuvote_en": "Recover the millions lost in defence procurement and put them into national defence.",
+  "viide": "Volikogu avaldus 8.11.2026, lõik 'Riigikaitse'",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-037",
+  "erakond": "EKRE",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Võetakse kaitsevaldkonna korruptsiooniskandaali eest vastutavad inimesed vastutusele.",
+  "kokkuvote_en": "Hold those responsible for the defence corruption scandal to account.",
+  "viide": "Volikogu avaldus 8.11.2026, lõik 'Riigikaitse'",
+  "allika_url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "allika_kuupaev": "2026-11-08",
+  "lisaallikad": [
+   "https://www.err.ee/1610189767"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riigile kahju tekitanud ametnikud peavad vastutama.",
+    "kirjeldus_en": "Officials who harm the state must be held liable.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-013",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "EKRE27-038",
+  "erakond": "EKRE",
+  "tyyp": "kampaania",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Kaotatakse e-valimised.",
+  "kokkuvote_en": "Abolish internet voting.",
+  "viide": "Volikogu avaldus 2.11.2025 (ERR), viimane lõik",
+  "allika_url": "https://www.err.ee/1609845807/ekre-soovib-volikogu-avaldusega-e-valimiste-kaotamist",
+  "allika_kuupaev": "2025-11-02",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 292 SE: kaotada e-hääletamine valimistel.",
+    "kirjeldus_en": "Bill 292 SE: abolish internet voting in elections.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/16d973bf-98ea-4806-8127-a7709f1216ee",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 21 SE: kaotada e-hääletamine valimistel.",
+    "kirjeldus_en": "Bill 21 SE: abolish internet voting in elections.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ec4fdccc-cbc7-4bc2-992c-de4a7ce21e58",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Sõltumatu audit; e-valimised võivad jätkuda ainult siis, kui audit kinnitab usaldusväärsust.",
+    "kirjeldus_en": "Independent audit; internet voting may continue only if the audit confirms its reliability.",
+    "url": "https://ekre.ee/ekre_2023_aasta_riigikogu_valimiste_programm/",
+    "id2023": "EKRE-004",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Avaldus on tehtud 2025. aasta kohalike valimiste järel. 8.11.2026 avaldus e-valimiste kaotamist ei nimeta."
+ }
+]

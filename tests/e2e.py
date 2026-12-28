@@ -19,7 +19,9 @@ def serve():
         def log_message(self, *args):
             pass
     handler = functools.partial(Quiet, directory=ROOT)
-    srv = socketserver.TCPServer(("127.0.0.1", 0), handler)
+    socketserver.ThreadingTCPServer.daemon_threads = True
+    socketserver.ThreadingTCPServer.request_queue_size = 128
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, f"http://127.0.0.1:{srv.server_address[1]}/"
 
@@ -102,8 +104,34 @@ async def main():
         check("võrguühenduseta versiooni lingid viitavad avalikule lehele", hrefs and all(h.startswith("https://hexcon.github.io/") for h in hrefs))
         check("konsoolivigu pole (võrguühenduseta)", not off.errors, off.errors[:3])
 
+        d27 = json.load(open(os.path.join(ROOT, "assets/data/lubadused2027.json"), encoding="utf-8"))["read"]
+        ids23 = {r["id"] for r in rows}
+        check("2027: varasemate lubaduste viited on 2023. aasta andmestikus",
+              all(v["id2023"] in ids23 for r in d27 for v in r["varem"] if v.get("id2023")))
+        check("2027: tõenäosused on loogilised", all(0 <= r["p"] <= r["p2"] <= 100 and r["vahemik"][0] <= r["p"] <= r["vahemik"][1] for r in d27))
+        n = await page_with_errors(b)
+        await n.goto(URL)
+        await n.wait_for_selector("#app:not([hidden])")
+        await n.click("#tabs [data-tab='2027']")
+        check("2027: leht avaneb ja aadress muutub", await n.is_visible("#app27") and not await n.is_visible("#app") and "vaade=2027" in n.url)
+        check("2027: kõik lubadused tabelis", await n.inner_text("#count27") == f"({len(d27)} / {len(d27)})", await n.inner_text("#count27"))
+        await n.select_option("#f27Party", "Isamaa")
+        want = sum(1 for r in d27 if r["erakond"] == "Isamaa")
+        check("2027: erakonna filter", await n.locator("#tbl27 tbody tr.row").count() == want, str(want))
+        await n.reload(); await n.wait_for_selector("#app27:not([hidden])")
+        check("2027: filter püsib aadressis", await n.input_value("#f27Party") == "Isamaa")
+        await n.click("#reset27")
+        linked = next(r["id"] for r in d27 if any(v.get("id2023") for v in r["varem"]))
+        await n.click(f"#tbl27 tr[data-id='{linked}']")
+        check("2027: detailvaade", await n.locator("#dlgBody .calc27").count() == 1 and await n.locator("#dlgBody .prev li").count() > 0)
+        await n.click("#dlgBody [data-open] >> nth=0")
+        check("2027: varasem lubadus avaneb", "27-" not in await n.inner_text("#dlgBody h2"))
+        await n.click("#dlgClose")
+        check("2027: päises 2027. aasta andmete seis", "07.03.2027" in await n.inner_text("#seis"), await n.inner_text("#seis"))
+        check("2027: konsoolivigu pole", not n.errors, n.errors[:3])
+
         log = json.load(open(os.path.join(ROOT, "assets/data/muudatused.json"), encoding="utf-8"))
-        d = log[0]["kuupaev"].split("-")
+        d = next(e for e in log if e.get("leht") != "2027")["kuupaev"].split("-")
         et = await page_with_errors(b)
         await et.goto(URL)
         await et.wait_for_selector("#app:not([hidden])")

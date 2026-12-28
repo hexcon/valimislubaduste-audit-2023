@@ -1,0 +1,3471 @@
+[
+ {
+  "id": "PAR27-001",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Jõustatakse piiririigi doktriin, mis allutab riigikorralduse ja kõik eluvaldkonnad iseseisvuse ja julgeoleku kindlustamisele.",
+  "kokkuvote_en": "Apply a border-state doctrine that puts state organisation and all areas of life behind securing independence and security.",
+  "viide": "1.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: Parempoolsed sõnastavad Eesti piiririigi doktriini.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair said the party is formulating a border-state doctrine.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: piiririigis peab kõigi eluvaldkondade pingutus kindlustama iseseisvust ja julgeolekut.",
+    "kirjeldus_en": "The 2023 programme said that in a border state efforts in all areas must secure independence and security.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-002",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Antakse igaühele soost ja ametist sõltumata roll riigikaitses ning tema ülesannetele vastav väljaõpe.",
+  "kokkuvote_en": "Give everyone, regardless of sex or previous job, a role in national defence and training that matches the task.",
+  "viide": "1.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: teenistuskohustus kõigile kodanikele ja lai riigikaitse, kus igaüks teab oma rolli.",
+    "kirjeldus_en": "The 2025 governing plan proposed compulsory service for all citizens and broad defence where everyone knows their role.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kaasata laia riigikaitsesse võimalikult palju inimesi ning laiendada asendusteenistust ja naiste ajateenistust.",
+    "kirjeldus_en": "The 2023 programme wanted as many people as possible in broad defence and more alternative service and conscription of women.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-003",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Tugevdatakse Kaitseliitu ja antakse kaitseliitlastele tegevväelastega võimalikult samaväärne väljaõpe ja varustus.",
+  "kokkuvote_en": "Strengthen the Defence League and give its members training and equipment as close as possible to that of regular forces.",
+  "viide": "1.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-004",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Tehakse lähimate liitlastega aktiivset kaitsekoostööd, et ohu korral järgneks viivitamatu ühine sõjaline vastulöök.",
+  "kokkuvote_en": "Cooperate actively on defence with the closest allies so that a direct threat brings an immediate joint military response.",
+  "viide": "1.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: luua lähimate naabritega NATO raames formaat, mis tagab tingimusteta vastuhaku Venemaale.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair called for a format with the closest neighbours within NATO that guarantees unconditional resistance to Russia.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "2024. aasta europrogramm: rõhutas kaitsekoostööd USA ja Ühendkuningriigiga.",
+    "kirjeldus_en": "The 2024 European Parliament programme stressed defence cooperation with the United States and the United Kingdom.",
+    "url": "https://parempoolsed.ee/vabadust/programm/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: leida koostööformaat Põhjamaade ja enamiku Ida-Euroopa riikidega.",
+    "kirjeldus_en": "The 2023 programme sought a cooperation format with the Nordic and most Eastern European states.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-005",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Välispoliitika",
+  "kokkuvote": "Aetakse aktiivset välispoliitikat: avatakse turge, meelitatakse investeeringuid ja ei toetata suhete normaliseerimist imperialistliku Venemaaga.",
+  "kokkuvote_en": "Run an active foreign policy that opens markets, attracts investment and does not back normal relations with an imperial Russia.",
+  "viide": "1.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: välispoliitika peamine eesmärk peab olema Vene impeeriumi lagundamine.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair said the main aim of foreign policy must be the breakup of the Russian empire.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "2024. aasta europrogramm: lõpetada Vene imperialism ja mitte normaliseerida suhteid.",
+    "kirjeldus_en": "The 2024 European Parliament programme called for an end to Russian imperialism and no normalisation.",
+    "url": "https://parempoolsed.ee/vabadust/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: välispoliitika peamine eesmärk on Vene impeeriumi lagundamine.",
+    "kirjeldus_en": "The 2023 programme named the dismantling of the Russian empire as the main foreign policy goal.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-006",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Elanikkonnakaitse",
+  "kokkuvote": "Valmistatakse riik ette, et majandus ja elutähtsad teenused toimiksid ka sõja ajal: varjumine, haiglad, koolid, joogivesi.",
+  "kokkuvote_en": "Prepare the country so that the economy and vital services, including shelter, hospitals, schools and water, work in wartime.",
+  "viide": "1.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: olla valmis toimima saarena (varud, toimekindlus) ja luua mittesõjalise riigikaitse reserv.",
+    "kirjeldus_en": "The 2023 programme wanted readiness to operate as an island, with reserves and a civil defence reserve.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-007",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Lisatakse koostöös liitlastega Venemaa luure- ja julgeolekuasutused Euroopa terroriorganisatsioonide nimekirja.",
+  "kokkuvote_en": "Work with allies to add Russian intelligence and security agencies to the European list of terrorist organisations.",
+  "viide": "1.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-008",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Jätkatakse Ukraina relvastamist ja seistakse selle eest, et Euroopa tagaks sõjalise abi ja relvatarned kuni sõja lõpuni.",
+  "kokkuvote_en": "Keep arming Ukraine and push for Europe to guarantee military aid and arms deliveries until the war ends.",
+  "viide": "1.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "2024. aasta europrogramm: Ukraina peab võitma, vaja on Euroopa relvatarnete kokkulepet.",
+    "kirjeldus_en": "The 2024 European Parliament programme said Ukraine must win and called for a European arms supply agreement.",
+    "url": "https://parempoolsed.ee/vabadust/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetada Ukrainat sõjalise abi ja relvadega sõja lõpuni.",
+    "kirjeldus_en": "The 2023 programme backed military aid and arms for Ukraine until the end of the war.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-009",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Toetatakse Ukraina ja Moldova liitumist NATO ja Euroopa Liiduga.",
+  "kokkuvote_en": "Support Ukraine and Moldova in joining NATO and the European Union.",
+  "viide": "1.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "2024. aasta europrogramm: toetas Ukraina ja Moldova liitumist Euroopa Liiduga.",
+    "kirjeldus_en": "The 2024 European Parliament programme supported EU accession for Ukraine and Moldova.",
+    "url": "https://parempoolsed.ee/vabadust/programm/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetas Ukraina ja Moldova puhul ELi laienemist.",
+    "kirjeldus_en": "The 2023 programme supported EU enlargement to Ukraine and Moldova.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-010",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Pannakse kaitseinvesteeringud majandust kasvatama: kaitsevägi peab olema kaitsetööstuse esimene katsetaja, klient või soovitaja.",
+  "kokkuvote_en": "Make defence investment grow the economy, with the military as first tester, buyer or reference for Estonian defence firms.",
+  "viide": "1.10",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: riik peaks andma kodumaisele laskemoonatootjale esimese tellimuse.",
+    "kirjeldus_en": "In 2025 the party said the state should give a domestic ammunition producer its first order.",
+    "url": "https://parempoolsed.ee/2025/09/16/parempoolsed-kaitsetoostus-vajab-parnumaal-kaivitumiseks-riigi-tellimust/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: kaitsetööstusele tuleb luua otsuste kiirtee.",
+    "kirjeldus_en": "The 2025 governing plan proposed a fast track for decisions on the defence industry.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-011",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Hoitakse kaitsekulud tasemel 5% SKT-st.",
+  "kokkuvote_en": "Keep defence spending at 5% of GDP.",
+  "viide": "1.11",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "5% SKT-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: julgeolekumaksude raha sihipärase kasutamise korral oleks 5% eesmärk juba täidetud.",
+    "kirjeldus_en": "In 2025 the party said the 5% goal would already be met if security tax money went to defence.",
+    "url": "https://parempoolsed.ee/2025/01/27/kui-raha-kasutataks-sihiparaselt-oleks-riigikaitse-5-eesmark-juba-tehtud/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kaitsekulud vähemalt 3% SKT-st, lisaks vastuvõtva riigi kulud.",
+    "kirjeldus_en": "The 2023 programme set defence spending at no less than 3% of GDP, plus host nation costs.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-012",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Seatakse rahvuslikuks eesmärgiks jõukuse kasv, mille annab teistest Euroopa riikidest kiirem pikaajaline majanduskasv.",
+  "kokkuvote_en": "Make growth in wealth a national goal, reached through long-term economic growth faster than in other European countries.",
+  "viide": "2.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: Euroopa kiireim pikaajaline majanduskasv peab olema rahvuslik eesmärk.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair said Europe's fastest long-term growth must be a national goal.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: eesmärk on Euroopa kiireim pikaajaline majanduskasv.",
+    "kirjeldus_en": "The 2023 programme aimed for the fastest long-term growth in Europe.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-013",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Kasvatatakse majanduse mahtu 2035. aastaks vähemalt poole võrra, muu hulgas tehisaru laialdase kasutuselevõtuga.",
+  "kokkuvote_en": "Grow the economy by at least half by 2035, partly through wide use of artificial intelligence.",
+  "viide": "2.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt +50%",
+  "tahtaeg": "2035",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-014",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Piiratakse ülereguleerimist töösuhtes, et soodustada erasektori kõrgepalgaliste töökohtade loomist.",
+  "kokkuvote_en": "Cut overregulation of employment relations to encourage well-paid private sector jobs.",
+  "viide": "2.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-015",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kehtestatakse sotsiaalmaksule lagi.",
+  "kokkuvote_en": "Introduce a cap on social tax.",
+  "viide": "2.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: sotsiaalmaksu lagi nelja keskmise palga tasemel.",
+    "kirjeldus_en": "The 2025 governing plan proposed a social tax cap at four average wages.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kehtestada sotsiaalmaksule lagi.",
+    "kirjeldus_en": "The 2023 programme promised a cap on social tax.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-016",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Julgustatakse ettevõtteid investeerima, lõpetades rapsiva riigijuhtimise ja taastades etteaimatavuse.",
+  "kokkuvote_en": "Encourage business investment by ending erratic policy and restoring predictability.",
+  "viide": "2.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: ettevõtlus- ja maksurahu.",
+    "kirjeldus_en": "The 2025 governing plan proposed a business and tax peace.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Üldsõnaline eesmärk ilma konkreetse meetmeta."
+ },
+ {
+  "id": "PAR27-017",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Jätkatakse riigiettevõtete erastamist, jäetakse enamusomandisse vaid strateegilised ja taristuettevõtted ning viiakse vähemusosalused börsile.",
+  "kokkuvote_en": "Continue privatising, keep majority ownership only in strategic and infrastructure firms, and list minority stakes on the exchange.",
+  "viide": "2.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: riigiettevõtted erastada või viia börsile.",
+    "kirjeldus_en": "The 2025 governing plan proposed privatising or listing state companies.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: lõpetada riigikapitalism, erastada, hoida strateegilised ja taristuettevõtted ning listida vähemusosalused.",
+    "kirjeldus_en": "The 2023 programme called for ending state capitalism, privatising and listing minority stakes.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-018",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Tehakse Eesti uute tehnoloogiate sihtriigiks: lihtsam katsetamine, soodne maksukeskkond ja ülikoolide prioriteediks rakendusuuringud.",
+  "kokkuvote_en": "Make Estonia a destination for new technology with easier testing, favourable taxes and applied research at universities.",
+  "viide": "2.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: valida eelisarendatavad tehnoloogiavaldkonnad ja olla nende reguleerimisel eestvedaja.",
+    "kirjeldus_en": "The 2023 growth plan proposed picking priority technology areas and leading their regulation.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: siduda ülikoolide rahastus teadmussiirdega.",
+    "kirjeldus_en": "The 2023 programme tied university funding to knowledge transfer.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-019",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Hoitakse peakontorid Eestis ja aidatakse ettevõtetel rahvusvahelistuda, parandades juurdepääsu kapitalile ja arendades kapitaliturgu.",
+  "kokkuvote_en": "Keep headquarters in Estonia and help firms go international through better access to capital and a stronger capital market.",
+  "viide": "2.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: arendada kapitaliturgu.",
+    "kirjeldus_en": "The 2023 growth plan proposed developing the capital market.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: tuua peakontoreid ja arendada kohalikku kapitaliturgu.",
+    "kirjeldus_en": "The 2023 programme aimed to attract headquarters and develop a local capital market.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-020",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Pakutakse riigi võlakirju Eesti investoritele.",
+  "kokkuvote_en": "Offer government bonds to Estonian investors.",
+  "viide": "2.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: riik peab näitama eeskuju riigiettevõtete võlakirjade ja aktsiatega.",
+    "kirjeldus_en": "The 2023 programme wanted the state to lead by issuing state company bonds and shares.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-021",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Seatakse igale planeerimismenetlusele kindel lühike tähtaeg, sealhulgas 12 kuud detailplaneeringule.",
+  "kokkuvote_en": "Set a fixed short deadline for every planning procedure, including 12 months for a detailed plan.",
+  "viide": "2.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "12 kuud",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: menetlustähtaja ületamisel maksta menetlustasud tagasi.",
+    "kirjeldus_en": "The 2025 governing plan proposed refunding processing fees when authorities miss deadlines.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: kiirem planeeringute ja lubade menetlus.",
+    "kirjeldus_en": "The 2025 local election programme promised faster planning and permit procedures.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: planeeringutele ja ehituslubadele kindel tähtaeg.",
+    "kirjeldus_en": "The 2023 growth plan proposed fixed time limits for plans and building permits.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-022",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Lubatakse üldplaneeringu olemasolul ehitada vaid lihtsama menetluse kaudu.",
+  "kokkuvote_en": "Where a comprehensive plan exists, allow building to proceed through a simpler procedure only.",
+  "viide": "2.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-023",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Vabastatakse maaomanik ajutiselt maamaksust, kui planeeringu kehtestamine venib.",
+  "kokkuvote_en": "Temporarily exempt a landowner from land tax when adoption of a plan is delayed.",
+  "viide": "2.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-024",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse maksukoormus 2031. aastaks 33%-ni SKT-st.",
+  "kokkuvote_en": "Lower the tax burden to 33% of GDP by 2031.",
+  "viide": "3.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "33% SKT-st",
+  "tahtaeg": "2031",
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: maksukoormus kuni 33% SKT-st.",
+    "kirjeldus_en": "The 2025 governing plan set a tax burden ceiling of 33% of GDP.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: maksukoormus ei tohi tõusta.",
+    "kirjeldus_en": "The 2023 programme said the tax burden must not rise.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-025",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Hoitakse maksusüsteem ühetaoline ja lihtne ning uusi maksuerisusi ei toetata.",
+  "kokkuvote_en": "Keep the tax system uniform and simple and back no new tax exemptions.",
+  "viide": "3.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: toidu maksuerisused on vale tee, langetada tuleb kõiki makse.",
+    "kirjeldus_en": "In 2025 the party opposed a tax exemption for food and called for lower taxes overall.",
+    "url": "https://parempoolsed.ee/2025/02/18/toidukraami-maksuerisused-on-vale-tee-langetada-tuleb-koiki-makse/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-026",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Seistakse vastu astmelisele tulumaksule.",
+  "kokkuvote_en": "Oppose a progressive income tax.",
+  "viide": "3.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: ei astmelisele tulumaksule.",
+    "kirjeldus_en": "The 2023 programme rejected a progressive income tax.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-027",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Ettevõtete tulumaksu kehtestamist ei lubata.",
+  "kokkuvote_en": "Do not allow a corporate income tax to be introduced.",
+  "viide": "3.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: ei ettevõtete tulumaksule.",
+    "kirjeldus_en": "The 2023 programme rejected a corporate income tax.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-028",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse sammhaaval tulumaks 18%-le.",
+  "kokkuvote_en": "Lower income tax step by step to 18%.",
+  "viide": "3.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "18%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: tulumaks peab olema 18%.",
+    "kirjeldus_en": "In 2025 the party said income tax should be 18%.",
+    "url": "https://parempoolsed.ee/2025/05/15/makse-tuleb-eestis-langetada-mitte-tosta-kaibemaks-olgu-20-ja-tulumaks-18/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: tulumaks 18%.",
+    "kirjeldus_en": "The 2025 governing plan proposed an income tax rate of 18%.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: langetada tulumaks sammhaaval 18%-le.",
+    "kirjeldus_en": "The 2023 programme promised to lower income tax step by step to 18%.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-029",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse käibemaks tagasi 20%-le.",
+  "kokkuvote_en": "Lower VAT back to 20%.",
+  "viide": "3.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "20%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: viia käibemaks nelja aastaga sammhaaval 20%-le.",
+    "kirjeldus_en": "A council speech on 6 June 2026 said VAT should return to 20% step by step over four years.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: käibemaks 20%.",
+    "kirjeldus_en": "The 2025 governing plan proposed a VAT rate of 20%.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-030",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kaotatakse automaksu registreerimiskomponent.",
+  "kokkuvote_en": "Abolish the registration fee part of the car tax.",
+  "viide": "3.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: automaks tuleb täielikult kaotada.",
+    "kirjeldus_en": "In 2025 the party called for the car tax to be abolished entirely.",
+    "url": "https://parempoolsed.ee/2025/09/05/parempoolsed-automaksu-muutus-ei-tee-ebaoiglast-maksu-oiglasemaks/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: tühistada automaks.",
+    "kirjeldus_en": "The 2025 governing plan proposed repealing the car tax.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Varem nõuti kogu automaksu kaotamist, nüüd nimetatakse registreerimiskomponenti."
+ },
+ {
+  "id": "PAR27-031",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Kehtestatakse maksurahu: järgmisel valimistsüklil uusi makse ei tule ning olemasolevate tõstmise vastu hääletatakse.",
+  "kokkuvote_en": "Hold a tax peace: no new taxes in the next parliamentary term and votes against raising existing ones.",
+  "viide": "3.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: ettevõtlus- ja maksurahu.",
+    "kirjeldus_en": "The 2025 governing plan proposed a business and tax peace.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: ei maksutõusudele ega uutele maksudele.",
+    "kirjeldus_en": "The 2023 growth plan rejected tax rises and new taxes.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-032",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Ühendatakse kattuvaid ülesandeid täitvad asutused, kärbitakse ametnike arvu ja rahastatakse uusi vajadusi kokkuhoiust.",
+  "kokkuvote_en": "Merge agencies with overlapping tasks, cut the number of officials and fund new needs from savings.",
+  "viide": "3.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: vähendada keskvalitsuse koosseisu 20%.",
+    "kirjeldus_en": "The 2025 governing plan proposed cutting central government staff by 20%.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: liita asutusi.",
+    "kirjeldus_en": "The 2023 programme promised to consolidate agencies.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "2022. aasta kärpekava: liita kattuvad ülesanded ja vähendada keskvalitsuse ametnikke vähemalt 10%.",
+    "kirjeldus_en": "The 2022 spending cut plan proposed merging overlapping functions and cutting central officials by at least 10%.",
+    "url": "https://parempoolsed.ee/karpekava/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-033",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Peatatakse planeeritud kulude kasv, külmutatakse riigi kulud 2026. aasta tasemel ja seotakse hilisem kasv majanduskasvuga.",
+  "kokkuvote_en": "Stop planned spending growth, freeze state spending at the 2026 level and tie later growth to economic growth.",
+  "viide": "3.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "2026. aasta tase",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: kõik riigi püsikulud tuleks külmutada.",
+    "kirjeldus_en": "In 2025 the party said all recurring state costs should be frozen.",
+    "url": "https://parempoolsed.ee/2025/02/20/koik-riigi-pusikulud-tuleks-kulmutada/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: külmutada riigi kulubaas 2022. aasta tasemel.",
+    "kirjeldus_en": "The 2025 governing plan proposed freezing the state cost base at the 2022 level.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-034",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Kehtestatakse kriisireegel: üle 1% SKT defitsiidi korral peatub kulude kasv ja indekseerimine, üle 3% korral ka pensionide indekseerimine.",
+  "kokkuvote_en": "Adopt a crisis rule that halts spending growth and indexation when the deficit tops 1% of GDP, and pension indexation above 3%.",
+  "viide": "3.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "1% ja 3% SKT-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: lõpetada automaatne indekseerimine.",
+    "kirjeldus_en": "The 2025 governing plan proposed ending automatic indexation.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "2022. aasta kärpekava: lõpetada automaatne indekseerimine.",
+    "kirjeldus_en": "The 2022 spending cut plan proposed ending automatic indexation.",
+    "url": "https://parempoolsed.ee/karpekava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Kaitsekulud ja lastetoetused on erandid, pensionid kuni 3% piirini."
+ },
+ {
+  "id": "PAR27-035",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Juhitakse riiki kulupõhise eelarve alusel ja lisatakse tegevuspõhine eelarve seaduse seletuskirjana.",
+  "kokkuvote_en": "Run the state on a cost-based budget and attach the activity-based budget as an explanatory memorandum.",
+  "viide": "3.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024: avalikustada tegevuspõhise eelarve kõrval ka kulupõhine eelarve.",
+    "kirjeldus_en": "In 2024 the party asked for a cost-based budget to be published next to the activity-based one.",
+    "url": "https://parempoolsed.ee/2024/09/23/viis-marki-eelarves-mis-kuulutavad-valitsuse-labikukkumist/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: arusaadav riigieelarve.",
+    "kirjeldus_en": "The 2023 programme promised an understandable state budget.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-036",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Vähendatakse 2031. aasta eelarvepuudujääk 1,9%-ni SKT-st ja jõutakse hiljemalt 2035. aastaks tasakaalus eelarveni.",
+  "kokkuvote_en": "Cut the 2031 budget deficit to 1.9% of GDP and reach a balanced budget by 2035 at the latest.",
+  "viide": "3.10",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "puudujääk 1,9% SKT-st; võlg 34% SKT-st",
+  "tahtaeg": "2031; 2035",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: eelarve tasakaalu nelja aastaga.",
+    "kirjeldus_en": "The 2023 programme promised a balanced budget within four years.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-037",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Koostatakse pikaajaline energeetikaplaan vähemalt aastani 2065.",
+  "kokkuvote_en": "Draw up a long-term energy plan reaching at least 2065.",
+  "viide": "4.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt aastani 2065",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: riigile 40-aastane teaduspõhine planeerimishorisont.",
+    "kirjeldus_en": "A council speech on 6 June 2026 promised a 40-year science-based planning horizon.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-038",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Arendatakse elektriturgu ja soodustatakse investeeringuid, et pakkumise ja konkurentsi kasv langetaks elektri hinda.",
+  "kokkuvote_en": "Develop the power market and encourage investment so that more supply and competition lower electricity prices.",
+  "viide": "4.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: elektri saab odavamaks, kiirendades muu hulgas tuumaenergia õigusraamistikku.",
+    "kirjeldus_en": "In 2025 the party set out ways to make electricity cheaper, including a faster nuclear legal framework.",
+    "url": "https://parempoolsed.ee/2025/02/28/eesti-elektri-saab-juba-lahiajal-odavamaks-muuta/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: taskukohane elekter konkurentsi kaudu.",
+    "kirjeldus_en": "The 2023 programme promised affordable electricity through competition.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-039",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Lõpetatakse võitjate valimine ja kehtestatakse energeetikas tehnoloogianeutraalsus.",
+  "kokkuvote_en": "Stop the state picking winners and apply technology neutrality in energy.",
+  "viide": "4.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: täielik tehnoloogianeutraalsus.",
+    "kirjeldus_en": "A council speech on 6 June 2026 called for full technology neutrality.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: tehnoloogianeutraalsus.",
+    "kirjeldus_en": "The 2025 local election programme backed technology neutrality.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: tehnoloogianeutraalsus.",
+    "kirjeldus_en": "The 2023 programme backed technology neutrality.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-040",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Kiirendatakse tuumaenergia kasutuselevõttu: luuakse õiguskeskkond, koolitatakse inimesed ja käivitatakse regulaator.",
+  "kokkuvote_en": "Speed up nuclear power by creating the legal framework, building competence and launching a regulator.",
+  "viide": "4.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: toetas tuumajaama ja kiiret õigusraamistikku.",
+    "kirjeldus_en": "The 2025 local election programme supported a nuclear plant and a quick legal framework.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kehtestada tuumaenergiat võimaldavad regulatsioonid.",
+    "kirjeldus_en": "The 2023 programme wanted regulations that allow nuclear power.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-041",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Hoitakse põlevkivijaamad energiareservis, kuni on piisavalt uusi juhitavaid võimsusi.",
+  "kokkuvote_en": "Keep oil shale power plants as a reserve until there is enough new dispatchable capacity.",
+  "viide": "4.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: põlevkivijaamad jäävad reserviks uute juhitavate võimsusteni.",
+    "kirjeldus_en": "A council speech on 6 June 2026 said oil shale plants stay in reserve until new dispatchable capacity arrives.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: jätkata põlevkiviga ja tühistada 2035. aasta lõpptähtaeg.",
+    "kirjeldus_en": "The 2025 local election programme called for continued oil shale use and dropping the 2035 end date.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: hoida põlevkivivõimsust, kuni on piisavalt süsinikuneutraalseid võimsusi.",
+    "kirjeldus_en": "The 2023 programme kept oil shale capacity until enough carbon-neutral capacity exists.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-042",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Tühistatakse nõue katta 2030. aastaks 100% elektritarbimisest taastuvenergiaga.",
+  "kokkuvote_en": "Repeal the requirement to cover 100% of electricity use with renewable energy by 2030.",
+  "viide": "4.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-043",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Kiirendatakse Tallinna–Pärnu–Ikla ja Tallinna–Tartu maantee neljarealiseks ehitamist Rail Balticu ajakava muutmisel vabaneva rahaga.",
+  "kokkuvote_en": "Speed up four lanes on the Tallinn-Pärnu-Ikla and Tallinn-Tartu roads with money freed by rescheduling Rail Baltica.",
+  "viide": "5.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024: neljarealised maanteed kui riigi investeering.",
+    "kirjeldus_en": "In 2024 the party named four-lane highways as a needed state investment.",
+    "url": "https://parempoolsed.ee/2024/09/23/viis-marki-eelarves-mis-kuulutavad-valitsuse-labikukkumist/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetas Tallinn-Narva, Tallinn-Pärnu ja Tallinn-Tartu maanteede väljaehitamist.",
+    "kirjeldus_en": "The 2023 programme supported building out the Tallinn-Narva, Pärnu and Tartu highways.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiired-uhendused/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-044",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Käivitatakse kiire rong Tallinna ja Pärnu vahel hiljemalt 2032. aastal, ka siis, kui naaberriikide Rail Baltic viibib.",
+  "kokkuvote_en": "Run a fast train between Tallinn and Pärnu by 2032 at the latest, even if neighbouring Rail Baltica sections are late.",
+  "viide": "5.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": "2032",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetas Rail Balticu valmimist.",
+    "kirjeldus_en": "The 2023 programme supported completing Rail Baltica.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiired-uhendused/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-045",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Kasutatakse ühistranspordi toetusi vaid liinidel, kus turutingimustel pakkumist ei teki.",
+  "kokkuvote_en": "Spend public transport subsidies only on routes where the market offers no service.",
+  "viide": "5.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: piirata subsideerimist seal, kus teenust saab pakkuda turutingimustel.",
+    "kirjeldus_en": "The 2023 growth plan proposed limiting subsidies where the market can provide the service.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "2022. aasta kärpekava: lõpetada tasuta transport ja toetada vaid tõendatud vajadusel.",
+    "kirjeldus_en": "The 2022 spending cut plan proposed ending free transport and subsidising only proven need.",
+    "url": "https://parempoolsed.ee/karpekava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-046",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Antakse piletisoodustusi ainult neile, kes neid vajavad.",
+  "kokkuvote_en": "Give fare discounts only to people who need them.",
+  "viide": "5.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: ei tasuta transpordile.",
+    "kirjeldus_en": "The 2025 local election programme rejected free public transport.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kaotada tasuta ühistransport, soodustused vaid abivajajatele.",
+    "kirjeldus_en": "The 2023 programme wanted to end free transport and keep discounts only for those in need.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiired-uhendused/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-047",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Avatakse Eesti teed isejuhtivatele sõidukitele.",
+  "kokkuvote_en": "Open Estonian roads to self-driving vehicles.",
+  "viide": "5.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: olla eestvedaja muu hulgas kaugjuhitavate sõidukite reguleerimisel.",
+    "kirjeldus_en": "The 2023 growth plan proposed leading regulation, including for remotely operated vehicles.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetas isejuhtivaid sõidukeid ja droone.",
+    "kirjeldus_en": "The 2023 programme supported self-driving vehicles and drones.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiired-uhendused/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-048",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Presidendi otsevalimisi ei toetata.",
+  "kokkuvote_en": "Do not support direct presidential elections.",
+  "viide": "6.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: ei presidendi otsevalimisele.",
+    "kirjeldus_en": "The 2023 programme rejected direct presidential elections.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-049",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Korraldatakse rahvahääletusi vaid kõige olulisemates riigielu küsimustes.",
+  "kokkuvote_en": "Hold referendums only on the most important questions of state.",
+  "viide": "6.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: ei toetanud rahvaalgatuse sisseviimist.",
+    "kirjeldus_en": "The 2023 programme opposed introducing citizens' initiatives.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-050",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Seatakse eesmärgiks esikoht rahvusvahelises korruptsioonitajumise indeksis.",
+  "kokkuvote_en": "Aim for first place in the international Corruption Perceptions Index.",
+  "viide": "6.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "1. koht",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: jõuda korruptsioonitajumise indeksi tippu.",
+    "kirjeldus_en": "The 2023 programme aimed for the top of the Corruption Perceptions Index.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-051",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Seotakse erakondade riigieelarveline toetus osaliselt inimeste väikeannetustega ja tugevdatakse rahastamise järelevalvet.",
+  "kokkuvote_en": "Tie part of state funding for parties to small donations from people and strengthen oversight of party finance.",
+  "viide": "6.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "2026. aasta arvamus eelnõule: riigitoetus sõltuma väikeannetustest, taastada ettevõtete annetused, tugevdada järelevalvet.",
+    "kirjeldus_en": "A 2026 opinion on a draft bill asked for funding tied to small donations, corporate donations restored and stronger oversight.",
+    "url": "https://parempoolsed.ee/erakonnaseaduse-reform/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toetuse muutuv osa sõltuma liikmemaksudest ja väikeannetustest, tugevam ERJK.",
+    "kirjeldus_en": "The 2023 programme tied a variable part of funding to fees and small donations and backed a stronger watchdog.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-052",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Lubatakse ettevõtete avalikke ja deklareeritud annetusi erakondadele.",
+  "kokkuvote_en": "Allow public and declared corporate donations to political parties.",
+  "viide": "6.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "2026. aasta arvamus eelnõule: riigitoetus sõltuma väikeannetustest, taastada ettevõtete annetused, tugevdada järelevalvet.",
+    "kirjeldus_en": "A 2026 opinion on a draft bill asked for funding tied to small donations, corporate donations restored and stronger oversight.",
+    "url": "https://parempoolsed.ee/erakonnaseaduse-reform/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: ettevõtete annetuste keeld tuleb tühistada.",
+    "kirjeldus_en": "In 2025 the party said the ban on corporate donations must be repealed.",
+    "url": "https://parempoolsed.ee/2025/04/09/ettevotete-annetuste-keeld-tuleb-tuhistada-ent-vaja-on-rohkemat/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: taastada ettevõtete annetused.",
+    "kirjeldus_en": "The 2023 programme wanted corporate donations restored.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-053",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Seistakse vastu riiklikule massjälgimisele, põhjendamatule jälitustegevusele ja andmete liigkogumisele.",
+  "kokkuvote_en": "Oppose state mass surveillance, unjustified covert tracking and excessive data collection.",
+  "viide": "6.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: vastu superandmebaasi loomisele.",
+    "kirjeldus_en": "In 2025 the party opposed creating a super database.",
+    "url": "https://parempoolsed.ee/2025/06/16/valitsus-loob-ohtusid-arvestamata-superandmebaasi/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: riiklik andmekogumine peab olema erandlik.",
+    "kirjeldus_en": "The 2023 programme said state data collection should be the exception.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-054",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Laiendatakse andmejälgija kõigile riigi andmekogudele, sealhulgas automatiseeritud andmetöötlusele.",
+  "kokkuvote_en": "Extend the data access tracker to all state databases, including automated data processing.",
+  "viide": "6.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-055",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Lihtsustatakse ja kiirendatakse kohtumenetlust, tõkestatakse venitamist ning soodustatakse kohtunike spetsialiseerumist.",
+  "kokkuvote_en": "Simplify and speed up court proceedings, curb abusive delay and encourage judges to specialise.",
+  "viide": "6.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kiirem kohus, kohtunike spetsialiseerumine ja ekspertide kaasamine.",
+    "kirjeldus_en": "The 2023 programme promised faster courts, judge specialisation and use of experts.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-056",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Parandatakse õigusabi kättesaadavust sõltumata inimese sissetulekust.",
+  "kokkuvote_en": "Improve access to legal aid regardless of a person's income.",
+  "viide": "6.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-057",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Kaotatakse tarbetud load, nõuded ja aruanded.",
+  "kokkuvote_en": "Abolish unnecessary permits, requirements and reports.",
+  "viide": "6.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: tühistada 300 määrust.",
+    "kirjeldus_en": "The 2025 governing plan proposed repealing 300 regulations.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: kaotada vähemalt 300 normi.",
+    "kirjeldus_en": "The 2023 growth plan proposed abolishing at least 300 rules.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-058",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Rakendatakse põhimõtet, et iga uue regulatsiooni kehtestamisel kaotatakse kaks olemasolevat.",
+  "kokkuvote_en": "Apply a one in, two out rule: each new regulation removes two existing ones.",
+  "viide": "6.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "1 sisse, 2 välja",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: uue määruse kehtestamisel tuleb teisi tühistada.",
+    "kirjeldus_en": "The 2023 growth plan proposed that a new regulation requires removing some existing ones.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: piirata seadusloome kasvu.",
+    "kirjeldus_en": "The 2023 programme promised to curb the growth of legislation.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-059",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Rakendatakse riigiga asjaajamisel ühe ukse põhimõte ja tehakse taotluse käik jälgitavaks nagu postipakk.",
+  "kokkuvote_en": "Apply a one-door rule for dealing with the state and make applications trackable like a parcel.",
+  "viide": "6.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: andmed esitatakse üks kord, ühe ukse põhimõte.",
+    "kirjeldus_en": "The 2025 governing plan proposed submitting data once and a one-door approach.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: menetlus jälgitav nagu postipakk.",
+    "kirjeldus_en": "The 2025 local election programme promised procedures trackable like a parcel.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: teenused jälgitavaks nagu postipakk.",
+    "kirjeldus_en": "The 2023 programme promised services trackable like a parcel.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-060",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Võimaldatakse riigi andmete turvalist ristkasutust, automatiseeritakse aruandlus ja haldusotsuste koostamine.",
+  "kokkuvote_en": "Enable secure reuse of state data and automate reporting and the drafting of administrative decisions.",
+  "viide": "6.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: kasutada tehisaru automaatsete haldusotsuste tegemiseks.",
+    "kirjeldus_en": "The 2025 governing plan proposed using AI for automatic administrative decisions.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: andmeid küsida üks kord ja automatiseerida.",
+    "kirjeldus_en": "The 2023 programme promised to collect data once and automate.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-061",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Kaitstakse igaühe õigust maksta sularahas ja omada arvelduskontot.",
+  "kokkuvote_en": "Protect everyone's right to pay in cash and to hold a bank account.",
+  "viide": "6.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: õigus arvelduskontole ettevõtetele ja residentidele.",
+    "kirjeldus_en": "The 2025 governing plan proposed a right to a bank account for companies and residents.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024: vastu sularaha keelamisele.",
+    "kirjeldus_en": "In 2024 the party opposed banning cash.",
+    "url": "https://parempoolsed.ee/2024/06/05/reformierakond-jargmiseks-voiksite-sularaha-keelustada/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: õigus arvelduskontole.",
+    "kirjeldus_en": "The 2023 programme promised a right to a bank account.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/noudlik-riigijuhtimine/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-062",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Luuakse rahapesu tõkestamisel ja finantsjärelevalves selge õiguskeskkond, kus riik on eelkõige nõustav partner.",
+  "kokkuvote_en": "Create clear anti money laundering and financial supervision rules in which the state is mainly an advising partner.",
+  "viide": "6.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: leevendada rahapesu tõkestamise nõudeid.",
+    "kirjeldus_en": "The 2025 governing plan proposed easing anti money laundering rules.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-063",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tõstetakse õpetajate töötasu osakaal hariduskuludes 70%-ni.",
+  "kokkuvote_en": "Raise the share of teachers' pay in education spending to 70%.",
+  "viide": "7.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "70%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: õpetajate töötasu osakaal 70%-ni.",
+    "kirjeldus_en": "The 2023 programme set a 70% share for teacher pay.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-064",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Jäetakse koolivõrgu kujundamise õigus ja vastutus koolipidajale, mitte ministeeriumile.",
+  "kokkuvote_en": "Leave the right and duty to shape the school network with the school owner, not the ministry.",
+  "viide": "7.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: otsustab koolipidaja.",
+    "kirjeldus_en": "The 2025 local election programme said the school owner decides.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: otsused koolipidajale ja koolijuhile.",
+    "kirjeldus_en": "The 2025 governing plan proposed leaving decisions to school owners and heads.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-065",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tühistatakse õpetajate karjäärimudel ning jäetakse töölevõtmine ja palk koolijuhi otsustada.",
+  "kokkuvote_en": "Scrap the teacher career model and leave hiring and pay to the head of school.",
+  "viide": "7.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: palgakokkulepped sõlmib koolijuht.",
+    "kirjeldus_en": "The 2025 local election programme said the head of school makes pay agreements.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: lõpetada ministeeriumi karjäärimudel.",
+    "kirjeldus_en": "The 2025 governing plan proposed ending the ministry's career model.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024. aasta ettepanek: koolijuht otsustab iga õpetaja palga.",
+    "kirjeldus_en": "A 2024 proposal let the head of school decide each teacher's pay.",
+    "url": "https://parempoolsed.ee/opetajate-palgareform/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: õpetaja palga otsustab koolijuht.",
+    "kirjeldus_en": "The 2023 programme left teacher pay to the head of school.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-066",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Vähendatakse õpetajate halduskoormust ja antakse neile rohkem õigusi oma autoriteedi maksmapanekuks.",
+  "kokkuvote_en": "Cut teachers' administrative load and give them more rights to assert their authority.",
+  "viide": "7.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-067",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Suurendatakse tehnoloogiaõppe ja reaalainete mahtu ning lõimitakse õppekavadesse rahatarkus ja riigikaitseõpe.",
+  "kokkuvote_en": "Expand technology and science teaching and build financial literacy and national defence into curricula.",
+  "viide": "7.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: rohkem reaalaineid, rahatarkus ja riigikaitseõpe.",
+    "kirjeldus_en": "The 2023 programme backed more STEM, financial literacy and defence education.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-068",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Asendatakse tasuta kõrgharidus osalise õppemaksuga.",
+  "kokkuvote_en": "Replace free higher education with partial tuition fees.",
+  "viide": "7.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: osaline õppemaks.",
+    "kirjeldus_en": "The 2025 governing plan proposed partial tuition fees.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024. aasta kärpekava: osaline õppemaks.",
+    "kirjeldus_en": "The 2024 spending cut plan included partial tuition fees.",
+    "url": "https://parempoolsed.ee/karpekava-2024/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: osaline õppemaks.",
+    "kirjeldus_en": "The 2023 programme promised partial tuition fees.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-069",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Reformitakse õppelaenude ja õppetoetuste süsteem, et õppida saaks pere sissetulekust sõltumata.",
+  "kokkuvote_en": "Reform student loans and grants so that study does not depend on family income.",
+  "viide": "7.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: õppelaenude reform.",
+    "kirjeldus_en": "The 2025 governing plan proposed reforming student loans.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: reformida õppelaenud ja toetused.",
+    "kirjeldus_en": "The 2023 programme promised to reform loans and grants.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-070",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Lubatakse tööandjal maksuvabalt tasuda töötaja õppemaksu ja maksta stipendiumi.",
+  "kokkuvote_en": "Let employers pay employees' tuition and scholarships tax free.",
+  "viide": "7.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: õppemaksu tasumine tööandjale maksuvabaks.",
+    "kirjeldus_en": "The 2025 governing plan proposed tax-free tuition paid by employers.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: maksuvaba õppemaks ja stipendiumid tööandjalt.",
+    "kirjeldus_en": "The 2023 programme promised tax-free employer tuition and scholarships.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-071",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Suunatakse riigi teadus- ja arendustoetused teaduse ja ettevõtluse koostöösse ning sõlmitakse ettevõtlusorganisatsioonidega pikaajalised kokkulepped.",
+  "kokkuvote_en": "Direct state research grants to science and business cooperation and sign long-term agreements with business groups.",
+  "viide": "7.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: erasektor teadus- ja arendustegevuse vedajaks, pikaajalised kokkulepped.",
+    "kirjeldus_en": "The 2023 programme wanted the private sector to lead research with long-term agreements.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-072",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Viiakse vähemalt üks Eesti ülikool maailma saja parima hulka.",
+  "kokkuvote_en": "Bring at least one Estonian university into the world's top 100.",
+  "viide": "7.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "top 100",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: üks ülikool maailma saja parima hulka.",
+    "kirjeldus_en": "The 2023 programme aimed to have one university in the world top 100.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-073",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Suurendatakse reaal-, tehnoloogia- ja inseneriteaduste bakalaureuseõppe lõpetajate osakaalu vähemalt 30%-ni.",
+  "kokkuvote_en": "Raise the share of STEM bachelor graduates to at least 30%.",
+  "viide": "7.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt 30%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: tõsta osakaal 27,5%-lt 30%-ni 2027. aastaks.",
+    "kirjeldus_en": "The 2023 programme aimed to raise the share from 27.5% to 30% by 2027.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-074",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Viiakse eestikeelsele õppele üleminek lõpule, sealhulgas huvihariduses, ja pööratakse tähelepanu õpetajate lojaalsusele.",
+  "kokkuvote_en": "Complete the switch to Estonian-language teaching, including hobby education, and attend to teachers' loyalty.",
+  "viide": "7.10",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: täielik eestikeelne haridus.",
+    "kirjeldus_en": "The 2025 local election programme called for fully Estonian-language education.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: üleminek eestikeelsele õppele õpetaja identiteeti silmas pidades.",
+    "kirjeldus_en": "The 2023 programme promised the switch to Estonian teaching with attention to teacher identity.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/tark-rahvas/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-075",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Aidatakse kasvatada Eesti toidu eksporti ja avada uusi turge ühisturunduse ja majandusdiplomaatia abil.",
+  "kokkuvote_en": "Help grow Estonian food exports and open new markets through joint marketing and economic diplomacy.",
+  "viide": "8.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: toidutootjate ekspordivõime ja võrdsed konkurentsitingimused.",
+    "kirjeldus_en": "The 2023 programme stressed food producers' export capacity and equal competition.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-076",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Kindlustatakse toidujulgeolek, sealhulgas varud ja toimekindlus saarena toimimiseks.",
+  "kokkuvote_en": "Secure food supply, including reserves and resilience so that the country can operate as an island.",
+  "viide": "8.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: olla valmis toimima saarena: varud ja toimekindlus.",
+    "kirjeldus_en": "The 2023 programme wanted readiness to operate as an island with reserves.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kaitstud-piiririik/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-077",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Lähtutakse keskkonnanõuetes heitkogusest toodanguühiku kohta, mitte loomade arvust.",
+  "kokkuvote_en": "Base environmental rules on emissions per unit of output, not on the number of animals.",
+  "viide": "8.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-078",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Suunatakse sissetulekulõhe vähendamise eurotoetused (546 miljonit eurot) põllumajandusse ja toidutootmisse, eelistades erakapitali kaasavaid projekte.",
+  "kokkuvote_en": "Put EUR 546 million of EU income gap funds into farming and food, favouring projects with private investment.",
+  "viide": "8.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "546 mln eurot",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-079",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Metsandus",
+  "kokkuvote": "Hoitakse vähemalt 70% metsadest majandatavana ja tehakse metsa majandamise reeglid selgeks ja püsivaks.",
+  "kokkuvote_en": "Keep at least 70% of forests available for management and make forestry rules clear and stable.",
+  "viide": "8.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt 70%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: hoida 30% metsadest teistest suurema kaitse all.",
+    "kirjeldus_en": "The 2023 programme wanted 30% of forests under stronger protection.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-080",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Hüvitatakse avalikes huvides seatud omandipiirangud õiglaselt ja viivitamata riigieelarvest ning eelistatakse võõrandamisele kokkuleppeid.",
+  "kokkuvote_en": "Pay fair and prompt compensation for public interest limits on property and prefer agreements to expropriation.",
+  "viide": "8.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: õiglane ja kohene hüvitis.",
+    "kirjeldus_en": "The 2025 local election programme promised fair and immediate compensation.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: piirangud hüvitada kohe ja õiglaselt, eelistada eraomandit võõrandamisele.",
+    "kirjeldus_en": "The 2023 programme wanted immediate fair compensation and preferred private ownership to expropriation.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/moistlik-kliimapoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-081",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Suurendatakse kohalike jahindusnõukogude sõnaõigust küttimismahtude määramisel.",
+  "kokkuvote_en": "Give local hunting councils more say in setting hunting quotas.",
+  "viide": "8.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-082",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Võimaldatakse Keskkonnaametil teha suurkiskjate korduvate kariloomamurdmiste korral õigeaegseid küttimisotsuseid.",
+  "kokkuvote_en": "Enable the Environment Board to decide in time on culling large carnivores that repeatedly kill livestock.",
+  "viide": "8.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-083",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Toetatakse aiandusturba heitmete arvestusmetoodika viivitamatut muutmist.",
+  "kokkuvote_en": "Back an immediate change to how emissions from horticultural peat are counted.",
+  "viide": "8.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-084",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Kaasatakse tervise- ja sotsiaalsüsteemi rohkem eraraha, säilitades solidaarse ravikindlustuse ja riikliku pensioni.",
+  "kokkuvote_en": "Bring more private money into health and social care while keeping solidarity health insurance and the state pension.",
+  "viide": "9.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "2022. aasta kärpekava: rohkem eraraha haridusse ja meditsiini.",
+    "kirjeldus_en": "The 2022 spending cut plan proposed more private money in education and medicine.",
+    "url": "https://parempoolsed.ee/karpekava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-085",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Lastakse inimesel valida teenuseosutaja, liigutatakse raha koos inimesega, soodustatakse konkurentsi ja lühendatakse ravijärjekordi.",
+  "kokkuvote_en": "Let people choose their provider with money following them, encourage competition and shorten treatment queues.",
+  "viide": "9.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: raha liigub patsiendiga, konkurents.",
+    "kirjeldus_en": "The 2025 governing plan proposed money following the patient and competition.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: avada tervisekassa erasektorile, konkurents ja lühemad järjekorrad.",
+    "kirjeldus_en": "The 2023 programme opened the health fund to private providers with competition and shorter queues.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-086",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Luuakse isiklikud tervisekontod, kuhu koguneb osa sotsiaalmaksu ravikindlustuse osast ja kus kasutamata raha on pärandatav.",
+  "kokkuvote_en": "Create personal health accounts fed from part of the health share of social tax, with unused money inheritable.",
+  "viide": "9.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: tervisekontod koos erakindlustusega.",
+    "kirjeldus_en": "A council speech on 6 June 2026 proposed health accounts together with private insurance.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: pärandatav tervisekonto idee väärib kaalumist.",
+    "kirjeldus_en": "A 2025 party post said the idea of an inheritable health account deserves consideration.",
+    "url": "https://parempoolsed.ee/2025/04/24/me-ei-tohi-inimesi-kohelda-nagu-motlemisvoimetuid-mutrikesi-keda-tuleb-iga-hinnaga-hoida-otsuste-tegemisest-eemal/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-087",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Kehtestatakse piiritletud omaosalus, mille katmiseks saab kasutada erakindlustust.",
+  "kokkuvote_en": "Introduce a clearly limited co-payment that private insurance can cover.",
+  "viide": "9.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: mõõdukas omaosalus ja erakindlustus.",
+    "kirjeldus_en": "A council speech on 6 June 2026 proposed a moderate co-payment and private insurance.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: kahesambaline tervise rahastus erakindlustuse ja piiritletud omaosalusega.",
+    "kirjeldus_en": "The 2025 governing plan proposed two-pillar health funding with private insurance and a defined co-payment.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: patsiendi omaosalus ja erakindlustus.",
+    "kirjeldus_en": "The 2023 programme proposed patient co-payment with private insurance.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-088",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Avatakse ravimiturg: kaotatakse käsimüügiravimite müügipiirangud ja apteekide omandipiirangud ning laiendatakse e-apteeke.",
+  "kokkuvote_en": "Open the medicine market by lifting limits on over-the-counter sales and pharmacy ownership and expanding e-pharmacies.",
+  "viide": "9.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024. aasta ettepanek: käsimüük vabaks, e-apteek laiemaks, apteeki võib omada igaüks.",
+    "kirjeldus_en": "A 2024 proposal freed over-the-counter sales, widened e-pharmacy and let anyone own a pharmacy.",
+    "url": "https://parempoolsed.ee/ravimituru-reform/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-089",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Tõstetakse II pensionisamba vabatahtliku sissemakse ülempiir 6%-lt 8%-le brutopalgast.",
+  "kokkuvote_en": "Raise the ceiling for voluntary second pillar pension contributions from 6% to 8% of gross pay.",
+  "viide": "9.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "8%",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-090",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Tõstetakse III samba maksusoodustusega sissemaksete määr 15%-lt 20%-le.",
+  "kokkuvote_en": "Raise the tax-favoured limit for third pillar contributions from 15% to 20%.",
+  "viide": "9.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "20%",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-091",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Luuakse tööandjapensioni maksusoodustus kuni 4% ulatuses töötaja brutopalgast.",
+  "kokkuvote_en": "Create tax relief for employer pensions of up to 4% of the employee's gross pay.",
+  "viide": "9.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "kuni 4%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: tööandjapension, millelt makstaks ainult 13% tervisemaksu.",
+    "kirjeldus_en": "The 2023 programme proposed an employer pension taxed only with the 13% health tax.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-092",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Suunatakse toetused abivajajatele ja tehakse töötamine toetustest elamisest tulusamaks.",
+  "kokkuvote_en": "Target benefits at those in need and make working pay better than living on benefits.",
+  "viide": "9.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: sihitud toetused, töö peab rohkem tasuma.",
+    "kirjeldus_en": "The 2025 local election programme promised targeted benefits and better returns from work.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: sotsiaaltoetused vajaduspõhiseks.",
+    "kirjeldus_en": "The 2025 governing plan proposed making social benefits needs-based.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: vajaduspõhised toetused.",
+    "kirjeldus_en": "The 2023 programme promised needs-based benefits.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-093",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Vaadatakse üle lasterikka pere toetuse maksmise põhimõtted, arvestades pere majanduslikku olukorda.",
+  "kokkuvote_en": "Review the rules for the large family benefit, taking family finances into account.",
+  "viide": "9.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2024,
+    "kus": "avaldus",
+    "kirjeldus": "2024. aasta kärpekava: lõpetada universaalsed toetused.",
+    "kirjeldus_en": "The 2024 spending cut plan proposed ending universal benefits.",
+    "url": "https://parempoolsed.ee/karpekava-2024/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: vaadata peretoetused uuesti üle ja kaotada indekseerimine.",
+    "kirjeldus_en": "The 2023 programme promised to redo family benefits and end their indexation.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-094",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Makstakse kohtu määratud, kuid tasumata elatis riigilt kohe ja täies ulatuses ning nõutakse see võlgnikult tagasi.",
+  "kokkuvote_en": "Have the state pay unpaid court-ordered child support at once and in full, then recover it from the debtor.",
+  "viide": "9.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: riik võtab kohustuse lapse ees ja nõuab elatise ise tagasi.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair said the state should take on the duty to the child and recover the money itself.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: üksikvanem ei pea elatist üksi sisse nõudma.",
+    "kirjeldus_en": "The 2023 programme said single parents should not have to collect child support alone.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/oiglane-sotsiaalpoliitika/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-095",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Ehitatakse üles vabatahtlik sotsiaalkaitse, kus koolitatud vabatahtlikud toetavad muu hulgas lähisuhtevägivalla ohvreid.",
+  "kokkuvote_en": "Build a volunteer social protection system in which trained volunteers support, among others, domestic violence victims.",
+  "viide": "9.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: luua vabatahtlik sotsiaalkaitse.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair backed creating volunteer social protection.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025: luua vabatahtliku sotsiaalkaitse süsteem.",
+    "kirjeldus_en": "In 2025 the party proposed a volunteer social protection system.",
+    "url": "https://parempoolsed.ee/2025/11/07/parempoolsed-loome-vabatahtliku-sotsiaalkaitse-susteemi/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-096",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Makstakse kõrgemat vanemahüvitist neile, kes saavad lapse enne 30-aastaseks saamist.",
+  "kokkuvote_en": "Pay a higher parental benefit to those who have a child before turning 30.",
+  "viide": "10.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-097",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Võimaldatakse anda vanemahüvitise õigus koos ravikindlustusega üle vanavanemale.",
+  "kokkuvote_en": "Allow the right to parental benefit, with health insurance, to be passed to a grandparent.",
+  "viide": "10.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-098",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Taastatakse perede ühine tuludeklaratsioon.",
+  "kokkuvote_en": "Restore joint income tax filing for families.",
+  "viide": "10.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-099",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Vähendatakse planeerimis- ja ehitusnõudeid ning asjaajamist, et kodude ehitamine oleks taskukohasem.",
+  "kokkuvote_en": "Cut planning and building requirements and paperwork to make homes cheaper to build.",
+  "viide": "10.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: kiiremad load ja vähem norme.",
+    "kirjeldus_en": "The 2025 local election programme promised faster permits and fewer standards.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-100",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Asendatakse sisserändekvoot punktipõhise süsteemiga.",
+  "kokkuvote_en": "Replace the immigration quota with a points-based system.",
+  "viide": "10.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Esimehe kõne volikogul 14.03.2026: punktipõhine rändesüsteem.",
+    "kirjeldus_en": "In a council speech on 14 March 2026 the chair backed a points-based migration system.",
+    "url": "https://parempoolsed.ee/2026/03/14/erakonna-esimehe-lavly-perlingu-kone-parempoolsete-volikogul/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: kvoot asendada punktisüsteemiga.",
+    "kirjeldus_en": "The 2025 governing plan proposed replacing the quota with a points system.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "Euroopa programm",
+    "kirjeldus": "2024. aasta europrogramm: kvootide asemel punktisüsteem.",
+    "kirjeldus_en": "The 2024 European Parliament programme called for points instead of quotas.",
+    "url": "https://parempoolsed.ee/vabadust/programm/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: Austraalia-laadne punktisüsteem.",
+    "kirjeldus_en": "The 2023 programme proposed an Australian-style points system.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-101",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Eesti keele omandamine seatakse pikemaks ajaks elama jäämise tingimuseks ja selle täitmata jätmisel luba ei pikendata.",
+  "kokkuvote_en": "Make learning Estonian a condition for longer residence and refuse to extend permits if terms are not met.",
+  "viide": "10.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: põgenikele eesti keele õppe kohustus.",
+    "kirjeldus_en": "The 2023 programme required refugees to study Estonian.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-102",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Viiakse eestikeelne haridus iga eesti päritolu lapseni, toetatakse väliseesti kogukondi ja tagatakse ligipääs e-teenustele.",
+  "kokkuvote_en": "Offer Estonian-language education to every child of Estonian origin, support communities abroad and give access to e-services.",
+  "viide": "10.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: ülemaailmne eestlaste võrgustik.",
+    "kirjeldus_en": "The 2023 programme proposed a worldwide network of Estonians.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/positiivne-rahvuslus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-103",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Kasvatatakse loomemajanduse osakaal 4%-ni SKT-st.",
+  "kokkuvote_en": "Raise the share of the creative economy to 4% of GDP.",
+  "viide": "11.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": "4% SKT-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: loomemajandus 3%-lt 4%-ni SKT-st.",
+    "kirjeldus_en": "The 2023 programme aimed to raise the creative economy from 3% to 4% of GDP.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/kiire-majanduskasv/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-104",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Ühendatakse Kultuuriministeerium ning Haridus- ja Teadusministeerium.",
+  "kokkuvote_en": "Merge the Ministry of Culture with the Ministry of Education and Research.",
+  "viide": "11.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-105",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Hoidutakse mõõdutundetust uute kultuuri- ja spordihoonete ehitamisest ning kasutatakse olemasolevaid mitmeotstarbeliselt.",
+  "kokkuvote_en": "Avoid excessive new culture and sports buildings and use existing ones for several purposes.",
+  "viide": "11.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "KOV programm",
+    "kirjeldus": "2025. aasta KOV programm: vältida alakasutatud uusi hooneid.",
+    "kirjeldus_en": "The 2025 local election programme called for avoiding underused new buildings.",
+    "url": "https://parempoolsed.ee/kov-2025/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-106",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Võetakse kasutusele vajaduspõhine huvitegevuskaart, mille kaudu liigub huvihariduse raha koos lapsega üle omavalitsuste piiride.",
+  "kokkuvote_en": "Introduce a needs-based hobby activity card so that funding follows the child across municipal borders.",
+  "viide": "11.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-107",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Laiendatakse ja lihtsustatakse tööandja sporditoetuste erisoodustusmaksu vabastust ning vähendatakse spordiklubide bürokraatiat.",
+  "kokkuvote_en": "Widen and simplify the fringe benefit tax exemption for employer sports support and cut red tape for sports clubs.",
+  "viide": "11.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: vabastada spordi- ja tervisekulud erisoodustusmaksust.",
+    "kirjeldus_en": "The 2023 growth plan proposed exempting sports and health costs from fringe benefit tax.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2023. aasta programm: kaotada töötajatele tehtavate kulude erisoodustusmaks.",
+    "kirjeldus_en": "The 2023 programme proposed abolishing fringe benefit tax on spending on employees.",
+    "url": "https://parempoolsed.ee/riigikogu-valimised-2023/programm/korras-riigirahandus/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-108",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Seotakse tippspordi riigitoetus rahvusvahelise konkurentsivõime, mõõdetavate tulemuste ja kaasrahastusega.",
+  "kokkuvote_en": "Tie state support for elite sport to international competitiveness, measurable results and co-financing.",
+  "viide": "11.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-109",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Lõpetatakse avalik rahastus spordialaliitudele, kes ei seisa Vene sportlaste eemalhoidmise eest seni, kuni Venemaa sõda jätkab.",
+  "kokkuvote_en": "End public funding for sports federations that stop opposing Russian athletes while Russia continues its war.",
+  "viide": "11.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-110",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Tagatakse, et õigusi mõjutavad tehisaru otsused on põhjendatud, kontrollitavad ja vaidlustatavad ning vastutab inimene.",
+  "kokkuvote_en": "Ensure AI decisions affecting rights are reasoned, checkable and open to challenge, with a human finally responsible.",
+  "viide": "12.1",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-111",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Näidatakse inimesele, kes, millal ja milleks tema andmeid kasutab, ning võimaldatakse tähtajalisi ja tagasivõetavaid volitusi.",
+  "kokkuvote_en": "Show people who uses their data, when and why, and let them grant time-limited, revocable consent.",
+  "viide": "12.2",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: andmekasutuse nõusolekuteenus.",
+    "kirjeldus_en": "The 2025 governing plan proposed a consent service for data use.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: nõusolekusüsteemi uurimine.",
+    "kirjeldus_en": "The 2023 growth plan proposed studying a consent system.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-112",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Pannakse levinumad riiklikud teenused 2031. aastaks toimima ilma eraldi taotlusteta.",
+  "kokkuvote_en": "Have the most common public services work without separate applications by 2031.",
+  "viide": "12.3",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": "2031",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-113",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Pannakse tehisaru inimese eest riigiga asju ajama algusest lõpuni.",
+  "kokkuvote_en": "Have artificial intelligence handle a person's dealings with the state from start to finish.",
+  "viide": "12.4",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "avaldus",
+    "kirjeldus": "Kõne volikogul 6.06.2026: tehisarupõhine riigivalitsemise mudel.",
+    "kirjeldus_en": "A council speech on 6 June 2026 set out an AI-based model of government.",
+    "url": "https://parempoolsed.ee/2026/06/06/andrus-kaarelsoni-taismahus-kone-parempoolsete-volikogul-6-juunil-2026/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: tehisaru automaatsete haldusotsuste jaoks.",
+    "kirjeldus_en": "The 2025 governing plan proposed AI for automatic administrative decisions.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-114",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Tehakse Eestist Euroopa eestvedaja uute tehnoloogiate katsetamisel võimalikult väikese regulatiivse koormusega.",
+  "kokkuvote_en": "Make Estonia Europe's leader in testing new technology with as little regulatory burden as possible.",
+  "viide": "12.5",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "2025. aasta juhtimiskava: maailma parim droonide katsetuskeskkond.",
+    "kirjeldus_en": "The 2025 governing plan proposed the world's best drone testing environment.",
+    "url": "https://parempoolsed.ee/juhtimiskava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: olla valitud tehnoloogiate reguleerimisel eestvedaja.",
+    "kirjeldus_en": "The 2023 growth plan proposed leading regulation in chosen technologies.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-115",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Vähendatakse riigi sõltuvust üksikutest tehnoloogiapakkujatest, hoitakse kontroll kriitilise digitaristu üle ja tagatakse varulahendused.",
+  "kokkuvote_en": "Reduce state reliance on single technology vendors, keep control of critical digital infrastructure and ensure backups.",
+  "viide": "12.6",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-116",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Kehtestatakse uutele riigi IT-lahendustele põhimõte turvalisus ennekõike ja kohustuslik turvaaudit enne kasutuselevõttu.",
+  "kokkuvote_en": "Require security first design and a mandatory security audit before any new state IT system goes live.",
+  "viide": "12.7",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-117",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Nõutakse, et iga uus riigi IT-lahendus kaotaks mõne menetluse, tõendi, vormi või infosüsteemi.",
+  "kokkuvote_en": "Require every new state IT system to remove a procedure, certificate, form or information system.",
+  "viide": "12.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "2023. aasta kasvukava: iga IT-arendus peab vähendama ametnikke või kulusid.",
+    "kirjeldus_en": "The 2023 growth plan proposed that each IT development must cut staff or costs.",
+    "url": "https://parempoolsed.ee/kasvukava/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "PAR27-118",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Peatatakse esimese saja päevaga riigi juturobotite ja dubleerivate IT-arenduste rahastamine.",
+  "kokkuvote_en": "Stop funding state chatbots and duplicate IT developments within the first 100 days.",
+  "viide": "12.8",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": "esimesed 100 päeva",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "PAR27-119",
+  "erakond": "Parempoolsed",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Ostetakse riigi IT-arendustes erasektorilt toimivaid lahendusi ja makstakse mõõdetavate tulemuste, mitte töötundide eest.",
+  "kokkuvote_en": "Buy working IT solutions from the private sector and pay for measurable results, not development hours.",
+  "viide": "12.9",
+  "allika_url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "allika_kuupaev": "2026-12-11",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ }
+]

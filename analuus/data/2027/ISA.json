@@ -1,0 +1,2583 @@
+[
+ {
+  "id": "ISA27-001",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Viiakse majanduse kasv 5 protsendini aastas.",
+  "kokkuvote_en": "Raise economic growth to 5% a year.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610154019"
+  ],
+  "sihtvaartus": "5% aastas",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Eesmärk oli üle 3% reaalkasv.",
+    "kirjeldus_en": "The target was real growth above 3%.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-059",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-002",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Tõstetakse Eesti keskmine palk 3000 euroni.",
+  "kokkuvote_en": "Raise the average wage in Estonia to 3,000 euros.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "3000 eurot",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-003",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Tuuakse Eesti majandusse 3 miljardi euro ulatuses uusi investeeringuid.",
+  "kokkuvote_en": "Bring 3 billion euros of new investment into the Estonian economy.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "3 miljardit eurot",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kolmeastmeline plaan erainvesteeringute kasvatamiseks.",
+    "kirjeldus_en": "A three-step plan to increase private investment.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-004",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Vähendatakse bürokraatiat.",
+  "kokkuvote_en": "Reduce bureaucracy.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv) ja punkt 12 (riigireform)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 591 SE: vähendada raamatupidamise bürokraatiat (tagastatud).",
+    "kirjeldus_en": "Bill 591 SE: reduce accounting bureaucracy (returned).",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5c181ef7-7ffb-4bee-9a93-835f72e7e9ef",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Piirata bürokraatiat, ülereguleerimist ja ametnike arvu kasvu.",
+    "kirjeldus_en": "Limit bureaucracy, over-regulation and growth in the number of officials.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-120",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada bürokraatiat ja halduskoormust.",
+    "kirjeldus_en": "Reduce bureaucracy and the administrative burden.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada õigusloome mahtu ja bürokraatiat.",
+    "kirjeldus_en": "Reduce the volume of legislation and bureaucracy.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-005",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Arendatakse kapitaliturgu.",
+  "kokkuvote_en": "Develop the capital market.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Viia riigi äriühinguid või osalusi börsile.",
+    "kirjeldus_en": "List state companies or holdings on the stock exchange.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-089",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendada Eesti kapitaliturgu.",
+    "kirjeldus_en": "Develop the Estonian capital market.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Arendada edasi Eesti kapitaliturgu.",
+    "kirjeldus_en": "Develop the Estonian capital market further.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-006",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Arendatakse tööstust.",
+  "kokkuvote_en": "Develop industry.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-007",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Tagatakse, et ükski uus õigusakt ei kahjusta ettevõtete konkurentsivõimet.",
+  "kokkuvote_en": "Ensure that no new legal act harms the competitiveness of companies.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-008",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Seotakse riigi teadus- ja arendustegevuse rahastus (1% SKP-st) ettevõtluse arenguvajadustega.",
+  "kokkuvote_en": "Link state research and development funding (1% of GDP) to the development needs of business.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 1 (majanduse kasv)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "1% SKP-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Rahastada teadus- ja arendustegevust koos erasektoriga 3% SKP-st.",
+    "kirjeldus_en": "Fund research and development together with the private sector at 3% of GDP.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-018",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-009",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Vähendatakse riigi kulusid, et saaks langetada makse.",
+  "kokkuvote_en": "Cut state spending to make room for lower taxes.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 2 (maksulangetused ja hinnatõus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 884 OE: negatiivne lisaeelarve vähemalt 300 miljoni euro ulatuses.",
+    "kirjeldus_en": "Bill 884 OE: a negative supplementary budget of at least 300 million euros.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/62e47b4e-61aa-4717-8c99-4ce6f89a89f0",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 608 OE: negatiivne lisaeelarve vähemalt 300 miljoni euro ulatuses.",
+    "kirjeldus_en": "Bill 608 OE: a negative supplementary budget of at least 300 million euros.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bcdb6efa-c761-4831-868f-cacee37ec312",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-010",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Tühistatakse mootorsõidukimaks ja sõiduki registreerimistasu.",
+  "kokkuvote_en": "Repeal the motor vehicle tax and the vehicle registration fee.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 2 (maksulangetused ja hinnatõus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159",
+   "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1100 SE: tunnistada kehtetuks mootorsõidukimaks ja registreerimistasu.",
+    "kirjeldus_en": "Bill 1100 SE: repeal the motor vehicle tax and the registration fee.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b4ae0d95-c23b-4645-bd91-13fed0df6379",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2024,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 488 SE: tunnistada kehtetuks mootorsõidukimaksu seadus.",
+    "kirjeldus_en": "Bill 488 SE: repeal the Motor Vehicle Tax Act.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/cf0743db-6f36-45ef-a998-ad493ee55866",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 46 OE: ettepanek valitsusele loobuda automaksust.",
+    "kirjeldus_en": "Bill 46 OE: a proposal to the government to drop the car tax.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b3efe75e-731a-4d75-bd0c-59a541f747bb",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Programm kirjeldas automaksu lisakoormusena ja lubas maksurahu.",
+    "kirjeldus_en": "The programme described a car tax as an added burden and promised no new taxes.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "IRL oli automaksu kehtestamise vastu.",
+    "kirjeldus_en": "IRL opposed introducing a car tax.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-011",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse toiduainete käibemaks 24 protsendilt 13 protsendile.",
+  "kokkuvote_en": "Cut VAT on food from 24% to 13%.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 2 (maksulangetused ja hinnatõus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": "13%",
+  "tahtaeg": "1. juuli 2027",
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1072 SE: valitud põhitoiduainete käibemaks püsivalt 24%-lt 13%-le.",
+    "kirjeldus_en": "Bill 1072 SE: a permanent cut of VAT on selected basic foods from 24% to 13%.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/13bfff2a-bd3a-491b-a355-b44780a62bbf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Programm ütleb \"toiduained\". ERR (24.10.2026) täpsustab: põhitoiduained (liha, kala, piim, puu- ja köögivili, leib) alates 1. juulist 2027."
+ },
+ {
+  "id": "ISA27-012",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Seotakse kütuseaktsiis maailmaturu hinda arvestava automaatse tasakaalumehhanismiga.",
+  "kokkuvote_en": "Tie fuel excise to an automatic balancing mechanism that follows world market prices.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 2 (maksulangetused ja hinnatõus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-013",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Tehakse viimase nelja aasta maksutõusude revisjon.",
+  "kokkuvote_en": "Review the tax increases of the past four years.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 2 (maksulangetused ja hinnatõus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 680 SE: maksurahu seadus, mis tühistab mitu maksutõusu.",
+    "kirjeldus_en": "Bill 680 SE: a tax peace act repealing several tax increases.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/10ac4db3-65b5-4a77-9575-237f6e8b28b6",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 607 SE: maksurahu seadus, mis tühistab vastu võetud maksutõusud.",
+    "kirjeldus_en": "Bill 607 SE: a tax peace act repealing adopted tax increases.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9a5216b8-8642-423a-844a-c936da0f535b",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-014",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Tagatakse energiajulgeolek ja piisav kodumaine juhitav elektritootmine.",
+  "kokkuvote_en": "Secure energy supply and enough domestic dispatchable electricity generation.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 575 OE: valitsus esitab elektri tootmisvõimsuste tegevuskava.",
+    "kirjeldus_en": "Bill 575 OE: the government to present an action plan for generation capacity.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/020f71e2-bc8f-4ff0-8bb0-7d34e8503c05",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Kodumaine tootmine katab 2030. aastaks kogu elektritarbimise.",
+    "kirjeldus_en": "Domestic generation covers all electricity consumption by 2030.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-073",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Tagada energiajulgeolek ja kodumaine tootmine.",
+    "kirjeldus_en": "Ensure energy security and domestic generation.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-015",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Kaasatakse energiapoliitika kujundamisse ainult erialase haridusega energeetikaeksperte.",
+  "kokkuvote_en": "Involve only experts with an energy education in shaping energy policy.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-016",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Keskendutakse rohepöörde asemel sisulisele looduskaitsele.",
+  "kokkuvote_en": "Focus on substantive nature protection instead of the green transition.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Vältida kliimapopulismi keskkonnapoliitikas.",
+    "kirjeldus_en": "Avoid climate populism in environmental policy.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-115",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-017",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Taotletakse Nord Pooli reeglite muutmist tarbijatele soodsamaks.",
+  "kokkuvote_en": "Seek changes to Nord Pool rules in favour of consumers.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-018",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Võetakse kontrolli alla võrgutasud ja liitumishinnad.",
+  "kokkuvote_en": "Bring grid fees and connection prices under control.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Võrgutasud ja energiahinnad peavad olema naaberriikidega konkurentsivõimelised.",
+    "kirjeldus_en": "Grid fees and energy prices should be competitive with neighbouring countries.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-019",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Jätkatakse investeeringuid energiataristusse ja -ühendustesse.",
+  "kokkuvote_en": "Continue investment in energy infrastructure and interconnections.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 3 (energiahinnad ja varustuskindlus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toetada investeeringuid juhitavatesse võimsustesse ja ühendustesse.",
+    "kirjeldus_en": "Support investment in dispatchable capacity and interconnections.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-020",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Kehtestatakse hüvitis, mis katab poole lapse kasvatamise arvestuslikust kulust.",
+  "kokkuvote_en": "Introduce a benefit covering half of the calculated cost of raising a child.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 4 (lapsed ja vanemad)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610222899",
+   "https://lounaeestlane.ee/isamaa-lubab-huvitada-peredele-pool-perede-lapse-kasvatamise-kuludest/"
+  ],
+  "sihtvaartus": "pool arvestuslikust kulust",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Programm summat ega tähtaega ei anna (\"võimalikult kiiresti\")."
+ },
+ {
+  "id": "ISA27-021",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Tagatakse riigi tagatisega noorte ja lastega perede kodulaenu käendus.",
+  "kokkuvote_en": "Provide a state guarantee for home loan surety for young people and families with children.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 4 (lapsed ja vanemad)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://lounaeestlane.ee/isamaa-lubab-huvitada-peredele-pool-perede-lapse-kasvatamise-kuludest/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Parandada lastega perede kodulaenu kättesaadavust.",
+    "kirjeldus_en": "Improve access to home loans for families with children.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-011",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-022",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Taastatakse koduse vanema ravikindlustus.",
+  "kokkuvote_en": "Restore health insurance for a parent who stays at home.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 4 (lapsed ja vanemad)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://lounaeestlane.ee/isamaa-lubab-huvitada-peredele-pool-perede-lapse-kasvatamise-kuludest/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-023",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Soodustatakse paindlikke lapsehoiuvõimalusi.",
+  "kokkuvote_en": "Encourage flexible childcare options.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 4 (lapsed ja vanemad)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lihtsustada ja soodustada mitmekesiste lastehoiuteenuste pakkumist.",
+    "kirjeldus_en": "The programme promised to simplify and encourage a variety of childcare services.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-024",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Muudetakse erivajadustega laste peredele tähtsad teenused kättesaadavamaks.",
+  "kokkuvote_en": "Make key services for families of children with special needs more accessible.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 4 (lapsed ja vanemad)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Ajakohastada puudega laste toetused ja tugiteenused.",
+    "kirjeldus_en": "Update benefits and support services for disabled children.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-105",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-025",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Lõpetatakse kohalike töötajate asendamine odava välistööjõuga.",
+  "kokkuvote_en": "Stop replacing local workers with cheap foreign labour.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Mitte suurendada sisserände piirarvu.",
+    "kirjeldus_en": "Do not raise the immigration quota.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-053",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vaadata üle kuritarvitatavad sisserändekvoodi erandid.",
+    "kirjeldus_en": "Review abused exemptions from the immigration quota.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-026",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Lubatakse kolmandatest riikidest ainult kvalifitseeritud ja kõrge palgaga spetsialiste.",
+  "kokkuvote_en": "Admit only qualified, highly paid specialists from third countries.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Eelistada töölubadel keskmisest kõrgema palgaga töökohti.",
+    "kirjeldus_en": "Prefer jobs paying above the average wage for work permits.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-087",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Välistööjõust ainult kõrge kvalifikatsiooniga töötajad.",
+    "kirjeldus_en": "Only highly qualified foreign workers.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-027",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kodakondsus ja immigratsioon",
+  "kokkuvote": "Hoitakse konservatiivset kodakondsuspoliitikat ja topeltkodakondsust ei seadustata.",
+  "kokkuvote_en": "Keep a conservative citizenship policy and do not legalise dual citizenship.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Mitte lubada mitmikkodakondsust.",
+    "kirjeldus_en": "Do not allow multiple citizenship.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-052",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioon ei seadusta topeltkodakondsust.",
+    "kirjeldus_en": "The coalition does not legalise dual citizenship.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vastu mitmikkodakondsuse laiendamisele.",
+    "kirjeldus_en": "Opposed expanding multiple citizenship.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Säilitada kodakondsuspoliitika aluspõhimõtted.",
+    "kirjeldus_en": "Keep the basic principles of citizenship policy.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Vastu topeltkodakondsuse laiendamisele.",
+    "kirjeldus_en": "Opposed expanding dual citizenship.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-028",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Nõutakse Keeleametilt tugevamat järelevalvet.",
+  "kokkuvote_en": "Require stronger supervision from the Language Board.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 964 SE: keeleseaduse muudatused eesti keele staatuse tugevdamiseks.",
+    "kirjeldus_en": "Bill 964 SE: amendments to the Language Act to strengthen the status of Estonian.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/56017c6b-40f1-4fde-9bfa-2bfc23546c36",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tõsta keelenõuete rikkumise sunniraha ülemmäär.",
+    "kirjeldus_en": "Raise the maximum penalty payment for breaching language requirements.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-021",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Jälgida keelenõuete täitmist.",
+    "kirjeldus_en": "Monitor compliance with language requirements.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-029",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Korrastatakse välismaalaste eesti keele õpe.",
+  "kokkuvote_en": "Put Estonian language learning for foreigners in order.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Suurendada täiskasvanute eesti keele kursuste mahtu.",
+    "kirjeldus_en": "Increase the volume of Estonian courses for adults.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-022",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-030",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Taastatakse eestikeelne teenindus avalikus ruumis normina.",
+  "kokkuvote_en": "Restore service in Estonian as the norm in public space.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 5 (rahvusriik ja eesti keel)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1105 SE: eesti keele nõuded platvormitöö tegijatele.",
+    "kirjeldus_en": "Bill 1105 SE: Estonian language requirements for platform workers.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/da6abdfc-f118-4cfe-bf42-5bcf8f9b9751",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 964 SE: keeleseaduse muudatused, sh teeninduskeele kohta.",
+    "kirjeldus_en": "Bill 964 SE: Language Act amendments, including on the language of service.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/56017c6b-40f1-4fde-9bfa-2bfc23546c36",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lisada keeleseadusesse keelenõuded teenustele ja avalikule ruumile.",
+    "kirjeldus_en": "Add language requirements for services and public space to the Language Act.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-020",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-031",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Jätkatakse täielikku üleminekut eestikeelsele haridusele, ka huvihariduses.",
+  "kokkuvote_en": "Continue the full transition to education in Estonian, including hobby education.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 6 (eestikeelne haridus ja õpetaja)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Viia üleminek lõpule lasteaedades ja koolides 2029/30.",
+    "kirjeldus_en": "Complete the transition in kindergartens and schools by 2029/30.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-015",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2022,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Üleminek eestikeelsele õppele etappidena, lõpp 2030.",
+    "kirjeldus_en": "Staged transition to Estonian-language education, ending in 2030.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2022/07/Koalitsioonilepe-.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Huvihariduse osa varasemates allikates ei leitud."
+ },
+ {
+  "id": "ISA27-032",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tagatakse lastele vajalik vaimse tervise tugi.",
+  "kokkuvote_en": "Provide the mental health support children need.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 6 (eestikeelne haridus ja õpetaja)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toetada õpilaste vaimset tervist.",
+    "kirjeldus_en": "Support pupils' mental health.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendada teenuseid laste vaimse tervise probleemide märkamiseks.",
+    "kirjeldus_en": "Develop services for early detection of children's mental health problems.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonilepe käsitles laste vaimse tervise abi.",
+    "kirjeldus_en": "The agreement covered mental health help for children.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-033",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Vähendatakse haridusbürokraatiat ja õpetajate töökoormust ning antakse koolidele töörahu.",
+  "kokkuvote_en": "Reduce education bureaucracy and teachers' workload and give schools stability.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 6 (eestikeelne haridus ja õpetaja)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kehtestada haridusrahu.",
+    "kirjeldus_en": "Establish a period of stability in education.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-034",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Tagatakse koolides kvalifitseeritud aineõpetajad ja toetatakse õpetajaid.",
+  "kokkuvote_en": "Ensure qualified subject teachers in schools and support teachers.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 6 (eestikeelne haridus ja õpetaja)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tõsta õpetaja palga alammäär 125%-ni keskmisest palgast.",
+    "kirjeldus_en": "Raise the minimum teacher salary to 125% of the average wage.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-016",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Õpetajate järelkasvu tagamine.",
+    "kirjeldus_en": "Ensuring a new generation of teachers.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-035",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Jätkatakse tasuta eestikeelse kõrgharidusega.",
+  "kokkuvote_en": "Keep higher education in Estonian free of charge.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 7 (noored, kutse- ja kõrgharidus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tagada bakalaureuse- ja magistritasemel eestikeelne õpe.",
+    "kirjeldus_en": "Ensure Estonian-language study at bachelor and master level.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-024",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Tasuta ja kvaliteetne eestikeelne haridus üliõpilastele.",
+    "kirjeldus_en": "Free, high-quality education in Estonian for students.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-036",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kõrgharidus ja teadus",
+  "kokkuvote": "Tagatakse rahvusvaheliselt konkurentsivõimeline kutse- ja kõrgharidus.",
+  "kokkuvote_en": "Ensure internationally competitive vocational and higher education.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 7 (noored, kutse- ja kõrgharidus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Konkurentsivõimeline haridus.",
+    "kirjeldus_en": "Competitive education.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-037",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Haridus",
+  "kokkuvote": "Suurendatakse haridusasutuste ja tööandjate koostööd ning praktikavõimalusi.",
+  "kokkuvote_en": "Increase cooperation between schools and employers and the number of internships.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 7 (noored, kutse- ja kõrgharidus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Sobitada kutseõpe tööturuga, kaasata tööandjad ja töökohapõhine õpe.",
+    "kirjeldus_en": "Match vocational training to the labour market with employers and workplace learning.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kaasata tööandjad kutseõppesse ja laiendada praktikat.",
+    "kirjeldus_en": "Involve employers in vocational training and expand internships.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Laiendada praktikavõimalusi ja tööandjate osalust.",
+    "kirjeldus_en": "Expand internships and employer involvement.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-038",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Avatakse noortele rohkem võimalusi tööturule sisenemiseks.",
+  "kokkuvote_en": "Open more routes for young people into the labour market.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 7 (noored, kutse- ja kõrgharidus)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-039",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Vähendatakse kultuurivaldkonna halduskoormust.",
+  "kokkuvote_en": "Reduce the administrative burden in culture.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 8 (kultuur)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lihtsustada projektitoetuste aruandlust.",
+    "kirjeldus_en": "Simplify reporting for project grants.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-040",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Soodustatakse maksuvähendustega erakapitali kaasamist kultuuri.",
+  "kokkuvote_en": "Use tax reductions to attract private capital into culture.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 8 (kultuur)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tõsta maksusoodustusega annetuste ülempiiri.",
+    "kirjeldus_en": "Raise the ceiling for tax-deductible donations.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-034",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-041",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Kultuur ja sport",
+  "kokkuvote": "Asendatakse loomevaldkonna killustatud projektitoetused mitmeaastaste tegevustoetustega.",
+  "kokkuvote_en": "Replace fragmented project grants in the creative sector with multi-year activity grants.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 8 (kultuur)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Piirata projektipõhist rahastamist kultuuris.",
+    "kirjeldus_en": "Limit project-based funding in culture.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-042",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Suunatakse riigikaitsesse 5% SKP-st.",
+  "kokkuvote_en": "Allocate 5% of GDP to national defence.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "5% SKP-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "avaldus",
+    "kirjeldus": "Reinsalu toetas kaitseväe juhataja nõuannet, mida ERR-i saates seostati 6-7% SKP-ga.",
+    "kirjeldus_en": "Reinsalu backed the military advice of the defence chief, linked in the ERR report to 6-7% of GDP.",
+    "url": "https://www.err.ee/1609637098",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "avaldus",
+    "kirjeldus": "Seeder: kaitsekulud vajadusel üle 3% SKP-st.",
+    "kirjeldus_en": "Seeder: defence spending above 3% of GDP if needed.",
+    "url": "https://www.err.ee/1608858020/isamaa-kinnitas-volikogul-valimisprogrammi",
+    "id2023": "ISA-K01",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähemalt 2% SKP-st riigikaitsele.",
+    "kirjeldus_en": "At least 2% of GDP for defence.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Kaitsekulud vähemalt 2% SKP-st.",
+    "kirjeldus_en": "Defence spending of at least 2% of GDP.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-043",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Arendatakse kodumaist kaitsetööstust.",
+  "kokkuvote_en": "Develop the domestic defence industry.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Toetada Eesti kaitsetööstust.",
+    "kirjeldus_en": "Support the Estonian defence industry.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Arendada konkurentsivõimelist rahvuslikku kaitsetööstust.",
+    "kirjeldus_en": "Develop a competitive national defence industry.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-044",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Arendatakse tõhus droonikaitse.",
+  "kokkuvote_en": "Develop effective drone defence.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-045",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Rajatakse Balti kaitsevöönd.",
+  "kokkuvote_en": "Build the Baltic defence zone.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-046",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Euroopa Liit ja NATO",
+  "kokkuvote": "Tagatakse liitlasvägede alaline kohalolek.",
+  "kokkuvote_en": "Secure a permanent presence of allied forces.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Suurendada liitlaste alalist kohalolekut ja rajada taristu.",
+    "kirjeldus_en": "Increase the permanent allied presence and build infrastructure.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-046",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Toetada liitlaste alalist sõjalist kohalolekut.",
+    "kirjeldus_en": "Support a permanent allied military presence.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Toetada liitlaste püsivat sõjalist kohalolekut.",
+    "kirjeldus_en": "Support a lasting allied military presence.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-047",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Toetatakse Ukrainat.",
+  "kokkuvote_en": "Support Ukraine.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toetada Ukrainat poliitiliselt ja sõjaliselt võiduka lõpuni.",
+    "kirjeldus_en": "Support Ukraine politically and militarily until victory.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-043",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2022,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Toetada Ukrainat, sh NATO ja EL-i suunal.",
+    "kirjeldus_en": "Support Ukraine, including its NATO and EU path.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2022/07/Koalitsioonilepe-.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-048",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Hoitakse idapiir suletuna.",
+  "kokkuvote_en": "Keep the eastern border closed.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1012 OE: ettepanek valitsusele sulgeda Eesti-Vene piir ajutiselt (vastu võetud).",
+    "kirjeldus_en": "Bill 1012 OE: a proposal to close the Estonia-Russia border temporarily (adopted).",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9d515270-b79d-4840-92c8-bf493824f820",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 722 OE: ettepanek piir ajutiselt sulgeda.",
+    "kirjeldus_en": "Bill 722 OE: a proposal to close the border temporarily.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3e32298d-5698-4eb8-ba07-ccfb96f675f9",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 562 OE: ettepanek piir ajutiselt sulgeda.",
+    "kirjeldus_en": "Bill 562 OE: a proposal to close the border temporarily.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/16590db1-0650-48ea-b533-a75d0912da07",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "ERR (24.10.2026) sõnastab: sulgeda piir Venemaaga."
+ },
+ {
+  "id": "ISA27-049",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Tõkestatakse ebaseaduslikku rännet.",
+  "kokkuvote_en": "Block illegal migration.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 9 (riigikaitse, sisejulgeolek, liitlassuhted)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Tõhustada ebaseadusliku sisserände tõkestamist.",
+    "kirjeldus_en": "Strengthen the prevention of illegal immigration.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Peatada illegaalne sisseränne EL-i.",
+    "kirjeldus_en": "Act against illegal immigration to the EU.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-050",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Karmistatakse karistuspoliitikat.",
+  "kokkuvote_en": "Make punishment policy stricter.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 10 (õigusriik ja õiguskord)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Karmistada karistusi lähisuhtevägivalla ja alaealiste vastase vägivalla eest.",
+    "kirjeldus_en": "Toughen penalties for domestic violence and violence against minors.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-014",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Ohtlike korduvkurjategijate karistused karmimaks.",
+    "kirjeldus_en": "Harsher penalties for dangerous repeat offenders.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Vastu raskete kuritegude karistuste kergendamisele.",
+    "kirjeldus_en": "Opposed reducing penalties for serious crimes.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-051",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Tagatakse kuritegude ohvritele tegelik abi.",
+  "kokkuvote_en": "Give crime victims real help.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 10 (õigusriik ja õiguskord)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Ohvriabi ja tugiprogrammid vägivalla korral.",
+    "kirjeldus_en": "Victim support and support programmes in cases of violence.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Pakkuda kuriteoohvritele rohkem tuge.",
+    "kirjeldus_en": "Give crime victims more support.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Konfiskeeritud kuritegelik vara ohvrite abistamiseks.",
+    "kirjeldus_en": "Confiscated criminal assets to help victims.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Suurendada kuriteoohvri hüvitist 10%.",
+    "kirjeldus_en": "Raise crime victim compensation by 10%.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-052",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Lühendatakse menetlusaegu.",
+  "kokkuvote_en": "Speed up legal proceedings.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 10 (õigusriik ja õiguskord)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Lihtsustada menetlusnorme ja vabastada kohtunikke lisaülesannetest.",
+    "kirjeldus_en": "Simplify procedural rules and free judges from extra tasks.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-057",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Kiirendada kriminaalasjade menetlust.",
+    "kirjeldus_en": "Speed up criminal proceedings.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Toetada kiireid ja tõhusaid menetlusi.",
+    "kirjeldus_en": "Support fast and efficient proceedings.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonilepe käsitles menetluse kiirendamist.",
+    "kirjeldus_en": "The agreement covered faster proceedings.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-053",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Vähendatakse politsei halduskoormust.",
+  "kokkuvote_en": "Reduce the administrative burden on the police.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 10 (õigusriik ja õiguskord)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-054",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Kaitstakse põhiõigusi, privaatsust ja sõnavabadust põhjendamatu jälgimise eest.",
+  "kokkuvote_en": "Protect fundamental rights, privacy and free speech against unjustified monitoring.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 11 (kodanikuvabadused ja otsedemokraatia)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 731 SE: muuta jälitustoimingust teavitamise korda.",
+    "kirjeldus_en": "Bill 731 SE: change the rules on notifying people of covert surveillance.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a535fce3-0938-4976-b106-ffd290b6fe16",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Tagada sõna- ja isikuvabadus.",
+    "kirjeldus_en": "Guarantee freedom of speech and personal freedoms.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Sõnavabaduse poolt, tsenseerimise vastu.",
+    "kirjeldus_en": "For free speech, against censorship.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-055",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Valimissüsteem",
+  "kokkuvote": "Antakse kodanikele õigus algatada rahvahääletus erakorraliste Riigikogu valimiste korraldamiseks.",
+  "kokkuvote_en": "Give citizens the right to initiate a referendum on early parliamentary elections.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 11 (kodanikuvabadused ja otsedemokraatia)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159",
+   "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Rahvaalgatus 25 000 allkirjaga; hääletus ei too kaasa erakorralisi valimisi.",
+    "kirjeldus_en": "Citizens' initiative with 25,000 signatures; a vote would not trigger early elections.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "VASTUPIDINE"
+   }
+  ],
+  "markus": "2019. aasta lepe puudutas seaduste rahvaalgatust ja välistas selle tulemusel erakorralised valimised. VASTUPIDINE käib selle tingimuse kohta."
+ },
+ {
+  "id": "ISA27-056",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Vähendatakse valitsemiskulusid ja avaliku sektori koosseisu, alustades juhtimistasandist.",
+  "kokkuvote_en": "Cut the costs of government and public sector staff, starting at management level.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 12 (riigireform)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159",
+   "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Piirata ametnike arvu kasvu.",
+    "kirjeldus_en": "Limit growth in the number of officials.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-120",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada avaliku sektori mahtu.",
+    "kirjeldus_en": "Reduce the size of the public sector.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vähendada avaliku sektori mahtu.",
+    "kirjeldus_en": "Reduce the size of the public sector.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2016,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähendada riigivalitsemise kulusid.",
+    "kirjeldus_en": "Reduce the costs of government.",
+    "url": "https://www.valitsus.ee/media/4043/download",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonilepe nägi ette avaliku sektori töökohtade vähendamise.",
+    "kirjeldus_en": "The agreement provided for fewer public sector jobs.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-057",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Vaadatakse üle riigi ülesanded.",
+  "kokkuvote_en": "Review the functions of the state.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 12 (riigireform)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Vähendada dubleerimist ja liita asutusi.",
+    "kirjeldus_en": "Reduce duplication and merge agencies.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-129",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-058",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Likvideeritakse Kliimaministeerium.",
+  "kokkuvote_en": "Abolish the Ministry of Climate.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 12 (riigireform)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-059",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Moodustatakse uurimiskomisjon korruptsioonijuhtumite ja riigi raha raiskamise selgitamiseks.",
+  "kokkuvote_en": "Set up a parliamentary inquiry commission on corruption cases and waste of state money.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 12 (riigireform)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://www.err.ee/1610176159"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 978 SE: laiendada uurimiskomisjonide õigusi.",
+    "kirjeldus_en": "Bill 978 SE: widen the powers of inquiry commissions.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d182ef41-0cde-43bf-ad8b-9da1ce916e79",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1034 SE: vastutus uurimiskomisjonile valeütluse andmise eest.",
+    "kirjeldus_en": "Bill 1034 SE: liability for false testimony to an inquiry commission.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/b4e9d14a-d10a-4640-865e-d81951c24f03",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 790 OE: uurimiskomisjon politseijuhtide kriminaalmenetluse asjas.",
+    "kirjeldus_en": "Bill 790 OE: an inquiry commission on the case concerning police chiefs.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/213e0d8b-5110-4838-ad5d-e04b88f2cc94",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "ERR (24.10.2026): komisjonile valetamine peaks olema kuritegu."
+ },
+ {
+  "id": "ISA27-060",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Jätkatakse pensionide indekseerimist.",
+  "kokkuvote_en": "Continue the indexation of pensions.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 13 (pensionär)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-061",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Seatakse eesmärgiks keskmise pensioni tõus 1200 euroni.",
+  "kokkuvote_en": "Aim to raise the average pension to 1,200 euros.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 13 (pensionär)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "1200 eurot",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Tõsta pensione koos majanduskasvuga.",
+    "kirjeldus_en": "Raise pensions in line with economic growth.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-062",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Luuakse tingimused, et hooldekodukoht oleks kindlalt kättesaadav.",
+  "kokkuvote_en": "Create conditions so that a nursing home place is reliably available.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 13 (pensionär)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-063",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Lühendatakse eriarstiabi järjekordi tervishoiuteenuste turu avamise ja konkurentsiga.",
+  "kokkuvote_en": "Shorten specialist care queues by opening the health services market to competition.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 14 (tervishoid)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Lühendada ravijärjekordi.",
+    "kirjeldus_en": "Shorten treatment queues.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-064",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Suurendatakse arstide ja õdede riiklikku koolitustellimust.",
+  "kokkuvote_en": "Increase the state-funded training places for doctors and nurses.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 14 (tervishoid)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Suurendada õe eriala ja perearstide residentuuri kohti.",
+    "kirjeldus_en": "Increase nursing and family medicine residency places.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-099",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonilepe käsitles õdede koolitustellimust.",
+    "kirjeldus_en": "The agreement covered training places for nurses.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-065",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Tervishoid",
+  "kokkuvote": "Parandatakse vaimse tervise teenuste kättesaadavust.",
+  "kokkuvote_en": "Improve access to mental health services.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 14 (tervishoid)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Käsitleda vaimse tervise edendamist esmatähtsa ülesandena.",
+    "kirjeldus_en": "Treat mental health promotion as a top priority task.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Ennetada ja ravida vaimse tervise probleeme õigel ajal.",
+    "kirjeldus_en": "Prevent and treat mental health problems in time.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Luua süsteemid vaimse tervise probleemide ennetuseks ja raviks.",
+    "kirjeldus_en": "Create systems to prevent and treat mental health problems.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-066",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Alustatakse kohe teede ja maateede parandamist.",
+  "kokkuvote_en": "Start repairing roads and rural roads immediately.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": "kohe",
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-067",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Regionaalpoliitika",
+  "kokkuvote": "Toetatakse maaettevõtlust.",
+  "kokkuvote_en": "Support rural business.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toetada maaettevõtluse mitmekesisust.",
+    "kirjeldus_en": "Support diverse rural business.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Edendada maaettevõtlust.",
+    "kirjeldus_en": "Promote rural business.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-068",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Toetatakse kodumaist toidutootmist ja toidujulgeolekut.",
+  "kokkuvote_en": "Support domestic food production and food security.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tagada Eesti toidujulgeolek.",
+    "kirjeldus_en": "Ensure Estonia's food security.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-069",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Jätkatakse põhimaanteede neljarajaliseks ehitamist.",
+  "kokkuvote_en": "Continue widening the main highways to four lanes.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Jätkata Tallinna-Tartu, -Pärnu ja -Narva maantee neljarealiseks ehitamist.",
+    "kirjeldus_en": "Continue four-laning the Tartu, Pärnu and Narva highways.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-080",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Põhimaanteed neljarealiseks.",
+    "kirjeldus_en": "Four lanes on the main highways.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Investeerida 3- ja 4-realistesse teedesse Tartu, Pärnu ja Narva suunal.",
+    "kirjeldus_en": "Invest in three and four lane roads towards Tartu, Pärnu and Narva.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Tallinna-Tartu maantee neljarealiseks Mäoni 2020. aastaks.",
+    "kirjeldus_en": "Four lanes on the Tallinn-Tartu road to Mäo by 2020.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Tallinna-Tartu ja Tallinna-Pärnu-Ikla maantee neljarealiseks.",
+    "kirjeldus_en": "Four lanes on the Tartu and Pärnu-Ikla highways.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-070",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Viiakse kohalikud kruusateed tolmuvaba katte alla.",
+  "kokkuvote_en": "Give local gravel roads a dust-free surface.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Jätkata kruusateede muutmist tolmuvabaks.",
+    "kirjeldus_en": "Continue making gravel roads dust-free.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arvestatava kasutusega kruusateed tolmuvabaks 2030. aastaks.",
+    "kirjeldus_en": "Well-used gravel roads dust-free by 2030.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/04/Eesti-Keskerakonna-Eesti-Konservatiivse-Rahvaerakonna-ning-Isamaa-Erakonna-valitsusliidu-aluspoS%CC%A7himoS%CC%A7tted-2019-2023.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kava kruusateede tolmuvabaks muutmiseks 2030. aastaks.",
+    "kirjeldus_en": "A plan to make gravel roads dust-free by 2030.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2019/01/Isamaa-programm-RK-valimisteks_PDF_fin2019.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Koalitsioonilepe käsitles kruusateede tolmuvabaks muutmist.",
+    "kirjeldus_en": "The agreement covered dust-free gravel roads.",
+    "url": "https://www.err.ee/532757/taismahus-koalitsioonilepe",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Jätkata suurema liiklusega teede tolmuvabaks muutmist.",
+    "kirjeldus_en": "Continue making busier roads dust-free.",
+    "url": "https://www.fin.ee/sites/default/files/documents/2021-02/av_irl_koik.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-071",
+  "erakond": "Isamaa",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Hoitakse maakondlik ühistransport toimivana.",
+  "kokkuvote_en": "Keep county public transport working.",
+  "viide": "Programm \"Eesti võidab Isamaaga!\", punkt 15 (maaelu ja ühendused)",
+  "allika_url": "https://isamaa.ee/rk27/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-072",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Kärbitakse Riigikogu liikmete ja ministrite palku.",
+  "kokkuvote_en": "Cut the pay of members of parliament and ministers.",
+  "viide": "ERR uudis programmi kohta (24.10.2026)",
+  "allika_url": "https://www.err.ee/1610176159",
+  "allika_kuupaev": "2026-10-24",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1085 SE: piirata kõrgemate ametipalkade indekseerimist ja korrigeerida Riigikogu liikme palga alust.",
+    "kirjeldus_en": "Bill 1085 SE: limit indexation of senior officials' pay and correct the base of MP salaries.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f2d826d5-71ff-4744-a701-1b3257ef6149",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-073",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Vaadatakse kriitiliselt üle riigi sihtasutused ja toetused.",
+  "kokkuvote_en": "Critically review state foundations and grants.",
+  "viide": "ERR uudis programmi kohta (24.10.2026)",
+  "allika_url": "https://www.err.ee/1610176159",
+  "allika_kuupaev": "2026-10-24",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-074",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Koostatakse negatiivne lisaeelarve.",
+  "kokkuvote_en": "Draw up a negative supplementary budget.",
+  "viide": "ERR uudis programmi kohta (24.10.2026)",
+  "allika_url": "https://www.err.ee/1610176159",
+  "allika_kuupaev": "2026-10-24",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 884 OE: negatiivne lisaeelarve vähemalt 300 miljonit eurot.",
+    "kirjeldus_en": "Bill 884 OE: negative supplementary budget of at least 300 million euros.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/62e47b4e-61aa-4717-8c99-4ce6f89a89f0",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 608 OE: negatiivne lisaeelarve vähemalt 300 miljonit eurot.",
+    "kirjeldus_en": "Bill 608 OE: negative supplementary budget of at least 300 million euros.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bcdb6efa-c761-4831-868f-cacee37ec312",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-075",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Loobutakse kavandatud kliimaseadusest.",
+  "kokkuvote_en": "Drop the planned climate act.",
+  "viide": "ERR uudis programmi kohta (24.10.2026)",
+  "allika_url": "https://www.err.ee/1610176159",
+  "allika_kuupaev": "2026-10-24",
+  "lisaallikad": [
+   "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-076",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Peatatakse põlevkivienergeetika kasutuskõlbmatuks muutmine.",
+  "kokkuvote_en": "Stop oil shale power capacity from being made unusable.",
+  "viide": "ERR uudis programmi kohta (24.10.2026)",
+  "allika_url": "https://www.err.ee/1610176159",
+  "allika_kuupaev": "2026-10-24",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Säilitada põlevkivienergeetika võimekus, kuni energiajulgeolek on muul viisil tagatud.",
+    "kirjeldus_en": "Keep oil shale capacity until energy security is secured by other means.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-076",
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-077",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Langetatakse kütuseaktsiis ajutiselt Euroopa Liidu miinimumtasemele.",
+  "kokkuvote_en": "Temporarily lower fuel excise to the European Union minimum.",
+  "viide": "ERR uudis (1.10.2026)",
+  "allika_url": "https://www.err.ee/1610154019",
+  "allika_kuupaev": "2026-10-01",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 1020 SE: diislikütuse aktsiis ajutiselt EL-i miinimumtasemele.",
+    "kirjeldus_en": "Bill 1020 SE: diesel excise temporarily to the EU minimum.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/755cc4c1-563c-495c-99c0-49cfa1ed208e",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 868 SE: diislikütuse aktsiisi kolmekuuline langetamine miinimumile.",
+    "kirjeldus_en": "Bill 868 SE: a three-month cut of diesel excise to the minimum.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/51d53bdf-b5a7-40a0-9a56-d8f906067f3e",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Toetada energiamaksude ajutist vähendamist kriisi ajal.",
+    "kirjeldus_en": "Support a temporary cut in energy taxes in a crisis.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-070",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-078",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Peetakse läbirääkimisi uue heitmekaubanduse süsteemi ETS2 üle.",
+  "kokkuvote_en": "Negotiate over the new emissions trading system ETS2.",
+  "viide": "ERR uudis (1.10.2026)",
+  "allika_url": "https://www.err.ee/1610154019",
+  "allika_kuupaev": "2026-10-01",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "ETS2 käivitub uudise järgi 1. jaanuaril 2028."
+ },
+ {
+  "id": "ISA27-079",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Kehtestatakse uued eelarvereeglid ja uus riigieelarve seadus.",
+  "kokkuvote_en": "Adopt new fiscal rules and a new state budget act.",
+  "viide": "Volikogu (ERR 28.03.2026)",
+  "allika_url": "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist",
+  "allika_kuupaev": "2026-03-28",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 730 SE: muuta riigieelarve seadust läbipaistvuse suurendamiseks.",
+    "kirjeldus_en": "Bill 730 SE: amend the State Budget Act for more transparency.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/79118e26-eadb-49b8-aa2f-5615dc2d2d6a",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2024,
+    "kus": "eelnõu",
+    "kirjeldus": "Eelnõu 525 SE: muuta riigieelarve seadust läbipaistvuse suurendamiseks.",
+    "kirjeldus_en": "Bill 525 SE: amend the State Budget Act for more transparency.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/81bde00f-b560-484c-a00b-ab4daf2bbb4e",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Vaadata riigieelarve seadus Riigikontrolli soovituste alusel üle.",
+    "kirjeldus_en": "Review the State Budget Act using National Audit Office advice.",
+    "url": "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "id2023": "ISA-127",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "ISA27-080",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Haridus",
+  "kokkuvote": "Taastatakse dialoog õpetajatega ja suunatakse ministeeriumi haldusraha õpetajatele.",
+  "kokkuvote_en": "Restore dialogue with teachers and move ministry administration funds to teachers.",
+  "viide": "ERR uudis (1.10.2026)",
+  "allika_url": "https://www.err.ee/1610154019",
+  "allika_kuupaev": "2026-10-01",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "ISA27-081",
+  "erakond": "Isamaa",
+  "tyyp": "kampaania",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Korraldatakse 2027. aasta Ukraina doonorkonverents Isamaa valitsuse ajal.",
+  "kokkuvote_en": "Host the 2027 Ukraine donors conference under an Isamaa government.",
+  "viide": "Volikogu (ERR 28.03.2026)",
+  "allika_url": "https://www.err.ee/1609980633/reinsalu-lubas-praeguse-valitsuse-algatuste-tagasipooramist",
+  "allika_kuupaev": "2026-03-28",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": "2027",
+  "varem": [],
+  "markus": null
+ }
+]

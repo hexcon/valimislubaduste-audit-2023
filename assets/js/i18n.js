@@ -7,6 +7,7 @@ export const isEn = LANG === "en";
 const PARTY_EN = {
   "Reformierakond": "Reform Party", "EKRE": "EKRE", "Keskerakond": "Centre Party",
   "Eesti 200": "Eesti 200", "Isamaa": "Isamaa", "SDE": "Social Democrats (SDE)",
+  "Parempoolsed": "Parempoolsed",
 };
 const STATUS_SHORT = {
   et: ["Täidetud", "Osaliselt", "Elluviimisel", "Täitmata", "Vastupidiselt", "Tähtaeg ees", "Kontrollimatu", "Enne valimisi"],
@@ -73,7 +74,7 @@ const DICT = {
     party: "Erakond", total: "Kokku", rangeP: "Range %", weightedP: "Kaalutud %", consP: "Järjep. %", coverP: "Katvus %",
     kWeighted: "kaalutud täitmine", kCons: "järjepidevus", kFulAss: "täidetud / hinnatavad", kOpp: "vastupidiselt tegutsetud",
     kUnver: "kontrollimatu", kGov: "perioodist valitsuses", assessable: "hinnatavaid lubadusi", withAction: "hinnatava tegevusega",
-    seis: (d, p) => `Seis ${d} · periood ${p}`, tourStep: (a, b) => `Samm ${a} / ${b}`, tourNext: "Edasi", tourEnd: "Lõpeta",
+    seis: (d, p) => `Seis ${d} · periood ${p}`, seis27: (d) => `Seis ${d} · valimised 07.03.2027`, tourStep: (a, b) => `Samm ${a} / ${b}`, tourNext: "Edasi", tourEnd: "Lõpeta",
     calc: "Arvutus", result: "Tulemus", what: "Mida see näitab.", how: "Kuidas arvutatud.", read: "Kuidas lugeda.", remember: "Pea meeles.",
   },
   en: {
@@ -87,7 +88,7 @@ const DICT = {
     party: "Party", total: "Total", rangeP: "Strict %", weightedP: "Weighted %", consP: "Consist. %", coverP: "Coverage %",
     kWeighted: "weighted fulfilment", kCons: "consistency", kFulAss: "fulfilled / assessable", kOpp: "opposite action",
     kUnver: "unverifiable", kGov: "of the period in government", assessable: "assessable promises", withAction: "with evidence of the party's action",
-    seis: (d, p) => `As of ${d} · period ${p}`, tourStep: (a, b) => `Step ${a} / ${b}`, tourNext: "Next", tourEnd: "Finish",
+    seis: (d, p) => `As of ${d} · period ${p}`, seis27: (d) => `As of ${d} · election 07.03.2027`, tourStep: (a, b) => `Step ${a} / ${b}`, tourNext: "Next", tourEnd: "Finish",
     calc: "Calculation", result: "Result", what: "What it shows.", how: "How it is calculated.", read: "How to read it.", remember: "Keep in mind.",
   },
 };

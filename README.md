@@ -9,7 +9,7 @@ Kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid? See
 > Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
 > See ei ole ametlik hinnang ega valimissoovitus. Leht ei ütle, kelle poolt hääletada.
 
-Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
+Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. 2027. aasta lubaduste seis on 28.12.2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
 
 ## Mis siin on
 
@@ -17,6 +17,8 @@ Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. Mis 
   Neist 876 on erakondade ametlikest valimisprogrammidest ja 38 erakonnajuhtide valimiseelsetest sõnavõttudest (need on eraldi ega mõjuta protsente).
 - **Iga lubaduse juures on kirjas, mis sellest sai:** täidetud, osaliselt täidetud, töös, täitmata, tehti hoopis vastupidist või aega on veel. Hinnangu juures on põhjendus ja allikate lingid.
 - **Eraldi on hinnatud, kas erakond ise tegutses oma lubaduse järgi.** Opositsioonierakond ei saa lubadust üksi ellu viia, aga ta saab algatada eelnõu ja hääletada. Nii on opositsioon ja valitsus hinnatud õiglasemalt.
+- **Leht „Lubadused 2027”** näitab, mida kuus erakonda lubavad 7. märtsi 2027 valimisteks ja kus nad on sama varem lubanud.
+  Iga lubadus sai arvutusliku tõenäosuse, et see saab tehtud enne 2031. aasta märtsi. Protsent on hinnang, mitte ennustus ühe lubaduse kohta.
 
 ## Kuidas see koostati
 
@@ -26,6 +28,8 @@ Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. Mis 
 4. Sama teemaga lubadusi hinnati kõigi erakondade puhul samade reeglite järgi.
 5. Eraldi agendid kontrollisid kõik vastuolujuhtumid ja juhuvalimi kaks korda üle ning hiljem lisatud 199 lubadust kõik ükshaaval.
 6. Iga erakonna programmist on andmestikus hinnanguliselt vähemalt 60% konkreetsetest lubadustest (EKRE lühemast programmist peaaegu kõik).
+
+2027. aasta lubaduste kogumise reeglid ja tõenäosuse valem on failis [`analuus/BRIEF_2027.md`](analuus/BRIEF_2027.md).
 
 Kogu metoodika on kirjas täielikus raportis ja kaustas [`analuus/`](analuus/).
 
@@ -47,6 +51,7 @@ Kes tahab süveneda, leiab lehe lõpust ja allolevast tabelist täieliku raporti
 - **Erakondi ei saa protsentide järgi lihtsalt pingeritta panna.** Valitsuses olnud erakonnal oli võimalus oma lubadusi täita, opositsioonil mitte. Ka see, kui suure osa iga erakonna programmist jõudsime läbi vaadata, on erinev.
 - **Kõiki lubadusi ei õnnestunud kontrollida.** 91 programmilubadust on kontrollimatud: 38 puhul ei leitud piisavalt infot ja 53 on liiga üldised, et neid mõõta. „Kontrollimatu” ei tähenda „täitmata”.
 - **Paljude lubaduste aeg pole veel täis.** Kui lubadusel tähtaega polnud, loetakse tähtajaks Riigikogu koosseisu volituste lõppu märtsis 2027.
+- **2027. aasta nimekirjad ei ole võrdselt valmis.** Osa erakondi ei olnud 28.12.2026 seisuga täisprogrammi avaldanud. Seepärast ei näita lubaduste arv, kes lubab rohkem.
 - **Tehisintellekt võib eksida.** Kõik allikad on lingitud, et saaksid ise üle kontrollida.
 
 ## Leidsid vea?
@@ -83,11 +88,11 @@ assets/js/config.js      erakonnad, staatused, valdkonnarühmad, värvid
 assets/js/state.js       filtrite olek aadressiribal (jagatavad lingid)
 assets/js/stats.js       koondnäitajad (sama metoodika nagu raportis)
 assets/js/data.js        andmete laadimine
-assets/js/views/         graafikud, tabelid, võrdlus, lubaduste nimekiri ja detailvaade
+assets/js/views/         graafikud, tabelid, võrdlus, lubaduste nimekiri ja detailvaade, 2027. aasta leht
 assets/js/tour.js        samm-sammuline õpetus
 assets/js/csv.js         CSV eksport
 assets/js/theme.js       hele ja tume režiim
-assets/data/             lubadused, erakondade metaandmed, failide nimekiri (JSON)
+assets/data/             lubadused (2023 ja 2027), erakondade metaandmed, failide nimekiri (JSON)
 tools/build-offline.mjs  koostab võrguühenduseta ühe faili versiooni
 tests/e2e.py             otsast lõpuni testid päris brauseris
 ```
@@ -109,10 +114,11 @@ Ilma serverita saab kasutada võrguühenduseta versiooni `failid/valimislubaduse
 
 ```
 cd analuus && python3 scripts/export_app_data.py && cd ..   # analuus/out -> assets/data
+python3 analuus/scripts/lubadused2027.py                    # 2027. aasta lubadused ja tõenäosused
 npm install                                                 # esbuild (ainult võrguühenduseta versiooni jaoks)
 npm run build:offline                                       # failid/valimislubadused_offline.html
 pip install playwright && python3 -m playwright install chromium
-npm test                                                    # tests/e2e.py, 17 kontrolli
+npm test                                                    # tests/e2e.py, 35 kontrolli
 ```
 
 ### Analüüsi kordamine

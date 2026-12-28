@@ -1,0 +1,51 @@
+[
+ {
+  "kood": "REF",
+  "nimi": "Reformierakond",
+  "url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/",
+  "seis": "Programmi mustand. Volikogu kinnitab programmi 16.01.2027.",
+  "seis_en": "Draft programme. The council confirms the programme on 16 January 2027."
+ },
+ {
+  "kood": "EKRE",
+  "nimi": "EKRE",
+  "url": "https://ekre.ee/ekre-volikogu-avaldus-ekre-toob-valimistel-tagasi-usu-et-parem-homne-on-voimalik/",
+  "seis": "Volikogu avaldus 8.11.2026 ja kampaania. Täisprogrammi pole avaldatud.",
+  "seis_en": "Council statement of 8 November 2026 and campaign. No full programme published."
+ },
+ {
+  "kood": "KESK",
+  "nimi": "Keskerakond",
+  "url": "https://keskerakond.ee/2025/11/15/keskerakonna-volikogu-avaldus-eesti-vaarib-reformierakonna-vaba-valitsust/",
+  "seis": "Täisprogrammi pole avaldatud. Aluseks on volikogu avaldused ja kampaania.",
+  "seis_en": "No full programme published. We use council statements and the campaign."
+ },
+ {
+  "kood": "ISA",
+  "nimi": "Isamaa",
+  "url": "https://isamaa.ee/rk27/",
+  "seis": "Valimisplatvorm (15 punkti) ja kampaania.",
+  "seis_en": "Election platform (15 points) and campaign."
+ },
+ {
+  "kood": "SDE",
+  "nimi": "SDE",
+  "url": "https://www.sotsid.ee/riigikogu-2027/",
+  "seis": "Täisprogrammi pole avaldatud. Aluseks on poliitikadokumendid, teemalehed ja kõned.",
+  "seis_en": "No full programme published. We use policy papers, topic pages and speeches."
+ },
+ {
+  "kood": "PAR",
+  "nimi": "Parempoolsed",
+  "url": "https://parempoolsed.ee/2027-pohiseisukohad/",
+  "seis": "Põhiseisukohad, 12 peatükki (11.12.2026).",
+  "seis_en": "Main positions, 12 chapters (11 December 2026)."
+ },
+ {
+  "kood": "E200",
+  "nimi": "Eesti 200",
+  "url": "https://www.eesti200.ee/eesti-200-volikogu-otsustas-et-erakond-2027-a-riigikogu-valimistel-ei-osale/",
+  "seis": "Volikogu otsus 12.12.2026.",
+  "seis_en": "Council decision of 12 December 2026."
+ }
+]

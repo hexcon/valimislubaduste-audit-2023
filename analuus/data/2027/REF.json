@@ -1,0 +1,1751 @@
+[
+ {
+  "id": "REF27-001",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Riigikaitse",
+  "kokkuvote": "Kaitsekulud hoitakse vähemalt 5% tasemel SKP-st.",
+  "kokkuvote_en": "Defence spending is kept at no less than 5% of GDP.",
+  "viide": "Valimisprogrammi mustand, peatükk „Riigikaitse ja julgeolek“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/julgeolek-ja-riigikaitse/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/pohilubadused/",
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+   "https://reform.ee/riigikogu-valimised-2027/"
+  ],
+  "sihtvaartus": "vähemalt 5% SKP-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Kaitsekulud tõstetakse vähemalt 5% tasemele SKP-st.",
+    "kirjeldus_en": "Defence spending rises to at least 5% of GDP.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Kaitsekulud hoitakse vähemalt 3% tasemel SKP-st.",
+    "kirjeldus_en": "Defence spending is kept at no less than 3% of GDP.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-001",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-002",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Elanikkonnakaitse",
+  "kokkuvote": "Mittesõjalise kriisikindluse ehitamisse suunatakse lisaks vähemalt 1,5% SKP-st.",
+  "kokkuvote_en": "At least a further 1.5% of GDP goes to non-military crisis resilience.",
+  "viide": "Valimisprogrammi mustand, peatükk „Riigikaitse ja julgeolek“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/julgeolek-ja-riigikaitse/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/pohilubadused/"
+  ],
+  "sihtvaartus": "vähemalt 1,5% SKP-st",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Elanikkonnakaitsele antakse selge sisu ja ressursid.",
+    "kirjeldus_en": "Civil protection gets a clear content and resources.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-136",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-003",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Kaitsetööstust toetatakse, et sektori aastakäive jõuaks 2030. aastaks 3 miljardi euroni.",
+  "kokkuvote_en": "The defence industry is supported so that its annual turnover reaches 3 billion euros by 2030.",
+  "viide": "Valimisprogrammi mustand, peatükk „Riigikaitse ja julgeolek“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/julgeolek-ja-riigikaitse/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/pohilubadused/"
+  ],
+  "sihtvaartus": "3 miljardit eurot aastakäivet",
+  "tahtaeg": "2030",
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Kaitsetööstusest tehakse üks peamisi majanduse kasvuvaldkondi.",
+    "kirjeldus_en": "The defence industry becomes a main area of economic growth.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Toetatakse Eesti kaitsetööstust ja arendatakse laskemoona, relvade ja droonide tootmise tööstuspark.",
+    "kirjeldus_en": "Estonian defence industry gets support and an industrial park for ammunition, weapons and drones is developed.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Toetatakse kaitsetööstust.",
+    "kirjeldus_en": "The defence industry gets support.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Arendatakse kodumaist kaitsetööstust.",
+    "kirjeldus_en": "A domestic defence industry is developed.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-004",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Ukraina toetamine",
+  "kokkuvote": "Eesti toetab Ukraina võitlust vabaduse eest.",
+  "kokkuvote_en": "Estonia supports Ukraine in its fight for freedom.",
+  "viide": "Valimisprogrammi mustand, peatükk „Riigikaitse ja julgeolek“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/julgeolek-ja-riigikaitse/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/valispoliitika/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Jätkatakse Ukraina toetamist, eesmärk on õiglane rahu.",
+    "kirjeldus_en": "Support for Ukraine continues, with a just peace as the goal.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Ukrainat abistatakse sõjaliselt ja majanduslikult.",
+    "kirjeldus_en": "Ukraine gets military and economic help.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-005",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Toetatakse Ukraina territoriaalset terviklikkust.",
+    "kirjeldus_en": "Ukraine’s territorial integrity is supported.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Toetatakse Ukraina terviklikkust.",
+    "kirjeldus_en": "Ukraine’s integrity is supported.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Üldise sõnastusega eesmärk, mõõdikut ei ole."
+ },
+ {
+  "id": "REF27-005",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Riigieelarve ja riigivõlg",
+  "kokkuvote": "Riigieelarve puudujääki vähendatakse igal aastal vähemalt 0,5% võrra SKP-st.",
+  "kokkuvote_en": "The state budget deficit is cut every year by at least 0.5% of GDP.",
+  "viide": "Valimisprogrammi mustand, peatükk „Majandus ja rahandus“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/majandus-ja-rahandus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/pohilubadused/kasvav-joukus/"
+  ],
+  "sihtvaartus": "vähemalt 0,5% SKP-st aastas",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riigieelarve viiakse tasakaalu nelja aastaga.",
+    "kirjeldus_en": "The state budget is balanced within four years.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-024",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Liigutakse riigieelarve tasakaalu poole.",
+    "kirjeldus_en": "The government moves towards a balanced budget.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Hoitakse riigieelarve struktuurne tasakaal.",
+    "kirjeldus_en": "The budget is kept in structural balance.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Eelarve hoitakse vähemalt struktuurses tasakaalus.",
+    "kirjeldus_en": "The budget is kept at least in structural balance.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-006",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Makse ei tõsteta ja maksud hoitakse madalal.",
+  "kokkuvote_en": "Taxes are not raised and are kept low.",
+  "viide": "Valimisprogrammi mustand, peatükk „Majandus ja rahandus“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/majandus-ja-rahandus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Eelarvetulusid kasvatatakse üldist maksukoormust tõstmata.",
+    "kirjeldus_en": "Budget revenue grows without raising the overall tax burden.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-025",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2022,
+    "kus": "avaldus",
+    "kirjeldus": "Aseesimees Jürgen Ligi: erakond ei ole nõus maksude tõstmisega.",
+    "kirjeldus_en": "Deputy chair Jürgen Ligi: the party does not agree to tax rises.",
+    "url": "https://www.err.ee/1608790261/reformierakond-laheb-valimistele-ettepanekuga-kaotada-maksukuur",
+    "id2023": "REF-K03",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Lubati maksurahu.",
+    "kirjeldus_en": "A tax peace was promised.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Hoitakse madalad ja lihtsad maksud, makse ei tõsteta.",
+    "kirjeldus_en": "Taxes stay low and simple and are not raised.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Kõne 17.10.2026 lisab, et kehtib maksurahu. 2023-2027 valitsusajal makse tõsteti (vt REF-025 tulemus)."
+ },
+ {
+  "id": "REF27-007",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Strateegilised investeeringud peavad jõudma ideest ehituseni kiiresti.",
+  "kokkuvote_en": "Strategic investments must move quickly from idea to construction.",
+  "viide": "Valimisprogrammi mustand, peatükk „Majandus ja rahandus“, 3. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/majandus-ja-rahandus/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Suurinvesteeringutele määratakse keskne kliendihaldur.",
+    "kirjeldus_en": "Large investments get a central client manager.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riiklikult tähtsatele energiaprojektidele luuakse eraldi nimekiri ja kiire menetlus.",
+    "kirjeldus_en": "Nationally important energy projects get a list and a fast-track procedure.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-087",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Oluliste energiaprojektide menetlus ehitusloani kestab kõige rohkem kaks aastat.",
+    "kirjeldus_en": "Permitting for major energy projects takes at most two years.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-015",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Sõnastus on eesmärk, meedet ja tähtaega ei ole."
+ },
+ {
+  "id": "REF27-008",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Elektrihinnad",
+  "kokkuvote": "Elektri lõpphind on kõigi tarbijagruppide jaoks Läänemere-äärsete EL-i riikide kolme madalaima seas.",
+  "kokkuvote_en": "The final electricity price for every consumer group is among the three lowest of the Baltic Sea EU states.",
+  "viide": "Valimisprogrammi mustand, peatükk „Energeetika“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/energeetika/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "kolme madalaima hulgas",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Eleringi eesmärgiks seatakse elektri konkurentsivõimeline lõpphind.",
+    "kirjeldus_en": "Elering gets the goal of a competitive final electricity price.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-009",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Kodumaist puhast energiatootmist kasvatatakse nii, et Eestist saaks elektri importija asemel netoeksportija.",
+  "kokkuvote_en": "Domestic clean generation is expanded so that Estonia turns from a net electricity importer into a net exporter.",
+  "viide": "Valimisprogrammi mustand, peatükk „Energeetika“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/energeetika/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/kestlik-eesti/",
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/"
+  ],
+  "sihtvaartus": "netoeksportija",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "2030. aastaks rajatakse taastuvenergia võimsus, mis katab Eesti aastase elektritarbimise.",
+    "kirjeldus_en": "By 2030 renewable capacity covers Estonia’s annual electricity use.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-014",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-010",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Tugevdatakse elektrivõrke ja välisühendusi.",
+  "kokkuvote_en": "Power grids and external connections are strengthened.",
+  "viide": "Valimisprogrammi mustand, peatükk „Energeetika“, 2. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/energeetika/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Varustuskindlus tagatakse kohaliku tootmise ja vajalike välisühendustega.",
+    "kirjeldus_en": "Security of supply rests on local generation and the necessary external links.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Rajatakse uusi välisühendusi energiakindluse kasvatamiseks.",
+    "kirjeldus_en": "New external links are built to raise energy security.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-011",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Puudega inimestele luuakse vajaduspõhise toega võimalused õppida, töötada ja iseseisvalt elada.",
+  "kokkuvote_en": "People with disabilities get needs-based support to study, work and live independently.",
+  "viide": "Valimisprogrammi mustand, peatükk „Sotsiaalpoliitika ja tervishoid“, 1. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/sotsiaalpoliitika-ja-tervishoid/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendatakse teenuseid, mis võimaldavad erivajadusega inimestel osaleda tööturul ja ühiskonnaelus.",
+    "kirjeldus_en": "Services are developed so that people with special needs can take part in work and society.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tööealiste puuetega inimeste toetus ajakohastatakse.",
+    "kirjeldus_en": "Support for working-age people with disabilities is updated.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-110",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-012",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Sotsiaalhoolekanne",
+  "kokkuvote": "Vähendatakse lähedaste hoolduskoormust.",
+  "kokkuvote_en": "The care burden of relatives is reduced.",
+  "viide": "Valimisprogrammi mustand, peatükk „Sotsiaalpoliitika ja tervishoid“, 1. lõik",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/sotsiaalpoliitika-ja-tervishoid/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Hoolduskoormust vähendatakse tehnoloogia abil.",
+    "kirjeldus_en": "Technology is used to reduce the care burden.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Hooldereform viiakse ellu ja koduteenuseid laiendatakse.",
+    "kirjeldus_en": "The care reform is carried out and home services are expanded.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-057",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendatakse paindlikke hooldusteenuseid, et vähendada pereliikmete hoolduskoormust.",
+    "kirjeldus_en": "Flexible care services are developed to cut the care burden of family members.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Korraldatakse ümber hooldusvajaduse ja hoolduskoormuse toetamine.",
+    "kirjeldus_en": "Support for care needs and care burden is reorganised.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Parandatakse teenuseid, mis vähendavad hoolduskoormust.",
+    "kirjeldus_en": "Services that reduce the care burden are improved.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-013",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Pensionid kasvavad: iga-aastast indekseerimist jätkatakse ning pensione ei külmutata ega vähendata.",
+  "kokkuvote_en": "Pensions keep growing: annual indexation continues and pensions are neither frozen nor cut.",
+  "viide": "Valimisprogrammi mustand, peatükk „Sotsiaalpoliitika ja tervishoid“, 1. lõik; pensioniartikkel 15.12.2026",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/sotsiaalpoliitika-ja-tervishoid/",
+  "allika_kuupaev": null,
+  "lisaallikad": [
+   "https://reform.ee/reformierakond-pensionaride-maksuvaba-tulu-peab-tousma-1000-euroni-kuus/",
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+   "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Pensionide indekseerimist ei muudeta ja pensionid kasvavad indeksi järgi.",
+    "kirjeldus_en": "Pension indexation is not changed and pensions grow by the index.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Keskmine pension on 1. jaanuariks 2027 vähemalt 1000 eurot kuus.",
+    "kirjeldus_en": "The average pension is at least 1,000 euros a month by 1 January 2027.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-054",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vanaduspensioni tõstetakse nelja aastaga 200 euro võrra.",
+    "kirjeldus_en": "The old-age pension rises by 200 euros in four years.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-014",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Keskkond ja kliimapoliitika",
+  "kokkuvote": "Looduskaitselised piirangud hüvitatakse omanikele õiglaselt.",
+  "kokkuvote_en": "Owners get fair compensation for nature protection restrictions.",
+  "viide": "Valimisprogrammi mustand, peatükk „Kestlik Eesti“",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/kestlik-eesti/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Väikemetsaomanikele antakse rohkem võimalusi looduskaitsepiirangute hüvitamiseks.",
+    "kirjeldus_en": "Small forest owners get more ways to be compensated for protection restrictions.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Analüüsitakse looduskaitsepiirangute hüvitamise põhimõtteid.",
+    "kirjeldus_en": "The rules for compensating protection restrictions are reviewed.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riik ostab väärtusliku loodusmaa eraomanikelt välja õiglase hüvitisega.",
+    "kirjeldus_en": "The state buys valuable natural land from private owners at a fair price.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-122",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Eraomanikele makstakse looduskaitsepiirangute eest õiglast hüvitist.",
+    "kirjeldus_en": "Private owners get fair compensation for protection restrictions.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-015",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Õiguskaitse peab olema kättesaadav ja riik reageerib õigusrikkumistele kiirelt ja tõhusalt.",
+  "kokkuvote_en": "Legal protection must be accessible and the state responds quickly and effectively to offences.",
+  "viide": "Valimisprogrammi mustand, peatükk „Liberaalne demokraatia“",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/valimisprogramm/demokraatia/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Toetatakse õigusabi kättesaadavust.",
+    "kirjeldus_en": "Access to legal aid is supported.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riigi õigusabi laiendatakse vähekindlustatud inimestele.",
+    "kirjeldus_en": "State legal aid is widened for people on low incomes.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-137",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Tagatakse õiguskaitse ja juurdepääs õigusabile.",
+    "kirjeldus_en": "Legal protection and access to legal aid are secured.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Üldine eesmärk; peatükis ei ole konkreetset meedet."
+ },
+ {
+  "id": "REF27-016",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Vanemahüvitise ajal lapsega kodus olnud vanema tulumaks väheneb 4 protsendipunkti iga lapse kohta kuni lapse 21-aastaseks saamiseni.",
+  "kokkuvote_en": "A parent who stayed home on parental benefit pays 4 points less income tax per child until the child turns 21.",
+  "viide": "Põhilubadus „Tulumaksuvõit“; teade 15.11.2026",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/tulumaksuvoit/",
+  "allika_kuupaev": "2026-11-15",
+  "lisaallikad": [
+   "https://reform.ee/reformierakond-teeb-ettepaneku-vahendada-lastega-kodus-olnud-vanemate-tulumaksu/",
+   "https://reform.ee/kristen-michal-mida-tahendab-plaan-langetada-lapsevanemate-tulumaksu/",
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/"
+  ],
+  "sihtvaartus": "4 protsendipunkti lapse kohta; vähemalt 500 eurot aastas lapse kohta",
+  "tahtaeg": "alates 2028. aasta tulust",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Taastatakse abikaasade ühine tuludeklaratsioon.",
+    "kirjeldus_en": "The joint income tax return for spouses is restored.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-029",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Seos 2023. aasta lubadusega on nõrk (mõlemad on pere tulumaksusoodustus). Kõnes 17.10.2026 öeldakse üldisemalt, et erakond langetab tulumaksu."
+ },
+ {
+  "id": "REF27-017",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Pensionid",
+  "kokkuvote": "Pensionäride maksuvaba tulu tõstetakse 2030. aastaks 1000 euroni kuus.",
+  "kokkuvote_en": "The tax-free income of pensioners rises to 1,000 euros a month by 2030.",
+  "viide": "Artikkel 15.12.2026",
+  "allika_url": "https://reform.ee/reformierakond-pensionaride-maksuvaba-tulu-peab-tousma-1000-euroni-kuus/",
+  "allika_kuupaev": "2026-12-15",
+  "lisaallikad": [],
+  "sihtvaartus": "1000 eurot kuus",
+  "tahtaeg": "2030",
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Keskmine vanaduspension hoitakse tulumaksuvaba.",
+    "kirjeldus_en": "The average old-age pension stays free of income tax.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Keskmine pension hoitakse tulumaksuvaba.",
+    "kirjeldus_en": "The average pension stays free of income tax.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-053",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Keskmine pension on tulumaksuvaba.",
+    "kirjeldus_en": "The average pension is free of income tax.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Keskmine vanaduspension hoitakse tulumaksuvaba.",
+    "kirjeldus_en": "The average old-age pension stays free of income tax.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-018",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Siseturvalisus",
+  "kokkuvote": "Tugevdatakse eakate vastu suunatud finantspettuste ennetamist ja tõkestamist.",
+  "kokkuvote_en": "Prevention and blocking of financial fraud against older people is strengthened.",
+  "viide": "Artikkel 15.12.2026",
+  "allika_url": "https://reform.ee/reformierakond-pensionaride-maksuvaba-tulu-peab-tousma-1000-euroni-kuus/",
+  "allika_kuupaev": "2026-12-15",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Tõhustatakse võitlust kelmuste ja kuritarvitustega.",
+    "kirjeldus_en": "The fight against fraud and abuse is stepped up.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-019",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Keskmine palk jõuab kümne aasta jooksul 4500 euroni.",
+  "kokkuvote_en": "The average wage reaches 4,500 euros within ten years.",
+  "viide": "Valimiste avaleht",
+  "allika_url": "https://reform.ee/riigikogu-valimised-2027/",
+  "allika_kuupaev": null,
+  "lisaallikad": [],
+  "sihtvaartus": "4500 eurot",
+  "tahtaeg": "10 aasta jooksul",
+  "varem": [],
+  "markus": "Avalehel ei ole avaldamise kuupäeva."
+ },
+ {
+  "id": "REF27-020",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Põllumajandustoetused viiakse Euroopa Liidu keskmisele tasemele.",
+  "kokkuvote_en": "Farm subsidies are raised to the European Union average.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": "EL-i keskmine",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Põllumajandustoetused peavad olema riigiti võrdsemad ja tervikuna väiksemad.",
+    "kirjeldus_en": "Farm subsidies should be more equal between states and smaller overall.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud põhimõte. 2019. aasta programm soovis võrdsemaid, kuid tervikuna väiksemaid toetusi."
+ },
+ {
+  "id": "REF27-021",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Põllumajanduse ja kalanduse erimärgistatud diisli aktsiis hoitakse EL-i miinimumtasemel.",
+  "kokkuvote_en": "Excise on marked diesel for farming and fishing is kept at the EU minimum.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Jätkatakse erimärgistatud diislikütuse soodustust põllumajanduses.",
+    "kirjeldus_en": "The marked diesel relief for farming continues.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Diislikütuse aktsiis põllumajanduses ja kalanduses hoitakse 2027. aastani EL-i miinimumis.",
+    "kirjeldus_en": "Diesel excise for farming and fishing stays at the EU minimum until 2027.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-069",
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-022",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Põllumajandus",
+  "kokkuvote": "Vähendatakse maaettevõtjate halduskoormust.",
+  "kokkuvote_en": "The administrative burden of rural businesses is reduced.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Jätkatakse nullbürokraatia projekti ja vähendatakse ettevõtete halduskoormust.",
+    "kirjeldus_en": "The zero bureaucracy project continues and business red tape is cut.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-040",
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-023",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Regionaalpoliitika",
+  "kokkuvote": "Vähemalt 40% ettevõtlus- ja arengutoetustest läheb investeeringutele väljaspool suuremaid keskusi.",
+  "kokkuvote_en": "At least 40% of business and development grants support investment outside the larger centres.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": "vähemalt 40%",
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähemalt 40% ettevõtlustoetustest suunatakse väljapoole Tallinna, Tartut ja nende lähiümbrust.",
+    "kirjeldus_en": "At least 40% of business support goes outside Tallinn, Tartu and their surroundings.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vähemalt 40% teatud ettevõtlusmeetmete toetustest suunatakse väljapoole Tallinna ja Tartu regiooni.",
+    "kirjeldus_en": "At least 40% of certain business grants go outside the Tallinn and Tartu regions.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-024",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Regionaalpoliitika",
+  "kokkuvote": "Jätkatakse Kagu-Eesti tegevusprogrammi ning käivitatakse sarnased programmid Kesk-Eestis ja saartel.",
+  "kokkuvote_en": "The South-East Estonia action programme continues and similar programmes start in Central Estonia and on the islands.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Analüüsitakse Ida- ja Kagu-Eesti eripärasid ja valitakse lahendused.",
+    "kirjeldus_en": "Regional problems of East and South-East Estonia are studied and solutions chosen.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Ajakohastatakse Kagu-Eesti ja Ida-Viru tegevuskavad.",
+    "kirjeldus_en": "The South-East and Ida-Viru action plans are updated.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Jätkatakse Kagu-Eesti ja Ida-Virumaa tegevuskavasid ning koostatakse saarte tegevuskava.",
+    "kirjeldus_en": "The South-East and Ida-Viru plans continue and a plan for the islands is drawn up.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-025",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Käivitatakse programm „Kodu maale 2.0“.",
+  "kokkuvote_en": "A programme called \"Kodu maale 2.0\" (a home in the countryside) is launched.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-026",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "Maaelu Edendamise Sihtasutuse laenumeetmeid ja lisagarantiisid laiendatakse.",
+  "kokkuvote_en": "Loan measures and extra guarantees of the Rural Development Foundation are expanded.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "MES-i kaaslaen laiendatakse kõikidesse piirkondadesse ning pakutakse kaaslaenu ja käendusi.",
+    "kirjeldus_en": "The foundation’s co-loan is extended to all regions, with co-loans and guarantees.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-132",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Laiendatakse MES-i eluaseme kaaslaenu kõigisse piirkondadesse.",
+    "kirjeldus_en": "The foundation’s housing co-loan is extended to all regions.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-027",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Kiire internet viiakse kõigi vajajateni.",
+  "kokkuvote_en": "Fast internet reaches everyone who needs it.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendatakse kiiret internetti maapiirkondades.",
+    "kirjeldus_en": "Fast internet is developed in rural areas.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Kiire internet jõuab kõigi soovijateni hiljemalt 2030. aastaks.",
+    "kirjeldus_en": "Fast internet reaches all who want it by 2030.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-036",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Tagatakse kiire internet igal pool.",
+    "kirjeldus_en": "Fast internet is provided everywhere.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Rajatakse ülikiire interneti baasvõrk üle Eesti.",
+    "kirjeldus_en": "A very fast internet base network is built across Estonia.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-028",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Arendatakse nõudepõhist ühistransporti.",
+  "kokkuvote_en": "Demand-responsive public transport is developed.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Arendatakse nõudepõhist liikuvust.",
+    "kirjeldus_en": "Demand-responsive mobility is developed.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Luuakse paindlik ühistranspordisüsteem.",
+    "kirjeldus_en": "A flexible public transport system is created.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Soodustatakse nõudepõhise transpordisüsteemi rajamist.",
+    "kirjeldus_en": "A demand-responsive transport system is encouraged.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-029",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Arendatakse üleriigilist piletisüsteemi.",
+  "kokkuvote_en": "A nationwide ticket system is developed.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-030",
+  "erakond": "Reformierakond",
+  "tyyp": "programm",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Kohalike teede rahastust suurendatakse.",
+  "kokkuvote_en": "Funding for local roads is increased.",
+  "viide": "Maaelu- ja regionaalprogrammi teade 03.10.2026",
+  "allika_url": "https://reform.ee/reformierakonna-maaelu-ja-regionaalprogramm-kiire-internet-maapiirkondadesse-paremad-ettevotlusvoimalused-ja-lihtsam-tee-oma-koduni/",
+  "allika_kuupaev": "2026-10-03",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Kohalike teede rahastus kahekordistatakse nelja aastaga.",
+    "kirjeldus_en": "Local road funding is doubled in four years.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Juhatuse heaks kiidetud valimisprogrammi põhimõte (teade 03.10.2026)."
+ },
+ {
+  "id": "REF27-031",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Säilitatakse ühetaoline ja lihtne tulumaks, astmelist tulumaksu ei taastata.",
+  "kokkuvote_en": "The single-rate, simple income tax is kept and progressive income tax is not brought back.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Taastatakse ühetaoline tulumaks 700-eurose maksuvaba tuluga kõigile.",
+    "kirjeldus_en": "The single-rate income tax is restored with a 700 euro tax-free income for all.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Säilitatakse ühetaoline tulumaks.",
+    "kirjeldus_en": "The single-rate income tax is kept.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-032",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Maksupoliitika",
+  "kokkuvote": "Töötuskindlustusmakset vähendatakse.",
+  "kokkuvote_en": "The unemployment insurance contribution is lowered.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Töötuskindlustusmakse alandatakse 1,95%-ni.",
+    "kirjeldus_en": "The unemployment insurance rate is cut to 1.95%.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-033",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Digitaliseerimine ja e-riik",
+  "kokkuvote": "Eesti.ai plaaniga võetakse kasutusele uued tehnoloogiad ja tehisaru.",
+  "kokkuvote_en": "The Eesti.ai plan brings new technology and artificial intelligence into use.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [
+   "https://reform.ee/sinimustvalge-jouka-ja-edumeelse-keskklassi-kasvu-plaan/",
+   "https://reform.ee/visioon-eesti-tulevikuks/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "REF27-034",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Vähendatakse bürokraatiat ja lihtsustatakse ettevõtluskeskkonda.",
+  "kokkuvote_en": "Bureaucracy is cut and the business environment is simplified.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Jätkatakse nullbürokraatia projekti ja vähendatakse ettevõtete halduskoormust.",
+    "kirjeldus_en": "The zero bureaucracy project continues and business red tape is cut.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-040",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Riigiga suhtlemine tehakse ettevõtetele bürokraatiavabaks.",
+    "kirjeldus_en": "Dealing with the state becomes free of bureaucracy for firms.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Vähendatakse bürokraatiat ja ülereguleerimist avalikus sektoris.",
+    "kirjeldus_en": "Bureaucracy and over-regulation in the public sector are reduced.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-035",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Energeetika",
+  "kokkuvote": "Luuakse alus tuumaelektri tootmiseks.",
+  "kokkuvote_en": "The basis for nuclear power generation is laid.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Võimaldatakse tuumaenergeetika kasutuselevõtt ja algatatakse tuumajaama eriplaneering.",
+    "kirjeldus_en": "Nuclear energy is enabled and a national plan for a plant is started.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Pärast otsust luuakse tuumaenergeetika õiguskeskkond ja pädevused.",
+    "kirjeldus_en": "After the decision the legal framework and skills for nuclear energy are created.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-023",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Töörühma raporti alusel otsustatakse tuumaenergia roll.",
+    "kirjeldus_en": "The role of nuclear energy is decided on the basis of a working group report.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-036",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Majandus ja ettevõtlus",
+  "kokkuvote": "Riigiettevõtete erastamist jätkatakse.",
+  "kokkuvote_en": "Privatisation of state companies continues.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Erastatakse mittestrateegilised riigi osalused.",
+    "kirjeldus_en": "Non-strategic state holdings are privatised.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Riigi osalusega äriühingute erastamist jätkatakse.",
+    "kirjeldus_en": "Privatisation of state-owned companies continues.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-033",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Erastatakse mittestrateegilised riigiettevõtted.",
+    "kirjeldus_en": "Non-strategic state companies are privatised.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-037",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Riigireform ja bürokraatia",
+  "kokkuvote": "Teenuste suunamist erasektorisse jätkatakse.",
+  "kokkuvote_en": "Moving services to the private sector continues.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "REF27-038",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Pensionid",
+  "kokkuvote": "II pensionisammas jääb kaitstuks ja selle raha ei kasutata jooksvate kulude katmiseks.",
+  "kokkuvote_en": "The second pension pillar stays protected and its money is not used for current spending.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Kolmesambaline pensionisüsteem säilitatakse.",
+    "kirjeldus_en": "The three-pillar pension system is kept.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-039",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Vanemahüvitis jääb alles.",
+  "kokkuvote_en": "Parental benefit is kept.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Vanemahüvitise maksmist jätkatakse senisel kujul.",
+    "kirjeldus_en": "Parental benefit continues as it is.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Säilitatakse vanemahüvitise põhimõtted.",
+    "kirjeldus_en": "The principles of parental benefit are kept.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-040",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Tööhõive ja palgad",
+  "kokkuvote": "Soolise palgalõhe vähendamist jätkatakse.",
+  "kokkuvote_en": "Work to narrow the gender pay gap continues.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Palgalõhe vähendamiseks võetakse üle palkade läbipaistvuse direktiiv.",
+    "kirjeldus_en": "The pay transparency directive is transposed to narrow the gap.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Vähendatakse soolist palgalõhet.",
+    "kirjeldus_en": "The gender pay gap is reduced.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-041",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Õigusriik ja demokraatia",
+  "kokkuvote": "Eesti ei lahku Istanbuli konventsioonist.",
+  "kokkuvote_en": "Estonia will not leave the Istanbul Convention.",
+  "viide": "Peaminister Kristen Michali kõne, avaldatud 17.10.2026",
+  "allika_url": "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/",
+  "allika_kuupaev": "2026-10-17",
+  "lisaallikad": [
+   "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "REF27-042",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Kuni 28-aastase esmakordse lapsevanema vanemahüvitist suurendatakse.",
+  "kokkuvote_en": "Parental benefit is raised for first-time parents aged up to 28.",
+  "viide": "Ettepanekud vanemahüvitise reformiks, 31.03.2026",
+  "allika_url": "https://reform.ee/reformierakond-tutvustas-ettepanekuid-vanemahuvitise-reformimiseks/",
+  "allika_kuupaev": "2026-03-31",
+  "lisaallikad": [
+   "https://reform.ee/reformierakond-tahab-noorte-lastevanemate-vanemahuvitise-suurendamist/",
+   "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/"
+  ],
+  "sihtvaartus": "vanus kuni 28",
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "REF27-043",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Kui järgmine laps sünnib enne eelmise 3-aastaseks saamist, seotakse vanemahüvitis keskmise palga kasvuga.",
+  "kokkuvote_en": "If the next child is born before the older one turns 3, parental benefit follows average wage growth.",
+  "viide": "Ettepanekud vanemahüvitise reformiks, 31.03.2026",
+  "allika_url": "https://reform.ee/reformierakond-tutvustas-ettepanekuid-vanemahuvitise-reformimiseks/",
+  "allika_kuupaev": "2026-03-31",
+  "lisaallikad": [
+   "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [],
+  "markus": null
+ },
+ {
+  "id": "REF27-044",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Peretoetused ja sündimus",
+  "kokkuvote": "Vanavanematel lubatakse vanemahüvitist kasutada.",
+  "kokkuvote_en": "Grandparents are allowed to use parental benefit.",
+  "viide": "Ettepanekud vanemahüvitise reformiks, 31.03.2026",
+  "allika_url": "https://reform.ee/reformierakond-tutvustas-ettepanekuid-vanemahuvitise-reformimiseks/",
+  "allika_kuupaev": "2026-03-31",
+  "lisaallikad": [
+   "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Vanemahüvitise süsteem tehakse paindlikumaks.",
+    "kirjeldus_en": "The parental benefit system is made more flexible.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-045",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Elamumajandus",
+  "kokkuvote": "II pensionisamba vara saab kasutada kodulaenu lisatagatisena.",
+  "kokkuvote_en": "Second pillar pension assets can be used as extra collateral for a home loan.",
+  "viide": "Õnne Pillaku kõne üldkogul 17.05.2026",
+  "allika_url": "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/",
+  "allika_kuupaev": "2026-05-17",
+  "lisaallikad": [
+   "https://reform.ee/reform-e200-pensionivara-peab-saama-kasutada-kodulaenu-lisatagatisena/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2026,
+    "kus": "eelnõu",
+    "kirjeldus": "Reformierakonna ja Eesti 200 eelnõu 1075 SE pensionivara kasutamiseks lisatagatisena.",
+    "kirjeldus_en": "Bill 1075 SE by Reform and Eesti 200 to use pension assets as extra collateral.",
+    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a42df79c-d597-4528-b161-673644f1509e",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Noortele peredele luuakse võimalus kasutada II samba vara kinnisvaralaenu tagatisena (I kvartal 2026).",
+    "kirjeldus_en": "Young families get the option to use pillar II assets as loan collateral (Q1 2026).",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": "Riigikogu eelnõu 1075 SE on menetlusse antud 28.10.2026."
+ },
+ {
+  "id": "REF27-046",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Tallinna–Tartu ja Tallinna–Pärnu maanteed ehitatakse järk-järgult neljarajaliseks.",
+  "kokkuvote_en": "The Tallinn to Tartu and Tallinn to Pärnu highways are built out to four lanes in stages.",
+  "viide": "Õnne Pillaku kõne üldkogul 17.05.2026",
+  "allika_url": "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/",
+  "allika_kuupaev": "2026-05-17",
+  "lisaallikad": [
+   "https://reform.ee/visioon-eesti-tulevikuks/",
+   "https://reform.ee/sinimustvalge-jouka-ja-edumeelse-keskklassi-kasvu-plaan/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Tallinna–Tartu, Tallinna–Pärnu–Ikla ja Tallinna–Narva maanteed ehitatakse 2+2 teedeks.",
+    "kirjeldus_en": "The Tallinn roads to Tartu, Pärnu-Ikla and Narva are built as 2+2 roads.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-037",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Liiklusohtlikud kohad ehitatakse ümber 2+2 või 2+1 põhimõttel.",
+    "kirjeldus_en": "Dangerous sections are rebuilt as 2+2 or 2+1.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Ehitatakse valmis neljarajalised põhimaanteed.",
+    "kirjeldus_en": "Four-lane main roads are completed.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-047",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Transport ja taristu",
+  "kokkuvote": "Rail Balticu ehitamist jätkatakse.",
+  "kokkuvote_en": "Construction of Rail Baltic continues.",
+  "viide": "Õnne Pillaku kõne üldkogul 17.05.2026",
+  "allika_url": "https://reform.ee/onne-pillaku-kone-reformierakonna-uldkogul-17-05-26/",
+  "allika_kuupaev": "2026-05-17",
+  "lisaallikad": [
+   "https://reform.ee/visioon-eesti-tulevikuks/",
+   "https://reform.ee/sinimustvalge-jouka-ja-edumeelse-keskklassi-kasvu-plaan/",
+   "https://reform.ee/peaminister-kristen-michal-meie-plaan-tootab/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Rail Baltica Eesti osa ehitatakse valmis tähtaegselt.",
+    "kirjeldus_en": "The Estonian part of Rail Baltic is finished on time.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Rail Baltica ehitatakse välja prioriteetse projektina.",
+    "kirjeldus_en": "Rail Baltic is built as a priority project.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-038",
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Jätkatakse Rail Balticu väljaehitamist.",
+    "kirjeldus_en": "Construction of Rail Baltic continues.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2019,
+    "kus": "programm",
+    "kirjeldus": "Ehitatakse Rail Baltic.",
+    "kirjeldus_en": "Rail Baltic is built.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisprogramm-2019/",
+    "id2023": null,
+    "seos": "SAMA"
+   },
+   {
+    "aasta": 2015,
+    "kus": "programm",
+    "kirjeldus": "Rajatakse Rail Baltic.",
+    "kirjeldus_en": "Rail Baltic is built.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/valimisplatvorm-2015/",
+    "id2023": null,
+    "seos": "SAMA"
+   }
+  ],
+  "markus": null
+ },
+ {
+  "id": "REF27-048",
+  "erakond": "Reformierakond",
+  "tyyp": "kampaania",
+  "valdkond": "Eesti keel ja eestikeelne haridus",
+  "kokkuvote": "Eestikeelsele haridusele üleminek viiakse lõpule ning lahku kasvatavaid koole maksumaksja ei rahasta.",
+  "kokkuvote_en": "The move to education in Estonian is completed and taxpayers do not fund schools that keep society divided.",
+  "viide": "Visioon „Eesti tulevikuks“, hariduse osa",
+  "allika_url": "https://reform.ee/visioon-eesti-tulevikuks/",
+  "allika_kuupaev": "2026-02-24",
+  "lisaallikad": [
+   "https://reform.ee/sinimustvalge-jouka-ja-edumeelse-keskklassi-kasvu-plaan/"
+  ],
+  "sihtvaartus": null,
+  "tahtaeg": null,
+  "varem": [
+   {
+    "aasta": 2025,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Eestikeelsele õppele üleminek jätkub põhikoolis ja kutseõppes.",
+    "kirjeldus_en": "The switch to Estonian continues in basic and vocational schools.",
+    "url": "https://reform.ee/erakond/koalitsioonilepe-2025-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "programm",
+    "kirjeldus": "Üldharidus on alates 2030. aastast eestikeelne.",
+    "kirjeldus_en": "General education is in Estonian from 2030.",
+    "url": "https://reform.ee/riigikogu-valimised-2023/wp-content/uploads/2023/01/Reformierakond_Kindlates-kates-Eesti_programmiraamat_DIGI.pdf",
+    "id2023": "REF-043",
+    "seos": "SARNANE"
+   },
+   {
+    "aasta": 2023,
+    "kus": "koalitsioonileping",
+    "kirjeldus": "Põhiharidus läheb eestikeelseks 2030. aastaks.",
+    "kirjeldus_en": "Basic education moves to Estonian by 2030.",
+    "url": "https://reform.ee/erakond/koalitsioonid-valimisplatvormid/vabariigi-valitsus-aastateks-2023-2027/",
+    "id2023": null,
+    "seos": "SARNANE"
+   }
+  ],
+  "markus": "Visioonidokument (avaldatud 24.02.2026), mitte programmitekst."
+ }
+]

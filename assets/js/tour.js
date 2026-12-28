@@ -26,8 +26,10 @@ function stepsEt(app) {
       act: "Näita mulle", run: (tour) => tour.pauseFor(() => app.openFirstPromise()) },
     { sel: "#csv", t: "Laadi andmed alla", x: "<p>See nupp laadib praegu nähtavad lubadused alla failina, mille saad avada Excelis.</p>" },
     { sel: "#downloads", t: "Tahad rohkem lugeda?", x: "<p>Lehe lõpus saad alla laadida täieliku raporti (PDF), Exceli tabeli ja Riigikogu hääletused.</p><p>Kõige lihtsam on alustada PDF-raportist. Selle nupu leiad ka lehe ülaosast: <b>Lae alla</b>.</p><p>Allpool olev <b>Muudatuste logi</b> näitab, mida ja millal uuendati.</p>" },
-    { sel: "#glossBtn", t: "Ei tea, mida mõni sõna tähendab?", x: "<p>Vajuta <b>Sõnastik</b>. Seal on kõik lehe sõnad lihtsalt lahti seletatud.</p>" },
-    { sel: "#tourBtn", t: "Valmis!", x: "<p>Nüüd oskad lehte kasutada.</p><p>Õpetuse saad alati uuesti avada nupust <b>Kuidas lehte kasutada?</b></p>" },
+    { sel: "#glossBtn", t: "Ei tea, mida mõni sõna tähendab?", pre: () => app.showTab(""), x: "<p>Vajuta <b>Sõnastik</b>. Seal on kõik lehe sõnad lihtsalt lahti seletatud.</p>" },
+    { sel: "#tabs", t: "Mida lubatakse 2027. aastal?", pre: () => app.showTab("2027"),
+      x: "<p>Teisel lehel <b>Lubadused 2027</b> on kirjas, mida erakonnad lubavad 2027. aasta valimistel.</p><p>Iga lubaduse juures näed, kas sama erakond on seda varem lubanud ja kui tõenäoliselt see tehtud saab.</p>" },
+    { sel: "#tourBtn", t: "Valmis!", pre: () => app.showTab(""), x: "<p>Nüüd oskad lehte kasutada.</p><p>Õpetuse saad alati uuesti avada nupust <b>Kuidas lehte kasutada?</b></p>" },
   ];
 }
 
@@ -52,8 +54,10 @@ function stepsEn(app) {
       act: "Show me", run: (tour) => tour.pauseFor(() => app.openFirstPromise()) },
     { sel: "#csv", t: "Download the data", x: "<p>This button downloads the promises you see now as a file you can open in Excel.</p>" },
     { sel: "#downloads", t: "Want to read more?", x: "<p>At the bottom of the page you can download the full report (PDF, in Estonian), the Excel workbook and the Riigikogu votes.</p><p>The <b>Changelog</b> below shows what was updated and when.</p>" },
-    { sel: "#glossBtn", t: "Not sure what a word means?", x: "<p>Press <b>Glossary</b>. It explains every term on the page in plain words.</p>" },
-    { sel: "#tourBtn", t: "Done!", x: "<p>Now you know how to use the page.</p><p>You can open the tutorial again at any time with <b>How to use this page?</b></p>" },
+    { sel: "#glossBtn", t: "Not sure what a word means?", pre: () => app.showTab(""), x: "<p>Press <b>Glossary</b>. It explains every term on the page in plain words.</p>" },
+    { sel: "#tabs", t: "What do they promise for 2027?", pre: () => app.showTab("2027"),
+      x: "<p>The second page, <b>Promises 2027</b>, lists what the parties promise for the 2027 election.</p><p>For each promise you see whether the same party promised it before and how likely it is to be done.</p>" },
+    { sel: "#tourBtn", t: "Done!", pre: () => app.showTab(""), x: "<p>Now you know how to use the page.</p><p>You can open the tutorial again at any time with <b>How to use this page?</b></p>" },
   ];
 }
 
@@ -107,7 +111,7 @@ export function initTour(app) {
     $("#tourNext").focus();
   }
 
-  function start(k = 0) { $("#welcome").style.display = "none"; i = k; show(); storage.set(SEEN_KEY, "1"); }
+  function start(k = 0) { app.showTab(""); $("#welcome").style.display = "none"; i = k; show(); storage.set(SEEN_KEY, "1"); }
   function end() { card.style.display = "none"; hi.style.display = "none"; }
 
   // Peidab õpetuse, laseb kasutajal dialoogi vaadata ja jätkab järgmisest sammust, kui dialoog suletakse.

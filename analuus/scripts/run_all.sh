@@ -34,6 +34,10 @@ def key(f):
 open(sys.argv[1], "w", encoding="utf-8").write("\n\n---\n\n".join(open(f, encoding="utf-8").read() for f in sorted(fs, key=key)))
 PYEOF
 
+# 2027. aasta lubadused ja tõenäosused (vajab assets/data/lubadused.json faili)
+AUDIT_APP_DIR="$APP" python3 "$SCRIPTS/export_app_data.py"
+AUDIT_APP_DIR="$APP" python3 "$SCRIPTS/lubadused2027.py"
+
 # veebirakenduse andmed ja võrguühenduseta fail (kaks korda, et failisuurused oleksid õiged)
 for i in 1 2; do
   AUDIT_APP_DIR="$APP" python3 "$SCRIPTS/export_app_data.py"

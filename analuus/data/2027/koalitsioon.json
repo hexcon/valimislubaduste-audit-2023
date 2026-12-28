@@ -1,0 +1,16 @@
+{
+"kysitlused_allikas": "https://et.wikipedia.org/wiki/Eesti_erakondade_reitingud_enne_2027._aasta_valimisi",
+"kysitlused": [
+{"firma": "Norstat", "aeg": "7.–13.12.2026", "REF": 11.7, "EKRE": 14.2, "KESK": 28.0, "E200": 0.4, "SDE": 17.0, "ISA": 19.7, "PAR": 5.3, "ROH": 0.7},
+{"firma": "Turu-uuringute AS", "aeg": "3.–8.12.2026", "REF": 10, "EKRE": 13, "KESK": 28, "E200": 1, "SDE": 18, "ISA": 14, "PAR": 8, "ROH": 2},
+{"firma": "Kantar Emor", "aeg": "9.–18.11.2026", "REF": 10.9, "EKRE": 13.8, "KESK": 24.7, "E200": 1.5, "SDE": 20.5, "ISA": 18.9, "PAR": 5.5, "ROH": 1.4}
+],
+"valistused": [
+{"kes": "KESK", "keda": "REF", "url": "https://www.err.ee/1610224882/michal-toenaoliselt-mahub-ka-reformierakond-tulevasse-koalitsiooni"},
+{"kes": "ISA", "keda": "REF", "url": "https://www.err.ee/1610224882/michal-toenaoliselt-mahub-ka-reformierakond-tulevasse-koalitsiooni"},
+{"kes": "EKRE", "keda": "REF", "url": "https://www.err.ee/1610224882/michal-toenaoliselt-mahub-ka-reformierakond-tulevasse-koalitsiooni"},
+{"kes": "EKRE", "keda": "SDE", "url": "https://www.err.ee/1610224882/michal-toenaoliselt-mahub-ka-reformierakond-tulevasse-koalitsiooni"},
+{"kes": "SDE", "keda": "EKRE", "url": "https://uueduudised.ee/ekre-valistab-koostoo-reformierakonna-ja-sotsidega/"},
+{"kes": "REF", "keda": "EKRE", "url": "https://uueduudised.ee/ekre-valistab-koostoo-reformierakonna-ja-sotsidega/"}
+]
+}
