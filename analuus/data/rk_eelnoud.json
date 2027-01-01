@@ -1,5 +1,5 @@
 {
- "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 14.12.2026",
+ "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 01.01.2027",
  "selgitus": "XV Riigikogu kõik eelnõud. Algatajate fraktsioon: fraktsiooni algatatud eelnõu puhul see fraktsioon; üksikliikmete puhul liikme fraktsioon algatamise ajal (lõpphääletuste andmetest).",
  "eelnoud": [
   {
@@ -19277,7 +19277,7 @@
     ],
     [
      "2025-07-03",
-     "VALJA_KUULUTAMATA_JAETUD"
+     "UUESTI_ARUTAMINE"
     ],
     [
      "2025-09-11",
@@ -20334,7 +20334,7 @@
     ],
     [
      "2025-12-03",
-     "UUESTI_ARUTAMINE"
+     "VALJA_KUULUTAMATA_JAETUD"
     ],
     [
      "2025-12-15",
@@ -21945,8 +21945,8 @@
    "eelnou_nr": "656 SE",
    "pealkiri": "Karistusseadustiku, kriminaalmenetluse seadustiku ning riigisaladuse ja salastatud välisteabe seaduse muutmise seadus",
    "algatatud": "2025-05-19",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -21963,6 +21963,14 @@
     [
      "2025-05-20",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/60c1b7d3-a643-4fdb-a63d-766b8fc976d2",
@@ -23250,10 +23258,10 @@
   },
   {
    "eelnou_nr": "698 SE",
-   "pealkiri": "Maapõueseaduse, maakatastri seaduse ja riigivaraseaduse muutmise seadus (taastuvenergiatootmise arendamine kaevandamisloaga alal)",
+   "pealkiri": "Maapõueseaduse, maakatastriseaduse ja riigivaraseaduse muutmise seadus (taastuvenergia tootmise arendamine kaevandamisloaga alal)",
    "algatatud": "2025-09-08",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -23270,6 +23278,14 @@
     [
      "2025-09-11",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-17",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6a8ab988-be77-49f1-bc40-20f97dbce3a4",
@@ -24725,13 +24741,13 @@
     "Kristina Šmigun-Vähi",
     "Diana Ingerainen",
     "Stig Rästa",
-    "Kadri Tali",
+    "Tarmo Tamm",
     "Kalev Stoicescu",
     "Marek Reinaas",
     "Ando Kiviberg",
     "Peeter Tali",
     "Toomas Uibo",
-    "Tarmo Tamm"
+    "Kadri Tali"
    ],
    "algatajate_fraktsioonid": [
     "Eesti 200",
@@ -26047,8 +26063,8 @@
    "eelnou_nr": "766 SE",
    "pealkiri": "Vabariigi Valitsuse seaduse muutmise ja sellest tulenevalt teiste seaduste muutmise seadus",
    "algatatud": "2025-12-01",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -26065,6 +26081,14 @@
     [
      "2025-12-02",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-17",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d6948a4b-b2a5-4224-af87-99123b35c83a",
@@ -27745,7 +27769,7 @@
    "pealkiri": "Geograafilise tähise kaitse seaduse, kaubamärgiseaduse ja riigilõivuseaduse muutmise seadus",
    "algatatud": "2026-02-09",
    "seis": "vastu võetud",
-   "staatus_api": "VALJAKUULUTATUD",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -27770,6 +27794,10 @@
     [
      "2026-12-07",
      "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-17",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/98aff067-2a5c-4299-a768-d63e004cbf64",
@@ -30546,7 +30574,7 @@
    "pealkiri": "Elektrituruseaduse ja teiste seaduste muutmise seadus",
    "algatatud": "2026-04-20",
    "seis": "vastu võetud",
-   "staatus_api": "VALJAKUULUTATUD",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -30571,6 +30599,10 @@
     [
      "2026-12-07",
      "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-16",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9aa6adac-e716-4dbf-a80e-990bc41dbd35",
@@ -31059,7 +31091,7 @@
    "pealkiri": "Planeerimisseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (strateegiliste investeeringute ekspressrada)",
    "algatatud": "2026-05-07",
    "seis": "vastu võetud",
-   "staatus_api": "VALJAKUULUTATUD",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -31084,6 +31116,10 @@
     [
      "2026-12-07",
      "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-17",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1f8d5e3f-bf9a-4615-86a1-b86f1779aba0",
@@ -31533,8 +31569,8 @@
    "eelnou_nr": "920 SE",
    "pealkiri": "Riigisaladuse ja salastatud välisteabe seaduse muutmise ning sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-05-18",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "tagasi lükatud",
+   "staatus_api": "TAGASI_LYKATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -31704,8 +31740,8 @@
    "eelnou_nr": "923 SE",
    "pealkiri": "Ehitusseadustiku ning ehitusseadustiku ja planeerimisseaduse rakendamise seaduse muutmise seadus",
    "algatatud": "2026-05-20",
-   "seis": "TEINE_LUGEMINE_KATKESTATUD",
-   "staatus_api": "II_LUGEMINE_KATKESTATUD",
+   "seis": "TEISE_LUGEMISE_JATKAMINE",
+   "staatus_api": "SAADETUD_II_LUGEMISE_JATKAMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Keskkonnakomisjon"
@@ -31730,7 +31766,7 @@
    "pealkiri": "Konkurentsiseaduse muutmise seadus",
    "algatatud": "2026-05-21",
    "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -31751,6 +31787,14 @@
     [
      "2026-12-10",
      "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-30",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/191e7c8a-2ca0-4c98-b9e4-7f6906dea43b",
@@ -31970,6 +32014,41 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/7e58c8fd-5d85-4fd7-a05c-ff856fbfdafe"
   },
   {
+   "eelnou_nr": "931 SE",
+   "pealkiri": "Abipolitseiniku seadus",
+   "algatatud": "2026-06-01",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga kehtestatakse abipolitseiniku seaduse (edaspidi APolS) uus terviktekst. Eelnõu eesmärk on tõhustada abipolitseinike kaasamist politsei ülesannete toetamisel, laiendades abipolitseinike kaasamise võimalusi ja suurendades nende panust eri valdkondades. Muudatustega tugevdatakse politsei suutlikkust tagada avalikku korda ja turvalisust, säilitades politsei kui üldkorrakaitseorgani põhiseadusliku ja seadusjärgse rolli. Abipolitseinike ülesannete laiendamine loob paremad võimalused turvalisema riigi tagamiseks.",
+   "menetlus": [
+    [
+     "2026-06-01",
+     "ALGATATUD"
+    ],
+    [
+     "2026-06-02",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-10",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-22",
+     "VALJAKUULUTATUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/17cf30f6-3906-4a75-85de-20e9124316aa",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/17cf30f6-3906-4a75-85de-20e9124316aa"
+  },
+  {
    "eelnou_nr": "937 SE",
    "pealkiri": "Alusharidusseaduse muutmise seadus",
    "algatatud": "2026-06-01",
@@ -32007,37 +32086,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/4198f66f-6b66-4501-8a6b-f53122b80231",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/4198f66f-6b66-4501-8a6b-f53122b80231"
-  },
-  {
-   "eelnou_nr": "931 SE",
-   "pealkiri": "Abipolitseiniku seadus",
-   "algatatud": "2026-06-01",
-   "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga kehtestatakse abipolitseiniku seaduse (edaspidi APolS) uus terviktekst. Eelnõu eesmärk on tõhustada abipolitseinike kaasamist politsei ülesannete toetamisel, laiendades abipolitseinike kaasamise võimalusi ja suurendades nende panust eri valdkondades. Muudatustega tugevdatakse politsei suutlikkust tagada avalikku korda ja turvalisust, säilitades politsei kui üldkorrakaitseorgani põhiseadusliku ja seadusjärgse rolli. Abipolitseinike ülesannete laiendamine loob paremad võimalused turvalisema riigi tagamiseks.",
-   "menetlus": [
-    [
-     "2026-06-01",
-     "ALGATATUD"
-    ],
-    [
-     "2026-06-02",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-12-10",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/17cf30f6-3906-4a75-85de-20e9124316aa",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/17cf30f6-3906-4a75-85de-20e9124316aa"
   },
   {
    "eelnou_nr": "932 SE",
@@ -32491,7 +32539,7 @@
    "pealkiri": "Keskkonnamõju hindamise ja keskkonnajuhtimissüsteemi seaduse, keskkonnaseadustiku üldosa seaduse ning muinsuskaitseseaduse muutmise seadus",
    "algatatud": "2026-06-15",
    "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -32512,6 +32560,14 @@
     [
      "2026-12-10",
      "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-31",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/81064b97-7a7e-4a00-a998-f8add1e606e6",
@@ -32521,8 +32577,8 @@
    "eelnou_nr": "948 SE",
    "pealkiri": "Võrdse kohtlemise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-06-15",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -33268,6 +33324,64 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/9c341868-9c3c-4592-964b-6a9992d7f719"
   },
   {
+   "eelnou_nr": "980 SE",
+   "pealkiri": "Okupatsioonirežiimide poolt represseeritud isiku seaduse ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
+   "algatatud": "2026-06-18",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Sotsiaaldemokraatliku Erakonna fraktsioon",
+    "Ester Karuse",
+    "Tanel Kiik",
+    "Züleyxa Izmailova"
+   ],
+   "algatajate_fraktsioonid": [
+    "Fraktsioonitud",
+    "SDE"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on suurendada represseeritutele ja represseeritutega võrdsustatud isikutele, samuti Eestist sunniviisiliselt tuumakatastroofi tagajärgede likvideerimisele saadetud isikutele makstavat toetust 292 eurolt 350 euroni kalendriaastas.",
+   "menetlus": [
+    [
+     "2026-06-18",
+     "ALGATATUD"
+    ],
+    [
+     "2026-06-18",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c6ccd71d-8bd6-4400-bf17-830ea1913485",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c6ccd71d-8bd6-4400-bf17-830ea1913485"
+  },
+  {
+   "eelnou_nr": "973 SE",
+   "pealkiri": "Kutse- ja oskusseadus",
+   "algatatud": "2026-06-18",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "SAADETUD_II_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Uus kutse- ja oskusseadus seob senisest tihedamalt hariduse, tööturu vajadused ja oskuste prognoosimise, et Eesti oskuste süsteem vastaks paremini muutuva töömaailma ootustele. Kutsestandardite kõrvale luuakse paindlikumad kompetentsiprofiilid, mis võimaldavad kiiremini ajakohastada tööelus vajalike oskuste kirjeldusi. Eelnõuga luuakse esmakutse süsteem, mille järgi saab õppija kutse juba kooli lõpetamisel, kui õppekava on koostatud töömaailma vajadustest lähtudes ja vajalikud kompetentsid on omandatud. Samuti tugevneb varasema õppe ja töökogemuse arvestamise (VÕTA) roll, et töö käigus omandatud oskused oleksid senisest paremini tunnustatud. \n\nMuudatustega väheneb märgatavalt halduskoormus n",
+   "menetlus": [
+    [
+     "2026-06-18",
+     "ALGATATUD"
+    ],
+    [
+     "2026-06-18",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0aaca896-3deb-49fc-83bc-2902d4bd441d",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/0aaca896-3deb-49fc-83bc-2902d4bd441d"
+  },
+  {
    "eelnou_nr": "972 SE",
    "pealkiri": "Tööturumeetmete seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-06-18",
@@ -33305,37 +33419,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/4d428fa9-a840-49e8-9a6c-32683ce20a95",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/4d428fa9-a840-49e8-9a6c-32683ce20a95"
-  },
-  {
-   "eelnou_nr": "980 SE",
-   "pealkiri": "Okupatsioonirežiimide poolt represseeritud isiku seaduse muutmise ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
-   "algatatud": "2026-06-18",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Sotsiaaldemokraatliku Erakonna fraktsioon",
-    "Ester Karuse",
-    "Tanel Kiik",
-    "Züleyxa Izmailova"
-   ],
-   "algatajate_fraktsioonid": [
-    "Fraktsioonitud",
-    "SDE"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on suurendada represseeritutele ja represseeritutega võrdsustatud isikutele, samuti Eestist sunniviisiliselt tuumakatastroofi tagajärgede likvideerimisele saadetud isikutele makstavat toetust 292 eurolt 350 euroni kalendriaastas.",
-   "menetlus": [
-    [
-     "2026-06-18",
-     "ALGATATUD"
-    ],
-    [
-     "2026-06-18",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c6ccd71d-8bd6-4400-bf17-830ea1913485",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c6ccd71d-8bd6-4400-bf17-830ea1913485"
   },
   {
    "eelnou_nr": "976 OE",
@@ -33632,33 +33715,6 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/e5e27494-7b86-432c-ac71-0c949ae702c2"
   },
   {
-   "eelnou_nr": "973 SE",
-   "pealkiri": "Kutse- ja oskusseadus",
-   "algatatud": "2026-06-18",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "I_LUGEMINE_LOPETATUD",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Uus kutse- ja oskusseadus seob senisest tihedamalt hariduse, tööturu vajadused ja oskuste prognoosimise, et Eesti oskuste süsteem vastaks paremini muutuva töömaailma ootustele. Kutsestandardite kõrvale luuakse paindlikumad kompetentsiprofiilid, mis võimaldavad kiiremini ajakohastada tööelus vajalike oskuste kirjeldusi. Eelnõuga luuakse esmakutse süsteem, mille järgi saab õppija kutse juba kooli lõpetamisel, kui õppekava on koostatud töömaailma vajadustest lähtudes ja vajalikud kompetentsid on omandatud. Samuti tugevneb varasema õppe ja töökogemuse arvestamise (VÕTA) roll, et töö käigus omandatud oskused oleksid senisest paremini tunnustatud. \n\nMuudatustega väheneb märgatavalt halduskoormus n",
-   "menetlus": [
-    [
-     "2026-06-18",
-     "ALGATATUD"
-    ],
-    [
-     "2026-06-18",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0aaca896-3deb-49fc-83bc-2902d4bd441d",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/0aaca896-3deb-49fc-83bc-2902d4bd441d"
-  },
-  {
    "eelnou_nr": "984 SE",
    "pealkiri": "Hasartmängumaksu seaduse ja teiste seaduste muutmise seadus",
    "algatatud": "2026-09-02",
@@ -33717,11 +33773,357 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/a887d57c-264c-4e4e-98b9-364a827fe95e"
   },
   {
+   "eelnou_nr": "989 SE",
+   "pealkiri": "Päästeseaduse ja teiste seaduste muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on tagada Häirekeskuse toimepidevus. Muudatustes  nähakse ette võimalus peatada Häirekeskuse tööd häiriv tegevus ja teatud juhtudel ka võimalus isikuid karistada Häirekeskuse töö häirimise eest. Piiritletakse Päästeameti rolli kiirabibrigaadi abistamisel. Antakse õiguslik alus Päästeameti abi kaasamiseks kiirabiväljakutsete käigus (nt. abistada kiirabi valdusesse sisenemisel ust või väravat füüsilise jõuga avada või muud takistust kõrvaldada).",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/13afa631-b683-4dd9-8297-5b6278b9d967",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/13afa631-b683-4dd9-8297-5b6278b9d967"
+  },
+  {
+   "eelnou_nr": "1008 SE",
+   "pealkiri": "Äriseadustiku ja teiste seaduste muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõu eesmärgiks on muuta ettevõtluskeskkonna reegleid paindlikumaks ja vähendada ühingute halduskoormust. Lihtsustatakse muu hulgas osanike ja aktsionäride koosolekute kvoorumi, osakapitali sissemakse, nõukogu koosolekute ning üldkoosoleku kutsete nõudeid. Samuti laiendatakse osanike ja aktsionäride õigust saada teavet ühingu ja selle tütarettevõtete kohta.\nOluliselt muudetakse osaühingu osade võõrandamise korda. Edaspidi saavad pooled ise kokku leppida, millal osa üle läheb ning osa üleminek ei sõltu enam äriregistri kandest. Äriregistris olev osanike nimekiri muutub deklaratiivseks ja seda hakkab pidama juhatus.\nUue võimalusena saab asutada erasihtasutuse ehk erahuvides tegutseva sihtasu",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-10",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-31",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bd461960-bd69-460e-8331-b5d438ec8e0e",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/bd461960-bd69-460e-8331-b5d438ec8e0e"
+  },
+  {
+   "eelnou_nr": "990 SE",
+   "pealkiri": "Kinnisasja omandamise kitsendamise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Kinnisasjade omandamist reguleerivas kehtivas õigusruumis ei ole julgeolekuohtudele vastamiseks ja nende ennetamiseks piisavalt meetmeid – kehtivad kitsendused on piiratud üksnes 1999. aasta haldusjaotuse põhise piirangualaga. Samas on mujal Eestis hulgaliselt riigi julgeoleku seisukohalt olulisi asukohti, kus kinnisasja omandamisega võivad kaasneda julgeolekuohud. Seetõttu ajakohastatakse piiranguala määratlemist ja laiendatakse kitsenduste regulatsiooni.\nEelnõuga luuakse volitusnorm, mille alusel nimetatakse kinnisasja omandamise kaudu Eesti riigi julgeolekut või avalikku korda ohustavad riigid. See võimaldab keelata pikaajalise elaniku elamisloata või alalise elamisõiguseta Venemaa ja Val",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-17",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-10",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-31",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e"
+  },
+  {
+   "eelnou_nr": "1001 SE",
+   "pealkiri": "Sotsiaalhoolekande seaduse ja sotsiaalseadustiku üldosa seaduse muutmise seadus (erihoolekandeteenused)",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on lihtsustada erihoolekandeteenuste taotlemist, inimese abivajaduse hindamist ja teenusele suunamist. Praegu peavad inimene, kohalik omavalitsus ja Sotsiaalkindlustusamet sageli samu andmeid korduvalt esitama või koguma ning abivajadust paralleelselt hindama. Muudatusega võimaldatakse kohalikel omavalitsustel ja Sotsiaalkindlustusametil olemasolevaid hindamisandmeid ristkasutada ning erihoolekandeteenuste menetlused viiakse STAR-i. Teenusele suunamisel hakatakse senisest enam arvestama ka inimese abivajaduse kiireloomulisust.\nInimese ja tema lähedaste jaoks tähendab muudatus vähem asjaajamist ja andmete korduvat esitamist ning paremat võimalust saada abi vastavalt vajaduse ki",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-11",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-31",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c5503d50-2470-4d81-bef6-e8f709e7a726",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c5503d50-2470-4d81-bef6-e8f709e7a726"
+  },
+  {
+   "eelnou_nr": "991 SE",
+   "pealkiri": "Raamatupidamise seaduse, audiitortegevuse seaduse ning kindlustusandja kriisi ennetamise ja lahendamise seaduse muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga vähendatakse oluliselt ettevõtjate kestlikkusaruandluse kohustust. Edaspidi peavad kestlikkusaruande esitama ainult väga suured äriühingud, kelle eelmise aasta müügitulu oli üle 450 miljoni euro ja kellel oli majandusaasta jooksul keskmiselt üle 1000 töötaja. Eestis puudutab see hinnanguliselt umbes 10 raamatupidamiskohustuslast.\nMuudatuse eesmärk on vähendada ettevõtjate halduskoormust ja muuta aruandluskohustus proportsionaalsemaks. Väiksemad ja keskmise suurusega ettevõtjad saavad soovi korral kestlikkusaruandeid jätkuvalt koostada vabatahtliku standardi alusel. Samuti kaitstakse suurte kestlikkusaruandjate väärtusahelasse kuuluvaid väiksemaid ettevõtjaid liigse aruandluskoormuse",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8b6f1418-66df-4909-816b-90b3a4fff6fe",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/8b6f1418-66df-4909-816b-90b3a4fff6fe"
+  },
+  {
+   "eelnou_nr": "1006 SE",
+   "pealkiri": "Isikuandmete kaitse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga muudetakse selgemaks, millal ja mis eesmärgil võib ilma inimese nõusolekuta kasutada tema isikuandmeid teadus- ja ajaloouuringutes, avaliku sektori uuringutes ning riikliku statistika koostamisel. Praeguste reeglite rakendamisel on tekkinud ebaselgust, mistõttu täpsustatakse, kes ja millistel tingimustel võib selliseid andmeid kasutada. Üks olulisemaid muudatusi puudutab avaliku sektori asutusi. Praegu saab isikuandmeid uuringuteks kasutada eelkõige poliitika kujundamiseks. Edaspidi saaks neid analüüsida laiemalt avalike ülesannete paremaks täitmiseks, näiteks teenuste arendamiseks ja innovatsiooniks. Näiteks saaks riigiasutus analüüsida teenuste kasutajate andmeid, et selgitada väl",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/433b340c-1e06-4fc5-8a57-cbc18af2b314",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/433b340c-1e06-4fc5-8a57-cbc18af2b314"
+  },
+  {
+   "eelnou_nr": "987 SE",
+   "pealkiri": "Meresõiduohutuse seaduse muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga muudetakse meresõiduohutuse seaduse veeteetasude regulatsiooni. Muudatustega kehtestatakse veeteetasu soodustused laevade keskkonnanäitajate alusel, et soodustada keskkonnasõbralike laevade kasutamist ja investeeringuid rohetehnoloogiatesse.\nMerematkelaevade ühikuhinda ja ühe laevakülastuse eest makstava veeteetasu ülempiiri tõstetakse, et ühtlustada need teiste laevatüüpide tasumääradega.\nLisaks kaotatakse erand, mille kohaselt oli ankrualal punkerdamine veeteetasu maksmisest vabastatud. Kuna tegemist võib olla keskkonnaohtliku tegevusega, ei ole erandi säilitamine põhjendatud. Samas jääb veeteetasust vabastus kehtima alternatiiv- ja taastuvkütuste punkerdamisel.",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-11-24",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-07",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-17",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6755fbaa-5a4b-4982-a47f-4e572edbb9d5",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6755fbaa-5a4b-4982-a47f-4e572edbb9d5"
+  },
+  {
+   "eelnou_nr": "1000 SE",
+   "pealkiri": "Tervishoiuteenuste korraldamise seaduse ja Kaitseväe korralduse seaduse muutmise seadus (tegevusloa ja registreeringuga seotud muudatused)",
+   "algatatud": "2026-09-14",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on ajakohastada tervishoiuteenuste korraldust, tugevdada patsiendiohutust ning anda Terviseametile paremad võimalused hinnata tervishoiuteenuste kvaliteeti. Tegevusloa andmisel saab Terviseamet edaspidi lisaks vormilistele nõuetele hinnata ka teenuse sisu, töökorraldust ning kvaliteedi ja patsiendiohutuse tagamist. Samal ajal lihtsustatakse tegevusloa menetlust, kasutades rohkem registrites juba olemasolevaid andmeid ja vähendades dubleerivat asjaajamist.\nTäpsustatakse ka tervishoiutöötaja registreeringu peatamise aluseid. Terviseamet saab sekkuda, kui tervishoiutöötaja rikub oluliselt või korduvalt kutse- või erialanõudeid või tema tegevus ohustab patsiendi turvalisust või ra",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/200e1b1b-0dab-4e2f-9a4e-fc52c4b705de",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/200e1b1b-0dab-4e2f-9a4e-fc52c4b705de"
+  },
+  {
+   "eelnou_nr": "1005 SE",
+   "pealkiri": "Maksukorralduse seaduse ja töövaidluse lahendamise seaduse muutmise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Töövaidluse lahendamiseks on Eestis võimalik pöörduda kas töövaidluskomisjoni (TVK) või kohtusse. TVK on Tööinspektsiooni (TI) juures asuv sõltumatu kohtuväline organ, mida juhivad seaduses sätestatud tingimustele vastavad juhid, kelle nimetavad ametisse valdkonna eest vastutavad ministrid. \nEelnõuga muudetakse töövaidluskomisjonide juhatajate värbamise ja arendamise korda, et pöörata senisest rohkem tähelepanu nende teadmistele ametisse asumisel ning oskuste hoidmisele ja arendamisele. Eestis tegutseb kaheksa töövaidluskomisjoni, mis lahendavad kohtuväliselt töötajate ja tööandjate vaidlusi",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-15",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-11-25",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-07",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-17",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ea8635b6-40d0-48af-99a0-6d0aa4df99ed",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/ea8635b6-40d0-48af-99a0-6d0aa4df99ed"
+  },
+  {
+   "eelnou_nr": "1002 SE",
+   "pealkiri": "Euroopa Parlamendi ja nõukogu määruse (EL) 2024/2747, millega luuakse siseturu hädaolukorra ja vastupanuvõimega seotud meetmete raamistik ning muudetakse nõukogu määrust (EÜ) nr 2679/98 (siseturu hädaolukorra ja vastupanuvõime määrus), rakendamise seadus",
+   "algatatud": "2026-09-14",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga luuakse Eestis valmisolek rakendada Euroopa Liidu ühtseid reegleid, mis aitavad hoida siseturgu toimimas ka suuremate kriiside ajal. COVID-19 pandeemia, energiakriisi ja Venemaa agressioonisõja kogemustele tuginevate reeglite eesmärk on ennetada kaupade, teenuste ja inimeste vaba liikumise takistusi ning oluliste kaupade ja teenuste puudust.\nEestis hakkab kriisidega seotud teabevahetust ja koostööd koordineerima Majandus- ja Kommunikatsiooniministeerium, kes kaasab praktiliste ülesannete täitmisse Eesti Varude Keskuse. Kriisi korral võimaldavad uued reeglid muu hulgas jälgida oluliste kaupade tarneahelaid, korraldada ühishankeid ning viimase abinõuna küsida ettevõtetelt vajalikku te",
+   "menetlus": [
+    [
+     "2026-09-14",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-17",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8573b995-ffcd-492d-8b6d-d8692fb87ed1",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/8573b995-ffcd-492d-8b6d-d8692fb87ed1"
+  },
+  {
    "eelnou_nr": "999 SE",
    "pealkiri": "Rahvatervishoiu seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (tervishoiu ja sotsiaalvaldkonna koostöö)",
    "algatatud": "2026-09-14",
    "seis": "menetluses (II lugemine)",
-   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "staatus_api": "SAADETUD_II_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -33748,7 +34150,7 @@
    "pealkiri": "Rahvatervishoiu seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus (rehabilitatsioonisüsteemi muutmine)",
    "algatatud": "2026-09-14",
    "seis": "menetluses (II lugemine)",
-   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "staatus_api": "SAADETUD_II_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -33769,250 +34171,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/526ded76-a41e-4885-a258-2fd8d420e475",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/526ded76-a41e-4885-a258-2fd8d420e475"
-  },
-  {
-   "eelnou_nr": "1001 SE",
-   "pealkiri": "Sotsiaalhoolekande seaduse ja sotsiaalseadustiku üldosa seaduse muutmise seadus (erihoolekandeteenused)",
-   "algatatud": "2026-09-14",
-   "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on lihtsustada erihoolekandeteenuste taotlemist, inimese abivajaduse hindamist ja teenusele suunamist. Praegu peavad inimene, kohalik omavalitsus ja Sotsiaalkindlustusamet sageli samu andmeid korduvalt esitama või koguma ning abivajadust paralleelselt hindama. Muudatusega võimaldatakse kohalikel omavalitsustel ja Sotsiaalkindlustusametil olemasolevaid hindamisandmeid ristkasutada ning erihoolekandeteenuste menetlused viiakse STAR-i. Teenusele suunamisel hakatakse senisest enam arvestama ka inimese abivajaduse kiireloomulisust.\nInimese ja tema lähedaste jaoks tähendab muudatus vähem asjaajamist ja andmete korduvat esitamist ning paremat võimalust saada abi vastavalt vajaduse ki",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-12-11",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c5503d50-2470-4d81-bef6-e8f709e7a726",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c5503d50-2470-4d81-bef6-e8f709e7a726"
-  },
-  {
-   "eelnou_nr": "1008 SE",
-   "pealkiri": "Äriseadustiku ja teiste seaduste muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõu eesmärgiks on muuta ettevõtluskeskkonna reegleid paindlikumaks ja vähendada ühingute halduskoormust. Lihtsustatakse muu hulgas osanike ja aktsionäride koosolekute kvoorumi, osakapitali sissemakse, nõukogu koosolekute ning üldkoosoleku kutsete nõudeid. Samuti laiendatakse osanike ja aktsionäride õigust saada teavet ühingu ja selle tütarettevõtete kohta.\nOluliselt muudetakse osaühingu osade võõrandamise korda. Edaspidi saavad pooled ise kokku leppida, millal osa üle läheb ning osa üleminek ei sõltu enam äriregistri kandest. Äriregistris olev osanike nimekiri muutub deklaratiivseks ja seda hakkab pidama juhatus.\nUue võimalusena saab asutada erasihtasutuse ehk erahuvides tegutseva sihtasu",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-12-10",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/bd461960-bd69-460e-8331-b5d438ec8e0e",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/bd461960-bd69-460e-8331-b5d438ec8e0e"
-  },
-  {
-   "eelnou_nr": "990 SE",
-   "pealkiri": "Kinnisasja omandamise kitsendamise seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Kinnisasjade omandamist reguleerivas kehtivas õigusruumis ei ole julgeolekuohtudele vastamiseks ja nende ennetamiseks piisavalt meetmeid – kehtivad kitsendused on piiratud üksnes 1999. aasta haldusjaotuse põhise piirangualaga. Samas on mujal Eestis hulgaliselt riigi julgeoleku seisukohalt olulisi asukohti, kus kinnisasja omandamisega võivad kaasneda julgeolekuohud. Seetõttu ajakohastatakse piiranguala määratlemist ja laiendatakse kitsenduste regulatsiooni.\nEelnõuga luuakse volitusnorm, mille alusel nimetatakse kinnisasja omandamise kaudu Eesti riigi julgeolekut või avalikku korda ohustavad riigid. See võimaldab keelata pikaajalise elaniku elamisloata või alalise elamisõiguseta Venemaa ja Val",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-17",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-12-10",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e"
-  },
-  {
-   "eelnou_nr": "989 SE",
-   "pealkiri": "Päästeseaduse ja teiste seaduste muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on tagada Häirekeskuse toimepidevus. Muudatustes  nähakse ette võimalus peatada Häirekeskuse tööd häiriv tegevus ja teatud juhtudel ka võimalus isikuid karistada Häirekeskuse töö häirimise eest. Piiritletakse Päästeameti rolli kiirabibrigaadi abistamisel. Antakse õiguslik alus Päästeameti abi kaasamiseks kiirabiväljakutsete käigus (nt. abistada kiirabi valdusesse sisenemisel ust või väravat füüsilise jõuga avada või muud takistust kõrvaldada).",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/13afa631-b683-4dd9-8297-5b6278b9d967",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/13afa631-b683-4dd9-8297-5b6278b9d967"
-  },
-  {
-   "eelnou_nr": "991 SE",
-   "pealkiri": "Raamatupidamise seaduse, audiitortegevuse seaduse ning kindlustusandja kriisi ennetamise ja lahendamise seaduse muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga vähendatakse oluliselt ettevõtjate kestlikkusaruandluse kohustust. Edaspidi peavad kestlikkusaruande esitama ainult väga suured äriühingud, kelle eelmise aasta müügitulu oli üle 450 miljoni euro ja kellel oli majandusaasta jooksul keskmiselt üle 1000 töötaja. Eestis puudutab see hinnanguliselt umbes 10 raamatupidamiskohustuslast.\nMuudatuse eesmärk on vähendada ettevõtjate halduskoormust ja muuta aruandluskohustus proportsionaalsemaks. Väiksemad ja keskmise suurusega ettevõtjad saavad soovi korral kestlikkusaruandeid jätkuvalt koostada vabatahtliku standardi alusel. Samuti kaitstakse suurte kestlikkusaruandjate väärtusahelasse kuuluvaid väiksemaid ettevõtjaid liigse aruandluskoormuse",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8b6f1418-66df-4909-816b-90b3a4fff6fe",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/8b6f1418-66df-4909-816b-90b3a4fff6fe"
-  },
-  {
-   "eelnou_nr": "1005 SE",
-   "pealkiri": "Maksukorralduse seaduse ja töövaidluse lahendamise seaduse muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "vastu võetud",
-   "staatus_api": "VALJAKUULUTATUD",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Töövaidluse lahendamiseks on Eestis võimalik pöörduda kas töövaidluskomisjoni (TVK) või kohtusse. TVK on Tööinspektsiooni (TI) juures asuv sõltumatu kohtuväline organ, mida juhivad seaduses sätestatud tingimustele vastavad juhid, kelle nimetavad ametisse valdkonna eest vastutavad ministrid. \nEelnõuga muudetakse töövaidluskomisjonide juhatajate värbamise ja arendamise korda, et pöörata senisest rohkem tähelepanu nende teadmistele ametisse asumisel ning oskuste hoidmisele ja arendamisele. Eestis tegutseb kaheksa töövaidluskomisjoni, mis lahendavad kohtuväliselt töötajate ja tööandjate vaidlusi",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-11-25",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ],
-    [
-     "2026-12-07",
-     "VALJAKUULUTATUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ea8635b6-40d0-48af-99a0-6d0aa4df99ed",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/ea8635b6-40d0-48af-99a0-6d0aa4df99ed"
-  },
-  {
-   "eelnou_nr": "987 SE",
-   "pealkiri": "Meresõiduohutuse seaduse muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "vastu võetud",
-   "staatus_api": "VALJAKUULUTATUD",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga muudetakse meresõiduohutuse seaduse veeteetasude regulatsiooni. Muudatustega kehtestatakse veeteetasu soodustused laevade keskkonnanäitajate alusel, et soodustada keskkonnasõbralike laevade kasutamist ja investeeringuid rohetehnoloogiatesse.\nMerematkelaevade ühikuhinda ja ühe laevakülastuse eest makstava veeteetasu ülempiiri tõstetakse, et ühtlustada need teiste laevatüüpide tasumääradega.\nLisaks kaotatakse erand, mille kohaselt oli ankrualal punkerdamine veeteetasu maksmisest vabastatud. Kuna tegemist võib olla keskkonnaohtliku tegevusega, ei ole erandi säilitamine põhjendatud. Samas jääb veeteetasust vabastus kehtima alternatiiv- ja taastuvkütuste punkerdamisel.",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ],
-    [
-     "2026-11-24",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
-    ],
-    [
-     "2026-12-07",
-     "VALJAKUULUTATUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6755fbaa-5a4b-4982-a47f-4e572edbb9d5",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6755fbaa-5a4b-4982-a47f-4e572edbb9d5"
-  },
-  {
-   "eelnou_nr": "1006 SE",
-   "pealkiri": "Isikuandmete kaitse seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga muudetakse selgemaks, millal ja mis eesmärgil võib ilma inimese nõusolekuta kasutada tema isikuandmeid teadus- ja ajaloouuringutes, avaliku sektori uuringutes ning riikliku statistika koostamisel. Praeguste reeglite rakendamisel on tekkinud ebaselgust, mistõttu täpsustatakse, kes ja millistel tingimustel võib selliseid andmeid kasutada. Üks olulisemaid muudatusi puudutab avaliku sektori asutusi. Praegu saab isikuandmeid uuringuteks kasutada eelkõige poliitika kujundamiseks. Edaspidi saaks neid analüüsida laiemalt avalike ülesannete paremaks täitmiseks, näiteks teenuste arendamiseks ja innovatsiooniks. Näiteks saaks riigiasutus analüüsida teenuste kasutajate andmeid, et selgitada väl",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/433b340c-1e06-4fc5-8a57-cbc18af2b314",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/433b340c-1e06-4fc5-8a57-cbc18af2b314"
   },
   {
    "eelnou_nr": "992 SE",
@@ -34132,33 +34290,6 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/b73269ee-839d-422c-b188-f26011785077"
   },
   {
-   "eelnou_nr": "1002 SE",
-   "pealkiri": "Euroopa Parlamendi ja nõukogu määruse (EL) 2024/2747, millega luuakse siseturu hädaolukorra ja vastupanuvõimega seotud meetmete raamistik ning muudetakse nõukogu määrust (EÜ) nr 2679/98 (siseturu hädaolukorra ja vastupanuvõime määrus), rakendamise seadus",
-   "algatatud": "2026-09-14",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga luuakse Eestis valmisolek rakendada Euroopa Liidu ühtseid reegleid, mis aitavad hoida siseturgu toimimas ka suuremate kriiside ajal. COVID-19 pandeemia, energiakriisi ja Venemaa agressioonisõja kogemustele tuginevate reeglite eesmärk on ennetada kaupade, teenuste ja inimeste vaba liikumise takistusi ning oluliste kaupade ja teenuste puudust.\nEestis hakkab kriisidega seotud teabevahetust ja koostööd koordineerima Majandus- ja Kommunikatsiooniministeerium, kes kaasab praktiliste ülesannete täitmisse Eesti Varude Keskuse. Kriisi korral võimaldavad uued reeglid muu hulgas jälgida oluliste kaupade tarneahelaid, korraldada ühishankeid ning viimase abinõuna küsida ettevõtetelt vajalikku te",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-17",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/8573b995-ffcd-492d-8b6d-d8692fb87ed1",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/8573b995-ffcd-492d-8b6d-d8692fb87ed1"
-  },
-  {
    "eelnou_nr": "1003 SE",
    "pealkiri": "Platvormitöö seadus",
    "algatatud": "2026-09-14",
@@ -34235,33 +34366,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/69ceff9b-472e-4c38-b8e8-e19364f68c93",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/69ceff9b-472e-4c38-b8e8-e19364f68c93"
-  },
-  {
-   "eelnou_nr": "1000 SE",
-   "pealkiri": "Tervishoiuteenuste korraldamise seaduse ja Kaitseväe korralduse seaduse muutmise seadus (tegevusloa ja registreeringuga seotud muudatused)",
-   "algatatud": "2026-09-14",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on ajakohastada tervishoiuteenuste korraldust, tugevdada patsiendiohutust ning anda Terviseametile paremad võimalused hinnata tervishoiuteenuste kvaliteeti. Tegevusloa andmisel saab Terviseamet edaspidi lisaks vormilistele nõuetele hinnata ka teenuse sisu, töökorraldust ning kvaliteedi ja patsiendiohutuse tagamist. Samal ajal lihtsustatakse tegevusloa menetlust, kasutades rohkem registrites juba olemasolevaid andmeid ja vähendades dubleerivat asjaajamist.\nTäpsustatakse ka tervishoiutöötaja registreeringu peatamise aluseid. Terviseamet saab sekkuda, kui tervishoiutöötaja rikub oluliselt või korduvalt kutse- või erialanõudeid või tema tegevus ohustab patsiendi turvalisust või ra",
-   "menetlus": [
-    [
-     "2026-09-14",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-15",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/200e1b1b-0dab-4e2f-9a4e-fc52c4b705de",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/200e1b1b-0dab-4e2f-9a4e-fc52c4b705de"
   },
   {
    "eelnou_nr": "1012 OE",
@@ -34871,7 +34975,7 @@
    "pealkiri": "Perehüvitiste seaduse muutmise seadus",
    "algatatud": "2026-09-23",
    "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Sotsiaalkomisjon"
@@ -34890,6 +34994,14 @@
     [
      "2026-12-11",
      "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-18",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-23",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0b2c2360-eded-46c6-986c-131b4645d05f",
@@ -35162,8 +35274,8 @@
    "eelnou_nr": "1031 SE",
    "pealkiri": "Isikunimeseadus",
    "algatatud": "2026-09-28",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
+   "seis": "menetluses (III lugemine)",
+   "staatus_api": "SAADETUD_III_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -35302,11 +35414,46 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/9f123b3c-7310-493f-818d-6a0e4b7fd3a7"
   },
   {
+   "eelnou_nr": "1036 SE",
+   "pealkiri": "Ravikindlustuse seaduse ja teiste seaduste muutmise seadus (abivahendite ja meditsiiniseadmete reform)",
+   "algatatud": "2026-09-29",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Seadust muudetakse, et viia läbi abivahendite ja meditsiiniseadmete reform. Praegu eri süsteemides olevad abivahendid ja meditsiiniseadmed koondatakse ühtsete reeglite alla, et vajalike toodete saamine muutuks inimese jaoks lihtsamaks.\nAbivahendi vajaduse tõendamine muutub digitaalseks ning pabertõendid asenduvad meditsiiniseadme kaartidega. Suurte tervisekulude korral rakendub automaatselt täiendav ravimi- ja meditsiiniseadmehüvitis, mis aitab vähendada inimese omaosalust. Meditsiiniseadme kaarti saavad edaspidi välja kirjutada ka teised pädevad spetsialistid, mis vähendab arstide töökoormust. Samuti kehtestatakse Tervisekassa soodustusega meditsiiniseadmetele maksimaalsed hinnalaed, et pii",
+   "menetlus": [
+    [
+     "2026-09-29",
+     "ALGATATUD"
+    ],
+    [
+     "2026-09-29",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-17",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/38dd8731-5f0d-4e3b-966a-eaca337e2f57",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/38dd8731-5f0d-4e3b-966a-eaca337e2f57"
+  },
+  {
    "eelnou_nr": "1037 SE",
    "pealkiri": "2027. aasta riigieelarve seadus",
    "algatatud": "2026-09-29",
    "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -35327,37 +35474,18 @@
     [
      "2026-12-11",
      "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-14",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-22",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/776c8e2a-5c25-469a-863f-f1abcb5470b8",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/776c8e2a-5c25-469a-863f-f1abcb5470b8"
-  },
-  {
-   "eelnou_nr": "1036 SE",
-   "pealkiri": "Ravikindlustuse seaduse ja teiste seaduste muutmise seadus (abivahendite ja meditsiiniseadmete reform)",
-   "algatatud": "2026-09-29",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Seadust muudetakse, et viia läbi abivahendite ja meditsiiniseadmete reform. Praegu eri süsteemides olevad abivahendid ja meditsiiniseadmed koondatakse ühtsete reeglite alla, et vajalike toodete saamine muutuks inimese jaoks lihtsamaks.\nAbivahendi vajaduse tõendamine muutub digitaalseks ning pabertõendid asenduvad meditsiiniseadme kaartidega. Suurte tervisekulude korral rakendub automaatselt täiendav ravimi- ja meditsiiniseadmehüvitis, mis aitab vähendada inimese omaosalust. Meditsiiniseadme kaarti saavad edaspidi välja kirjutada ka teised pädevad spetsialistid, mis vähendab arstide töökoormust. Samuti kehtestatakse Tervisekassa soodustusega meditsiiniseadmetele maksimaalsed hinnalaed, et pii",
-   "menetlus": [
-    [
-     "2026-09-29",
-     "ALGATATUD"
-    ],
-    [
-     "2026-09-29",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/38dd8731-5f0d-4e3b-966a-eaca337e2f57",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/38dd8731-5f0d-4e3b-966a-eaca337e2f57"
   },
   {
    "eelnou_nr": "1038 OE",
@@ -35390,8 +35518,8 @@
    "eelnou_nr": "1039 SE",
    "pealkiri": "Perehüvitiste seaduse muutmise seadus",
    "algatatud": "2026-09-30",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Konservatiivse Rahvaerakonna fraktsioon"
@@ -35449,8 +35577,8 @@
    "eelnou_nr": "1043 SE",
    "pealkiri": "Investeerimisfondide seaduse ja teiste seaduste muutmise seadus",
    "algatatud": "2026-10-12",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -35467,6 +35595,14 @@
     [
      "2026-10-13",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/5da2875d-0d95-4a32-b5b9-8652b8c4e31a",
@@ -35476,8 +35612,8 @@
    "eelnou_nr": "1041 SE",
    "pealkiri": "Eesti Rahvusringhäälingu seaduse muutmise seadus",
    "algatatud": "2026-10-12",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -35494,6 +35630,14 @@
     [
      "2026-10-13",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9807bd2a-f08f-49e2-8a57-9407a0b1a575",
@@ -35530,8 +35674,8 @@
    "eelnou_nr": "1055 SE",
    "pealkiri": "Kriisiolukorra ja riigikaitse seaduse täiendamise seadus (tuumarelvade Eestis paiknemine)",
    "algatatud": "2026-10-12",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Varro Vooglaid"
@@ -35918,8 +36062,8 @@
    "eelnou_nr": "1056 SE",
    "pealkiri": "Kaitseväeteenistuse seaduse muutmise seadus",
    "algatatud": "2026-10-13",
-   "seis": "TEINE_LUGEMINE_KATKESTATUD",
-   "staatus_api": "II_LUGEMINE_KATKESTATUD",
+   "seis": "TEISE_LUGEMISE_JATKAMINE",
+   "staatus_api": "SAADETUD_II_LUGEMISE_JATKAMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Riigikaitsekomisjon"
@@ -35943,8 +36087,8 @@
    "eelnou_nr": "1057 OE",
    "pealkiri": "Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele kehtestada ajutine piirikontroll Eesti lõuna- ja põhjapiiril”",
    "algatatud": "2026-10-14",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "tagasi lükatud",
+   "staatus_api": "TAGASI_LYKATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Konservatiivse Rahvaerakonna fraktsioon"
@@ -35970,8 +36114,8 @@
    "eelnou_nr": "1058 OE",
    "pealkiri": "Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele valmistada ette ja taastada sõjaväestatud piirivalve eraldi ametina”",
    "algatatud": "2026-10-14",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Konservatiivse Rahvaerakonna fraktsioon"
@@ -36050,11 +36194,74 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/0207fff0-d3c0-4d3a-b106-40c26b501a49"
   },
   {
+   "eelnou_nr": "1065 AE",
+   "pealkiri": "Riigikogu avaldus „Eesti Vabariigi põhiseadusliku järjepidevuse kinnitamisest\"",
+   "algatatud": "2026-10-19",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Eerik-Niiles Kross",
+    "Ando Kiviberg",
+    "Maris Lauri",
+    "Andres Sutt",
+    "Eero Merilind",
+    "Signe Kivi",
+    "Madis Timpson",
+    "Tõnis Lukas",
+    "Lauri Hussar",
+    "Luisa Värk",
+    "Mart Võrklaev",
+    "Signe Riisalo",
+    "Mihkel Lees",
+    "Õnne Pillak",
+    "Annely Akkermann",
+    "Yoko Alender",
+    "Margit Sutrop",
+    "Maria Jufereva-Skuratovski",
+    "Pipi-Liis Siemann",
+    "Jüri Jaanson",
+    "Kristina Šmigun-Vähi",
+    "Vilja Toomast",
+    "Timo Suslov",
+    "Hanah Lahe",
+    "Mait Klaassen",
+    "Maido Ruusmann"
+   ],
+   "algatajate_fraktsioonid": [
+    "Eesti 200",
+    "Fraktsioonitud",
+    "Isamaa",
+    "Reformierakond"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on taaskinnitada Eesti Vabariigi riiklikku ja põhiseaduslikku järjepidevust ning selgitada selle tähendust Riigikogu varasemate ajaloolis-poliitiliste avalduste tõlgendamisel. Eesti Vabariik on sama riik, mis kuulutati välja 24. veebruaril 1918. Okupatsioonid takistasid Eesti riigil oma võimu teostada, kuid ei lõpetanud tema õiguslikku olemasolu. 1991. aastal taastati selle riigi faktiline iseseisvus ning 1992. aasta põhiseaduse alusel asusid Eestis tegevusse uued põhiseaduslikud riigiorganid. Eelnõu esitamise vahetu ajend on Riigikogu 30. septembri 2026. aasta avaldus „Autoritaarkorrast ja Eesti Vabariigi Riigikogu vaigistamisest 1934. aastal“. Eelnõu esitajad peavad vajaliku",
+   "menetlus": [
+    [
+     "2026-10-19",
+     "ALGATATUD"
+    ],
+    [
+     "2026-10-20",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_RT"
+    ],
+    [
+     "2026-12-18",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9fdd9d7d-0647-4d20-9099-697ea4d08ec8",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/9fdd9d7d-0647-4d20-9099-697ea4d08ec8"
+  },
+  {
    "eelnou_nr": "1062 SE",
    "pealkiri": "Võlaõigusseaduse ja teiste seaduste muutmise seadus (üüriõigus)",
    "algatatud": "2026-10-19",
    "seis": "menetluses (II lugemine)",
-   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "staatus_api": "SAADETUD_II_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36078,10 +36285,10 @@
   },
   {
    "eelnou_nr": "1064 SE",
-   "pealkiri": "Vabariigi Valitsuse seaduse ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "pealkiri": "Vabariigi Valitsuse seaduse, keskkonnaseire seaduse ning tuumaenergia ja -ohutuse seaduse muutmise seadus",
    "algatatud": "2026-10-19",
    "seis": "menetluses (II lugemine)",
-   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "staatus_api": "SAADETUD_II_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36143,61 +36350,6 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/5c62d4cc-0b54-4532-8c41-653b8d28026f"
   },
   {
-   "eelnou_nr": "1065 AE",
-   "pealkiri": "Riigikogu avaldus „Eesti Vabariigi põhiseadusliku järjepidevuse kinnitamisest\"",
-   "algatatud": "2026-10-19",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Eerik-Niiles Kross",
-    "Ando Kiviberg",
-    "Maris Lauri",
-    "Andres Sutt",
-    "Eero Merilind",
-    "Signe Kivi",
-    "Madis Timpson",
-    "Tõnis Lukas",
-    "Lauri Hussar",
-    "Luisa Värk",
-    "Mart Võrklaev",
-    "Signe Riisalo",
-    "Mihkel Lees",
-    "Õnne Pillak",
-    "Annely Akkermann",
-    "Yoko Alender",
-    "Margit Sutrop",
-    "Maria Jufereva-Skuratovski",
-    "Pipi-Liis Siemann",
-    "Jüri Jaanson",
-    "Kristina Šmigun-Vähi",
-    "Vilja Toomast",
-    "Timo Suslov",
-    "Hanah Lahe",
-    "Mait Klaassen",
-    "Maido Ruusmann"
-   ],
-   "algatajate_fraktsioonid": [
-    "Eesti 200",
-    "Fraktsioonitud",
-    "Isamaa",
-    "Reformierakond"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on taaskinnitada Eesti Vabariigi riiklikku ja põhiseaduslikku järjepidevust ning selgitada selle tähendust Riigikogu varasemate ajaloolis-poliitiliste avalduste tõlgendamisel. Eesti Vabariik on sama riik, mis kuulutati välja 24. veebruaril 1918. Okupatsioonid takistasid Eesti riigil oma võimu teostada, kuid ei lõpetanud tema õiguslikku olemasolu. 1991. aastal taastati selle riigi faktiline iseseisvus ning 1992. aasta põhiseaduse alusel asusid Eestis tegevusse uued põhiseaduslikud riigiorganid. Eelnõu esitamise vahetu ajend on Riigikogu 30. septembri 2026. aasta avaldus „Autoritaarkorrast ja Eesti Vabariigi Riigikogu vaigistamisest 1934. aastal“. Eelnõu esitajad peavad vajaliku",
-   "menetlus": [
-    [
-     "2026-10-19",
-     "ALGATATUD"
-    ],
-    [
-     "2026-10-20",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9fdd9d7d-0647-4d20-9099-697ea4d08ec8",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/9fdd9d7d-0647-4d20-9099-697ea4d08ec8"
-  },
-  {
    "eelnou_nr": "1061 SE",
    "pealkiri": "Elektroonilise side seaduse ja sellest tulenevalt teiste seaduste muutmise seadus",
    "algatatud": "2026-10-19",
@@ -36228,8 +36380,8 @@
    "eelnou_nr": "1066 SE",
    "pealkiri": "Liiklusseaduse muutmise seadus",
    "algatatud": "2026-10-20",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Keskerakonna fraktsioon"
@@ -36288,8 +36440,8 @@
    "eelnou_nr": "1068 SE",
    "pealkiri": "Riigikogu valimiste seaduse muutmise seadus",
    "algatatud": "2026-10-21",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Konservatiivse Rahvaerakonna fraktsioon"
@@ -36315,8 +36467,8 @@
    "eelnou_nr": "1069 SE",
    "pealkiri": "Käibemaksuseaduse muutmise seadus",
    "algatatud": "2026-10-26",
-   "seis": "menetluses (III lugemine)",
-   "staatus_api": "SAADETUD_III_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "VALJAKUULUTATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36333,6 +36485,14 @@
     [
      "2026-10-27",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-16",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-30",
+     "VALJAKUULUTATUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/97a7b1f7-d057-4ff9-842b-33f39025532c",
@@ -36520,8 +36680,8 @@
    "eelnou_nr": "1076 OE",
    "pealkiri": "Riigikogu otsus „Rahvahääletuse korraldamine eutanaasia seadustamise küsimuses“",
    "algatatud": "2026-10-29",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti 200 fraktsioon"
@@ -36547,8 +36707,8 @@
    "eelnou_nr": "1077 SE",
    "pealkiri": "Kohalike maksude seaduse muutmise seadus",
    "algatatud": "2026-10-29",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Jaak Aab",
@@ -36613,11 +36773,38 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/7bc7e014-aa4a-4175-870c-a72e129342e2"
   },
   {
+   "eelnou_nr": "1081 SE",
+   "pealkiri": "Maakatastriseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-11-09",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga muudetakse maakatastri ja kinnistusraamatu andmed selgemaks ning lihtsustatakse kinnisasjadega seotud asjaajamist. Muudatuste eesmärk on parandada registrite andmete kooskõla ja vältida olukordi, kus kinnistu piiride täpsustamisel ilmnevad vastuolud jäävad maaomanikele ja teistele osapooltele märkamatuks.\nEdaspidi peab kinnistu piiride parandamisel või täpsustamisel selgunud vastuolu, näiteks servituudi või tehnovõrgu tegeliku asukoha ja registrikande vahel, olema nähtav nii maakatastris kui ka kinnistusraamatus. See aitab ennetada probleeme kinnisvara müümisel, pärimisel, ehitamisel või võimalike vaidluste korral.\nSamuti lihtsustatakse avalikes huvides rajatud tehnovõrkude ja -raja",
+   "menetlus": [
+    [
+     "2026-11-09",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-10",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/63a27f92-c5eb-4c2c-b5ec-e86a6130f167",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/63a27f92-c5eb-4c2c-b5ec-e86a6130f167"
+  },
+  {
    "eelnou_nr": "1080 SE",
    "pealkiri": "Ravimiseaduse muutmise seadus",
    "algatatud": "2026-11-09",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36640,11 +36827,11 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/d139c9c6-1caa-4470-90c1-0e2379072f9d"
   },
   {
-   "eelnou_nr": "1081 SE",
-   "pealkiri": "Maakatastriseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "eelnou_nr": "1079 SE",
+   "pealkiri": "Liiklusseaduse muutmise seadus",
    "algatatud": "2026-11-09",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36652,7 +36839,7 @@
    "algatajate_fraktsioonid": [
     "Vabariigi Valitsus"
    ],
-   "kokkuvote": "Eelnõuga muudetakse maakatastri ja kinnistusraamatu andmed selgemaks ning lihtsustatakse kinnisasjadega seotud asjaajamist. Muudatuste eesmärk on parandada registrite andmete kooskõla ja vältida olukordi, kus kinnistu piiride täpsustamisel ilmnevad vastuolud jäävad maaomanikele ja teistele osapooltele märkamatuks.\nEdaspidi peab kinnistu piiride parandamisel või täpsustamisel selgunud vastuolu, näiteks servituudi või tehnovõrgu tegeliku asukoha ja registrikande vahel, olema nähtav nii maakatastris kui ka kinnistusraamatus. See aitab ennetada probleeme kinnisvara müümisel, pärimisel, ehitamisel või võimalike vaidluste korral.\nSamuti lihtsustatakse avalikes huvides rajatud tehnovõrkude ja -raja",
+   "kokkuvote": "Eelnõuga luuakse võimalus erakorralistes oludes, näiteks lumetormi, kütusepuuduse või muu kriisi ajal, ajutiselt leevendada autojuhtide sõidu- ja puhkeaja nõudeid, et tagada elutähtsate kaupade vedu ja oluliste transpordiühenduste toimimine. Valdkonna eest vastutav minister saab kehtestada kiireloomulise erandi kuni 30 päevaks, teavitades sellest Euroopa Komisjoni, või pikemaajalise erandi komisjoni eelneval loal. Erandite rakendamisel peavad jätkuvalt olema tagatud liiklusohutus ja juhtide tööaja üldnõuete järgimine.",
    "menetlus": [
     [
      "2026-11-09",
@@ -36663,8 +36850,8 @@
      "MENETLUSSE_VOETUD"
     ]
    ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/63a27f92-c5eb-4c2c-b5ec-e86a6130f167",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/63a27f92-c5eb-4c2c-b5ec-e86a6130f167"
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0076741f-aa4e-4994-bec0-eb2688e68a9c",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/0076741f-aa4e-4994-bec0-eb2688e68a9c"
   },
   {
    "eelnou_nr": "1083 OE",
@@ -36698,33 +36885,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/97b6af04-4000-4930-9f3d-1e0e4f5bb4c6",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/97b6af04-4000-4930-9f3d-1e0e4f5bb4c6"
-  },
-  {
-   "eelnou_nr": "1079 SE",
-   "pealkiri": "Liiklusseaduse muutmise seadus",
-   "algatatud": "2026-11-09",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga luuakse võimalus erakorralistes oludes, näiteks lumetormi, kütusepuuduse või muu kriisi ajal, ajutiselt leevendada autojuhtide sõidu- ja puhkeaja nõudeid, et tagada elutähtsate kaupade vedu ja oluliste transpordiühenduste toimimine. Valdkonna eest vastutav minister saab kehtestada kiireloomulise erandi kuni 30 päevaks, teavitades sellest Euroopa Komisjoni, või pikemaajalise erandi komisjoni eelneval loal. Erandite rakendamisel peavad jätkuvalt olema tagatud liiklusohutus ja juhtide tööaja üldnõuete järgimine.",
-   "menetlus": [
-    [
-     "2026-11-09",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-10",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0076741f-aa4e-4994-bec0-eb2688e68a9c",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/0076741f-aa4e-4994-bec0-eb2688e68a9c"
   },
   {
    "eelnou_nr": "1085 SE",
@@ -36847,40 +37007,46 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/84e260fd-22d4-48fc-bae6-c658280c79e4"
   },
   {
-   "eelnou_nr": "1094 SE",
-   "pealkiri": "Vangistusseaduse § 31¹ muutmise seadus",
+   "eelnou_nr": "1093 OE",
+   "pealkiri": "Riigikogu otsus „Riigigarantii andmine Multilateraalsele Investeeringute Tagamise Agentuurile Ukraina ülesehitamise ja majanduse toetamiseks\"",
    "algatatud": "2026-11-16",
    "seis": "vastu võetud",
-   "staatus_api": "SAADETUD_VABARIIGI_PRESIDENDILE",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
-    "Õiguskomisjon"
+    "Vabariigi Valitsus"
    ],
-   "algatajate_fraktsioonid": [],
-   "kokkuvote": "Eelnõu on seotud  Riigikohtu 17.06.2026. a otsusega, milles tunnistati põhiseadusvastaseks kinnipeetavate internetikasutamist reguleerivad sätted.  Eelnõus antakse vangistusseaduse §-le 31¹ (Interneti kasutamine) uus sõnastus. \nLuuakse uus regulatsiooni, mis võimaldab kinnipeetavatel kasutada tänapäevaseid digilahendusi ulatuses, mis toetab nende õiguste teostamist ja taasühiskonnastamist, tagades samal ajal vangla julgeoleku, korra ning vanglateenistuse järelevalve.",
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga tehakse Riigikogule ettepanek anda Maailmapanga Gruppi kuuluvale Multilateraalsele Investeeringute Tagamise Agentuurile (MIGA) 10 miljoni euro suurune riigigarantii Ukraina ülesehitamise ja majanduse toetamiseks.",
    "menetlus": [
     [
      "2026-11-16",
      "ALGATATUD"
     ],
     [
-     "2026-11-17",
+     "2026-11-16",
      "MENETLUSSE_VOETUD"
     ],
     [
-     "2026-12-10",
-     "SAADETUD_VABARIIGI_PRESIDENDILE"
+     "2026-12-17",
+     "SAADETUD_RT"
+    ],
+    [
+     "2026-12-19",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/26337a05-494f-471c-906f-736fe06bae55",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/26337a05-494f-471c-906f-736fe06bae55"
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f48d65e0-1c23-4264-beac-7a3ec3f1ccc4",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/f48d65e0-1c23-4264-beac-7a3ec3f1ccc4"
   },
   {
    "eelnou_nr": "1089 SE",
    "pealkiri": "Võlaõigusseaduse ja tarbijakaitseseaduse muutmise seadus (parandamisõigus)",
    "algatatud": "2026-11-16",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -36901,6 +37067,97 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/7adeffd7-5271-47e5-9f53-955fd12f1f3c",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/7adeffd7-5271-47e5-9f53-955fd12f1f3c"
+  },
+  {
+   "eelnou_nr": "1091 SE",
+   "pealkiri": "Veeseaduse ja teiste seaduste muutmise seadus",
+   "algatatud": "2026-11-16",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõu eesmärk on suurendada joogivee ohutust ja vähendada riski, et veetorudest, segistitest ja muudest joogiveega kokkupuutuvatest toodetest satuks vette tervisele ohtlikke aineid või mikroobe. Selleks hakkavad alates 31. detsembrist 2026 kehtima Euroopa Liidu ühtsed hügieeninõuded, millele tootjad ja müüjad peavad tagama oma toodete vastavuse. Eestis hakkab nõuete täitmise üle järelevalvet tegema Tarbijakaitse ja Tehnilise Järelevalve Amet. Olemasolevaid veesüsteeme ümber ehitama ei pea, kuid uued paigaldatavad tooted peavad nõuetele vastama. Lisaks saab Terviseamet edaspidi hinnata joogiveega seotud riske ka suurtes tehastes ja tööhoonetes ning vajaduse korral nõuda täiendavaid veeanalüü",
+   "menetlus": [
+    [
+     "2026-11-16",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-17",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/699d62c8-f589-431f-88ae-abe7c75b3148",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/699d62c8-f589-431f-88ae-abe7c75b3148"
+  },
+  {
+   "eelnou_nr": "1092 SE",
+   "pealkiri": "Avaliku teabe seaduse täiendamise seadus (agendikood)",
+   "algatatud": "2026-11-16",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Eelnõuga luuakse õiguslik alus AI agendikoodi kasutuselevõtuks. Agendikood on inimesega seotud unikaalne kood, mis võimaldab tuvastada, millal tegutseb inimese nimel tehisintellekti agent. See aitab tagada selliste toimingute läbipaistvuse, turvalisuse ja vastutuse.",
+   "menetlus": [
+    [
+     "2026-11-16",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-17",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec"
+  },
+  {
+   "eelnou_nr": "1094 SE",
+   "pealkiri": "Vangistusseaduse § 31¹ muutmise seadus",
+   "algatatud": "2026-11-16",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Õiguskomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõu on seotud  Riigikohtu 17.06.2026. a otsusega, milles tunnistati põhiseadusvastaseks kinnipeetavate internetikasutamist reguleerivad sätted.  Eelnõus antakse vangistusseaduse §-le 31¹ (Interneti kasutamine) uus sõnastus. \nLuuakse uus regulatsiooni, mis võimaldab kinnipeetavatel kasutada tänapäevaseid digilahendusi ulatuses, mis toetab nende õiguste teostamist ja taasühiskonnastamist, tagades samal ajal vangla julgeoleku, korra ning vanglateenistuse järelevalve.",
+   "menetlus": [
+    [
+     "2026-11-16",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-17",
+     "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-10",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-14",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-16",
+     "AVALDATUD_RIIGITEATAJAS"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/26337a05-494f-471c-906f-736fe06bae55",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/26337a05-494f-471c-906f-736fe06bae55"
   },
   {
    "eelnou_nr": "1095 SE",
@@ -36974,60 +37231,6 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/01dfeaec-e6cb-41a8-a6da-3c0066da1a19"
   },
   {
-   "eelnou_nr": "1093 OE",
-   "pealkiri": "Riigikogu otsus „Riigigarantii andmine Multilateraalse Investeeringute Tagamise Agentuurile Ukraina ülesehitamise ja majanduse toetamiseks\"",
-   "algatatud": "2026-11-16",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga tehakse Riigikogule ettepanek anda Maailmapanga Gruppi kuuluvale Multilateraalsele Investeeringute Tagamise Agentuurile (MIGA) 10 miljoni euro suurune riigigarantii Ukraina ülesehitamise ja majanduse toetamiseks.",
-   "menetlus": [
-    [
-     "2026-11-16",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-16",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f48d65e0-1c23-4264-beac-7a3ec3f1ccc4",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/f48d65e0-1c23-4264-beac-7a3ec3f1ccc4"
-  },
-  {
-   "eelnou_nr": "1091 SE",
-   "pealkiri": "Veeseaduse ja teiste seaduste muutmise seadus",
-   "algatatud": "2026-11-16",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõu eesmärk on suurendada joogivee ohutust ja vähendada riski, et veetorudest, segistitest ja muudest joogiveega kokkupuutuvatest toodetest satuks vette tervisele ohtlikke aineid või mikroobe. Selleks hakkavad alates 31. detsembrist 2026 kehtima Euroopa Liidu ühtsed hügieeninõuded, millele tootjad ja müüjad peavad tagama oma toodete vastavuse. Eestis hakkab nõuete täitmise üle järelevalvet tegema Tarbijakaitse ja Tehnilise Järelevalve Amet. Olemasolevaid veesüsteeme ümber ehitama ei pea, kuid uued paigaldatavad tooted peavad nõuetele vastama. Lisaks saab Terviseamet edaspidi hinnata joogiveega seotud riske ka suurtes tehastes ja tööhoonetes ning vajaduse korral nõuda täiendavaid veeanalüü",
-   "menetlus": [
-    [
-     "2026-11-16",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-17",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/699d62c8-f589-431f-88ae-abe7c75b3148",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/699d62c8-f589-431f-88ae-abe7c75b3148"
-  },
-  {
    "eelnou_nr": "1088 SE",
    "pealkiri": "Keskkonnaseadustiku üldosa seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-11-16",
@@ -37080,33 +37283,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c2da1365-dfee-4bed-b8af-e6ce4199e6db",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c2da1365-dfee-4bed-b8af-e6ce4199e6db"
-  },
-  {
-   "eelnou_nr": "1092 SE",
-   "pealkiri": "Avaliku teabe seaduse täiendamise seadus (agendikood)",
-   "algatatud": "2026-11-16",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Eelnõuga luuakse õiguslik alus AI agendikoodi kasutuselevõtuks. Agendikood on inimesega seotud unikaalne kood, mis võimaldab tuvastada, millal tegutseb inimese nimel tehisintellekti agent. See aitab tagada selliste toimingute läbipaistvuse, turvalisuse ja vastutuse.",
-   "menetlus": [
-    [
-     "2026-11-16",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-17",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/3257efe0-f7c9-42c1-bf63-bb9b4c5188ec"
   },
   {
    "eelnou_nr": "1096 SE",
@@ -37191,8 +37367,8 @@
    "eelnou_nr": "1099 OE",
    "pealkiri": "Riigikogu otsus „Ettepaneku tegemine Vabariigi Valitsusele ajutiselt taaskehtestada piirikontroll Eesti Vabariigi ja Läti Vabariigi vahelisel sisepiiril 1. jaanuarist 2027“",
    "algatatud": "2026-11-19",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Keskerakonna fraktsioon"
@@ -37272,8 +37448,8 @@
    "eelnou_nr": "1102 SE",
    "pealkiri": "Maksukorralduse seaduse ja teiste seaduste muutmise seadus",
    "algatatud": "2026-11-23",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37380,8 +37556,8 @@
    "eelnou_nr": "1106 SE",
    "pealkiri": "Hasartmängumaksu seaduse ja teiste seaduste muutmise seadus",
    "algatatud": "2026-11-25",
-   "seis": "menetluses (II lugemine)",
-   "staatus_api": "SAADETUD_II_LUGEMISELE",
+   "seis": "vastu võetud",
+   "staatus_api": "AVALDATUD_RIIGITEATAJAS",
    "seisu_kuupaev": null,
    "algatajad": [
     "Rahanduskomisjon"
@@ -37396,71 +37572,29 @@
     [
      "2026-11-25",
      "MENETLUSSE_VOETUD"
+    ],
+    [
+     "2026-12-17",
+     "SAADETUD_VABARIIGI_PRESIDENDILE"
+    ],
+    [
+     "2026-12-22",
+     "VALJAKUULUTATUD"
+    ],
+    [
+     "2026-12-30",
+     "AVALDATUD_RIIGITEATAJAS"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3713f354-a8ce-4e27-852f-e61ef51c4c59",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/3713f354-a8ce-4e27-852f-e61ef51c4c59"
   },
   {
-   "eelnou_nr": "1109 SE",
-   "pealkiri": "Tuleohutuse seaduse muutmise seadus",
-   "algatatud": "2026-11-26",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Seaduseelnõu peamine eesmärk on lihtsustada inimeste jaoks üksikelamu, suvila, aiamaja või nende teenindamiseks vajaliku abihoone ehitusloa ning ehitus- ja kasutusteatise menetlusi. Selge menetluskord ja kohaliku omavalitsuse keskse menetlejana muudavad ehitusseadustiku alusel toimuva menetluse ehitada sooviva inimese jaoks lihtsamaks. Arvestades üksikelamute, suvilate, aiamajade ja nende teenindamiseks vajalike abihoonete olemust ning tuleohuriske, ei ole proportsionaalne nõuda ehitusloa ning ehitus- ja kasutusteatise menetluses Päästeameti kooskõlastust. Tegemist on valdavalt väiksemate ja lihtsama ehituslahendusega ehitistega, mille tuleohutusnõuded on õigusaktides selgelt määratletud nin",
-   "menetlus": [
-    [
-     "2026-11-26",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-26",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/72a395d9-6960-417e-8868-fbddc2a37f40",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/72a395d9-6960-417e-8868-fbddc2a37f40"
-  },
-  {
-   "eelnou_nr": "1110 SE",
-   "pealkiri": "Avaliku teabe seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
-   "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Vabariigi Valitsus"
-   ],
-   "algatajate_fraktsioonid": [
-    "Vabariigi Valitsus"
-   ],
-   "kokkuvote": "Seadust muudetakse, et suurendada ametiasutuste läbipaistvust inimeste andmete töötlemisel. Nii saab inimene teada kui tema andmeid on vaadatud või kasutatud. Täpsemalt luuakse õiguslikud alused andmejälgijale, DORISele ehk avalik sektori ühtsele dokumendihaldussüsteemile, riiklikule postkastile ja andmete teabeväravale, mis koondab asutuste masinloetavad andmekirjed. Andmenõusoleku teenust laiendatakse ettevõtjatele.\n\nAndmejälgijaga saab inimene enda kohta tehtud andmepäringute info kätte iseteeninduslikult Eesti teabevärvast. Andmejälgija võimaldab inimesel näha, kes, millal ja miks on tema andmeid töödelnud. Teabe kuvamist võib ajutiselt piirata nt julgeoleku või kriminaalmenetluse huvide",
-   "menetlus": [
-    [
-     "2026-11-26",
-     "ALGATATUD"
-    ],
-    [
-     "2026-11-26",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2d8e6f04-bc13-498a-bd4d-bd9df4eee889",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/2d8e6f04-bc13-498a-bd4d-bd9df4eee889"
-  },
-  {
    "eelnou_nr": "1113 SE",
    "pealkiri": "Võlaõigusseaduse ning võlaõigusseaduse, tsiviilseadustiku üldosa seaduse ja rahvusvahelise eraõiguse seaduse rakendamise seaduse muutmise seadus (uue tootevastutuse direktiivi ülevõtmine)",
    "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37486,8 +37620,8 @@
    "eelnou_nr": "1111 SE",
    "pealkiri": "Korrakaitseseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37510,11 +37644,38 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/cbacd2f5-5bb7-4204-9c02-1026bf4a11a3"
   },
   {
+   "eelnou_nr": "1110 SE",
+   "pealkiri": "Avaliku teabe seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-11-26",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Seadust muudetakse, et suurendada ametiasutuste läbipaistvust inimeste andmete töötlemisel. Nii saab inimene teada kui tema andmeid on vaadatud või kasutatud. Täpsemalt luuakse õiguslikud alused andmejälgijale, DORISele ehk avalik sektori ühtsele dokumendihaldussüsteemile, riiklikule postkastile ja andmete teabeväravale, mis koondab asutuste masinloetavad andmekirjed. Andmenõusoleku teenust laiendatakse ettevõtjatele.\n\nAndmejälgijaga saab inimene enda kohta tehtud andmepäringute info kätte iseteeninduslikult Eesti teabevärvast. Andmejälgija võimaldab inimesel näha, kes, millal ja miks on tema andmeid töödelnud. Teabe kuvamist võib ajutiselt piirata nt julgeoleku või kriminaalmenetluse huvide",
+   "menetlus": [
+    [
+     "2026-11-26",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-26",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/2d8e6f04-bc13-498a-bd4d-bd9df4eee889",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/2d8e6f04-bc13-498a-bd4d-bd9df4eee889"
+  },
+  {
    "eelnou_nr": "1112 SE",
    "pealkiri": "Tubakaseaduse ja riigilõivuseaduse muutmise seadus",
    "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37540,8 +37701,8 @@
    "eelnou_nr": "1115 SE",
    "pealkiri": "Relvaseadus",
    "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Riigikaitsekomisjon"
@@ -37565,8 +37726,8 @@
    "eelnou_nr": "1107 SE",
    "pealkiri": "Kosmosetegevuse seadus",
    "algatatud": "2026-11-26",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37592,8 +37753,8 @@
    "eelnou_nr": "1114 SE",
    "pealkiri": "Riigihangete seaduse muutmise seadus",
    "algatatud": "2026-11-26",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Riigikaitsekomisjon"
@@ -37612,6 +37773,33 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/fd4186ad-06e3-47c5-bf37-41042eb42a7c",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/fd4186ad-06e3-47c5-bf37-41042eb42a7c"
+  },
+  {
+   "eelnou_nr": "1109 SE",
+   "pealkiri": "Tuleohutuse seaduse muutmise seadus",
+   "algatatud": "2026-11-26",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Vabariigi Valitsus"
+   ],
+   "algatajate_fraktsioonid": [
+    "Vabariigi Valitsus"
+   ],
+   "kokkuvote": "Seaduseelnõu peamine eesmärk on lihtsustada inimeste jaoks üksikelamu, suvila, aiamaja või nende teenindamiseks vajaliku abihoone ehitusloa ning ehitus- ja kasutusteatise menetlusi. Selge menetluskord ja kohaliku omavalitsuse keskse menetlejana muudavad ehitusseadustiku alusel toimuva menetluse ehitada sooviva inimese jaoks lihtsamaks. Arvestades üksikelamute, suvilate, aiamajade ja nende teenindamiseks vajalike abihoonete olemust ning tuleohuriske, ei ole proportsionaalne nõuda ehitusloa ning ehitus- ja kasutusteatise menetluses Päästeameti kooskõlastust. Tegemist on valdavalt väiksemate ja lihtsama ehituslahendusega ehitistega, mille tuleohutusnõuded on õigusaktides selgelt määratletud nin",
+   "menetlus": [
+    [
+     "2026-11-26",
+     "ALGATATUD"
+    ],
+    [
+     "2026-11-26",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/72a395d9-6960-417e-8868-fbddc2a37f40",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/72a395d9-6960-417e-8868-fbddc2a37f40"
   },
   {
    "eelnou_nr": "1108 SE",
@@ -37641,11 +37829,36 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/5af870e5-42ed-4251-9635-ef011612a186"
   },
   {
+   "eelnou_nr": "1119 SE",
+   "pealkiri": "Finantsinspektsiooni seaduse muutmise seadus",
+   "algatatud": "2026-12-07",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Rahanduskomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõuga muudetakse Finantsinspektsiooni töötajate suhtes kehtivaid nõudeid paindlikumaks. Täpsemalt on eesmärk suurendada töötajate õigust valida vabalt tegevusala pärast Finantsinspektsioonist lahkumist ning samas arvestada Finantsinspektsiooni vajadusega värvata pädevaid töötajaid.",
+   "menetlus": [
+    [
+     "2026-12-07",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-07",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6205ca42-a0b9-4376-a977-51a45c7ece4f",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6205ca42-a0b9-4376-a977-51a45c7ece4f"
+  },
+  {
    "eelnou_nr": "1116 SE",
    "pealkiri": "Politsei ja piirivalve seaduse ning teiste seaduste muutmise seadus",
    "algatatud": "2026-12-07",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37671,8 +37884,8 @@
    "eelnou_nr": "1117 SE",
    "pealkiri": "Eesti Vabariigi haridusseaduse muutmise seadus",
    "algatatud": "2026-12-07",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37693,31 +37906,6 @@
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3ff84d59-4dc9-4920-bcfb-1fb05130bf12",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/3ff84d59-4dc9-4920-bcfb-1fb05130bf12"
-  },
-  {
-   "eelnou_nr": "1119 SE",
-   "pealkiri": "Finantsinspektsiooni seaduse muutmise seadus",
-   "algatatud": "2026-12-07",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Rahanduskomisjon"
-   ],
-   "algatajate_fraktsioonid": [],
-   "kokkuvote": "Eelnõuga muudetakse Finantsinspektsiooni töötajate suhtes kehtivaid nõudeid paindlikumaks. Täpsemalt on eesmärk suurendada töötajate õigust valida vabalt tegevusala pärast Finantsinspektsioonist lahkumist ning samas arvestada Finantsinspektsiooni vajadusega värvata pädevaid töötajaid.",
-   "menetlus": [
-    [
-     "2026-12-07",
-     "ALGATATUD"
-    ],
-    [
-     "2026-12-07",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6205ca42-a0b9-4376-a977-51a45c7ece4f",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6205ca42-a0b9-4376-a977-51a45c7ece4f"
   },
   {
    "eelnou_nr": "1120 OE",
@@ -37774,11 +37962,36 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/5f248319-3805-422c-a546-9d525ebe6f6b"
   },
   {
+   "eelnou_nr": "1121 SE",
+   "pealkiri": "Looduskaitseseaduse ja teiste seaduste muutmise seadus",
+   "algatatud": "2026-12-10",
+   "seis": "menetluses (II lugemine)",
+   "staatus_api": "I_LUGEMINE_LOPETATUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Keskkonnakomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõuga ajakohastatakse looduse kaitseks kehtestatud korda, et tõhustada taime- ja loomaliikide kaitset ja vähendada halduskoormust ning bürokraatiat ja suurendada õigusselgust.  \n\nMitmed kavandatavad muudatused on suunatud kehtivate regulatsioonide lihtsustamisele, dubleerivate või ebavajalike menetlusnõuete vähendamisele ning halduskoormuse (töökoormuse) ja bürokraatia vähendamisele nii haldusorganite kui ka isikute jaoks.",
+   "menetlus": [
+    [
+     "2026-12-10",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-10",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/4e35c1f3-c936-4514-9c69-12b9620c567a",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/4e35c1f3-c936-4514-9c69-12b9620c567a"
+  },
+  {
    "eelnou_nr": "1123 SE",
    "pealkiri": "Tervishoiuteenuste korraldamise seaduse täiendamise seaduse eelnõu (tervishoiuteenuse dokumenteerimist toetava tehnilise lahenduse kasutamine)",
    "algatatud": "2026-12-10",
-   "seis": "menetluses",
-   "staatus_api": "MENETLUSSE_VOETUD",
+   "seis": "menetluses (I lugemine)",
+   "staatus_api": "SAADETUD_I_LUGEMISELE",
    "seisu_kuupaev": null,
    "algatajad": [
     "Eesti Reformierakonna fraktsioon",
@@ -37803,31 +38016,6 @@
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/7b759416-c3b0-4f7e-9986-550f6c4a03c8"
   },
   {
-   "eelnou_nr": "1121 SE",
-   "pealkiri": "Looduskaitseseaduse ja teiste seaduste muutmise seadus",
-   "algatatud": "2026-12-10",
-   "seis": "menetluses (I lugemine)",
-   "staatus_api": "SAADETUD_I_LUGEMISELE",
-   "seisu_kuupaev": null,
-   "algatajad": [
-    "Keskkonnakomisjon"
-   ],
-   "algatajate_fraktsioonid": [],
-   "kokkuvote": "Eelnõuga ajakohastatakse looduse kaitseks kehtestatud korda, et tõhustada taime- ja loomaliikide kaitset ja vähendada halduskoormust ning bürokraatiat ja suurendada õigusselgust.  \n\nMitmed kavandatavad muudatused on suunatud kehtivate regulatsioonide lihtsustamisele, dubleerivate või ebavajalike menetlusnõuete vähendamisele ning halduskoormuse (töökoormuse) ja bürokraatia vähendamisele nii haldusorganite kui ka isikute jaoks.",
-   "menetlus": [
-    [
-     "2026-12-10",
-     "ALGATATUD"
-    ],
-    [
-     "2026-12-10",
-     "MENETLUSSE_VOETUD"
-    ]
-   ],
-   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/4e35c1f3-c936-4514-9c69-12b9620c567a",
-   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/4e35c1f3-c936-4514-9c69-12b9620c567a"
-  },
-  {
    "eelnou_nr": "1122 SE",
    "pealkiri": "Korteriomandi- ja korteriühistuseaduse muutmise seadus",
    "algatatud": "2026-12-10",
@@ -37838,7 +38026,7 @@
     "Keskkonnakomisjon"
    ],
    "algatajate_fraktsioonid": [],
-   "kokkuvote": "",
+   "kokkuvote": "Eelnõuga lihtsustatakse korterelamute rekonstrueerimisega seotud otsustuskorda, luuakse selgemad menetlused rekonstrueerimist toetavate tegevuste tegemiseks, et seeläbi tõsta korteriühistute finantseerimisvõimekust ja kiirendada korterelamute energiatõhusat rekonstrueerimist.",
    "menetlus": [
     [
      "2026-12-10",
@@ -37856,8 +38044,8 @@
    "eelnou_nr": "1127 SE",
    "pealkiri": "Euroopa Tsiviillennunduse Konverentsi bürood käsitleva konventsiooni ratifitseerimise seadus",
    "algatatud": "2026-12-14",
-   "seis": "ALGATATUD",
-   "staatus_api": "ALGATATUD",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37865,11 +38053,15 @@
    "algatajate_fraktsioonid": [
     "Vabariigi Valitsus"
    ],
-   "kokkuvote": "",
+   "kokkuvote": "Konventsiooni ratifitseerimise ja jõustumise järgselt luuakse ECACile (European Civil Aviation Conference) juriidiline staatus, mis seni formaalselt puudub. See võimaldab töökorralduslike muudatuste järgselt teenindada ECACi ja liikmesriike, samuti tagada selge struktuur ja koostööplatvorm riikidele. ECAC büroo peamine roll on teenindada liikmesriike tsiviillennunduses vastu võetud otsuste täitmisel, arvestades mh kolmeks aastaks koostatud tööprogrammi ja eelarvet.",
    "menetlus": [
     [
      "2026-12-14",
      "ALGATATUD"
+    ],
+    [
+     "2026-12-15",
+     "MENETLUSSE_VOETUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/0f809305-5654-4659-8116-cc547d468a35",
@@ -37879,8 +38071,8 @@
    "eelnou_nr": "1126 SE",
    "pealkiri": "Meretöö seaduse muutmise seadus",
    "algatatud": "2026-12-14",
-   "seis": "ALGATATUD",
-   "staatus_api": "ALGATATUD",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37888,11 +38080,15 @@
    "algatajate_fraktsioonid": [
     "Vabariigi Valitsus"
    ],
-   "kokkuvote": "",
+   "kokkuvote": "Seadust muudetakse, et viia tähtajaliste meretöölepingute sõlmimise ning töö- ja puhkeaja reeglid kooskõlla rahvusvaheliste konventsioonide ja praktikaga. Muudatused lähtuvad laevaomanike ja ametiühingu ettepanekutest ning väljatöötamiskavatsuse üle peetud aruteludest.\nEelnõu kohaselt muudetakse tähtajaliste meretöölepingute sõlmimise tingimusi, tööaja piiranguid ja ületunnitöö reegleid, võimaldades tööandjatel ja töötajatel senisest paindlikumalt töötingimustes kokku leppida.",
    "menetlus": [
     [
      "2026-12-14",
      "ALGATATUD"
+    ],
+    [
+     "2026-12-15",
+     "MENETLUSSE_VOETUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c6132f26-db3f-4047-901b-01ffb6c41e26",
@@ -37902,8 +38098,8 @@
    "eelnou_nr": "1125 SE",
    "pealkiri": "Pakendiseaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus",
    "algatatud": "2026-12-14",
-   "seis": "ALGATATUD",
-   "staatus_api": "ALGATATUD",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37911,11 +38107,15 @@
    "algatajate_fraktsioonid": [
     "Vabariigi Valitsus"
    ],
-   "kokkuvote": "",
+   "kokkuvote": "Seadust muudetakse, et viia see kooskõlla ELi pakendi- ja pakendijäätmete määrusega. Eelnõuga täpsustatakse ühekordselt kasutatavate plasttoodete tootjavastutust ja vähendatakse ettevõtjate halduskoormust. Pakendiseadusest eemaldatakse ELi määrusega dubleerivad sätted ning täpsustatakse tootjavastutuse, registreerimise, aruandluse ja järelevalve nõudeid.\nEttevõtjate halduskoormuse vähendamiseks tõstetakse pakendiaruandluse audiitorkontrolli lävendit seniselt 20 tonnilt 100 tonnile aastas ning tunnistatakse kehtetuks pakendiaktsiisi seadus. Audiitorkontrolli uut lävendit kohaldatakse juba 2026. aasta pakendiaruannetele ning pakendiaktsiisi seadus tunnistatakse kehtetuks 1. juulil 2027.\nSamuti",
    "menetlus": [
     [
      "2026-12-14",
      "ALGATATUD"
+    ],
+    [
+     "2026-12-15",
+     "MENETLUSSE_VOETUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/d3d29125-c0b7-4887-90a2-03542491ae8f",
@@ -37925,8 +38125,8 @@
    "eelnou_nr": "1124 SE",
    "pealkiri": "Pankrotiseaduse muutmise seadus (maksejõuetuse teenistus)",
    "algatatud": "2026-12-14",
-   "seis": "ALGATATUD",
-   "staatus_api": "ALGATATUD",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
    "seisu_kuupaev": null,
    "algatajad": [
     "Vabariigi Valitsus"
@@ -37934,15 +38134,155 @@
    "algatajate_fraktsioonid": [
     "Vabariigi Valitsus"
    ],
-   "kokkuvote": "",
+   "kokkuvote": "Eelnõuga muudetakse konkurentsiameti juures asuva maksejõuetuse teenistuse juhtimist ja töökorraldust, et tõhustada teenistuse tegevust. Peamise muudatusena antakse maksejõuetuse teenistuse juhataja ametisse nimetamise ja ametist vabastamise õigus justiits- ja digiministrilt üle konkurentsiameti peadirektorile.\nMaksejõuetuse teenistus jätkab tegevust konkurentsiameti struktuuriüksusena ning seaduses säilib teenistuse sõltumatuse põhimõte. Seni ministrile kehtinud sekkumiskeeld laieneb ka konkurentsiameti peadirektorile. Teenistuse sisulised ülesanded, järelevalvepädevus ja pankrotimenetluse kord ei muutu. \nPraegu nimetab juhataja ametisse minister, kuulates eelnevalt ära Riigikogu majandusko",
    "menetlus": [
     [
      "2026-12-14",
      "ALGATATUD"
+    ],
+    [
+     "2026-12-15",
+     "MENETLUSSE_VOETUD"
     ]
    ],
    "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/c793cd04-057c-44f1-9b6e-3104d2a2185b",
    "api_url": "https://api.riigikogu.ee/api/volumes/drafts/c793cd04-057c-44f1-9b6e-3104d2a2185b"
+  },
+  {
+   "eelnou_nr": "1128 SE",
+   "pealkiri": "Eesti lipu seaduse muutmise seadus",
+   "algatatud": "2026-12-15",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Põhiseaduskomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõuga muudetakse Eesti lipu seadust eesmärgiga suurendada Eesti lipu heiskamist ja kasutamist reguleerivate sätete õigusselgust ning muuta kehtivaid nõudeid paindlikumaks. Seaduses sätestatakse sõnaselgelt igaühe õigus igal ajal heisata ja kasutada Eesti lippu, järgides seaduses sätestatud nõudeid ja head tava, sealhulgas õigus heisata Eesti lipp alaliselt. Alaliselt heisatud Eesti lipu valgustamise kohustus jääb üksnes riigi- ja kohaliku omavalitsuse asutustele ning avalik-õiguslikele juriidilistele isikutele. Samuti laiendatakse Eesti lipu alalise heiskamise kohustust kõigile riigiasutustele. Eelnõuga leevendatakse heisatavale lipule kehtestatud nõudeid, säilitades üldnõuetena, et heisa",
+   "menetlus": [
+    [
+     "2026-12-15",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-15",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/9e5fbb7f-73aa-47ec-bcfa-5c85b502d7f4",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/9e5fbb7f-73aa-47ec-bcfa-5c85b502d7f4"
+  },
+  {
+   "eelnou_nr": "1130 SE",
+   "pealkiri": "Välismaalaste seaduse, ühistranspordiseaduse ja keeleseaduse muutmise seadus",
+   "algatatud": "2026-12-16",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Jaak Valge",
+    "Helir-Valdor Seeder",
+    "Meelis Kiili",
+    "Leo Kunnas"
+   ],
+   "algatajate_fraktsioonid": [
+    "Fraktsioonitud",
+    "Isamaa"
+   ],
+   "kokkuvote": "Eelnõuga piiratakse madala kvalifikatsiooniga töötajate ning selliste kolmandate riikide kodanike sisserännet, kes ei pruugi tööturule siseneda või kes töötavad mitteametlikult, sealhulgas taksojuhi ja kullerina töötamiseks Eestisse tulijate sisserännet. Sellega hoitakse ära tööturu moonutamist ja luuakse paremad tingimused suurema lisandväärtusega ettevõtluse arendamiseks. Samuti vähendatakse eelnõu kohaselt võimalikult suurel määral selliste taksojuhtide (sealhulgas nn äpitaksojuhtide) ja kullerite hulka, kes teenindavad kliente eesti keelt oskamata. Eelnõuga nähakse ette mitmed seadusemuudatused.",
+   "menetlus": [
+    [
+     "2026-12-16",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-17",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/50748266-5ccb-4c33-92d4-7168d46ae453",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/50748266-5ccb-4c33-92d4-7168d46ae453"
+  },
+  {
+   "eelnou_nr": "1129 SE",
+   "pealkiri": "Kõrgharidusseaduse muutmise seadus",
+   "algatatud": "2026-12-16",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Kultuurikomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõuga ajakohastatakse juristiõppe korraldust, luues aluse ühtsete riiklike raamnõuete kehtestamiseks ning võimaldades korraldada juristiõpet nii integreeritud bakalaureuse- ja magistriõppena kui ka eraldi esimese astme õppena ja teise astme õppena. Mõlemal juhul on kavandatud juristiõppe kogukestuseks viis aastat ja mahuks 300 ainepunkti. Eelnõuga nähakse ette ka üleminekusätted õppekavade kohandamiseks, seniste üliõpilaste õpingute jätkamiseks ning varem omandatud õigusteaduse kvalifikatsioonide arvestamiseks.",
+   "menetlus": [
+    [
+     "2026-12-16",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-17",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6e29a263-aa1a-484a-a873-83e6398a6eb8",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6e29a263-aa1a-484a-a873-83e6398a6eb8"
+  },
+  {
+   "eelnou_nr": "1132 SE",
+   "pealkiri": "Ravikindlustuse seaduse, loovisikute ja loomeliitude seaduse ning sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-12-17",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Lea Danilson-Järg",
+    "Enn Eesmaa",
+    "Jaanus Karilaid"
+   ],
+   "algatajate_fraktsioonid": [
+    "Fraktsioonitud",
+    "Isamaa"
+   ],
+   "kokkuvote": "Eelnõu näeb ette tagada professionaalselt loometegevusega tegelevatele loovisikutele ravikindlustus ka siis, kui nende sissetulek on ebaregulaarne või sotsiaalmaksuga maksustamata. Sellega riik tunnustab loovisikute professionaalset loometegevust kui ühiskonnale väärtust loovat tegevust ning olulist panust Eesti kultuuri säilimisse ja arengusse.",
+   "menetlus": [
+    [
+     "2026-12-17",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-23",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/49204776-449c-4435-ae4a-ed729bd7e86a",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/49204776-449c-4435-ae4a-ed729bd7e86a"
+  },
+  {
+   "eelnou_nr": "1131 SE",
+   "pealkiri": "Riigisaladuse ja salastatud välisteabe seaduse muutmise ning sellega seonduvalt teiste seaduste muutmise seadus",
+   "algatatud": "2026-12-17",
+   "seis": "menetluses",
+   "staatus_api": "MENETLUSSE_VOETUD",
+   "seisu_kuupaev": null,
+   "algatajad": [
+    "Põhiseaduskomisjon"
+   ],
+   "algatajate_fraktsioonid": [],
+   "kokkuvote": "Eelnõu seab riigisaladuse ja salastatud välisteabe seaduses ühtse struktuuri teabe kaitset korraldavate ametkondade reeglites. Luuakse normid, mille kohaselt sõnastatakse esmalt pädevused, seejärel neist tulenevad ülesanded ning lõpuks ülesannete täitmisel tehtavad tegevused. Muudatus puudutab Kaitsepolitseiametit, Kaitseväe põhimääruses määratud struktuuriüksust, Välisluureametit ja riigi julgeoleku volitatud esindajat.  Riigi julgeoleku volitatud esindajatele seatud norme täiendatakse, et esindajal oleks lisaks salastatud välisteabe kaitse korraldamisele ja kontrollimisele ka riigisaladuse kaitse korraldamise ja kontrollimise roll. Seda juhul, kui riigisaladust avaldatakse välisriigile, ra",
+   "menetlus": [
+    [
+     "2026-12-17",
+     "ALGATATUD"
+    ],
+    [
+     "2026-12-22",
+     "MENETLUSSE_VOETUD"
+    ]
+   ],
+   "url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/6d4aca52-c2a0-4fb2-9449-da59a202efee",
+   "api_url": "https://api.riigikogu.ee/api/volumes/drafts/6d4aca52-c2a0-4fb2-9449-da59a202efee"
   }
  ]
 }

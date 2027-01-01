@@ -1,0 +1,62 @@
+{
+ "cluster": "u2701_C (Eesti 200, SDE): uuendus 01.01.2027",
+ "patches": [
+  {
+   "id": "E200-074",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "Riigikogu võttis 10.06.2026 vastu karistusseadustiku muudatused (69 poolt, 8 vastu), mis muudavad karistatavaks igasuguse nõusolekuta seksuaalse tegevuse; jõustub 1.01.2027. Eelnõu valmis justiits- ja digiministri (Liisa Pakosta, Eesti 200) haldusalas; algatajat ERR-i uudis otse ei nimeta. Riigikogu lõpphääletused (API): 727 SE lõpphääletus 10.06.2026: 69 poolt, 8 vastu, 24 erapooletut; Eesti 200 fraktsioon 13 poolt (seisukoht: poolt). 727 SE algatati 22.09.2025; eelnõu kohta andis arvamuse Justiits- ja Digiministeerium (minister Liisa Pakosta, Eesti 200). Avaldatud Riigi Teatajas 3.07.2026. Vastuvõetud seaduse (727 SE, RT-le saadetud lõpptekst) § 2 järgi jõustus seadus 1.01.2027; Riigikogu andmetel avaldati see Riigi Teatajas 3.07.2026.",
+   "pohjendus": "Seadus on vastu võetud, kuid auditi kuupäeval veel jõustumata; jõustumine on määratud enne vaikimisi tähtaega. [Hääletusandmed 12.12.2026: roll KAASALGATAJA → PEAMINE ALGATAJA (727 SE Justiits- ja Digiministeeriumist); staatus muutmata (jõustub 1.01.2027)] [Faktikontroll 2, 12.12.2026: eemaldatud Vikipeedia viide; lisatud stenogramm 2.12.2025, kus 727 SE esitles justiits- ja digiminister L.-L. Pakosta] Nõusolekupõhine seksuaalvägivalla käsitlus on karistusseadustikus kehtiv alates 1.01.2027, seega on lubatud tulemus saavutatud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, 727 SE jõustus 1.01.2027]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610051419/riigikogu-kiitis-heaks-nousolekuseaduse",
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/volumes/drafts/80b8df88-d87d-4116-98ae-2f2d4f806d28",
+    "https://api.riigikogu.ee/api/votings/7ee5aa19-09e9-4e12-b88e-9aa6bc44e0f6",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2025-12-02&endDate=2025-12-02&membership=15&type=IS",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/80b8df88-d87d-4116-98ae-2f2d4f806d28",
+    "https://api.riigikogu.ee/api/files/c6f22c0a-70fc-4201-9928-a3bca9b9b1df/download"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "SDE-111",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "Karistusseadustiku muutmise seadus nõusolekupõhise seksuaalvägivalla käsitluse kohta (727 SE) võeti vastu 10.06.2026 (69 poolt, 8 vastu; SDE fraktsioonist 7 poolt, 2 puudus); ERR-i andmeil jõustub 1.01.2027. Vastuvõetud seaduse (727 SE, RT-le saadetud lõpptekst) § 2 järgi jõustus seadus 1.01.2027; Riigikogu andmetel avaldati see Riigi Teatajas 3.07.2026.",
+   "pohjendus": "Seadus on vastu võetud, kuid kontrolli kuupäeval veel jõustumata. SDE toetas seda opositsioonist; eelnõu algatas Reformierakonna ja Eesti 200 valitsus. Nõusolekupõhine seksuaalvägivalla käsitlus on karistusseadustikus kehtiv alates 1.01.2027, seega on lubatud tulemus saavutatud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, 727 SE jõustus 1.01.2027]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610051419/riigikogu-kiitis-heaks-nousolekuseaduse",
+    "https://api.riigikogu.ee/api/votings/7ee5aa19-09e9-4e12-b88e-9aa6bc44e0f6?lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/80b8df88-d87d-4116-98ae-2f2d4f806d28",
+    "https://api.riigikogu.ee/api/files/c6f22c0a-70fc-4201-9928-a3bca9b9b1df/download"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "E200-104",
+   "staatus": "TÄITMATA",
+   "toendusmaterjal": "Kontrollitud: toiduseadus (RT, akt 130062026136, otsing „keskkonnamõju“); XV Riigikogu 1123 eelnõu pealkirjad ja kokkuvõtted (märksõnad märgistus, keskkonnamõju, toit). Kontrollitud 1.01.2027: XV Riigikogu eelnõude registris (seis 17.12.2026) toidu keskkonnamõju märgistuse eelnõud ei ole. ERR 4.08.2026 järgi analüüsis Regionaal- ja Põllumajandusministeerium vabatahtlikku toitumisalast märgistust (Nutri-Score), mitte keskkonnamõju märgistust.",
+   "pohjendus": "Toidu keskkonnamõju kohustuslikku tähistust ei ole kehtestatud: kehtivas toiduseaduses (RT, akt 130062026136) sellist nõuet ei ole ning XV Riigikogu eelnõude hulgas sellist eelnõud ei ole, sh Eesti 200 ministri juhitud Regionaal- ja Põllumajandusministeeriumi eelnõude seas. Lubatud tähtaeg (2026) lõpeb 31.12.2026; kui selleks ajaks muudatust ei tehta, tuleb hinnang muuta TÄITMATAKS. Määruse tasandi muudatust ei õnnestunud Riigi Teatajast otsida. [4. voor 12.12.2026: kehtivas toiduseaduses keskkonnamõju märgistuse nõuet ei ole ja XV Riigikogus vastavat eelnõud ei ole; staatus KONTROLLIMATU -> TÄHTAEG POLE SAABUNUD (tähtaeg 2026 lõpeb 31.12.2026)] Tähtaeg (2026) möödus 31.12.2026 ilma, et toidu keskkonnamõju kohustuslikku tähistust oleks kehtestatud. Eesti 200 ministri juhitud ministeeriumi sellekohast algatust ei leitud; vaikimisest järjepidevuse kohta järeldust ei tehta. [Uuendus 01.01.2027: staatus TÄHTAEG POLE SAABUNUD -> TÄITMATA, tähtaeg möödus tulemuseta]",
+   "allikate_urlid": [
+    "https://sonajategu.ee/topic/eesti-200-programm-riigikogu-valimistel-2023-aastal/",
+    "https://www.riigiteataja.ee/akt/130062026136",
+    "https://www.err.ee/1610102248/ministeerium-peab-toostuse-hirme-uudse-toidumargistuse-ees-alusetuks"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "SDE-113",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini. 932 SE lõpphääletusel (11.11.2026, SDE opositsiooniperioodil (alates 11.03.2025)) SDE fraktsioon ei osalenud (4 poolt, 3 ei hääletanud, 2 puudus). Vastuvõetud seaduse § 5 järgi jõustub seadus 1.01.2027 (RT-s avaldatud 4.12.2026). Vastuvõetud seaduse (932 SE, RT-le saadetud lõpptekst) järgi saab Eestis sündinud alaealine kodakondsuse naturalisatsiooni korras, kui vanemat või vanemaid ükski riik oma kodanikuks ei pea ja vanem on elanud Eestis seaduslikult vähemalt viis aastat (KodS § 13 lg 4 ja 4³ uues sõnastuses); üleminekusäte hõlmab enne 1.01.2027 sündinud alla 15-aastaseid. Seadus jõustus 1.01.2027.",
+   "pohjendus": "Kodakondsuseta vanemate Eestis sündinud laste kodakondsuse saamist laiendav seadus võeti vastu 11.11.2026 (jõustumist ei kontrollitud); see on kitsam kui lubadus (puudutab vaid kodakondsuseta vanemate lapsi teatud tingimustel). SDE fraktsiooni hääletust ei kontrollitud. [Hääletusandmed 12.12.2026: lisatud SDE fraktsiooni mitteosalemine ja jõustumiskuupäev 1.01.2027; staatus ELLUVIIMISEL ja järjepidevus TÕENDAMATA muutmata] Seadus on 1.01.2027 jõus ja laiendab kodakondsuse saamist Eestis sündinud alla 15-aastastele lastele, kuid ainult kodakondsuseta vanemate lastele; teise riigi kodakondsusega vanemate lapsi see ei hõlma. Seega on lubadus täidetud osaliselt. SDE fraktsioon lõpphääletusel ei osalenud, järjepidevus jääb tõendamata. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> OSALISELT TÄIDETUD, 932 SE jõustus 1.01.2027]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://api.riigikogu.ee/api/votings/bce67b20-d25f-4389-b2d0-bda6aecfc6eb",
+    "https://api.riigikogu.ee/api/files/02a22fb8-2551-4b35-b55b-a2b2555dbb96/download",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/25f2caea-b961-4a20-b64a-91a83f5dbab5",
+    "https://api.riigikogu.ee/api/files/8fae9562-49da-4453-9c8c-ab0e832197b7/download"
+   ],
+   "usaldusvaarsus": "kõrge",
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  }
+ ],
+ "markused": "Läbi vaadatud 50 tööleht C kirjet. Muudetud 4: E200-074 ja SDE-111 (727 SE jõustus 1.01.2027), E200-104 (tähtaeg 2026 möödus), SDE-113 (932 SE jõustus 1.01.2027, kitsam kui lubadus). Uusi VASTUOLUS hinnanguid ei ole. SDE fraktsioon ei osalenud ühelgi 16.–17.12.2026 lõpphääletusel. Märksõnavasted 989 SE (Häirekeskus), 1069 SE (diplomaatide käibemaks), 1106 SE (hasartmängumaksu määr), 1068 SE, 1056 SE ja 698 SE ei puuduta kirjete lubadusi otse. 1041 SE (jõustub 1.03.2027) ei muuda ERR-i nõukogu koosseisu (E200-070 muutmata). 1036 SE (abivahendite reform, E200 poolt) ei loo abivahendite keskust (E200-088 muutmata). 948 SE, 1077 SE, 1112 SE, 1121 SE on endiselt menetluses. data/rk_muud_haaletused.json lõpeb 14.12.2026, 16.–17.12 muid hääletusi failis ei olnud. E200-105: toitlustushangete kohustuslike keskkonnakriteeriumide määrust 1.01.2027 jõustumist ei leitud. Kontrollimata kirjed (E200-024, -049, -086, -100, -114, -K02, -K05, SDE-054, -088, -090, -092, -098, -103, -120, -134, -K04) jäid muutmata; E200-100 (rohevõlakiri, tähtaeg 2024) uus otsing ei leidnud riigi rohevõlakirja, kuid ametlikku emissioonide loetelu ei kontrollitud. WebSearch kasutatud 3."
+}

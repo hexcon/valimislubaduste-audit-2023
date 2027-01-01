@@ -3804,20 +3804,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "ELLUVIIMISEL",
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": "Jõustub 1.01.2027",
    "erakonna_roll": "TOETAJA",
    "jarjepidevus": "KOOSKÕLAS",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Karistusseadustiku muutmise seadus nõusolekupõhise seksuaalvägivalla käsitluse kohta (727 SE) võeti vastu 10.06.2026 (69 poolt, 8 vastu; SDE fraktsioonist 7 poolt, 2 puudus); ERR-i andmeil jõustub 1.01.2027.",
+   "toendusmaterjal": "Karistusseadustiku muutmise seadus nõusolekupõhise seksuaalvägivalla käsitluse kohta (727 SE) võeti vastu 10.06.2026 (69 poolt, 8 vastu; SDE fraktsioonist 7 poolt, 2 puudus); ERR-i andmeil jõustub 1.01.2027. Vastuvõetud seaduse (727 SE, RT-le saadetud lõpptekst) § 2 järgi jõustus seadus 1.01.2027; Riigikogu andmetel avaldati see Riigi Teatajas 3.07.2026.",
    "allikate_urlid": [
     "https://www.err.ee/1610051419/riigikogu-kiitis-heaks-nousolekuseaduse",
-    "https://api.riigikogu.ee/api/votings/7ee5aa19-09e9-4e12-b88e-9aa6bc44e0f6?lang=et"
+    "https://api.riigikogu.ee/api/votings/7ee5aa19-09e9-4e12-b88e-9aa6bc44e0f6?lang=et",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/80b8df88-d87d-4116-98ae-2f2d4f806d28",
+    "https://api.riigikogu.ee/api/files/c6f22c0a-70fc-4201-9928-a3bca9b9b1df/download"
    ],
-   "pohjendus": "Seadus on vastu võetud, kuid kontrolli kuupäeval veel jõustumata. SDE toetas seda opositsioonist; eelnõu algatas Reformierakonna ja Eesti 200 valitsus.",
-   "usaldusvaarsus": "kõrge"
+   "pohjendus": "Seadus on vastu võetud, kuid kontrolli kuupäeval veel jõustumata. SDE toetas seda opositsioonist; eelnõu algatas Reformierakonna ja Eesti 200 valitsus. Nõusolekupõhine seksuaalvägivalla käsitlus on karistusseadustikus kehtiv alates 1.01.2027, seega on lubatud tulemus saavutatud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, 727 SE jõustus 1.01.2027]",
+   "usaldusvaarsus": "kõrge",
+   "kontrollivoor": 2
   },
   {
    "id": "SDE-112",
@@ -3867,21 +3870,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "ELLUVIIMISEL",
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "OSALISELT TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "ROLLI EI SAA TÕENDADA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini. 932 SE lõpphääletusel (11.11.2026, SDE opositsiooniperioodil (alates 11.03.2025)) SDE fraktsioon ei osalenud (4 poolt, 3 ei hääletanud, 2 puudus). Vastuvõetud seaduse § 5 järgi jõustub seadus 1.01.2027 (RT-s avaldatud 4.12.2026).",
+   "toendusmaterjal": "Riigikogu võttis 11.11.2026 vastu valitsuse algatatud kodakondsuse seaduse muudatuse (932 SE; 60 poolt, 15 vastu): Eestis sündinud kodakondsuseta vanemate lapsed saavad naturalisatsiooni korras kodakondsuse, kui üks vanem on lapse sünni ajal elanud Eestis seaduslikult vähemalt viis aastat ja teine elab elamisloa alusel; lisati tegeliku ja vahetu sideme nõue ning täpsustati kodakondsuse äravõtmise ja kaotamise sätteid. Riigikogu pressiteade mitmikkodakondsust ei maini. 932 SE lõpphääletusel (11.11.2026, SDE opositsiooniperioodil (alates 11.03.2025)) SDE fraktsioon ei osalenud (4 poolt, 3 ei hääletanud, 2 puudus). Vastuvõetud seaduse § 5 järgi jõustub seadus 1.01.2027 (RT-s avaldatud 4.12.2026). Vastuvõetud seaduse (932 SE, RT-le saadetud lõpptekst) järgi saab Eestis sündinud alaealine kodakondsuse naturalisatsiooni korras, kui vanemat või vanemaid ükski riik oma kodanikuks ei pea ja vanem on elanud Eestis seaduslikult vähemalt viis aastat (KodS § 13 lg 4 ja 4³ uues sõnastuses); üleminekusäte hõlmab enne 1.01.2027 sündinud alla 15-aastaseid. Seadus jõustus 1.01.2027.",
    "allikate_urlid": [
     "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
     "https://api.riigikogu.ee/api/votings/bce67b20-d25f-4389-b2d0-bda6aecfc6eb",
-    "https://api.riigikogu.ee/api/files/02a22fb8-2551-4b35-b55b-a2b2555dbb96/download"
+    "https://api.riigikogu.ee/api/files/02a22fb8-2551-4b35-b55b-a2b2555dbb96/download",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/25f2caea-b961-4a20-b64a-91a83f5dbab5",
+    "https://api.riigikogu.ee/api/files/8fae9562-49da-4453-9c8c-ab0e832197b7/download"
    ],
-   "pohjendus": "Kodakondsuseta vanemate Eestis sündinud laste kodakondsuse saamist laiendav seadus võeti vastu 11.11.2026 (jõustumist ei kontrollitud); see on kitsam kui lubadus (puudutab vaid kodakondsuseta vanemate lapsi teatud tingimustel). SDE fraktsiooni hääletust ei kontrollitud. [Hääletusandmed 12.12.2026: lisatud SDE fraktsiooni mitteosalemine ja jõustumiskuupäev 1.01.2027; staatus ELLUVIIMISEL ja järjepidevus TÕENDAMATA muutmata]",
-   "usaldusvaarsus": "keskmine",
+   "pohjendus": "Kodakondsuseta vanemate Eestis sündinud laste kodakondsuse saamist laiendav seadus võeti vastu 11.11.2026 (jõustumist ei kontrollitud); see on kitsam kui lubadus (puudutab vaid kodakondsuseta vanemate lapsi teatud tingimustel). SDE fraktsiooni hääletust ei kontrollitud. [Hääletusandmed 12.12.2026: lisatud SDE fraktsiooni mitteosalemine ja jõustumiskuupäev 1.01.2027; staatus ELLUVIIMISEL ja järjepidevus TÕENDAMATA muutmata] Seadus on 1.01.2027 jõus ja laiendab kodakondsuse saamist Eestis sündinud alla 15-aastastele lastele, kuid ainult kodakondsuseta vanemate lastele; teise riigi kodakondsusega vanemate lapsi see ei hõlma. Seega on lubadus täidetud osaliselt. SDE fraktsioon lõpphääletusel ei osalenud, järjepidevus jääb tõendamata. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> OSALISELT TÄIDETUD, 932 SE jõustus 1.01.2027]",
+   "usaldusvaarsus": "kõrge",
    "kontrollivoor": 2
   },
   {

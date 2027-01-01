@@ -1,0 +1,109 @@
+{
+ "cluster": "u2701_B",
+ "patches": [
+  {
+   "id": "ISA-021",
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. Isamaa fraktsioon esitas eelnõule ka muudatusettepanekuid (2.12.2025). Hääletuskirje järgi oli Isamaa fraktsiooni seisukoht 740 SE lõpphääletusel 'jagunenud' (4 poolt, 3 ei hääletanud, 1 puudus). Isamaa muudatusettepanekute sisu sunniraha kohta ei kontrollitud. 740 SE kolmandal lugemisel 17.06.2026 teatas Tõnis Lukas Isamaa fraktsiooni nimel, et fraktsioon toetab eelnõu vastuvõtmist ja seaduseks saamist, kuigi pidas seda ebapiisavaks (nt teeninduse keelenõuete osas); lõpphääletusel ei hääletanud ükski Isamaa liige vastu (4 poolt, 3 ei hääletanud, 1 puudus). Isamaa oma keeleseaduse eelnõud (20 SE, 397 SE, 723 SE, 964 SE) sunniraha ülemmäära ei käsitlenud (20 SE ja 397 SE tekstist kontrollitud). Riigi Teataja: keeleseaduse redaktsioon RT I, 09.07.2026, 15 (jõust. 1.01.2027) § 32 sätestab sunniraha ülemmäärana füüsilisele isikule 1280 eurot ja juriidilisele isikule 9600 eurot.",
+   "pohjendus": "Lubatud 9600 euro suurune ülemmäär on seadusena vastu võetud (juriidilisele isikule; füüsilisele isikule 1280 eurot), kuid see säte jõustub alles 1.01.2027 – kontrolli päeval kehtib veel 640 eurot. Muudatus tuli valitsuse eelnõuga; Isamaa fraktsioon oli lõpphääletusel jagunenud. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'jagunenud' ei tõenda toetust; järjepidevus KOOSKÕLAS → TÕENDAMATA, roll TOETAJA → ROLLI EI SAA TÕENDADA; staatus muutmata] [8. voor 14.12.2026: järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA: fraktsiooni nimel avaldatud toetus 740 SE-le (stenogramm 17.06.2026) ja vastuhäälte puudumine lõpphääletusel; usaldusväärsus keskmine, sest fraktsioon hääletas osaliselt] Alates 1.01.2027 kehtib lubatud 9600 euro suurune sunniraha ülemmäär (juriidilisele isikule), seega on lubadus täidetud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, 9600 euro ülemmäär jõustus 1.01.2027 (RT I, 09.07.2026, 15)]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi",
+    "https://api.riigikogu.ee/api/files/910987ee-ed0c-4d58-9f52-8c004f45fb58/download",
+    "https://www.err.ee/1610022412/riigikogu-toetas-ajateenijatele-b1-tasemel-keeleoskusnoude-seadmist",
+    "https://api.riigikogu.ee/api/steno/verbatims?startDate=2026-06-17&endDate=2026-06-17",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/a943ee86-164a-4bff-a29b-307103be881e",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026015/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "TÄIDETUD",
+   "tegelik_vaartus": 9600,
+   "taitmise_protsent": 100.0
+  },
+  {
+   "id": "ISA-020",
+   "toendusmaterjal": "Valitsuse algatatud keeleseaduse muudatus (740 SE) võeti vastu 17.06.2026 (59 poolt, 0 vastu), avaldati RT I, 09.07.2026, 1 ja jõustus 19.07.2026. Sunniraha ülemmäär tõuseb 1.01.2027 seniselt 640 eurolt 1280 eurole füüsilisele ja 9600 eurole juriidilisele isikule; juriidilise isiku väärteotrahvide ülemmäärad tõusid 10 000–15 000 euroni. Eestikeelse asjaajamise nõue laienes riigi osalusega äriühingutele ja sihtasutustele ning täpsustati avalike siltide, välireklaami ja avalikel üritustel antava teabe keelenõudeid. Lõpphääletusel (automaatloendus, ±1): Reformierakond 35, Eesti 200 12, Isamaa 4, SDE 2 ja fraktsioonitud 6 poolt; Keskerakonna ja EKRE fraktsiooni liikmed ei hääletanud. Teenindajate (taksojuhid, platvormitöötajad) lisanõudeid vastuvõetud seaduses ei ole: Isamaa eelnõu taksojuhtide ja platvormitöötajate keelenõude kohta lükati 14.05.2024 esimesel lugemisel tagasi (39:15) ning ministeeriumi hinnangul piisab seal järelevalve tugevdamisest. Isamaa uus eelnõu 964 SE on samal teemal. Omavalitsuste volikogude töökeele sätteid (keeleseaduse § 10–11) 740 SE lubatud viisil ei karmistanud; Isamaa muudatusettepanekud eelnõule esitati 2.12.2025, neist hääletusele pandud ettepanekud ei leidnud toetust. Hääletuskirje järgi oli Isamaa fraktsiooni seisukoht 740 SE lõpphääletusel 'jagunenud' (4 poolt, 3 ei hääletanud, 1 puudus), mitte ühene toetus. Eelnõu 1130 SE (välismaalaste seaduse, ühistranspordiseaduse ja keeleseaduse muutmine; algatatud 16.12.2026, menetluses) algatajad registri järgi Jaak Valge, Helir-Valdor Seeder, Meelis Kiili ja Leo Kunnas; neist Seeder on Isamaa fraktsiooni liige, teised on fraktsioonitud. Eelnõu lisab keeleseaduse § 23-sse nõude, et tarbijaid vahetult teenindav platvormitöö tegija peab oskama eesti keelt vähemalt A2-tasemel (kohaldub alates 1.01.2029), ning ühistranspordiseadusesse teenindajakaardi (taksojuht) B1-taseme keelenõude. 1.01.2027 jõustunud keeleseaduse redaktsioon (RT I, 09.07.2026, 15) teenindajatele ega volikogudele uusi keelenõudeid ei lisa.",
+   "pohjendus": "Avaliku ruumi ja avaliku sektori asjaajamise keelenõudeid on 2026. a seadusega täiendatud ning järelevalve sunnimeetmeid tugevdatud, kuid teenuste osutajatele (sh platvormitöö) ja volikogudele lubatud lisanõudeid seaduses ei ole. Isamaa on vastavaid eelnõusid ise algatanud (tagasi lükatud); valitsuse eelnõu lõpphääletusel oli fraktsioon jagunenud. [Hääletusandmed 12.12.2026: fraktsiooni seisukoht 'jagunenud' ei tõenda toetust; roll TOETAJA → ROLLI EI SAA TÕENDADA; järjepidevus KOOSKÕLAS jääb Isamaa enda keelenõuete eelnõude ja muudatusettepanekute põhjal] Isamaa fraktsiooni liige algatas koos fraktsioonitute saadikutega uue eelnõu teenindajate keelenõuete kohta; staatus ei muutu, sest eelnõu on menetluses. [Uuendus 01.01.2027: roll ROLLI EI SAA TÕENDADA -> KAASALGATAJA, eelnõu 1130 SE (Isamaa fraktsiooni liige H.-V. Seeder koos fraktsioonitutega)]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/files/c5397445-d80e-44d2-b8e2-551f872b359a/download",
+    "https://api.riigikogu.ee/api/volumes/drafts/a943ee86-164a-4bff-a29b-307103be881e?lang=et",
+    "https://api.riigikogu.ee/api/votings/aef6cb95-8278-4a2f-b6a3-c5fca7ff01bd?lang=et",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026014/blob-html",
+    "https://www.err.ee/1609815540/keeleseaduse-muutus-suurendab-riigikeele-mitteoskajate-sunniraha-ja-trahvi",
+    "https://www.err.ee/1609342044/riigikogu-haaletas-taksojuhtidelt-eesti-keele-oskust-noudva-eelnou-maha",
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kolm-seadust-ja-lopetas-viie-eelnou-teise-lugemise/",
+    "https://www.err.ee/1609362605/uuendatav-keeleseadus-tostab-trahve-ja-suurendab-tooandja-vastutust",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/50748266-5ccb-4c33-92d4-7168d46ae453",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/109072026015/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "erakonna_roll": "KAASALGATAJA"
+  },
+  {
+   "id": "ISA-033",
+   "toendusmaterjal": "Täitmist kinnitavat ega ümberlükkavat esmast allikat ei avatud. SDE fraktsiooni otsuse eelnõu 966 OE (ebaregulaarse sissetulekuga loovisikute ravikindlustus rulluva sotsiaalmaksu põhimõttel) lõpphääletusel 18.11.2026 oli Isamaa fraktsioon jagunenud (4 poolt, 3 ei hääletanud, 1 puudus); Isamaa fraktsiooni sõnavõttu arutelul ei olnud. Eelnõu 1132 SE (ravikindlustuse seaduse, loovisikute ja loomeliitude seaduse jt muutmine; algatatud 17.12.2026, menetlusse võetud 23.12.2026) algatajad Lea Danilson-Järg (Isamaa fraktsiooni liige alates 9.12.2025), Enn Eesmaa ja Jaanus Karilaid (fraktsioonitud). Eelnõu järgi saaks professionaalne loovisik ebaregulaarse või sotsiaalmaksuga maksustamata sissetuleku korral ravikindlustuse loomeliidu või Kultuuriministeeriumi ravikindlustuse otsuse alusel.",
+   "pohjendus": "Ebamäärane lubadus: „jätkata arendamist“ ei sätesta mõõdetavat tulemust. Taustaks: SDE ettepanek loovisikute ravikindlustuse kohta (966 OE) ei leidnud 18.11.2026 Riigikogus toetust; valitsuse uusi samme ei tuvastatud. [8. voor 14.12.2026: lisatud 966 OE hääletus; jagunenud seisukoht ei tõenda toetust, järjepidevus jääb TÕENDAMATA] Isamaa fraktsiooni liige algatas koos fraktsioonitute saadikutega eelnõu, mis arendaks loovisikute sotsiaalseid tagatisi (ravikindlustus), seega on järjepidevus kooskõlas; lubadus ise jääb mõõdetava tulemuseta. [Uuendus 01.01.2027: järjepidevus TÕENDAMATA -> KOOSKÕLAS, roll -> KAASALGATAJA, eelnõu 1132 SE; staatus muutmata]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/en/uudise-yksus/cultural-affairs-committee/feed/",
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/08d063f4-b085-4d18-89cc-806fa80eb6c9",
+    "https://api.riigikogu.ee/api/votings/e67813cd-9048-401e-962e-47b4c8202638",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/49204776-449c-4435-ae4a-ed729bd7e86a"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "jarjepidevus": "KOOSKÕLAS",
+   "erakonna_roll": "KAASALGATAJA"
+  },
+  {
+   "id": "KESK-070",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Lõpphääletus 854 SE (17.06.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus). Riigi Teataja: kohtute seaduse ja teiste seaduste muutmise seadus (RT I, 11.07.2026, 9) jõustus põhiosas 1.01.2027 (§ 31). Kohtute seaduse uue § 41² järgi on Kohtuhaldusteenistus kohtuasutus, mis korraldab kohtute tugiteenuseid, personali-, finants- ja varahaldust; see on aruandekohustuslik kohtute nõukogu ees, nõukogu nimetab direktori ja kehtestab põhimääruse. Kohtute asjaajamiskorra kehtestab jätkuvalt valdkonna eest vastutav minister.",
+   "pohjendus": "Kohtute haldamise üleviimine ministeeriumist kohtusüsteemi on seadusena vastu võetud, kuid uus korraldus käivitub alles 1.01.2027; kohtuhaldusteenistuse sõltumatuse määra ei õnnestunud allikast kinnitada. Keskerakond oli opositsioonis ja tema fraktsioon tervikuna lõpphääletusel ei osalenud (kaks liiget hääletas vastu), seega toetust ega vastuseisu ei saa järeldada. [Hääletusandmed 12.12.2026: 854 SE lõpphääletusel fraktsioon ei osalenud; roll ROLLI EI SAA TÕENDADA → PASSIIVNE OSALEJA] Alates 1.01.2027 on kohtute haldamine ministeeriumist eraldatud ja seda korraldab kohtute nõukogule alluv Kohtuhaldusteenistus; ministrile jäävad üksikud määrusandlikud volitused, kuid lubaduse põhiosa on täidetud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, kohtuhalduse muudatused jõustusid 1.01.2027 (RT I, 11.07.2026, 9)]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026009/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "TÄIDETUD"
+  },
+  {
+   "id": "ISA-057",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida. Riigi Teataja: kohtute seaduse ja teiste seaduste muutmise seadus (RT I, 11.07.2026, 9) jõustus põhiosas 1.01.2027: kohtute tugi-, personali- ja finantshaldus koondati Kohtuhaldusteenistusse, tsiviilkohtumenetluse lihtmenetluse piirmäär tõusis 3500 eurolt 5000 eurole ja halduskohus võib ilmselgelt põhjendatud kaebuse lahendada eelmenetluses. Kohtu esimees korraldab kohtu haldamist jätkuvalt koostöös Kohtuhaldusteenistusega. 854 SE lõpphääletusel 17.06.2026 Isamaa fraktsioon ei osalenud (4 ei hääletanud, 4 puudus).",
+   "pohjendus": "Vastu võetud seadus koondab kohtute tugiülesanded kohtuhaldusteenistusse ja lihtsustab menetlusreegleid, mis vastab lubaduse suunale; korraldus käivitub 2027. a, mõju kohtunike koormusele pole veel mõõdetav. Isamaa hääletust ei kontrollitud. Menetlusnormid on lihtsustatud ja haldusülesanded viidud eraldi asutusse, kuid kohtunikud (kohtu esimehed) ei ole haldusülesannetest täielikult vabastatud ja mõju kohtunike koormusele pole mõõdetud; seega osaliselt täidetud. Isamaa fraktsioon lõpphääletusel ei osalenud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> OSALISELT TÄIDETUD, seadus jõustus 1.01.2027; roll ROLLI EI SAA TÕENDADA -> PASSIIVNE OSALEJA (854 SE lõpphääletusel fraktsioon ei osalenud, sama käsitlus nagu KESK-070)]",
+   "allikate_urlid": [
+    "https://isamaa.ee/iwp/wp-content/uploads/2023/01/Isamaa-PROGRAMM-RK2023-pikk-02.pdf",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026009/blob-html",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "PASSIIVNE OSALEJA"
+  },
+  {
+   "id": "ISA-041",
+   "toendusmaterjal": "Riigikogu võttis 9.12.2026 vastu valitsuse algatatud kinnisasja omandamise kitsendamise seaduse muudatuse (990 SE; 71 poolt, 1 vastu): valitsus saab keelata kinnisvara ostu pikaajalise elamisloata Venemaa ja Valgevene kodanikel ning nende riikide ja nende kontrollitavatel äriühingutel; keeld ei ole tagasiulatuv; enne 1.01.2027 notariaalselt sõlmitud lepingud viiakse lõpule vana korra järgi. Fraktsioonide hääletust allikas ei erista. Riigikogu API lõpphääletuse andmetel (9.12.2026, 990 SE) Isamaa fraktsioon ühtselt ei hääletanud: 3 poolt, 4 ei hääletanud, 1 puudus. Isamaa fraktsiooni enda algatatud eelnõu kinnisvara omandamise piiramiseks ei leitud. Riigi Teataja: kinnisasja omandamise kitsendamise seaduse muudatus jõustus 1.01.2027 (RT I, 31.12.2026, 2; terviktekst RT I, 31.12.2026, 12). Vabariigi Valitsuse 22.12.2026 määrus nr 143 (RT I, 29.12.2026, 25, jõust. 1.01.2027) nimetab kinnisasja omandamise kaudu julgeolekut ohustavate riikidena Venemaa Föderatsiooni ja Valgevene Vabariigi.",
+   "pohjendus": "Seadus on vastu võetud ja rakendub 2027. a algusest, st lubatud piirang on loomisel, kuid veel mitte rakendunud ning kitsam kui programmis (ei puuduta pikaajalise elamisloaga isikuid ega olemasolevat omandit). Isamaa fraktsioon jagunes lõpphääletusel (3 poolt, ülejäänud ei hääletanud) ja oma eelnõu ei algatanud, seega järjepidevust ei saa tõendada. [4. voor 12.12.2026: lisatud 990 SE fraktsiooni hääletus; hinnangud muutmata] Alates 1.01.2027 kehtib Venemaa ja Valgevene kodanikele ja nende kontrollitavatele juriidilistele isikutele kinnisvara omandamise piirang, kuid see ei puuduta pikaajalise elaniku elamisloa või alalise elamisõigusega isikuid ega varem omandatud kinnisvara; seega osaliselt täidetud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> OSALISELT TÄIDETUD, piirang ja valitsuse määrus nr 143 jõustusid 1.01.2027; roll ROLLI EI SAA TÕENDADA -> PASSIIVNE OSALEJA (990 SE lõpphääletusel fraktsioon ei osalenud)]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-kaheksa-seadust-5/",
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://www.err.ee/1610007667/pikaajalise-elamisloata-venemaa-kodanikel-keelatakse-eestis-kinnisvara-ostmine",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/131122026012/blob-html",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/129122026025/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "OSALISELT TÄIDETUD",
+   "erakonna_roll": "PASSIIVNE OSALEJA"
+  }
+ ],
+ "markused": "Läbi vaadatud 44 töölehe B kirjet (KESK ja ISA). Muudetud 6. 1130 SE ja 1132 SE: Isamaa fraktsiooni liikmed (Seeder; Danilson-Järg) algatasid koos fraktsioonitutega (Valge, Kiili, Kunnas; Eesmaa, Karilaid), seega roll KAASALGATAJA. Keskerakonnale 1132 SE ei loe (Eesmaa ja Karilaid on fraktsioonitud), KESK-114 muutmata. Keskerakonna fraktsioon ei osalenud ühelgi 16.-17.12.2026 lõpphääletusel. Märksõnavasted 1069 SE (diplomaatide käibemaks), 989 SE (Häirekeskus), 1041 SE, 1077 SE, 1056 SE, 1115 SE, 1058 OE ei muuda kirjeid; 698 SE ei loo kaevandamise taluvustasu (ISA-113) ega päikeseparkide keeldu põllumaal (KESK-116). ISA-066 (hoiu-laenuühistud) ja ISA-122 ning KESK-151 jäävad ELLUVIIMISEL/OSALISELT, sest lõppetapid on 2027-2029. Lastekaitseseaduse 1.01.2027 redaktsioonis arvulist normi ei ole (KESK-042 jääb kontrollimata). Teisi kontrollimata kirjeid uuesti ei otsitud. data/rk_muud_haaletused.json lõpeb 14.12.2026. Rolli PASSIIVNE OSALEJA ühtlustus ISA-057 ja ISA-041 juures järgib KESK-070 käsitlust (fraktsioon ei osalenud). WebSearch kasutatud 2."
+}

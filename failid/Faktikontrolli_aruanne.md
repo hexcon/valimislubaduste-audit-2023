@@ -1,3 +1,79 @@
+# Faktikontroll 7, grupp A (uuendus 01.01.2027)
+
+Kontrollija: sõltumatu faktikontroll. Kuupäev 01.01.2027. Kontrollitud kirjed: uuenduse muudetud REF-023, REF-061, REF-068, REF-054, E200-074, SDE-111, E200-104, SDE-113 ja paarid REF-054 / KESK-017 / KESK-K02 ning E200-074 / SDE-111. ISA-041 ja REF-077 jäid teisele kontrollijale.
+
+Väljund: patch/Zzzzzzzzzzzzzz_fk7_A.json (1 paik).
+
+## (a) Kirjed
+
+| Kirje | Muudatus | Tulemus | Põhjus |
+|---|---|---|---|
+| REF-023 | ELLUVIIMISEL → TÄIDETUD | kinnitatud | Riigi Teataja: tuumaenergia ja -ohutuse seadus RT I, 11.07.2026, 1. § 134 järgi jõustub see 1.01.2027 ja kehtib praegu. § 13 nimetab pädeva asutuse (TTJA). 856 SE valmistas ette Kliimaministeerium (Andres Sutt, Reformierakond), seega sobib roll PEAMINE ALGATAJA. Lõpphääletus 17.06.2026: Reformierakond 36 poolt. |
+| REF-061 | ELLUVIIMISEL → TÄIDETUD | kinnitatud | Riigi Teataja: TTKS RT I, 30.06.2026, 133 sõnastus kehtib alates 1.01.2027. Selles on 5² ptk „Patsiendi elulõpu tahteavaldus“ (§ 59⁵ jj, RT I, 26.06.2025, 29, jõust. 01.01.2027). 604 SE: Reformierakond 32 poolt. Roll TOETAJA on kaitstav, sest eelnõu algatati 24.03.2025, kui Sotsiaalministeeriumil oli vahetumas minister. |
+| REF-068 | ELLUVIIMISEL → OSALISELT TÄIDETUD | staatus kinnitatud, roll parandatud | KAOKS § 10¹ (RT I, 31.12.2026, 2) jõustus 1.01.2027. Valitsuse 22.12.2026 määrus nr 143 (RT I, 29.12.2026, 25, jõust. 1.01.2027) nimetab Venemaa ja Valgevene. Kirjes oli märgitud, et määrust ei avatud, ja kuupäevaks oli ajakirjanduse järgi 17.12.2026. Kumbki on nüüd parandatud. Rentimist seadus ei piira ja pikaajalise elamisloaga isikud jäävad välja, seega on staatus OSALISELT TÄIDETUD. **Viga:** roll oli KAASALGATAJA, kuid 990 SE eelnõu ja seletuskirja koostas Siseministeerium (dokument SIM-26-0475, siseminister Igor Taro, Eesti 200). BRIEF4 reegli järgi on rolliks TOETAJA (fraktsioon 35 poolt). Järjepidevus OSALISELT KOOSKÕLAS jääb. |
+| REF-054 | TÄHTAEG POLE SAABUNUD → OSALISELT TÄIDETUD | kinnitatud | Sõnaselge tähtaeg 1.01.2027 on möödas. Keskmine pension tõusis u 615 eurolt 860 euroni ehk 63,6% lubatud tõusust. ERR-i pealkirjad kinnitavad väärtusi 700, 774, 817 ja 860 €. Märkimisväärne osa on saavutatud. Lävend on kooskõlas teiste kirjetega: REF-118 (69,6%) on OSALISELT, SDE-001 (46,5%) ja E200-001 (37%) on TÄITMATA. |
+| E200-074 | ELLUVIIMISEL → TÄIDETUD | kinnitatud | Riigi Teataja: karistusseadustiku muutmise seadus RT I, 03.07.2026, 1. Uus § 141 sätestab vägistamise nõusolekuta suguühtena, § 2 järgi jõustub seadus 1.01.2027. 727 SE (Justiits- ja Digiministeerium, minister Pakosta, Eesti 200): roll PEAMINE ALGATAJA õige. Lõpphääletus: Eesti 200 13 poolt. |
+| SDE-111 | ELLUVIIMISEL → TÄIDETUD | kinnitatud | Sama seadus. SDE fraktsioon 7 poolt, 2 puudus. Opositsioonis olnud erakonna roll on TOETAJA ja järjepidevus KOOSKÕLAS. |
+| E200-104 | TÄHTAEG POLE SAABUNUD → TÄITMATA | kinnitatud | Tähtaeg (2026) on möödas. 1.01.2027 kehtivas toiduseaduse redaktsioonis (RT I, 30.06.2026, 136) ei ole toidu keskkonnamõju märgistuse nõuet. Vastavat eelnõu ei leitud. Järjepidevus TÕENDAMATA on õige, sest vaikimisest järeldust ei tehta. |
+| SDE-113 | ELLUVIIMISEL → OSALISELT TÄIDETUD | kinnitatud, märkusega | Riigi Teataja: KodS RT I, 04.12.2026, 25 sõnastus kehtib alates 1.01.2027. Seal on uued § 13 lg 4 ja 4³ (RT I, 04.12.2026, 2) ning üleminekusäte § 36⁶. Märkus: kodakondsuseta vanemate Eestis sündinud alla 15-aastased lapsed said kodakondsust naturalisatsiooni korras juba 2016. aastast (RT I, 03.02.2015, 1). 932 SE laiendas seda õigust, kuid ei hõlma teise riigi kodakondsusega vanemate lapsi. Seetõttu on staatus OSALISELT ja mitte TÄIDETUD. SDE ei osalenud hääletusel (4 poolt, 3 ei hääletanud, 2 puudus), seega jääb järjepidevus TÕENDAMATA. SDE programmi PDF-i ei õnnestunud avada (WebFetch keelati), seega lubaduse täpset ulatust ei kontrollitud. |
+
+## (b) Erakondadevahelised vasted
+
+- **REF-054 / KESK-017 / KESK-K02** (keskmine pension 1000 €): siht ja väärtused (615 €, 860 €, 63,6%) on ühtlustatud. REF-054 tähtaeg 1.01.2027 on möödas, seega on staatus OSALISELT TÄIDETUD. KESK-017 ja KESK-K02 tähtaeg on „2027“ ja see pole möödas, seega jääb TÄHTAEG POLE SAABUNUD. Erinevus tuleneb tähtajast, mitte käsitlusest, ja muudatust ei tehtud. Kui 2027. aasta tähtaeg möödub ilma 1000 euroni jõudmata, tuleb KESK kirjetele anda sama OSALISELT või TÄITMATA hinnang nagu REF-054-le (sõltuvalt tollasest osakaalust). EKRE-095, SDE-066 ja SDE-K05 siht on 1200 €, seega pole need vasted.
+- **E200-074 / SDE-111** (nõusolekupõhine vägistamise käsitlus): mõlemad on TÄIDETUD ja KOOSKÕLAS. Roll on PEAMINE ALGATAJA (ministeerium) ja TOETAJA (opositsioonis, poolt). Kooskõlas.
+- **REF-068 / ISA-041** (seda paari kontrollib teine kontrollija): mõlemad on OSALISELT TÄIDETUD. ISA-041 viitab juba määrusele nr 143. REF-068 viide on nüüd sama.
+- Teisi vasteid otsiti märksõnadega (tuuma, testament, nõusolek, kodakondsus, märgistus, kinnisvara). EKRE-084 (riigikaitseobjektide ümbrus) ja KESK-128 (täiskasvanud määratlemata kodakondsusega isikud) käsitlevad teist tulemust ega ole vasted. REF-023 ja REF-061 jaoks teiste erakondade vastet ei ole.
+
+## (c) Kokkuvõte ja usaldusväärsus
+
+- Kontrollitud muudetud kirjeid oli 8. Staatus on kinnitatud kõigil 8 kirjel (100%).
+- Parandatud on 1 kirje 8-st (12,5%): REF-068 roll ja määruse andmed. See on varasem viga, mitte uuenduse oma.
+- Sisulisi staatusevigu ei leitud. Kõik jõustumised on kontrollitud Riigi Teatajast ja kõik hääletused failist rk_loppaaletused.json. Usaldusväärsus on kõrge.
+- Piirangud: WebFetch keelati ERR-i ja SDE programmi lehtedel (err.ee/1608853364, err.ee/1609965446, sotsid.ee programmi PDF). Pensioni väärtused on kinnitatud ERR-i otsingutulemuste pealkirjade kaudu. Tehtud on 2 WebSearch päringut.
+
+
+---
+
+# Faktikontroll 7, grupp B (01.01.2027)
+
+Kontrollitud: patch/Zzzzzzzzzzzzz_u2701_B.json kuus muudetud kirjet, paarid KESK-070 / REF-077 ja REF-068 / ISA-041 ning teised sama tulemusega kirjed. Allikad: Riigi Teataja (curl), api.riigikogu.ee (eelnõud, hääletused, Riigikogu liikmete fraktsioonikuuluvus, stenogramm 9.12.2026), data/rk_loppaaletused.json, data/rk_muud_haaletused.json, data/rk_eelnoud.json. WebSearch ei kasutatud. Reformierakonna programmi PDF-i (REF-077 sõnastus) ei õnnestunud WebFetchiga avada.
+
+## (a) Kirjed
+
+| ID | Tulemus | Põhjus |
+|---|---|---|
+| ISA-021 | kinnitatud | Keeleseaduse redaktsioon RT I, 09.07.2026, 15 (jõust. 1.01.2027) § 32: sunniraha ülemmäär füüsilisele isikule 1280 ja juriidilisele isikule 9600 eurot; eelmine redaktsioon (RT I, 09.07.2026, 14, kehtis kuni 31.12.2026) 640 eurot. TÄIDETUD on õige. Roll TOETAJA ja KOOSKÕLAS tulenevad 8. vooru stenogrammist, muutmata. |
+| ISA-020 | kinnitatud | 1130 SE (algatatud 16.12.2026, menetluses) algatajad API järgi Valge, Seeder, Kiili, Kunnas. Seeder on Isamaa fraktsiooni liige (esimees) alates 10.04.2023; Valge (alates 13.06.2024), Kunnas (14.06.2024) ja Kiili (10.08.2026) on fraktsioonitud. Eelnõu tekstis on platvormitöö tegija A2-nõue (keeleseaduse § 23, kohaldub 1.01.2029) ja taksojuhi teenindajakaardi B1-nõue. Isamaa fraktsiooni liige koos teistega: KAASALGATAJA on BRIEF4 järgi õige. Staatus ei muutu. |
+| ISA-033 | kinnitatud | 1132 SE (algatatud 17.12.2026) algatajad Danilson-Järg (Isamaa fraktsioon alates 9.12.2025), Eesmaa (fraktsioonitud alates 5.01.2024) ja Karilaid (fraktsioonitud alates 18.09.2023). Eelnõu teksti järgi saab loovisik ravikindlustuse loomeliidu või Kultuuriministeeriumi otsuse alusel. KOOSKÕLAS ja KAASALGATAJA on õiged; staatus KONTROLLIMATU jääb, sest lubadus on ebamäärane. |
+| KESK-070 | kinnitatud | RT I, 11.07.2026, 9 § 31: seadus jõustub põhiosas 1.01.2027; § 130⁴: Kohtuhaldusteenistus alustab 1.01.2027; § 41²: kohtuasutus, aruandekohustuslik kohtute nõukogu ees; nõukogu kinnitab kohtute grupi eelarve ja nimetab kohtu esimehed. Ministrile jäävad mõned määrusandlikud volitused ja koht nõukogus. TÄIDETUD on põhjendatud. Roll PASSIIVNE OSALEJA (854 SE: 2 vastu, 3 ei hääletanud, 2 puudus, seisukoht "ei osalenud") oli määratud juba 12.12.2026. |
+| ISA-057 | kinnitatud | Sama seadus: tugiülesanded Kohtuhaldusteenistusse, lihtmenetluse piirmäär 3500 -> 5000 eurot (TsMS § 405), halduskohtu eelmenetlus. Kohtu esimehed jäävad haldusülesannetega, mõju koormusele mõõtmata: OSALISELT TÄIDETUD õige. 854 SE lõpphääletusel Isamaa 4 ei hääletanud, 4 puudus, seisukoht "ei osalenud"; ka 14.04.2026 tagasilükkamise hääletusel "ei osalenud". Märkus: vanas tekstis on jäänud lause "Isamaa hääletust ei kontrollitud", mida uus lõik täpsustab; sisuline viga puudub. |
+| ISA-041 | kinnitatud | 990 SE RT I, 31.12.2026, 2 (välja kuulutatud 18.12.2026, jõust. 1.01.2027), § 10¹; määrus nr 143 (RT I, 29.12.2026, 25) nimetab Venemaa ja Valgevene. Pikaajalise elamisloaga isikud ja enne 1.01.2027 sõlmitud lepingud jäävad välja: OSALISELT TÄIDETUD õige. API üksikhääled: Isamaa 3 poolt (Danilson-Järg, Maastik, Sibul), 4 ei hääletanud, 1 puudus; andmestiku seisukoht "ei osalenud". Kolmandal lugemisel sõnavõtte polnud. Märkus: põhjenduses on sõna "jagunes", andmestik liigitab "ei osalenud"; hinnangut see ei muuda. |
+
+### Rolli PASSIIVNE OSALEJA reegel (ISA-057, ISA-041)
+
+- Hääletused (17.06.2026 ja 9.12.2026) ei ole uuest perioodist, kuid muudatus ei põhine uuel järeldusel: see ühtlustab rolli KESK-070-ga (sama 854 SE, sama seisukoht "ei osalenud"). BRIEF3 reegel täidetud: mitteosalemisest ei järeldata toetust ega vastuseisu, järjepidevus jääb TÕENDAMATA.
+- Kogu andmestikus on "ei osalenud" juhtudel kaks tava: PASSIIVNE OSALEJA (KESK-021, KESK-060, KESK-070, EKRE-100, ISA-086) ja ROLLI EI SAA TÕENDADA (nt ISA-012, ISA-014, ISA-079, ISA-108, SDE-113). Mõlemad on BRIEF3-ga kooskõlas, sest kumbki ei väida toetust. Samadel hääletustel (854 SE, 990 SE) on kõigi erakondade sama tulemusega kirjed nüüd ühtsed: KESK-070 ja ISA-057 PASSIIVNE OSALEJA; ISA-041 PASSIIVNE OSALEJA; 990 SE poolt hääletanud EKRE (EKRE-084) ja Reformierakond (REF-068) on rollis TOETAJA / KAASALGATAJA. Keskerakonnal ja SDE-l sama tulemusega lubadust 990 SE kohta ei ole. ISA-139 viitab 990 SE-le, kuid see ei ole sama tulemus (põllumaa koondumine). Soovitus toimetajale: valida edaspidi üks tava.
+
+## (b) Erakondadevahelised paarid
+
+| Paar | Tulemus |
+|---|---|
+| KESK-070 (TÄIDETUD) / REF-077 (ELLUVIIMISEL) | Sidus. Sama seadus, kuid eri tulemus: KESK-070 lubas kohtuhalduse eraldamist ministeeriumist (tehtud), REF-077 kohtute koondamist ja umbes 100-päevast menetlusaega (maakohtute ühendamisest loobuti, menetlusaega pole mõõdetud). ISA-057 (OSALISELT TÄIDETUD) on vahepealne ja põhjendatud. Lahtine: REF-077 programmi sõnastust (lk 72) ei õnnestunud avada; kui "koondamine" tähendab maakohtute ühendamist, on see osa ametlikult loobutud ja ELLUVIIMISEL tuleks teisel kontrollijal üle vaadata. Ei parandatud. |
+| REF-068 / ISA-041 | Sidus: mõlemad OSALISELT TÄIDETUD (pikaajalise elamisloaga isikud ja rent jäävad välja). Rollid erinevad hääletuse tõttu (Reformierakond poolt, Isamaa "ei osalenud"). |
+| EKRE-084 / ISA-041 (leitud) | **Parandatud.** EKRE-084 staatus oli 12.12.2026 "ühtlustatud ISA-041-ga" (ELLUVIIMISEL, "ei ole veel jõustunud") ega muutunud pärast 990 SE jõustumist. Riigi Teataja järgi on 1.01.2027 jõus piiranguala keeld (laienes tegelikule kasusaajale; piiranguala oli sisuliselt olemas juba 2012. a § 10 alusel) ja Venemaa ning Valgevene kodanike üleriigiline keeld. Eraldi riigikaitseobjektide ümbruse keeldu kõigile välismaalastele ei loodud. ELLUVIIMISEL -> OSALISELT TÄIDETUD. |
+| ISA-033 / KESK-114 / SDE-052 (1132 SE) | Sidus. Keskerakonnale 1132 SE ei loe (Eesmaa, Karilaid fraktsioonitud). KESK-114 ja SDE-052 staatuste erinevus on toimetaja 14.12.2026 märkuses põhjendatud. |
+| ISA-020 (1130 SE) | Valge ja Kunnas on endised EKRE fraktsiooni liikmed, nüüd fraktsioonitud; EKRE-le ei loe. |
+
+## (c) Kokkuvõte
+
+- Kontrollitud 6 muudetud kirjet: 6 kinnitatud, 0 parandatud (0 %).
+- Paaride kontrollis parandatud 1 muutmata kirje (EKRE-084).
+- Patch: patch/Zzzzzzzzzzzzzz_fk7_B.json (1 kirje).
+- Usaldusväärsus: kõrge. Kõik muudetud kirjete faktid (jõustumised, paragrahvid, algatajad, fraktsioonikuuluvus, hääled) vastavad esmastele allikatele. Väikesed puudused: ISA-041 sõna "jagunes" ja ISA-057 vananenud lause; REF-077 sõnastus kontrollimata.
+
+
+---
+
 # Sõltumatu faktikontroll 6, rühm A: 10. vooru muudatused (REF, EKRE, E200, SDE)
 
 Kontrolli kuupäev: 14.12.2026. Kontrollija ei koostanud ühtegi kontrollitavat kirjet.

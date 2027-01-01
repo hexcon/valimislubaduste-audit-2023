@@ -1,5 +1,28 @@
 [
   {
+    "kuupaev": "2027-01-01",
+    "et": {
+      "pealkiri": "Kuine uuendus: 1. jaanuaril 2027 jõustunud seadused ja detsembri hääletused",
+      "punktid": [
+        "Lisandus 14 lõpphääletust (16. ja 17.12.2026), 5 muud hääletust ja 5 uut eelnõu. Andmestikus on nüüd 612 lõpphääletust, 1374 muud hääletust ja 1132 eelnõu.",
+        "13 programmilubaduse staatus muutus, peamiselt seetõttu, et seadus jõustus 1.01.2027. Täidetuks said REF-023, REF-061, KESK-070, ISA-021, E200-074 ja SDE-111; osaliselt täidetuks REF-054, REF-068, EKRE-084, ISA-041, ISA-057 ja SDE-113. E200-104 on täitmata, sest 2026. aasta tähtaeg möödus.",
+        "Isamaa fraktsiooni liikmed algatasid eelnõud 1130 SE ja 1132 SE: ISA-020 ja ISA-033 roll on nüüd kaasalgataja, ISA-033 järjepidevus on kooskõlas.",
+        "Sõltumatu kontroll vaatas üle kõik 14 muudetud kirjet ja parandas REF-068 rolli (toetaja, mitte kaasalgataja). Uusi vastuolusid ei tekkinud.",
+        "Programmilubadused: täidetud 106 → 112, osaliselt täidetud 130 → 136, elluviimisel 138 → 127, täitmata 27 → 28, tähtaeg pole saabunud 359 → 357."
+      ]
+    },
+    "en": {
+      "pealkiri": "Monthly update: laws in force from 1 January 2027 and the December votes",
+      "punktid": [
+        "14 final votes (16 and 17.12.2026), 5 other votes and 5 new bills were added. The data now has 612 final votes, 1374 other votes and 1132 bills.",
+        "The status of 13 programme promises changed, mostly because a law entered into force on 1.01.2027. Fulfilled: REF-023, REF-061, KESK-070, ISA-021, E200-074 and SDE-111; partly fulfilled: REF-054, REF-068, EKRE-084, ISA-041, ISA-057 and SDE-113. E200-104 is not fulfilled because its 2026 deadline passed.",
+        "Isamaa faction members initiated bills 1130 SE and 1132 SE: ISA-020 and ISA-033 now have the role co-initiator, and ISA-033 is consistent.",
+        "An independent check reviewed all 14 changed records and corrected the role in REF-068 (supporter, not co-initiator). There are no new contradictions.",
+        "Programme promises: fulfilled 106 → 112, partly fulfilled 130 → 136, in progress 138 → 127, not fulfilled 27 → 28, not yet due 359 → 357."
+      ]
+    }
+  },
+  {
     "kuupaev": "2026-12-28",
     "leht": "2027",
     "et": {
