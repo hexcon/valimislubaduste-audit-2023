@@ -9,7 +9,7 @@ Kas erakonnad tegid seda, mida nad 2023. aasta Riigikogu valimistel lubasid? See
 > Audit on koostatud tehisintellekti uurimisagentide abil ja seda on kontrollitud pistelise faktikontrolliga.
 > See ei ole ametlik hinnang ega valimissoovitus. Leht ei ütle, kelle poolt hääletada.
 
-Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. 2027. aasta lubaduste seis on 28.12.2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
+Seis 01.01.2027. Vaadeldav periood: 5. märts 2023 kuni 1. jaanuar 2027. 2027. aasta lubaduste seis on 28.12.2026. Mis ja millal muutus, näed lehe lõpus olevast muudatuste logist.
 
 ## Mis siin on
 
@@ -24,7 +24,7 @@ Seis 15.12.2026. Vaadeldav periood: 5. märts 2023 kuni 15. detsember 2026. 2027
 
 1. Tehisintellekti uurimisagendid töötasid läbi erakondade 2023. aasta valimisprogrammid ja eraldasid neist konkreetsed lubadused.
 2. Iga lubaduse kohta otsiti allikaid: Riigi Teataja, Riigikogu, ministeeriumid, Statistikaamet ja ERR.
-3. Riigikogu avaandmetest laaditi alla kõik selle koosseisu hääletused (598 lõpphääletust ja 1369 muud hääletust, nt eelnõude tagasilükkamised ja eelarve muudatusettepanekud) ja eelnõud (1123). Nii on näha, kuidas iga fraktsioon tegelikult hääletas ja milliseid eelnõusid algatas, ka neid, mis tagasi lükati.
+3. Riigikogu avaandmetest laaditi alla kõik selle koosseisu hääletused (612 lõpphääletust ja 1374 muud hääletust, nt eelnõude tagasilükkamised ja eelarve muudatusettepanekud) ja eelnõud (1132). Nii on näha, kuidas iga fraktsioon tegelikult hääletas ja milliseid eelnõusid algatas, ka neid, mis tagasi lükati.
 4. Sama teemaga lubadusi hinnati kõigi erakondade puhul samade reeglite järgi.
 5. Eraldi agendid kontrollisid kõik vastuolujuhtumid ja juhuvalimi kaks korda üle ning hiljem lisatud 199 lubadust kõik ükshaaval.
 6. Iga erakonna programmist on andmestikus hinnanguliselt vähemalt 60% konkreetsetest lubadustest (EKRE lühemast programmist peaaegu kõik).
@@ -64,9 +64,9 @@ Kui leiad vea või tead allikat, mis hinnangut muudab, ava siin repositooriumis 
 |---|---|
 | [Täielik raport (PDF)](failid/Erakondade_valimislubaduste_audit.pdf) | Kõige parem lugemiseks: kokkuvõte, metoodika, iga erakonna lubadused, vastuolud, hääletused ja allikad (~170 lk). |
 | [Exceli tabel](failid/Erakondade_valimislubaduste_audit.xlsx) | Kõik lubadused filtrite ja valemitega, koondtulemused, hääletused, eelnõud ja majandusnäitajad. |
-| [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | Selle koosseisu 598 lõpphääletust fraktsioonide kaupa (allikas: Riigikogu avaandmed). |
-| [Riigikogu muud hääletused (CSV)](failid/Riigikogu_muud_haaletused.csv) | 1369 muud täiskogu hääletust: eelnõude tagasilükkamised, muudatusettepanekud ja katkestamised fraktsioonide kaupa. |
-| [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | Selle koosseisu 1123 eelnõu: kes algatas, mis sai ja lühikokkuvõte (allikas: Riigikogu avaandmed). |
+| [Riigikogu lõpphääletused (CSV)](failid/Riigikogu_loppaaletused.csv) | Selle koosseisu 612 lõpphääletust fraktsioonide kaupa (allikas: Riigikogu avaandmed). |
+| [Riigikogu muud hääletused (CSV)](failid/Riigikogu_muud_haaletused.csv) | 1374 muud täiskogu hääletust: eelnõude tagasilükkamised, muudatusettepanekud ja katkestamised fraktsioonide kaupa. |
+| [Riigikogu eelnõud (CSV)](failid/Riigikogu_eelnoud.csv) | Selle koosseisu 1132 eelnõu: kes algatas, mis sai ja lühikokkuvõte (allikas: Riigikogu avaandmed). |
 | [Lubadused (CSV)](failid/Erakondade_valimislubaduste_audit.csv) | Kõik 914 lubadust tabelina. Avaneb Excelis. |
 | [Masinloetavad andmed (JSON)](failid/Erakondade_valimislubaduste_audit.json) | Programmeerijatele ja andmeanalüütikutele: lubadused, koondtulemused, metoodika ja leibkondade arvutus. |
 | [Võrguühenduseta versioon](failid/valimislubadused_offline.html) | Sama leht ühe failina. Töötab ka ilma internetita: lae alla ja ava brauseris. |

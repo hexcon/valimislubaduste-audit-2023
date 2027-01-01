@@ -1,0 +1,109 @@
+{
+ "cluster": "Zzzzzzzzzzzzz_u2701_A",
+ "patches": [
+  {
+   "id": "REF-023",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "Kliimaministeeriumi koostatud tuumaenergia ja -ohutuse seaduse eelnõu (856 SE) saatis valitsus Riigikokku 19.03.2026; Riigikogu võttis selle vastu 17.06.2026 (63 poolt, 10 vastu, 1 erapooletu; Reformierakond 36 poolt). Seadus loob tuumakäitiste loa- ja järelevalvesüsteemi ning dekomissioneerimisfondi; kavandatud jõustumine ja regulaatori loomine 1.01.2027. Riigi Teatajas avaldatud tuumaenergia ja -ohutuse seadus (RT I, 11.07.2026, 1) jõustus § 134 järgi 1.01.2027 ja on 1.01.2027 seisuga kehtiv. Seaduse § 13 järgi on kiirgus- ja tuumaohutusalase tegevuse pädev asutus Tarbijakaitse ja Tehnilise Järelevalve Amet.",
+   "pohjendus": "Õigusraamistik on seadusena vastu võetud, kuid kavandatud jõustumine ja pädevuste (regulaatori) loomine on 1.01.2027, seega lõpptulemus pole veel saavutatud. Eelnõu valmistas ette Reformierakonna juhitud ministeerium ja fraktsioon hääletas poolt. Seadus on 1.01.2027 jõus ja pädevus on seadusega määratud (Tarbijakaitse ja Tehnilise Järelevalve Amet), seega on lubatud õiguskeskkond ja pädevused loodud. Ameti tegeliku võimekuse mahtu ei hinnatud. [Uuendus 01.01.2027: ELLUVIIMISEL → TÄIDETUD; tuumaenergia ja -ohutuse seadus jõustus 1.01.2027 (Riigi Teataja)]",
+   "allikate_urlid": [
+    "https://api.riigikogu.ee/api/votings/f7275b23-61ab-44ba-a82d-cb1047578e9a?lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/0a147092-2c9f-4a38-9c4f-61d2d985b313?lang=et",
+    "https://www.err.ee/1610058457/enamik-poliitjoududest-toetavad-tuumajaama-rajamist",
+    "https://www.err.ee/1609972097/tuumaenergia-ja-ohutuse-seaduse-eelnou-liigub-edasi-riigikogusse",
+    "https://www.err.ee/1609880731/kliimaministeerium-sai-valmis-tuumaenergiaseaduse-eelnou",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026001/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "REF-061",
+   "staatus": "TÄIDETUD",
+   "toendusmaterjal": "Sotsiaalministeerium koostas 2025. a elulõpu tahteavalduse eelnõu; ERR-i järgi jõuab see seadusesse plaani kohaselt paari aasta jooksul. Vastuvõtmist ei kontrollitud. Eelnõu 604 SE (Vabariigi Valitsus, Sotsiaalministeerium; algatatud 24.03.2025, vastu võetud 18.06.2025) lisab tervishoiuteenuste korraldamise seadusesse patsiendi elulõpu tahteavalduse (§ 59⁵ jj); vastuvõetud teksti § 4 järgi jõustub § 1 2027. aasta 1. jaanuaril. Reformierakonna fraktsioon hääletas poolt (32 poolt). Riigi Teatajas 1.01.2027 jõustunud tervishoiuteenuste korraldamise seaduse redaktsioonis (RT I, 30.06.2026, 133) on 5² peatükk „Patsiendi elulõpu tahteavaldus“ (§ 59⁵ jj, lisatud RT I, 26.06.2025, 29, jõust. 01.01.2027).",
+   "pohjendus": "Patsienditestament (elulõpu tahteavaldus) on seadusega vastu võetud, kuid pole veel jõus: tervishoiuteenuste korraldamise seaduse muudatus (eelnõu 604 SE) võeti vastu 18.06.2025 ja elulõpu tahteavalduse sätted (§ 1) jõustuvad 1.01.2027. Seega on tulemus elluviimisel. Eelnõu valmis Sotsiaalministeeriumis SDE terviseministri ajal ja algatati 24.03.2025 valitsuse ümberkorraldamise ajal, mistõttu Reformierakonna rolli hinnatakse hääletuse järgi. [4. voor 12.12.2026: seadus 604 SE vastu võetud 18.06.2025, elulõpu tahteavalduse sätted jõustuvad 1.01.2027; Reformierakonna fraktsioon hääletas poolt; jarjepidevus TÕENDAMATA -> KOOSKÕLAS, roll -> TOETAJA] Elulõpu tahteavalduse sätted on 1.01.2027 jõus, seega on patsienditestament õiguslikult kasutusele võetud. [Uuendus 01.01.2027: ELLUVIIMISEL → TÄIDETUD; elulõpu tahteavalduse sätted jõustusid 1.01.2027 (Riigi Teataja)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609593560/elulopu-tahteavaldus-saab-seadusesse-plaani-jargi-paari-aasta-parast",
+    "https://www.err.ee/1609734654/katri-aaslav-tepandi-elulopu-tahteavaldus-uus-seadus-vana-vajadus",
+    "https://www.err.ee/1609385912/patsienditestamenti-saab-tulevikus-teha-tervisesusteemis",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/1b263415-8c5b-47bc-b7f8-2699c47b186f",
+    "https://api.riigikogu.ee/api/votings/5e5f708e-8f19-44e3-b6fe-324f3b623a6d",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026133/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "REF-068",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "Valitsus kiitis 2.07.2026 heaks kinnisasja omandamise kitsendamise seaduse muudatused; Riigikogu võttis need vastu 9.12.2026 (71 poolt, 1 vastu). Keeld hõlmab Venemaa ja Valgevene kodanikke, kellel pole pikaajalist elamisluba, ning nende riikide juriidilisi isikuid; jõustub 1.01.2027 pärast presidendi väljakuulutamist. Rentimist ei piirata. Riigikogu lõpphääletused (API): 990 SE lõpphääletus 09.12.2026: 71 poolt, 1 vastu, 29 erapooletut; Reformierakonna fraktsioon 35 poolt, 1 ei hääletanud (seisukoht: poolt). Seadus saadeti presidendile 10.12.2026; väljakuulutamist 12.12.2026 seisuga ei olnud. Kinnisasja omandamise kitsendamise seaduse muudatus (990 SE) avaldati RT I, 31.12.2026, 2 ja jõustus 1.01.2027. Uus § 10¹ keelab kinnisasja omandamise Eestis pikaajalise elaniku elamisloata või alalise elamisõiguseta isikul, kelle kodakondsusjärgne riik ohustab kinnisasja omandamise kaudu Eesti julgeolekut või avalikku korda; riikide loetelu kehtestab valitsus määrusega. § 2 lg 3 järgi on omandamisega võrdsustatud ka hoonestusõigus ja üle 10-aastane kasutusvaldus, tavalist rendilepingut see ei hõlma. Valitsus kiitis 17.12.2026 heaks rakendusaktid, mis keelavad kinnisvara ostu pikaajalise elamisloata Venemaa ja Valgevene kodanikel (Evropeiska Pravda 17.12.2026); määruse teksti Riigi Teatajas ei avatud.",
+   "pohjendus": "Üldine kinnisvara ostukeeld on vastu võetud, kuid pole veel jõus; rentimise piirang ja pikaajalise elamisloaga isikud jäid välja. [Hääletusandmed 12.12.2026: lisatud 990 SE nimeline hääletus; hinnang muutmata] Ostukeeld on 1.01.2027 jõus ja hõlmab ka põllumaad, kuid põllumaa rentimist ei piirata ja pikaajalise elamisloaga isikud jäävad välja, seega on lubadus täidetud osaliselt. [Uuendus 01.01.2027: ELLUVIIMISEL → OSALISELT TÄIDETUD; ostukeeld jõustus 1.01.2027, rentimise piirang puudub]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+    "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/131122026012/blob-html",
+    "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252380/"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "REF-054",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "Keskmine vanaduspension (44-aastase staažiga, indekseerimisteadete järgi): enne 1.04.2023 u 615 € (arvutuslik: 700,02 − 84,67), 1.04.2023 700 €, 1.04.2024 774 €, 1.04.2025 817 €, 1.04.2026 860 €; 2027. a eelarve (vastu võetud 9.12.2026) järgi tõuseb pension 1.04.2027 5,1% ehk keskmiselt u 904 euroni. Kõik tõusud tulenesid seadusjärgsest indekseerimisest. Indekseerimine toimub aprillis, seega 1.01.2027 kehtib 860 €. Reformierakonna fraktsioon hääletas 27.09.2023 Keskerakonna pensionitõusu eelnõu 142 SE tagasilükkamise poolt (27 poolt). Tähtpäeval 1.01.2027 kehtis keskmine vanaduspension 860 € (1.04.2026 indekseerimise järel); 1.01.2027 erakorralist tõusu ei toimunud, järgmine indekseerimine on 1.04.2027.",
+   "pohjendus": "Sõnaselge tähtaeg (1.01.2027) ei ole 12.12.2026 seisuga saabunud, seetõttu ei saa anda lõplikku hinnangut TÄITMATA; vastu võetud 2027. a eelarve järgi jääb keskmine pension tähtpäeval 860 eurole ehk u 140 € sihist allapoole ja ka 2027. a aprilli tõusuga (u 904 €) sihti ei saavutata. Algväärtusena on ühtlustatult kõigi erakondade pensionilubaduste puhul kasutatud valimiste ajal kehtinud väärtust (u 615 €). [Toimetaja, 14.12.2026: lisatud 142 SE tagasilükkamise hääletus; hinnang muutmata] Sõnaselge tähtaeg 1.01.2027 on möödas. Keskmine pension tõusis u 615 eurolt 860 euroni ehk u 64% lubatud 400-eurosest tõusust, kuid 1000 euro sihti ei saavutatud. Tõus tulenes seadusjärgsest indekseerimisest. Märkimisväärne osa tõusust toimus, seega OSALISELT TÄIDETUD (sama käsitlus nagu REF-118 puhul, kus saavutati u 70% sihist). Sama siht on KESK-017 ja KESK-K02 kirjetes; nende hindamisel tuleb kasutada sama käsitlust. [Uuendus 01.01.2027: TÄHTAEG POLE SAABUNUD → OSALISELT TÄIDETUD; tähtaeg 1.01.2027 möödus, pension 860 € (siht 1000 €)]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609965446/keskmine-pension-touseb-aprillist-5-3-protsenti-860-eurole",
+    "https://www.err.ee/1610219836/riigikogu-vottis-vastu-2027-aasta-riigieelarve",
+    "https://www.err.ee/1608853364/reformierakond-keskerakond-ja-sde-pensionid-tousku-vahemalt-1000-euroni",
+    "https://www.err.ee/1608894083/indeksimuutus-keskmine-pension-touseb-700-euroni",
+    "https://api.riigikogu.ee/api/votings/02fdb2ab-4081-45a3-b17a-c335bdc2691b"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "REF-110",
+   "toendusmaterjal": "Ravikindlustuse seaduse jt muutmise seadus 1036 SE (abivahendite ja meditsiiniseadmete reform; valitsuse eelnõu, algatatud 29.09.2026, 12.12.2026 seisuga III lugemisel) koondab eri süsteemides olevad abivahendid ja meditsiiniseadmed ühtsete reeglite alla, muudab vajaduse tõendamise digitaalseks ja lisab suurte kulude korral automaatse lisahüvitise. Eelnõu algatamise ajal juhtis Sotsiaalministeeriumi Karmen Joller (Reformierakond). 1036 SE võeti vastu 16.12.2026 (46 poolt, 1 vastu; Reformierakonna fraktsioon 33 poolt, seisukoht poolt) ja kuulutati välja 30.12.2026. Vastuvõetud seaduse § 7 järgi jõustub suurem osa muudatusi 1.01.2028 (üks säte 1.02.2027).",
+   "pohjendus": "Abivahendite süsteemi ühtlustamine on lõpplugemisel, kuid see katab vaid osa tööealiste puuetega inimeste toetustest; puudetoetuste ja töövõimetoetuse koondamist ei tuvastatud. Seadus on vastu võetud, kuid põhiosa jõustub alles 2028. aastal; staatus jääb ELLUVIIMISEL. [Uuendus 01.01.2027: lisatud 1036 SE lõpphääletus 16.12.2026 ja jõustumise aeg; hinnang muutmata]",
+   "allikate_urlid": [
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/38dd8731-5f0d-4e3b-966a-eaca337e2f57",
+    "https://api.riigikogu.ee/api/votings/c4e8d9e5-67de-4cd1-9e4e-36f5f8fe486b",
+    "https://api.riigikogu.ee/api/files/6e577d54-030c-47d4-8dd0-d207992882f2/download"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "REF-077",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Erakondade hääli lõpphääletusel ei õnnestunud kontrollida. Menetlusaja eesmärki (umbes 100 päeva) seaduse kokkuvõte ega ERR ei nimeta. Riigikogu lõpphääletused (API): 854 SE lõpphääletus 17.06.2026: 56 poolt, 8 vastu, 37 erapooletut; Reformierakonna fraktsioon 37 poolt (seisukoht: poolt); 560 SE lõpphääletus 17.06.2026: 74 poolt, 1 vastu, 26 erapooletut; Reformierakonna fraktsioon 37 poolt (seisukoht: poolt). 560 SE (kriminaalmenetluse optimeerimine) võeti vastu samal päeval. Riigi Teatajas 1.01.2027 jõustunud kohtute seaduse redaktsiooni (RT I, 11.07.2026, 51) § 7 järgi on kohtuasutuste hulgas Kohtuhaldusteenistus (jõust. 01.01.2027).",
+   "pohjendus": "Kohtumenetluse kiirendamise seadus on vastu võetud ja käivitub 2027. a, kuid kohtute koondamisest (maakohtute ühendamine) loobus valitsus 2026. a jaanuaris ning ~100-päevase menetlusaja saavutamist ei ole tõendatud. [Hääletusandmed 12.12.2026: lisatud 854 SE ja 560 SE nimelised hääletused; hinnang muutmata] Kohtuhalduse uus korraldus on 1.01.2027 jõus, kuid kohtuid ei ühendatud ja menetlusaja mõju ei ole veel mõõdetav; staatus jääb ELLUVIIMISEL. [Uuendus 01.01.2027: kohtuhaldusteenistuse sätted jõustusid 1.01.2027; hinnang muutmata]",
+   "allikate_urlid": [
+    "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
+    "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
+    "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
+    "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
+    "https://api.riigikogu.ee/api/volumes/drafts/62fde454-6c94-4c0b-a555-e6e663ebba09",
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41",
+    "https://api.riigikogu.ee/api/votings/03cd44bf-0dfe-4aa5-98f2-a1462b5eed72",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026051/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  },
+  {
+   "id": "EKRE-113",
+   "toendusmaterjal": "PPA andmeil (ERR 7.03.2025) oli idapiiri projekti eelarve u 170 mln eurot, millest u 90 mln oli kulutatud; varem kokkulepitud maismaalõigud pidid valmima 2025. a lõpuks, lisandunud lõigud 2027. a lõpuks. Jaanuaris 2026 seati kõigi idapiiri ehitustööde tähtajaks 2027. a lõpp (osa töid oli varasematel aastatel kokkuhoiu tõttu edasi lükatud). 7.08.2026 teatas siseminister I. Taro, et maismaapiirist on taristuga kaetud 80%, 2026. a lõpuks 90%; viimase u 14 km rajamiseks (u 18 mln eurot) on vaja eraldi otsust. 2026. a lisaeelarve (17.06.2026) andis idapiirile 17 mln eurot. Isamaa ettepanekud sulgeda Eesti ja Venemaa ajutine kontrolljoon: 562 OE (20.03.2025): EKRE fraktsioon poolt (6 poolt, 1 ei hääletanud, 4 puudus); 722 OE (11.11.2025): EKRE fraktsioon poolt (9 poolt, 1 ei hääletanud); 1012 OE (18.11.2026): EKRE fraktsioon poolt (7 poolt, 1 ei hääletanud, 1 puudus); kõik lükati tagasi. Maksu- ja Tolliamet 30.11.2026: valitsuse otsusel suletakse alates 01.12.2026 Narva, Koidula ja Luhamaa maanteepiiripunktid sõitjate- ja kaubaliikluseks; raudtee kaubavedu Narva kaudu jätkub; otsus vaadatakse üle kuue kuu pärast. EKRE fraktsiooni ettepanek 1057 OE (14.10.2026) kehtestada ajutine piirikontroll Läti ja Soome suunal. 1057 OE lükati 16.12.2026 lõpphääletusel tagasi (14 poolt, 45 vastu); EKRE fraktsioon 7 poolt, 2 ei hääletanud (seisukoht poolt).",
+   "pohjendus": "Idapiiri maanteepiiripunktid on alates 01.12.2026 suletud, kuid raudtee kaubavedu jätkub, otsus on ajutine (ülevaatus kuue kuu pärast) ja sisepiiridel kontrolli kehtestatud ei ole. Seetõttu OSALISELT TÄIDETUD. Sulgemise otsustas valitsus; EKRE fraktsioon hääletas varasemate piiri sulgemise ettepanekute poolt ja algatas sisepiiri kontrolli ettepaneku, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: Isamaa piirisulgemise ettepanekute poolthääled; järjepidevus TÕENDAMATA → KOOSKÕLAS, roll → TOETAJA (staatus ei muutunud)] [4. voor 12.12.2026: staatus KONTROLLIMATU → OSALISELT TÄIDETUD (EMTA 30.11.2026: maanteepiiripunktid suletud 01.12.2026)] [Uuendus 01.01.2027: oma ettepaneku 1057 OE tagasilükkamine 16.12.2026 ja EKRE poolthääl; hinnang muutmata]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610105245/taro-teatas-kahe-idapiiri-loigu-valmimisest",
+    "https://www.err.ee/1609902487/ppa-tahab-idapiiri-valmis-saada-jargmise-aasta-lopuks",
+    "https://sonajategu.ee/topic/ekre-programm-riigikogu-valimistel-2023-aastal/",
+    "https://api.riigikogu.ee/api/votings/990f6e62-e315-47dd-9016-b91ed572c311",
+    "https://api.riigikogu.ee/api/votings/4240d070-4853-439a-a9a7-5ce627d27c1e",
+    "https://api.riigikogu.ee/api/votings/a021e6b4-32ab-4fe8-8f22-c1b06687dcf7",
+    "https://www.emta.ee/uudised/eesti-venemaa-maanteepiiripunktid-alates-1-detsembrist-2026-suletud",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/f7dfd375-bc55-4617-aa91-df3a816ae83a",
+    "https://api.riigikogu.ee/api/votings/51c4eda0-f668-4004-9313-cf791901a417"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  }
+ ],
+ "markused": "Grupp A (REF, EKRE), uuendus 01.01.2027. Läbi vaadatud 40 töölehe kirjet, muudetud 7. Staatusemuutused: REF-023 ja REF-061 ELLUVIIMISEL → TÄIDETUD, REF-068 ELLUVIIMISEL → OSALISELT TÄIDETUD, REF-054 TÄHTAEG POLE SAABUNUD → OSALISELT TÄIDETUD. Tõendite lisamine hinnangut muutmata: REF-110, REF-077, EKRE-113. Märksõnavasted 989 SE, 1069 SE, 698 SE, 1106 SE, 1068 SE, 1056 SE, 1039 SE ja 1077 SE olid sisult seosetud. REF-118 tähtaeg on möödas, kuid kirje oli juba OSALISELT TÄIDETUD; uusi andmeid ei olnud. Kontrollimata kirjete kohta uusi allikaid ei leitud. KESK-017 ja KESK-K02 sama 1000 euro sihti tuleb hinnata samamoodi kui REF-054."
+}

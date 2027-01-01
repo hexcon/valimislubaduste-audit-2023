@@ -1,6 +1,6 @@
 # HANDOFF: Eesti erakondade 2023. a valimislubaduste audit
 
-Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kausta `analuus/` suhtes; väljundid tekivad kausta `out/`.
+Seis: 01.01.2027 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kausta `analuus/` suhtes; väljundid tekivad kausta `out/`.
 
 ## Tehtud
 
@@ -93,6 +93,16 @@ Seis: 14.12.2026 (Europe/Tallinn). Audit on valmis. Teekonnad on suhtelised kaus
 - Ümardamine: `compute.py` `r1()` ja veebirakenduse `fmt()` ümardavad mõlemad pool üles samade tehetega (EKRE kaalutud 41,25 → 41,3 kõikjal).
 - `scripts/run_all.sh` ehitab kõik uuesti (Riigikogu andmed tänase kuupäevaga, parandused, arvutused, failid, veebirakenduse andmed, võrguühenduseta fail). `SKIP_FETCH=1` jätab API päringud vahele, `RECALC=<recalc.py tee>` arvutab Exceli valemid ümber. Riigikogu skriptid kasutavad nüüd tänast kuupäeva (`RK_END` kirjutab üle).
 - Ajastatud töö „Valimislubaduste audit: kuine uuendus” käivitub iga kuu 1. kuupäeval kell 3.17 (Tallinn): laadib uued hääletused ja eelnõud, uuendab pooleliolevad lubadused agentidega, laseb muudatused sõltumatult kontrollida ning avab haru `uuendus-<AAAA-KK>` pull requesti. Avaldamine toimub alles siis, kui omanik selle main-i liidab. Pärast 2027. a märtsi valimisi tuleks ajastatud töö välja lülitada.
+
+## Kuine uuendus 01.01.2027
+
+- Riigikogu andmed uuendati 1.01.2027 seisuga: lõpphääletusi 598 → 612 (14 uut, 16. ja 17.12.2026), muid hääletusi 1369 → 1374, eelnõusid 1127 → 1132 (uued 1128–1132 SE; 1130 SE ja 1132 SE algatasid Isamaa fraktsiooni liikmed koos fraktsioonitutega).
+- `BRIEF_2027-01.md` järgi vaatasid kolm agenti (A = REF ja EKRE, B = KESK ja ISA, C = E200 ja SDE) läbi 134 kirjet (uued hääletused ja eelnõud, 1.01.2027 jõustumised, möödunud tähtajad, kontrollimata tulemused): `patch/Zzzzzzzzzzzzz_u2701_{A,B,C}.json` (17 parandust).
+- `BRIEF_2027-01V.md` järgi sõltumatu kontroll: `patch/Zzzzzzzzzzzzzz_fk7_{A,B}.json`, `qa/faktikontroll7_{A,B}.md`. Kõik 14 hinnangumuudatust kinnitati; REF-068 roll KAASALGATAJA → TOETAJA (990 SE koostas Eesti 200 ministri Siseministeerium); EKRE-084 ühtlustati ISA-041-ga (OSALISELT TÄIDETUD).
+- Staatus muutus 13 programmilubadusel: TÄIDETUD REF-023, REF-061, KESK-070, ISA-021, E200-074, SDE-111; OSALISELT TÄIDETUD REF-054 (tähtaeg 1.01.2027, pension 860 €), REF-068, EKRE-084, ISA-041, ISA-057, SDE-113; TÄITMATA E200-104 (tähtaeg 2026). Roll või järjepidevus muutus: ISA-020, ISA-033 (KAASALGATAJA; ISA-033 KOOSKÕLAS), ISA-041 ja ISA-057 (PASSIIVNE OSALEJA, nagu KESK-070).
+- Programmilubadused (876) enne → pärast: TÄIDETUD 106 → 112, OSALISELT TÄIDETUD 130 → 136, ELLUVIIMISEL 138 → 127, TÄITMATA 27 → 28, TÄHTAEG POLE SAABUNUD 359 → 357, KONTROLLIMATU 91 (kontrollimata 38), VASTUPIDISELT 16; tõendamata järjepidevusega 380 → 379. Vastuolude loendis 24 kirjet (uusi ei ole).
+- Ingliskeelsed tõendid ja põhjendused uuendati 18 kirjel; muudatuste logis on uus kirje 2027-01-01.
+- Lahtised: KESK-017 ja KESK-K02 (pension 1000 €, tähtaeg „2027”) jäävad TÄHTAEG POLE SAABUNUD, kuid REF-054 põhjenduses on märge, et neid tuleks hinnata samamoodi; vaata üle aprillis pärast indekseerimist. REF-077 programmi sõnastust ei avatud: kui „koondamine” tähendas maakohtute ühendamist, millest loobuti, tuleks ELLUVIIMISEL üle vaadata. Fraktsiooni mitteosalemine on osas kirjetes PASSIIVNE OSALEJA, osas ROLLI EI SAA TÕENDADA (nt ISA-012, ISA-014); tava võiks ühtlustada. Järgmine uus parandusfail peab algama `Zzzzzzzzzzzzzzz_` (Z + 14 z).
 
 ## Ingliskeelne leht ja muudatuste logi (14.12.2026 hilisõhtu)
 

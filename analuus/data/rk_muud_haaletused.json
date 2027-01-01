@@ -1,5 +1,5 @@
 {
- "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 14.12.2026",
+ "allikas": "Riigikogu avaandmete API (api.riigikogu.ee), laaditud 01.01.2027",
  "selgitus": "XV koosseisu kõik hääletused peale lõpphääletuste ja kohaloleku kontrolli. Tagasilükkamise hääletusel tähendab 'poolt' eelnõu tagasilükkamise poolt olemist.",
  "haaletused": [
   {
@@ -52030,8 +52030,8 @@
     },
     "EKRE": {
      "puudus": 5,
-     "erapooletu": 1,
-     "poolt": 4
+     "poolt": 4,
+     "erapooletu": 1
     },
     "Keskerakond": {
      "poolt": 5,
@@ -54388,8 +54388,8 @@
     },
     "EKRE": {
      "poolt": 3,
-     "puudus": 3,
-     "ei hääletanud": 4
+     "ei hääletanud": 4,
+     "puudus": 3
     },
     "Keskerakond": {
      "poolt": 3,
@@ -54628,8 +54628,8 @@
     },
     "EKRE": {
      "poolt": 2,
-     "ei hääletanud": 5,
-     "puudus": 3
+     "puudus": 3,
+     "ei hääletanud": 5
     },
     "Keskerakond": {
      "poolt": 3,
@@ -54688,8 +54688,8 @@
     },
     "EKRE": {
      "vastu": 2,
-     "puudus": 3,
-     "ei hääletanud": 5
+     "ei hääletanud": 5,
+     "puudus": 3
     },
     "Keskerakond": {
      "vastu": 2,
@@ -56531,8 +56531,8 @@
     },
     "EKRE": {
      "vastu": 8,
-     "poolt": 1,
-     "ei hääletanud": 1
+     "ei hääletanud": 1,
+     "poolt": 1
     },
     "Keskerakond": {
      "ei hääletanud": 2,
@@ -56879,8 +56879,8 @@
     "EKRE": {
      "poolt": 1,
      "vastu": 3,
-     "ei hääletanud": 4,
-     "erapooletu": 2
+     "erapooletu": 2,
+     "ei hääletanud": 4
     },
     "Keskerakond": {
      "ei hääletanud": 5,
@@ -59996,8 +59996,8 @@
     },
     "EKRE": {
      "poolt": 5,
-     "puudus": 1,
-     "ei hääletanud": 4
+     "ei hääletanud": 4,
+     "puudus": 1
     },
     "Keskerakond": {
      "ei hääletanud": 3,
@@ -60530,8 +60530,8 @@
     },
     "EKRE": {
      "vastu": 2,
-     "puudus": 2,
-     "ei hääletanud": 6
+     "ei hääletanud": 6,
+     "puudus": 2
     },
     "Keskerakond": {
      "ei hääletanud": 5,
@@ -63893,8 +63893,8 @@
     "EKRE": {
      "poolt": 6,
      "vastu": 1,
-     "puudus": 2,
-     "ei hääletanud": 1
+     "ei hääletanud": 1,
+     "puudus": 2
     },
     "Keskerakond": {
      "poolt": 5,
@@ -65239,8 +65239,8 @@
     },
     "EKRE": {
      "vastu": 3,
-     "puudus": 3,
-     "ei hääletanud": 4
+     "ei hääletanud": 4,
+     "puudus": 3
     },
     "Keskerakond": {
      "ei hääletanud": 4,
@@ -67488,8 +67488,8 @@
     },
     "Eesti 200": {
      "vastu": 11,
-     "ei hääletanud": 1,
-     "puudus": 1
+     "puudus": 1,
+     "ei hääletanud": 1
     }
    },
    "fraktsiooni_seisukoht": {
@@ -67829,8 +67829,8 @@
     "EKRE": {
      "poolt": 2,
      "vastu": 2,
-     "ei hääletanud": 2,
-     "erapooletu": 3
+     "erapooletu": 3,
+     "ei hääletanud": 2
     },
     "Keskerakond": {
      "poolt": 6,
@@ -68029,8 +68029,8 @@
     },
     "Eesti 200": {
      "vastu": 11,
-     "puudus": 1,
-     "ei hääletanud": 1
+     "ei hääletanud": 1,
+     "puudus": 1
     }
    },
    "fraktsiooni_seisukoht": {
@@ -68091,8 +68091,8 @@
     },
     "Eesti 200": {
      "vastu": 11,
-     "puudus": 1,
-     "ei hääletanud": 1
+     "ei hääletanud": 1,
+     "puudus": 1
     }
    },
    "fraktsiooni_seisukoht": {
@@ -72543,7 +72543,7 @@
    "liik": "tagasilükkamine",
    "kirjeldus": "Tagasi lükkamine",
    "eelnou_nr": "980 SE",
-   "eelnou_pealkiri": "Okupatsioonirežiimide poolt represseeritud isiku seaduse muutmise ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
+   "eelnou_pealkiri": "Okupatsioonirežiimide poolt represseeritud isiku seaduse ja sotsiaalhoolekande seaduse muutmise seadus (represseeritute ja tuumakatastroofi tagajärgede likvideerijate toetuse suurendamine)",
    "eelnou_algatajad": [
     "Fraktsioonitud",
     "SDE"
@@ -73138,8 +73138,8 @@
     },
     "EKRE": {
      "vastu": 6,
-     "puudus": 1,
-     "ei hääletanud": 2
+     "ei hääletanud": 2,
+     "puudus": 1
     },
     "Keskerakond": {
      "vastu": 6,
@@ -73250,8 +73250,8 @@
     },
     "EKRE": {
      "poolt": 6,
-     "ei hääletanud": 2,
-     "puudus": 1
+     "puudus": 1,
+     "ei hääletanud": 2
     },
     "Keskerakond": {
      "ei hääletanud": 1,
@@ -75622,8 +75622,8 @@
     },
     "EKRE": {
      "vastu": 6,
-     "puudus": 1,
      "poolt": 1,
+     "puudus": 1,
      "ei hääletanud": 1
     },
     "Keskerakond": {
@@ -76225,8 +76225,8 @@
     },
     "EKRE": {
      "poolt": 6,
-     "ei hääletanud": 2,
-     "puudus": 1
+     "puudus": 1,
+     "ei hääletanud": 2
     },
     "Keskerakond": {
      "ei hääletanud": 1,
@@ -79557,6 +79557,235 @@
    },
    "api_url": "https://api.riigikogu.ee/api/votings/0d6ea089-8b05-48cf-b132-3025e00b55ff",
    "eelnou_url": null
+  },
+  {
+   "kuupaev": "2026-12-15",
+   "haaletuse_nr": 104567,
+   "liik": "muu",
+   "kirjeldus": "Tööaja pikendamine",
+   "eelnou_nr": null,
+   "eelnou_pealkiri": null,
+   "eelnou_algatajad": null,
+   "poolt": 45,
+   "vastu": 5,
+   "erapooletuid": 51,
+   "fraktsioonid": {
+    "Fraktsioonitud": {
+     "ei hääletanud": 6,
+     "poolt": 4,
+     "vastu": 2,
+     "puudus": 9
+    },
+    "Reformierakond": {
+     "poolt": 26,
+     "puudus": 10
+    },
+    "SDE": {
+     "poolt": 5,
+     "puudus": 4
+    },
+    "EKRE": {
+     "vastu": 3,
+     "puudus": 6
+    },
+    "Keskerakond": {
+     "puudus": 6,
+     "poolt": 1
+    },
+    "Isamaa": {
+     "poolt": 2,
+     "ei hääletanud": 2,
+     "puudus": 4
+    },
+    "Eesti 200": {
+     "puudus": 4,
+     "poolt": 7
+    }
+   },
+   "fraktsiooni_seisukoht": {
+    "Fraktsioonitud": "ei osalenud",
+    "Reformierakond": "poolt",
+    "SDE": "poolt",
+    "EKRE": "ei osalenud",
+    "Keskerakond": "ei osalenud",
+    "Isamaa": "ei osalenud",
+    "Eesti 200": "poolt"
+   },
+   "api_url": "https://api.riigikogu.ee/api/votings/9a7c561a-775c-4381-bc9b-489c8b81a1f1",
+   "eelnou_url": null
+  },
+  {
+   "kuupaev": "2026-12-15",
+   "haaletuse_nr": 104568,
+   "liik": "muudatusettepanek",
+   "kirjeldus": "2. muudatusettepanek",
+   "eelnou_nr": "1106 SE",
+   "eelnou_pealkiri": "Hasartmängumaksu seaduse ja teiste seaduste muutmise seadus",
+   "eelnou_algatajad": [],
+   "poolt": 18,
+   "vastu": 42,
+   "erapooletuid": 41,
+   "fraktsioonid": {
+    "Fraktsioonitud": {
+     "ei hääletanud": 10,
+     "poolt": 7,
+     "vastu": 4
+    },
+    "Reformierakond": {
+     "vastu": 27,
+     "ei hääletanud": 4,
+     "puudus": 4,
+     "poolt": 1
+    },
+    "SDE": {
+     "ei hääletanud": 5,
+     "puudus": 3,
+     "poolt": 1
+    },
+    "EKRE": {
+     "ei hääletanud": 6,
+     "puudus": 1,
+     "poolt": 2
+    },
+    "Keskerakond": {
+     "puudus": 3,
+     "poolt": 4
+    },
+    "Isamaa": {
+     "poolt": 3,
+     "ei hääletanud": 5
+    },
+    "Eesti 200": {
+     "vastu": 11
+    }
+   },
+   "fraktsiooni_seisukoht": {
+    "Fraktsioonitud": "jagunenud",
+    "Reformierakond": "vastu",
+    "SDE": "ei osalenud",
+    "EKRE": "ei osalenud",
+    "Keskerakond": "poolt",
+    "Isamaa": "ei osalenud",
+    "Eesti 200": "vastu"
+   },
+   "api_url": "https://api.riigikogu.ee/api/votings/b3af53f9-2172-4b19-9580-a44e88092796",
+   "eelnou_url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3713f354-a8ce-4e27-852f-e61ef51c4c59"
+  },
+  {
+   "kuupaev": "2026-12-15",
+   "haaletuse_nr": 104569,
+   "liik": "katkestamine",
+   "kirjeldus": "II lugemise katkestamine",
+   "eelnou_nr": "1106 SE",
+   "eelnou_pealkiri": "Hasartmängumaksu seaduse ja teiste seaduste muutmise seadus",
+   "eelnou_algatajad": [],
+   "poolt": 19,
+   "vastu": 42,
+   "erapooletuid": 40,
+   "fraktsioonid": {
+    "Fraktsioonitud": {
+     "vastu": 4,
+     "poolt": 6,
+     "ei hääletanud": 11
+    },
+    "Reformierakond": {
+     "vastu": 26,
+     "puudus": 4,
+     "ei hääletanud": 5,
+     "poolt": 1
+    },
+    "SDE": {
+     "ei hääletanud": 5,
+     "puudus": 3,
+     "vastu": 1
+    },
+    "EKRE": {
+     "poolt": 3,
+     "ei hääletanud": 5,
+     "puudus": 1
+    },
+    "Keskerakond": {
+     "puudus": 2,
+     "poolt": 4,
+     "ei hääletanud": 1
+    },
+    "Isamaa": {
+     "poolt": 5,
+     "ei hääletanud": 3
+    },
+    "Eesti 200": {
+     "vastu": 11
+    }
+   },
+   "fraktsiooni_seisukoht": {
+    "Fraktsioonitud": "ei osalenud",
+    "Reformierakond": "vastu",
+    "SDE": "ei osalenud",
+    "EKRE": "ei osalenud",
+    "Keskerakond": "poolt",
+    "Isamaa": "poolt",
+    "Eesti 200": "vastu"
+   },
+   "api_url": "https://api.riigikogu.ee/api/votings/301eca56-b0f8-4661-868c-0e7adf0e8856",
+   "eelnou_url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/3713f354-a8ce-4e27-852f-e61ef51c4c59"
+  },
+  {
+   "kuupaev": "2026-12-16",
+   "haaletuse_nr": 104585,
+   "liik": "tagasilükkamine",
+   "kirjeldus": "Tagasi lükkamine",
+   "eelnou_nr": "1076 OE",
+   "eelnou_pealkiri": "Riigikogu otsus „Rahvahääletuse korraldamine eutanaasia seadustamise küsimuses“",
+   "eelnou_algatajad": [
+    "Eesti 200"
+   ],
+   "poolt": 12,
+   "vastu": 28,
+   "erapooletuid": 61,
+   "fraktsioonid": {
+    "Fraktsioonitud": {
+     "ei hääletanud": 13,
+     "poolt": 5,
+     "vastu": 2,
+     "puudus": 1
+    },
+    "Reformierakond": {
+     "vastu": 17,
+     "ei hääletanud": 17,
+     "puudus": 2
+    },
+    "SDE": {
+     "ei hääletanud": 5,
+     "poolt": 4
+    },
+    "EKRE": {
+     "poolt": 3,
+     "ei hääletanud": 6
+    },
+    "Keskerakond": {
+     "puudus": 4,
+     "ei hääletanud": 3
+    },
+    "Isamaa": {
+     "ei hääletanud": 5,
+     "puudus": 3
+    },
+    "Eesti 200": {
+     "vastu": 9,
+     "ei hääletanud": 2
+    }
+   },
+   "fraktsiooni_seisukoht": {
+    "Fraktsioonitud": "ei osalenud",
+    "Reformierakond": "ei osalenud",
+    "SDE": "ei osalenud",
+    "EKRE": "ei osalenud",
+    "Keskerakond": "ei osalenud",
+    "Isamaa": "ei osalenud",
+    "Eesti 200": "vastu"
+   },
+   "api_url": "https://api.riigikogu.ee/api/votings/0d539f13-3d45-4bf1-8548-07260c556cca",
+   "eelnou_url": "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/ea6c172f-f401-41d9-b289-5e0588d74f23"
   }
  ]
 }

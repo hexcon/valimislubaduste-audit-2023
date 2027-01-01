@@ -10,7 +10,7 @@ See kaust sisaldab kõike, mida on vaja auditi tulemuste kordamiseks ja uuendami
 | `data/v1/` | Esimese vooru lähteandmed erakondade kaupa (muutmata). |
 | `data/*.json` | Parandatud andmed ja viiteandmed: koalitsioonid, hääletused, majandusnäitajad, maksuparameetrid, Riigikogu lõpphääletused ja eelnõude register. |
 | `data/2027/` | 2027. aasta lubadused erakondade kaupa, välja jäetud kirjed, kodeering, ühised teemad, küsitlused ja välistused. |
-| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja, Zzz 8. voor, Zzzz neljas faktikontroll, Zzzzz toimetaja, Zzzzzz 9. voor, Zzzzzzz viies faktikontroll, Zzzzzzzz toimetaja, Zzzzzzzzz 10. voor, Zzzzzzzzzz kuues faktikontroll, Zzzzzzzzzzz toimetaja. |
+| `patch/` | Parandused tähestiku järjekorras: A–E teine voor, U faktikontroll, V hääletused, W neljas voor (eelnõud), X toimetaja, Y teine faktikontroll, Z_katvus uued kirjed (6. voor), Zy kolmas faktikontroll (7. voor), Zz toimetaja, Zzz 8. voor, Zzzz neljas faktikontroll, Zzzzz toimetaja, Zzzzzz 9. voor, Zzzzzzz viies faktikontroll, Zzzzzzzz toimetaja, Zzzzzzzzz 10. voor, Zzzzzzzzzz kuues faktikontroll, Zzzzzzzzzzz ja Zzzzzzzzzzzz toimetaja, Zzzzzzzzzzzzz kuine uuendus 01.01.2027 (`BRIEF_2027-01.md`), Zzzzzzzzzzzzzz selle kontroll (`BRIEF_2027-01V.md`). |
 | `qa/` | Faktikontrolli aruanne ja kontrollitud valim. |
 | `scripts/` | Andmetöötlus ja väljundite koostamine. |
 

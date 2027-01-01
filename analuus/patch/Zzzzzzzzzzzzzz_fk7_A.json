@@ -1,0 +1,23 @@
+{
+ "cluster": "Faktikontroll 7, grupp A (REF, E200, SDE muudatused 01.01.2027)",
+ "patches": [
+  {
+   "id": "REF-068",
+   "erakonna_roll": "TOETAJA",
+   "toendusmaterjal": "Valitsus kiitis 2.07.2026 heaks kinnisasja omandamise kitsendamise seaduse muudatused; Riigikogu võttis need vastu 9.12.2026 (71 poolt, 1 vastu). Keeld hõlmab Venemaa ja Valgevene kodanikke, kellel pole pikaajalist elamisluba, ning nende riikide juriidilisi isikuid; jõustub 1.01.2027 pärast presidendi väljakuulutamist. Rentimist ei piirata. Riigikogu lõpphääletused (API): 990 SE lõpphääletus 09.12.2026: 71 poolt, 1 vastu, 29 erapooletut; Reformierakonna fraktsioon 35 poolt, 1 ei hääletanud (seisukoht: poolt). Seadus saadeti presidendile 10.12.2026; väljakuulutamist 12.12.2026 seisuga ei olnud. Kinnisasja omandamise kitsendamise seaduse muudatus (990 SE) avaldati RT I, 31.12.2026, 2 ja jõustus 1.01.2027. Uus § 10¹ keelab kinnisasja omandamise Eestis pikaajalise elaniku elamisloata või alalise elamisõiguseta isikul, kelle kodakondsusjärgne riik ohustab kinnisasja omandamise kaudu Eesti julgeolekut või avalikku korda; riikide loetelu kehtestab valitsus määrusega. § 2 lg 3 järgi on omandamisega võrdsustatud ka hoonestusõigus ja üle 10-aastane kasutusvaldus, tavalist rendilepingut see ei hõlma. Evropeiska Pravda teatas 17.12.2026 valitsuse heakskiidust rakendusaktidele. Riigi Teataja järgi võttis valitsus 22.12.2026 vastu määruse nr 143 „Loetelu riikidest, kes kinnisasja omandamise kaudu ohustavad Eesti riigi julgeolekut või avalikku korda“ (RT I, 29.12.2026, 25; jõust. 1.01.2027), mille § 1 nimetab Venemaa Föderatsiooni ja Valgevene Vabariigi. 990 SE eelnõu ja seletuskirja koostas Siseministeerium (siseminister Igor Taro, Eesti 200); valitsus andis ülesande 29.01.2026 kabinetinõupidamisel. Seletuskiri käsitleb üüri- ja rendipiirangut ning jätab selle halduskoormuse tõttu kõrvale.",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+    "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/131122026012/blob-html",
+    "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252380/",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/129122026025/blob-html",
+    "https://www.riigikogu.ee/tegevus/eelnoud/eelnou/15e9b38b-bec7-4bbd-8a19-37063fc3f12e"
+   ],
+   "pohjendus": "Üldine kinnisvara ostukeeld on vastu võetud, kuid pole veel jõus; rentimise piirang ja pikaajalise elamisloaga isikud jäid välja. [Hääletusandmed 12.12.2026: lisatud 990 SE nimeline hääletus; hinnang muutmata] Ostukeeld on 1.01.2027 jõus ja hõlmab ka põllumaad, kuid põllumaa rentimist ei piirata ja pikaajalise elamisloaga isikud jäävad välja, seega on lubadus täidetud osaliselt. [Uuendus 01.01.2027: ELLUVIIMISEL → OSALISELT TÄIDETUD; ostukeeld jõustus 1.01.2027, rentimise piirang puudub] 990 SE valmistas ette Siseministeerium, mida juhtis Eesti 200 minister, mitte Reformierakonna ministri ministeerium; seetõttu on Reformierakonna roll fraktsiooni poolthäälest lähtuv TOETAJA. Järjepidevus OSALISELT KOOSKÕLAS jääb, sest erakonna juhitud valitsus toetas eelnõu, mis jättis rentimise piirangu teadlikult välja. [Faktikontroll 7, 01.01.2027: roll KAASALGATAJA → TOETAJA (990 SE koostas Siseministeerium); lisatud valitsuse määrus nr 143 (RT I, 29.12.2026, 25, vastu võetud 22.12.2026), mis nimetab Venemaa ja Valgevene]",
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  }
+ ],
+ "markused": "Kontrollitud 8 muudetud kirjet (REF-023, REF-061, REF-068, REF-054, E200-074, SDE-111, E200-104, SDE-113) ja paarid REF-054/KESK-017/KESK-K02 ning E200-074/SDE-111. Staatused kinnitatud. Parandatud 1 kirje: REF-068 roll (990 SE Siseministeeriumist, Eesti 200 minister) ja määruse nr 143 andmed. ISA-041 ja REF-077 jäeti teisele kontrollijale."
+}

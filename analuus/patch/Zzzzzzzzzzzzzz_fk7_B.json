@@ -1,0 +1,24 @@
+{
+ "cluster": "Faktikontroll 7, grupp B (01.01.2027)",
+ "patches": [
+  {
+   "id": "EKRE-084",
+   "staatus": "OSALISELT TÄIDETUD",
+   "toendusmaterjal": "Valitsuse eelnõu 990 SE (kinnisasja omandamise kitsendamise seaduse muutmine) sissejuhatuse järgi olid senised kitsendused seotud üksnes 1999. a haldusjaotusel põhineva piirangualaga, kuigi julgeoleku seisukohalt olulisi asukohti on mujal Eestis palju; seadusega ajakohastatakse piiranguala määratlust ja laiendatakse kitsendusi ning luuakse alus keelata pikaajalise elamisloata Venemaa ja Valgevene kodanikel ja nende ettevõtetel kinnisvara omandamine kogu Eestis. Lõpphääletus 990 SE (09.12.2026): EKRE fraktsioon poolt (6 poolt, 3 ei hääletanud); kokku 71 poolt, 1 vastu. Seadus ei olnud 12.12.2026 seisuga veel jõustunud (vt ISA-041: rakendub 2027. a algusest). Riigi Teataja: 990 SE avaldati RT I, 31.12.2026, 2 ja jõustus 1.01.2027 (terviktekst RT I, 31.12.2026, 12). Uue § 10 järgi on väljaspool Euroopa Majanduspiirkonda ja Ühendkuningriiki kodakondsusega füüsilisel isikul ja sellise asukohaga juriidilisel isikul keelatud omandada kinnisasja piirangualal (meresaared peale suursaarte ning loetletud piiriäärsed alad Ida-Virumaal, Põlvamaal, Tartumaal ja Võrumaal); keeld laieneb nüüd ka juriidilisele isikule, kelle tegelik kasusaaja on selline isik. Sama piiranguala kehtis sisuliselt juba 2012. a seaduse § 10 alusel (\"Riigikaitselised kitsendused\", 1999. a haldusjaotuse järgi). Uus § 10¹ keelab kinnisasja omandamise kogu Eestis pikaajalise elaniku elamisloata Venemaa ja Valgevene kodanikel ja nende kontrollitavatel juriidilistel isikutel (Vabariigi Valitsuse 22.12.2026 määrus nr 143, RT I, 29.12.2026, 25). Eraldi riigikaitseobjektide ümbrusele seotud piirangut seadus ei loo.",
+   "pohjendus": "Riigikogu võttis 9.12.2026 vastu seaduse, mis laiendab välismaalaste kinnisvara omandamise piiranguid julgeoleku seisukohalt oluliste asukohtade ümbruses ja Venemaa ning Valgevene kodanike suhtes, kuid see ei ole veel jõustunud ega rakendunud; seetõttu ELLUVIIMISEL (staatus ühtlustatud ISA-041-ga). EKRE fraktsioon hääletas poolt, mis on lubadusega kooskõlas. [Hääletusandmed 12.12.2026: 990 SE poolthääl; staatus KONTROLLIMATU → ELLUVIIMISEL, järjepidevus → KOOSKÕLAS, roll → TOETAJA] Seadus on 1.01.2027 jõus: piirangualal kehtiv keeld on laienenud tegelikule kasusaajale ja Venemaa ning Valgevene kodanikel on kinnisvara ostmine keelatud kogu Eestis, sh riigikaitseobjektide ümbruses. Kõigile välismaalastele riigikaitseobjektide ümbruses kehtivat keeldu ei loodud, seega on lubadus täidetud osaliselt (sama seaduse alusel on ISA-041 ja REF-068 OSALISELT TÄIDETUD). [Faktikontroll 7, 01.01.2027: staatus ELLUVIIMISEL -> OSALISELT TÄIDETUD, 990 SE jõustus 1.01.2027 (RT I, 31.12.2026, 2) ja kirje oli ühtlustatud ISA-041-ga, mis on nüüd OSALISELT TÄIDETUD; järjepidevus ja roll muutmata]",
+   "allikate_urlid": [
+    "https://www.err.ee/1610068294/valitsus-piirab-venemaa-ja-valgevene-kodanike-voimalust-eestis-kinnisvara-omada",
+    "https://sonajategu.ee/topic/ekre-riigikaitseprogramm-riigikogu-valimistel-2023-aastal/",
+    "https://www.postimees.ee/7715549/inimoiguste-keskus-ekre-valimisprogramm-nullib-edusammud-inimoigustes",
+    "https://api.riigikogu.ee/api/votings/df181537-39fa-421c-92d9-f9bba6991734",
+    "https://api.riigikogu.ee/api/volumes/drafts/15e9b38b-bec7-4bbd-8a19-37063fc3f12e",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/131122026012/blob-html",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/131122026002/blob-html",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/129122026025/blob-html",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/123022012011/blob-html"
+   ],
+   "viimase_kontrolli_kuupaev": "2027-01-01"
+  }
+ ],
+ "markused": "Kontrollitud u2701_B kirjed ISA-021, ISA-020, ISA-033, KESK-070, ISA-057, ISA-041: kõik kinnitatud. Paarid KESK-070/REF-077 ja REF-068/ISA-041 sidusad. Leitud lisapaar EKRE-084 (990 SE), mille staatus oli ühtlustatud ISA-041-ga ja jäi 1.01.2027 jõustumise järel ELLUVIIMISEL; parandatud OSALISELT TÄIDETUD. REF-054 ja KESK-017 ei puudutatud."
+}

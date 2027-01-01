@@ -2794,22 +2794,23 @@
    "mootuhik": null,
    "tahtaeg": "2027-03 (vaikimisi)",
    "tegelik_vaartus": null,
-   "viimase_kontrolli_kuupaev": "2026-12-12",
-   "staatus": "ELLUVIIMISEL",
+   "viimase_kontrolli_kuupaev": "2027-01-01",
+   "staatus": "TÄIDETUD",
    "taitmise_protsent": null,
    "hilinemine": null,
    "erakonna_roll": "PASSIIVNE OSALEJA",
    "jarjepidevus": "TÕENDAMATA",
    "vastuolu_liik": null,
-   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Lõpphääletus 854 SE (17.06.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus).",
+   "toendusmaterjal": "Valitsuse algatatud kohtute seaduse ja teiste seaduste muutmise seadus (kohtumenetluse kiirendamine, 854 SE; algatatud 19.03.2026) võeti vastu 17.06.2026 (56 poolt, 8 vastu), välja kuulutatud 2.07.2026, RT 11.07.2026. Seadusega luuakse kohtuhaldusteenistus, mis koondab kohtute tugiteenused; kohtute IT-süsteem viiakse kohtute endi kontrolli alla; strateegiat suunab kohtute nõukogu (6 kohtunikku ja 5 välisliiget); kõik kohtuastmed saavad oma eelarverea; lihtmenetluse piirmäära tõstetakse 3500-lt 5000 eurole, osa asju lahendab üks kohtunik ja halduskohus võib selgeid asju lahendada eelmenetluses. ERR-i (19.01.2026) järgi viiakse kohtute haldamine ministeeriumist kohtutesse ja uus korraldus peaks käivituma 1.01.2027; maakohtute ühendamisest loobuti. Varasem kohtuhalduse eelnõu 632 SE võeti tagasi 29.01.2026. Lõpphääletus 854 SE (17.06.2026): Keskerakonna fraktsioon ei osalenud hääletusel (2 vastu, 3 ei hääletanud, 2 puudus). Riigi Teataja: kohtute seaduse ja teiste seaduste muutmise seadus (RT I, 11.07.2026, 9) jõustus põhiosas 1.01.2027 (§ 31). Kohtute seaduse uue § 41² järgi on Kohtuhaldusteenistus kohtuasutus, mis korraldab kohtute tugiteenuseid, personali-, finants- ja varahaldust; see on aruandekohustuslik kohtute nõukogu ees, nõukogu nimetab direktori ja kehtestab põhimääruse. Kohtute asjaajamiskorra kehtestab jätkuvalt valdkonna eest vastutav minister.",
    "allikate_urlid": [
     "https://api.riigikogu.ee/api/volumes/drafts/c89c2ff9-21b2-47d8-abc6-5170746b7af3?lang=et",
     "https://api.riigikogu.ee/api/votings?startDate=2026-06-17&endDate=2026-06-17&lang=et",
     "https://www.err.ee/1609914970/pakosta-loobus-kohtureformis-ette-nahtud-maakohtute-uhendamisest",
     "https://www.err.ee/1609853829/ulevaade-eelnoust-mis-muutub-eesti-kohtususteemis-kohtureformiga",
-    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41"
+    "https://api.riigikogu.ee/api/votings/0008d9af-5c75-4fc1-a825-229813e40f41",
+    "https://www.riigiteataja.ee/public-api/api/v1/akt/111072026009/blob-html"
    ],
-   "pohjendus": "Kohtute haldamise üleviimine ministeeriumist kohtusüsteemi on seadusena vastu võetud, kuid uus korraldus käivitub alles 1.01.2027; kohtuhaldusteenistuse sõltumatuse määra ei õnnestunud allikast kinnitada. Keskerakond oli opositsioonis ja tema fraktsioon tervikuna lõpphääletusel ei osalenud (kaks liiget hääletas vastu), seega toetust ega vastuseisu ei saa järeldada. [Hääletusandmed 12.12.2026: 854 SE lõpphääletusel fraktsioon ei osalenud; roll ROLLI EI SAA TÕENDADA → PASSIIVNE OSALEJA]",
+   "pohjendus": "Kohtute haldamise üleviimine ministeeriumist kohtusüsteemi on seadusena vastu võetud, kuid uus korraldus käivitub alles 1.01.2027; kohtuhaldusteenistuse sõltumatuse määra ei õnnestunud allikast kinnitada. Keskerakond oli opositsioonis ja tema fraktsioon tervikuna lõpphääletusel ei osalenud (kaks liiget hääletas vastu), seega toetust ega vastuseisu ei saa järeldada. [Hääletusandmed 12.12.2026: 854 SE lõpphääletusel fraktsioon ei osalenud; roll ROLLI EI SAA TÕENDADA → PASSIIVNE OSALEJA] Alates 1.01.2027 on kohtute haldamine ministeeriumist eraldatud ja seda korraldab kohtute nõukogule alluv Kohtuhaldusteenistus; ministrile jäävad üksikud määrusandlikud volitused, kuid lubaduse põhiosa on täidetud. [Uuendus 01.01.2027: staatus ELLUVIIMISEL -> TÄIDETUD, kohtuhalduse muudatused jõustusid 1.01.2027 (RT I, 11.07.2026, 9)]",
    "usaldusvaarsus": "keskmine",
    "kontrollivoor": 2
   },
